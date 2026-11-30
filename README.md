@@ -29,4 +29,4 @@ Sister projects: [Mathematical](https://eisatopon.github.io/national-olympiads-b
 
 ## Support
 
-This is a free project. If you find it useful, you can support it at [ko-fi.com/olympiadproblems](https://ko-fi.com/olympiadproblems).
+This is a free project. If you find it useful, you can support it at [ko-fi.com/olympiadproblems](https://ko-fi.com/olympiadproblems) or sponsor it on GitHub at [github.com/sponsors/Eisatopon](https://github.com/sponsors/Eisatopon).
