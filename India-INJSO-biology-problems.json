@@ -1,0 +1,1307 @@
+{
+ "competition": "Indian National Junior Science Olympiad (INJSO) — biology questions",
+ "years": [
+  {
+   "year": 2010,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following organelle is the site for ribosome synthesis?\n\na) Ribosomes\n\nb) Cytoplasm\n\nc) Nucleus\n\nd) Nucleolus"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Objective questions",
+     "problem": "Phospholipid ‘Cardiolipin’ is unique to cell membranes of -\n\na) Chloroplasts\n\nb) Mitochondria\n\nc) Golgi complex\n\nd) Nucleus"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Objective questions",
+     "problem": "During aerobic respiration, energy is released in stepwise manner and ATP formation takes place with the help of this energy. What will happen if this energy is released at a single step instead of in parts?\n\na) Incomplete oxidation of glucose takes place\n\nb) all the amount of energy can be utilized by the cell as more ATP molecules are produced\n\nc) maximum amount of this released energy is wasted in form of heat and cell may die\n\nd) cell will follow anaerobic pathway of respiration"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following complementary structures will be produced during replication of DNA sequence 5’-TpApGpAp-3’ ?\n\na) 5’-GpCpGpAp-3’\n\nb) 5’-ApTpCpTp-3’\n\nc) 5’-UpCpUpAp-3’\n\nd) 5’-TpCpTpAp-3’"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "The inflammatory response is triggered whenever body tissues are injured. E.g. it occurs in response to physical trauma (a blow), intense heat and irritating chemicals as well as infection by viruses, fungi and bacteria.\n\nArrange the major events involved in the inflammatory process in the correct order as they occur in the body.\n\ni. Mast cells secrete histamine and cytokines.\n\nii. Phagocytosis by monocytes.\n\niii. Cytokines attract neutrophils and monocytes to injured site.\n\niv. Tissue injury\n\nv. Diapedesis or emigration of neutrophils & monocytes into the area through the capillary.\n\nvi. Vasodilation of arterioles & increased capillary permeability causes redness and swelling.\n\na) iv)→ i)→iii)→ vi)→ v)→ ii)\n\nb) iv)→ i) → v)→ vi)→ iii)→ ii)\n\nc) iv)→ vi)→ iii)→ ii)→ i)→ v)\n\nd) iv)→ i)→ vi)→ iii)→ v)→ ii)"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "Baban arrives in your office for genetic counseling. Baban’s brother Tapan dies at a young age from a hereditary Tay-Sach’s disease. Both he and his sister Suman are unaffected. What is the chance of Suman being a carrier of this disease?\n\na) 1/4\n\nb) 2/3\n\nc) 1/3\n\nd) 1/9"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Objective questions",
+     "problem": "In the question above, if Baban’s son Amar and Suman’s daughter Asha are married to each other, and are expecting their first child. What is the chance that the child would have Tay-Sach’s disease?\n\na) 1/4\n\nb) 1/9\n\nc) 1/72\n\nd) 1/36"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Objective questions",
+     "problem": "Human blood pressure (B.P.) is represented by what is called a “pressure picture”. In a normal human being, the pressure picture is 120/80/40 where 120 represents systolic pressure, 80 represents diastolic pressure, and 40 represents the pulse pressure which is the resultant difference in the two pressures. In one of the patients, the pressure picture was found to be 140/110/30 suggesting that there has been –\n\na) an increase in the resistance from arteries\n\nb) a decrease in the resistance from arteries\n\nc) an increase in the resistance from veins\n\nd) a decrease in the resistance from veins"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following will be helpful in studying the details of surface texture of hair?\n\na) Binocular microscope\n\nb) Scanning Electron Microscope\n\nc) Transmission Electron Microscope\n\nd) Phase- Contrast Microscope"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Objective questions",
+     "problem": "A human DNA molecule that was 6800A° long was cut into 5 equal sized pieces using molecular scissors. How many nucleotides were present in each of the cut pieces?\n\na) 800 nucleotides\n\nb) 400 nucleotides\n\nc) 80 nucleotides\n\nd) 1360 nucleotides"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Objective questions",
+     "problem": "The relationship between respiration and photosynthesis is truly intricate. What will be the effect on the number of mitochondria and chloroplasts in a plant species occurring in higher altitude as compared to the same plant species in lower altitudes?\n\na) number of mitochondria and number of chloroplasts will remain unchanged\n\nb) number of mitochondria in high altitude variety will be more\n\nc) number of chloroplasts in high altitude variety will be more\n\nd) both number of mitochondria and number of chloroplasts will be less in high altitude variety"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Objective questions",
+     "problem": "The alimentary canal of insect consists of mouth, pharynx, oesophagus, crop, proventriculus, gizzard and hindgut. In insects and birds, the gizzard helps in grinding the food. Select the statements that most accurately compare the gizzards of the bird and of insect.\n\ni. The gizzard of the bird contains gravel and the gizzard of insect bears chitinous teeth.\n\nii. The gizzard of the bird is muscular but that of the insect is devoid of muscles.\n\niii. The gizzard in both cases is muscular.\n\niv. The gizzard of bird bears bristles which are absent in the gizzard of insect.\n\na) i and iii\n\nb) i and ii\n\nc) ii and iv\n\nd) iii and iv"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Objective questions",
+     "problem": "Occasionally a baby is born with a defect in septum of the heart. A tiny rupture, or a hole in the septum is a usual defect in such cases. If this kind of a defect exists in the inter- ventricular septum of a baby, what will be physiological consequences of this defect?\n\na) Body receives deoxygenated blood, hence she may lose her life unless operated upon immediately.\n\nb) So long as baby is calm and quiet she remains normal, however on exertion or crying her skin turns bluish and baby gets exhausted.\n\nc) Heart cannot pump blood effectively, so blood does not reach all the tissues.\n\nd) Since valves are normal, systemic as well as pulmonary circulations are normal but blood pressure is low."
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Objective questions",
+     "problem": "According to Darwin’s theory of evolution, which of the following is a necessary condition (pre-requisite) for natural selection?\n\na) variation among individuals of a population in some heritable characteristic\n\nb) variation in habitat within the population of species\n\nc) variation in environmental conditions that suit the individual\n\nd) all of the above"
+    },
+    {
+     "day": 1,
+     "number": 42,
+     "paper_label": "Objective questions",
+     "problem": "A dwarf pea plant is treated with a hormone gibberellic acid. It was found that the plant height increases rapidly. Thus it was conformed that gibberellic acid brings about increase in the height of the plant. If this treated plant is crossed with normal dwarf pea plant, what kind of progeny would you expect?\n\na) All tall\n\nb) All dwarf\n\nc) 50% tall and 50% dwarf\n\nd) 75% tall and 25% dwarf"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following plant groups lack lignified cell walls in its cellular structure?\n\na) Bryophytes\n\nb) Halophytes\n\nc) Pteridophytes\n\nd) Spermatophytes"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Objective questions",
+     "problem": "We know that the total amount of DNA from mitochondria and chloroplast will be one-third the quantity of nuclear DNA. It has been found that on an average the chloroplast DNA content is more than the mitochondrial DNA. This is because –\n\na) mitochondria exhibit polyploidy only in meristems while chloroplasts show polyploidy even during cell maturation\n\nb) the average number of mitochondria in a plant are much less than the number of chloroplasts\n\nc) in general chloroplasts divide much more frequently than the mitochondria\n\nd) all of the above"
+    },
+    {
+     "day": 1,
+     "number": 54,
+     "paper_label": "Objective questions",
+     "problem": "Stem cells of an adult human being are said to be pluripotent because they have:\n\na) potential to differentiate into cells of any type\n\nb) potential to reproduce indefinitely\n\nc) potential to differentiate into multiple but not all cell types\n\nd) all of the above"
+    },
+    {
+     "day": 1,
+     "number": 57,
+     "paper_label": "Objective questions",
+     "problem": "A typical dicot possesses tap root system which has a primary root and many lateral roots and rootlets. Which of the following exhibits meristematic activity responsible for production of lateral roots?\n\na) Vascular cambium\n\nb) Pericycle\n\nc) Endodermis\n\nd) Cork cambium"
+    },
+    {
+     "day": 1,
+     "number": 60,
+     "paper_label": "Objective questions",
+     "problem": "Human heart consisting of auricles and ventricles and muscular valves is an interesting functional system. The valve regulating the flow of impure blood from the right ventricle to the pulmonary artery is a:\n\na) Tricuspid valve\n\nb) Semilunar valve\n\nc) Aortic valve\n\nd) Bicuspid valve"
+    },
+    {
+     "day": 2,
+     "number": 61,
+     "paper_label": "Long-answer questions",
+     "problem": "The human cerebrum is divided into right and left cerebral hemispheres. The outer 2-4mm of the cerebral hemispheres is known as the cerebral cortex. It consists of grey matter.\n\nThe left side of the cerebral cortex receives information from and controls movement of the right side of the body and vice-versa. A thick band of axons known as corpus callosum enables the right and left cerebral cortices to communicate. The left cerebral hemisphere is concerned with recognition of faces.\n\nIn a particular patient the corpus callosum was surgically removed as a treatment of last resort for the most extreme form of epilepsy in which fits occurred as often as 30 minutes. The patient appeared normal after recovery but exhibited a ‘split-brain’ effect.\n\nAnswer the following questions using options (Yes/No).\n\n1. The patient is blindfolded and given a comb in the left hand. Then the blindfolded person is asked to locate the comb in a mixture of objects (mirror, ball, pen, etc) with his left hand. Will he succeed? [1 mark]\n\n2. If the doctor asks the blindfolded patient to say what the object was, would he be able to answer? [1 mark]\n\n3. The doctor asks the blindfolded patient to find the comb in the mixture of objects with his right hand. Would he be successful? [1 mark]\n\n4. When the blindfolded patient is given the comb in right hand and asked to say what the object is, will he be able to answer? [1 mark]\n\n5. If the patient is shown a photograph of a familiar face first in the left field of vision and then in the right field, would he be able to put a name to the face, in either field? [1 mark]"
+    },
+    {
+     "day": 2,
+     "number": 67,
+     "paper_label": "Long-answer questions",
+     "problem": "A water body characterized by nutrient rich water supports abundant growth of phytoplanktons and other water plants on its surface. Over time, the water body gets filled with a large number of such plants and the process is called eutrophication. In such water bodies, dissolved oxygen content is nil or very less.\n\nWith this information, answer the following questions:\n\n1. Eutrophicated water usually looks turbid green in colour because of: [1 mark]\n\na) excessive growth of phytoplanktons\n\nb) accumulation of minerals and nutrients\n\nc) water body becoming polluted\n\nd) release of degraded plant chlorophyll in water\n\n2. In eutrophicated water body, growth rate of phytoplanktons is high because of: [1 mark]\n\na) light penetrating the lower surfaces of water body\n\nb) enrichment of nutrients in the water body\n\nc) less of dissolved oxygen in the water body\n\nd) aquatic fauna flourishes well in eutrophicated water body\n\n3. State whether the following statements are True or False\n\na) Mere increase of nutrients in water body leads to rigorous growth of benthic (plants rooted to the bottom with vegetation either submerged or emergent consisting of plants with their upper parts emerging from water) plants. [0.5 mark]\n\nb) Aquatic fauna thrives well in eutrophicated water body because there are plenty of phytoplanktons on which they could feed on. [0.5 mark]\n\n4. The reason for extremely low levels of dissolved oxygen in a eutrophicated water body is: [1 mark]\n\na) excessive growth of bacterial decomposers feeding on dead material which consume the dissolved oxygen\n\nb) plants grow to such a great extent that they do not allow free flow of water hence oxygen in the atmosphere does not get mixed with water\n\nc) the dissolved oxygen in water reacts with minerals and nutrients to form compounds and hence greatly reduces the quantity of oxygen\n\nd) oxygen released is consumed by fishes in the eutrophicated water and hence the quantity of dissolved oxygen is very low\n\n5. Which of the following biotic organisms will not occur in eutrophicated water bodies? [1 mark]\n\na) Phytoplanktons\n\nb) Zooplanktons\n\nc) Fishes\n\nd) Bacteria"
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "problems": [
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "The figure below gives the level of ovarian and gonadotropic hormone in a blood sample of a normal healthy female of 35 years.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-1-3-fig1.png\n\nAccording to you, which phase of menstrual cycle was she undergoing at the time of blood test?\n\na) Menstrual phase\n\nb) Proliferative phase\n\nc) Ovulatory phase\n\nd) Luteal or Secretory phase"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "Muscles containing large amounts of Myoglobin are likely to be found in a...\n\na) marathon runner\n\nb) 100 m sprinter\n\nc) high jumper\n\nd) gymnast"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Objective questions",
+     "problem": "Anil, an 8th grade student, was asked to draw a figure explaining how the mammalian eye collects and focuses light, converting it into electrical signals. Which of the following flow charts correctly represents the process?\n\na) Light → Cornea → Aqueous humor → Pupil → Lens → Vitreous humor → Retina → Action potentials in neurons → Optic nerve → Brain.\n\nb) Light → Sclera → Vitreous humor → Pupil → Lens → Aqueous humor → Retina → Action potentials in neurons → Optic nerve → Brain.\n\nc) Light → Sclera → Cornea → Aqueous humor → Pupil → Lens → Vitreous humor → Retina → Action potentials in neurons → Optic nerve → Brain.\n\nd) Light → Cornea → Aqueous humor → Iris → Lens → Vitreous humor → Retina → Action potentials in neurons → Optic nerve → Brain."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Objective questions",
+     "problem": "As we know, a code of three nitrogen bases is responsible for specifying one amino acid. In an ideal case, how many nitrogen bases would be present on a messenger RNA that transcribes a polypeptide containing 57 amino acids?\n\na) 174\n\nb) 168\n\nc) 171\n\nd) 19"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Objective questions",
+     "problem": "Some epiphytes are also referred to as “space parasites” because they\n\na) compete with the species on which they are growing for food.\n\nb) occupy large land space.\n\nc) take food and support from the plant on which they are growing.\n\nd) may choke the species supporting them by their luxuriant growth."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "Two species live in the same locale but each one reproduces at different time of the year & both do not attempt to mate each other. This can be considered as an example of:\n\na) gamete isolation\n\nb) mechanical isolation\n\nc) behavioral isolation\n\nd) hybrid sterility"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Objective questions",
+     "problem": "A few pairs of fruits are mentioned below. Using the criteria of classification of fruits, find the odd pair out.\n\na) Pea, Bean\n\nb) Custard apple, Fig\n\nc) Pineapple, Jackfruit\n\nd) Coconut, Mango"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "In the following cross, the character indicated by males (darkened squares) and females (circle) is...\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-1-24-fig1.png\n\na) X- linked dominant\n\nb) X- linked recessive\n\nc) an autosomal dominant\n\nd) an autosomal recessive"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Objective questions",
+     "problem": "A DNA molecule has the sequence CAT CAT CAT. If a guanine base is added at the beginning of the sequence, which of the following would be the MOST appropriate option –\n\na) G CAT CAT CAT\n\nb) GCA TCA TCA T\n\nc) Frame shift mutation\n\nd) both b and c"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Objective questions",
+     "problem": "It is known that among corn plants, a tall plant (T) trait is dominant over dwarf (t), and the coloured kernel (C) trait is dominant is over white (c). Which of the following results represents the outcome of a cross between contrasting dihybrid parents?\n\na) F2 generation has 5 homozygous and 11 heterozygous individuals.\n\nb) F2 generation has 4 homozygous, 4 double heterozygous and 8 intermediates.\n\nc) F2 generation has all dominant forms of morphological characters.\n\nd) F2 generation has all recessive forms of morphological characters."
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Objective questions",
+     "problem": "Each of the following four visuals represent food chains. The lowermost dot in each of the visual represents autotrophs. Observe them carefully and select the one which represents the most stable ecological community.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-1-31-fig1.png\n\na) A\n\nb) B\n\nc) C\n\nd) D"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Objective questions",
+     "problem": "The diagram below represents the 'Central Dogma' of molecular biology. Choose the correct combination of labeling.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-1-36-fig1.png\n\na) A = Protein, B = RNA, C = DNA, D = Translation, E = Transcription\n\nb) A = RNA, B = DNA, C = Protein, E = Transcription, D = Translation\n\nc) A = Translation, B = DNA, C = Protein, D = Transcription, E = RNA\n\nd) A = DNA, B = RNA, C = Protein, D = Transcription, E = Translation"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is an ex situ method of conservation?\n\na) Agro-forestry\n\nb) Sanctuary\n\nc) Cryopreservation\n\nd) Biosphere reserve"
+    },
+    {
+     "day": 1,
+     "number": 41,
+     "paper_label": "Objective questions",
+     "problem": "Assume that there is a set of triplets in which two of them were identical, separated at birth and were brought up by different families. After 25 years, the three individuals were traced and brought together. The following data was recorded. Study the data carefully and infer which are the identical twins.\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Traits} & \\text{Person ‘A’} & \\text{Person ‘B’} & \\text{Person ‘C’} \\\\ \\hline \\text{Height} & \\text{190 cm} & \\text{190 cm} & \\text{180 cm} \\\\ \\hline \\text{Weight} & \\text{60 Kg} & \\text{65 Kg} & \\text{75 Kg} \\\\ \\hline \\text{Blood group} & \\text{O} & \\text{AB} & \\text{O} \\\\ \\hline \\text{Measure of intelligence} & \\text{135} & \\text{140} & \\text{125} \\\\ \\hline \\text{Skin colour} & \\text{White} & \\text{White} & \\text{Dark} \\\\ \\hline \\end{array}$$\n\na) AB\n\nb) AC\n\nc) CB\n\nd) BC"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "paper_label": "Objective questions",
+     "problem": "Shirin had been on a holiday to Ooty. In her school, she has studied about the interesting world of plants. On the day of her return she collected four groups of plants – I, II, III and IV. She carefully noted some of their details and arranged the information in the form of a table as given below. Her teacher agreed to tell her descriptions about all plants if she could by looking at the information in the table say which of the groups of plants she collected represented pteridophytes. Take a look at the data and suggest which of the groups could be of pteridophytes.\n\n$$\\begin{array}{|c|l|c|c|c|c|}\\hline \\text{Sr} & \\text{Characters} & \\text{Plant group I} & \\text{Plant group II} & \\text{Plant group III} & \\text{Plant group IV} \\\\ \\hline \\text{1.} & \\text{Autotrophic} & \\text{Yes} & \\text{Yes} & \\text{No} & \\text{No} \\\\ \\hline \\text{2.} & \\text{Terrestrial} & \\text{No} & \\text{Yes} & \\text{Yes} & \\text{Yes} \\\\ \\hline \\text{3} & \\text{Presence of vascular tissue} & \\text{No} & \\text{Yes} & \\text{Yes} & \\text{No} \\\\ \\hline \\text{4.} & \\text{Flowers produced} & \\text{No} & \\text{No} & \\text{Yes} & \\text{No} \\\\ \\hline \\end{array}$$\n\na) Plant group I\n\nb) Plant group II\n\nc) Plant group III\n\nd) Plant group IV"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "paper_label": "Objective questions",
+     "problem": "A pure dwarf Pisum sativum (pea) plant was treated with Gibberrelic Acid (GA3). It then becomes tall. If this plant is crossed with a pure tall plant, what will be the phenotype in the next generation.\n\na) 100% tall\n\nb) 50% tall and 50% dwarf\n\nc) 75% tall and 25% dwarf\n\nd) 100% dwarf"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "Objective questions",
+     "problem": "In the following table, column A represents different proteins and column B has examples of the proteins. Choose among the given options the most appropriate match for proteins in column A with examples in column B?\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column A} & \\text{Column B} \\\\ \\hline \\text{A) Keratin} & \\text{(i) Silk} \\\\ \\hline \\text{B) Collagen} & \\text{(ii) Hooves} \\\\ \\hline \\text{C) Fibroin} & \\text{(iii) Peroxidase} \\\\ \\hline \\text{D) Globular} & \\text{(iv) Ligaments} \\\\ \\hline \\end{array}$$\n\na) A)-(ii); B)-(iv); C)-(i); D)-(iii)\n\nb) A)-(ii); B)-(iii); C)-(iv); D)-(i)\n\nc) A)-(i); B)-(iv); C)-(ii); D)-(iii)\n\nd) A)-(iv); B)-(ii); C)-(i); D)-(iii)"
+    },
+    {
+     "day": 1,
+     "number": 53,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following does not happen during the Calvin cycle?\n\na) Regeneration of the $\\mathrm{CO_2}$ acceptor\n\nb) Oxidation of NADPH\n\nc) Release of oxygen\n\nd) Consumption of ATP"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "Objective questions",
+     "problem": "Immunity can be gained actively or passively. When the antibodies to antigens are produced by our own bodies, we call it active immunity. We acquire passive immunity by receiving antibodies that were not made by our own bodies. Which of the following options is the correct match of the type of immunity with the appropriate example.\n\nA) Naturally acquired ACTIVE IMMUNITY\n\nB) Artificially acquired ACTIVE IMMUNITY\n\nC) Naturally acquired PASSIVE IMMUNITY\n\nD) Artificially acquired PASSIVE IMMUNITY\n\ni) Jasmine was vaccinated for Polio to protect her against the disease.\n\nii) Rohit was bitten by a viper and was given injections of anti-venom.\n\niii) Imran suffered from Chicken pox in childhood and is now possibly immune to another chicken pox attack.\n\niv) Ria was advised by doctors to breast feed her new born in order to improve infant's immunity.\n\na) A i, B iii, C ii, D iv\n\nb) A iii, B i, C iv, D ii\n\nc) A i, B iii, C iv, D ii\n\nd) A iii, B i, C ii, D iv"
+    },
+    {
+     "day": 1,
+     "number": 60,
+     "paper_label": "Objective questions",
+     "problem": "The average molecular weight of a standard amino acid is 128 dalton. Assume that a scientist has synthesized a new protein molecule which is composed of 250 of these amino acids. Also, we know that molecular weight of a water molecule is 18. The best estimate of molecular weight of synthesized protein will be...\n\na) 32000 dalton\n\nb) 27518 dalton\n\nc) 27500 dalton\n\nd) 27000 dalton"
+    },
+    {
+     "day": 2,
+     "number": 61,
+     "paper_label": "Long-answer questions",
+     "problem": "Osmosis is the movement of water molecules from a region of their higher concentration (dilute solution) to a region of their lower concentration (concentrated solution) through a semi-permeable membrane. Water potential is the tendency of water molecules to move from one place to another through membranes. It is denoted by ψ and is measured in terms of the unit called “pascals”.\n\nWater potential of a plant cell is affected by 2 factors, viz; solute concentration $\\psi_s$ and the pressure generated when water enters and inflates a plant cell. When a solute is dissolved in pure water, concentration of water molecules reduces and hence water potential lowers down. The amount of this lowering is known as the solute potential. Thus solute potential is a measure of the change in water potential of a system due to the presence of solute molecules. If a pressure is applied to pure water or a solution, its water potential increases. This happens because the pressure is tending to force the water from one place to another. Thus we can say that pressure generated when water enters or inflates the plant cell is pressure potential. It is denoted as $\\psi_p$. Water potential is affected by both solute potential and pressure potential. The relationship between them is given as -\n\n$$\\psi = \\psi_s + \\psi_p$$\n\nUsing the above description, answer the following questions.\n\n1. Which of the following statement is correct? [1 mark]\n\n(a) Pure water has maximum water potential which is always positive.\n\n(b) Pure water has minimum water potential which is always negative.\n\n(c) All solutions have higher water potentials than pure water and have positive values of ψ.\n\n(d) All solutions have lower water potentials than pure water and have negative values of ψ.\n\n2. What is $\\psi_p$ of a flaccid cell? [0.5 mark]\n\n3. Following are two neighboring plant cells in contact with each other.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-2-61-fig1.png\n\nA) Which cell has the higher water potential? [1 mark]\n\nB) In which direction will water move by osmosis? [1 mark]\n\n4. At equilibrium two cells will have the same water potential. What will be their water potential at equilibrium? [0.5 mark]\n\n5. Assuming that $\\psi_s$ does not change significantly, what would be $\\psi_p$ at equilibrium in Cell A and Cell B. [1 mark]"
+    },
+    {
+     "day": 2,
+     "number": 68,
+     "paper_label": "Long-answer questions",
+     "problem": "The graph shows the activity of three enzymes A,B and C at different pH values. Study the given graph and answer the following. [5 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2011-2-68-fig1.png\n\n1. What is the optimum pH for the activity of enzyme B?\n\n2. Name the enzymes from the following list of enzymes which could represent-\n\na) activity curve A\n\nb) activity curve B\n\nEnzymes: Chymotrypsin, Pepsin, Sucrase, Salivary amylase, Pancreatic lipase, Catalase.\n\n3. What could be the reason for decrease in the activity of enzyme C for the pH between 8 and 9?\n\n4. 1 cm³ of catalase solution was added to hydrogen peroxide solution at different pH values and the time taken to collect 10 cm³ of oxygen was measured. The results are given below. Plot a graph using the given data on the graph sheet attached at the end of the answer booklet.\n\n$$\\begin{array}{|c|c|}\\hline \\text{pH of solution} & \\text{Time to collect gas/min} \\\\ \\hline \\text{4} & \\text{20} \\\\ \\hline \\text{5} & \\text{12.5} \\\\ \\hline \\text{6} & \\text{10} \\\\ \\hline \\text{7} & \\text{13.6} \\\\ \\hline \\text{8} & \\text{17.4} \\\\ \\hline \\end{array}$$\n\n5. What is the optimum pH for catalase activity?\n\n6. Explain what happens to ionisable groups of the active site from pH 4 to 6 and pH 6 to 8?"
+    }
+   ]
+  },
+  {
+   "year": 2012,
+   "problems": [
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is an example of secondary succession?\n\na) Vegetation developing on a bare rock.\n\nb) Vegetation developing following forest fire.\n\nc) Fungus growing on a banana peel.\n\nd) Conversion of pond into a crop field by humans."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Objective questions",
+     "problem": "Twenty five micrograms (25 µg) of DNA amounting five micromole (5 µmole) was cut using a specific restriction enzyme into two pieces. Subsequently, when it was analyzed on an agarose gel it showed two bands of 200 bp and 800 bp. If the length of the original DNA was 1000 bp, Which of the following options best quantifies each band?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-1-6-fig1.png\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline  & \\multicolumn{2}{c|}{\\text{200 bp band}} & \\multicolumn{2}{c|}{\\text{800 bp band}} \\\\ \\hline  & \\text{µmole} & \\text{µg} & \\text{µmole} & \\text{µg} \\\\ \\hline \\text{a)} & \\text{5} & \\text{5} & \\text{5} & \\text{20} \\\\ \\hline \\text{b)} & \\text{1} & \\text{5} & \\text{4} & \\text{20} \\\\ \\hline \\text{c)} & \\text{5} & \\text{25} & \\text{5} & \\text{25} \\\\ \\hline \\text{d)} & \\text{1} & \\text{25} & \\text{1} & \\text{25} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Objective questions",
+     "problem": "Students of botany class expressed that their class is very boring. Next day Smita madam brought a few botanical samples. She asked the class to group the plants according to some criteria. They classified the plants and tabulated their observations as in the table below. Looking at this information, she asked them to find out the correct set belonging to Pteridophyta & Algae respectively.\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Criteria} & \\text{I} & \\text{II} & \\text{III} & \\text{IV} & \\text{V} \\\\ \\hline \\text{Seed production} & \\text{Not seen} & \\text{Not seen} & \\text{Seen} & \\text{Seen} & \\text{Not seen} \\\\ \\hline \\text{Vascular tissues} & \\text{Absent} & \\text{Present} & \\text{Present} & \\text{Present} & \\text{Absent} \\\\ \\hline \\text{Flowers} & \\text{Absent} & \\text{Absent} & \\text{Absent} & \\text{Present} & \\text{Absent} \\\\ \\hline \\text{Cones} & \\text{Absent} & \\text{Present} & \\text{Present} & \\text{Absent} & \\text{Absent} \\\\ \\hline \\text{Tissue differentiation} & \\text{Absent} & \\text{Present} & \\text{Present} & \\text{Present} & \\text{Absent} \\\\ \\hline \\text{Habit} & \\text{Amphibious} & \\text{Terrestrial} & \\text{Terrestrial} & \\text{Terrestrial} & \\text{Aquatic} \\\\ \\hline \\end{array}$$\n\na) II & V\n\nb) II & I\n\nc) III & V\n\nd) II & III"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Objective questions",
+     "problem": "Chromosomes in metaphase get arranged at the equatorial plate (see Fig. 1). When these cells are treated with colchicine, cell division is arrested and the cells never enter anaphase. If we were to compare a colchicine treated cell at metaphase and an untreated cell in the same phase, we notice that chromosomes are more dispersed and do not arrange themselves on the equatorial plate in the treated cells (see Fig 2.).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-1-12-fig1.png\n\nUsing this information, which of the following will be affected by colchicine?\n\na) Centromere\n\nb) Spindle fiber\n\nc) Centriole\n\nd) Arms of chromosomes"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "A girl has undergone a surgery for removal of gall bladder. While being discharged from the hospital, which of the following advise would you give her, being a doctor? She should...\n\na) take food less in fats\n\nb) have a diet with less proteins\n\nc) take less sugary fruits\n\nd) take less quantity of liquids"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Objective questions",
+     "problem": "Haemophilia and colourblindness are the disorders caused by X chromosome linked recessive gene. A woman has one X chromosome having gene for haemophilia and colourblindness. The other X chromosome has wild allele for both the characters. She marries a man having phenotype normal for both the traits. Which of the following statement is most likely for the progeny?\n\na) All daughters haemophilic and colourblind.\n\nb) 50% haemophilic sons and 50% colourblind sons.\n\nc) 50% haemophilic colourblind sons and 50% normal sons.\n\nd) 25% haemophilic daughters and 75% colourblind sons"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Objective questions",
+     "problem": "Daily changes in the concentration of which hormone are represented by the graph.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-1-20-fig1.png\n\na) Thyroxine\n\nb) Glucagon\n\nc) Insulin\n\nd) Cortisol"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "When one glucose molecule undergoes one turn of aerobic respiration, 38 ATP molecules are produced. Cellular respiration takes partly in cytoplasm and partly in mitochondria. During the process, some ATP molecules are produced in the cytoplasm, some in the mitochondrial matrix and some in the oxysomes on cristae. Maximum number of these ATP molecules is produced in....\n\na) cytoplasm\n\nb) mitochondrial matrix\n\nc) cytoplasm and mitochondrial matrix together\n\nd) oxysomes on cristae"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Objective questions",
+     "problem": "A snail crawling across a board will withdraw into its shell when you drop a marble on the board. Repetition of dropping marble will lead to a weaker withdraw action and in the end the snail will ignore the marble dropping. Which of the following terms best captures the phenomena?\n\na) adaptation and imprinting\n\nb) conditioning and insight\n\nc) learned behaviour and habituation\n\nd) imprinting and habituation"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Objective questions",
+     "problem": "Nisha was found to be affected with a genetic disease. The genetic counselor Dr. Dasgupta asked her to gather information about her lineage. Dr. Dasgupta then made a pedigree chart for four generations based on the information provided by Nisha. From the following pedigree chart, what can you infer about the inheritance pattern in Nisha's family?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-1-30-fig1.png\n\na) Autosomal dominant\n\nb) Autosomal recessive\n\nc) X-linked dominant\n\nd) X-linked recessive"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Objective questions",
+     "problem": "Sumit went to a fun fair with his friends Amit and Rohit. Rohit and Amit were scared to sit on a merry go round and preferred to stroll around. Sumit was very excited when he came down the merry go round. How will this change the pH of his blood?\n\na) increases\n\nb) decreases\n\nc) no change in pH\n\nd) pH level gets adjusted at 7"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following statement/s is/are true for Maize (Zea mays)?\n\ni. $\\mathrm{CO_2}$ is fixed only once in the process of photosynthesis\n\nii. $\\mathrm{CO_2}$ is fixed twice in the process of photosythesis\n\niii. It undergoes the process of photorespiration\n\niv. $\\mathrm{CO_2}$ can be fixed even in very low concentrations during photosynthesis.\n\na) i & iii\n\nb) ii only\n\nc) i & iv\n\nd) ii & iv"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Objective questions",
+     "problem": "Polyomavirus (a DNA virus) causes tumors in \"nude mice\" (nude mice do not have a thymus, because of a genetic defect) but not in normal mice. The best interpretation is that...\n\na) macrophages are required to reject polyomavirus-induced tumors.\n\nb) natural killer cells can reject polyomavirus-induced tumors without help from T lymphocytes.\n\nc) T lymphocytes play an important role in the rejection of polyomavirus-induced tumors.\n\nd) B lymphocytes play no role in rejection of polyomavirus-induced tumors."
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Objective questions",
+     "problem": "All mutations in genetic material may not lead to change in amino acid composition. Though there is a change in the codon, it is not expressed in the amino acids. Such mutations are called as ‘silent mutations'. Which of the following alternation of codons ATTGCC is NOT a 'silent mutation'?\n\na) ATCGCC\n\nb) ATTGCA\n\nc) ATTTGC\n\nd) ATCGCG"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Objective questions",
+     "problem": "ATP is known as energy currency of a cell. ATP is synthesized from ADP and Pi. The reaction is catalyzed by an enzyme called as ATP synthase. When the enzyme and substrate (ADP) are distant inside the cell, the reaction cannot take place spontaneously. Which of the following statements best explains the cause for the ATP synthase and ADP to interact?\n\na) Electronegativity of ADP attracts ATP synthase\n\nb) ADP will be actively pumped to ATP synthase\n\nc) Random movements will bring ADP to ATP synthase\n\nd) ADP and ATP synthase always remain bound to oxysomes"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is NOT TRUE for the cleavage in human zygote?\n\na) The number of cells increase by mitotic division.\n\nb) The embryo size goes on increasing with every cleavage.\n\nc) The volume of cytoplasm of each cell decreases with every cleavage.\n\nd) The cleavage starts when the egg is in the fallopian tube."
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "paper_label": "Objective questions",
+     "problem": "A heart is said to be myogenic when it has pacemaker...\n\na) originating in motor nerves present in the heart muscles.\n\nb) originating in motor nerves present near the heart.\n\nc) made up of specialized muscle tissues and located in the heart itself.\n\nd) made up of specialized muscle tissues and located near the heart."
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following statements about food chains is FALSE?\n\na) A single organism can feed at different trophic levels.\n\nb) The lower the trophic level at which the organism feeds, the more energy is available.\n\nc) All organisms that are not producers are consumers.\n\nd) Detritivores feed organisms of all trophic levels except those at the producer level."
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "Objective questions",
+     "problem": "In forensic science, DNA fingerprinting is a useful technique to trace genetic identity, relatedness and tissue matching. Which of the following material/tissue DOES NOT find any use in DNA fingerprinting?\n\na) Leucocytes\n\nb) Erythrocytes\n\nc) Sperms\n\nd) Saliva"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "Objective questions",
+     "problem": "The Axolotl larva of salamander is kept in water where iodine is absent then...\n\na) there will be no effect on its metamorphosis.\n\nb) it will metamorphose but remain sexually immature.\n\nc) it will fail to metamorphose but become sexually mature.\n\nd) it will fail to metamorphose and will remain sexually immature also."
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "Objective questions",
+     "problem": "The seven celled and eight nucleated female gametophyte of an angiospermic plant is produced as a result of … divisions of functional megaspore.\n\na) three mitotic\n\nb) one meiotic and two mitotic\n\nc) two mitotic\n\nd) one meiotic and three mitotic"
+    },
+    {
+     "day": 2,
+     "number": 64,
+     "paper_label": "Long-answer questions",
+     "problem": "DNA is the genetic material in prokaryotic and eukaryotic organisms. The flow of genetic information is depicted as follows:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-2-64-fig1.png\n\nDNA forms daughter DNA molecules by replication. It also directs synthesis of proteins via RNA. The distance between two successive nucleotides in a DNA molecule is 3.4 nm. The average mass of one nucleotide is 330 Da and the average mass of one amino acid is 110 Da.\n\nNow answer the following questions:\n\ni. What will be mass of a double stranded DNA molecule of length 34 cm? [1 mark]\n\nii. How many bases it will have? [1 mark]\n\niii. What will be the length of mRNA transcribed from the piece of DNA? [1 mark]\n\niv. What will be the mass of the protein synthesized from this piece of DNA? [2 marks]\n\n(Here assume that the entire DNA sequence is transcribed to RNA and then subsequently is translated to protein without loss of any sequence or nucleotide)."
+    },
+    {
+     "day": 2,
+     "number": 67,
+     "paper_label": "Long-answer questions",
+     "problem": "The process through which a new species emerges in a population is called speciation. This process is one of the main sources for biological diversity. Evolutionary theories try to explain how new species originate & develop through divergence of gene pools. Study of fossil records can reveal the cumulative effects of speciation over vast tracts of time.\n\nBiologically, a species can be defined as a population or a group of populations whose members have the potential to inbreed in nature & produce fertile & viable offspring but are unable to do so with members of other population. Thus, members of a biological species are united by being reproductively compatible at least potentially.\n\nTwo basic patterns of evolutionary changes can be noted.\n\n1. Anagenesis or phyletic evolution: It is the accumulation of changes that gradually transform a given species into a species with different characters.\n\n2. Cladogenesis or branching evolution: It includes splitting of a gene pool into two or more separate pools which further can give rise to one or more new species.\n\nAs biological species are distinguished based on reproductive incompatibility, the concept hinges on reproductive isolation – existence of biological factors that impede members of two species from producing viable, fertile hybrids. Sometimes, only one barrier may not block all genetic exchange between species, but a combination of factors can effectively isolate a species’ gene pool. These reproductive barriers can be classified into two main types, which are further classified into various sub types as given in the following table:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2012-2-67-fig1.png\n\nStudying this concept, answer the following questions:\n\ni. Which of the two basic patterns of evolutionary changes from those given above, do you think will promote biological diversity by increasing number of species?\n\nii. Which of the following statements is/are incorrect?\n\na) Anagenesis is the only process which can give rise to formation of new species\n\nb) Splitting of gene pool takes place only in cladogenesis.\n\nc) Cladogenesis is the only process which can give rise to formation of new species.\n\nd) Anagenesis as well as cladogenesis can give rise to formation of new species.\n\niii. Write whether following statement is true or false.\n\n“Five species of frog (Rana spp.) in a particular region show the period of most active mating different for each species. This is an example of temporal isolation.”\n\niv. Identify the type of reproductive barriers listed in the following examples.\n\na) Male fireflies are recognized by females of their species by patterns of their flashings.\n\nb) In tropical rain forests, many animal species are restricted to a particular level of the forest canopy."
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following ecosystems will exhibit maximum fixation of carbon averaged over a year through photosynthesis?\n\nA. Farm ecosystem.\n\nB. Ocean ecosystem.\n\nC. Rainforest ecosystem.\n\nD. Pond ecosystem."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Objective questions",
+     "problem": "The human blood pigment Haemoglobin has maximum affinity towards\n\nA. $\\mathrm{NH_3}$\n\nB. $\\mathrm{CO}$\n\nC. $\\mathrm{CO_2}$\n\nD. $\\mathrm{O_2}$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is a common character shown by both bryophytes and pteridophytes?\n\nA. Semi-parasitic gametophytic stage.\n\nB. Presence of vascular tissues.\n\nC. Independent gametophytic and sporophytic generations.\n\nD. Water is essential for fertilization."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "Consider the following ecological pyramids\n\nI. Pyramid of numbers.\n\nII. Pyramid of biomass.\n\nIII. Pyramid of energy.\n\nThe one(s) which is / are always upright are\n\nA. I only.\n\nB. II and III only.\n\nC. III only.\n\nD. I and II only."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Objective questions",
+     "problem": "Respiratory quotient (R.Q.) is defined as the ratio of volume of $\\mathrm{CO_2}$ evolved to the volume of $\\mathrm{O_2}$ taken in during the respiration process. Value of R.Q. depends on the nature of respiratory substrate and to the extent to which this substance is broken down into simpler products. Which of the following situation will give us the R.Q. value as infinity?\n\nA. Fats used as substrate under aerobic conditions.\n\nB. Organic acid is used as a substrate under aerobic conditions.\n\nC. Any type of substrate used under anaerobic conditions.\n\nD. Any type of substrate used under aerobic conditions."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Objective questions",
+     "problem": "The following graph depicts the rate and extent of a person's breathing just before exercise.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-6-fig1.png\n\nHere V is the volume of air in lungs in dm$^3$ and t is the time in seconds.\n\nWhich of the following graph best depicts the rate and extent of breathing of the same person immediately after a period of exercise?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-6-fig2.png"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Objective questions",
+     "problem": "The following picture depicts the internal arrangement (anatomy) of bone structures in the limbs of different organisms. Which of the following statement is the most valid inference that can be drawn from a careful analysis of the limbs of different organisms in the diagram below?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-7-fig1.png\n\nA. Bones of limbs of all the organisms have similar basic plan therefore may have common ancestor.\n\nB. Bones of limbs of all the organisms have the same basic structure but different shapes, therefore bone expression is controlled only by the environmental factor.\n\nC. Bones of limbs of all the organisms do not have similar bone structure therefore they may have evolved differently.\n\nD. Systematic increase in the number of digits (fingers) exemplify use and disuse of organs."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Objective questions",
+     "problem": "Consider a beaker with a partition made up of sieved glass plate such that the beaker now contains two spaces - 'A' and 'B'. The beaker contains distilled water to which sugar was added in space A.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-8-fig1.png\n\nAs you can see in the image, some molecules of sugar have moved to the region B. Which of the following is the correct term for describing this process?\n\nA. Osmosis.\n\nB. Diffusion.\n\nC. Plasmolysis.\n\nD. Imbibition."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Objective questions",
+     "problem": "Hydrilla spp., an aquatic plant is immersed in water in a beaker. A funnel is kept inverted on it. A test tube filled with water is inverted on the nozzle of the funnel. Four such sets are prepared and each of them is exposed to different wavelengths of light, which were as follows:\n\nSet I: Yellow light\n\nSet II: Blue light\n\nSet III: Red light\n\nSet IV: Green light\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-9-fig1.png\n\nThe experiment is continued for 5 hours and the amount of oxygen evolved by the plant (measured in terms of number of bubbles) in each set is measured. The following graph is obtained from the data which details different quantities of oxygen evolved when exposed to different quality of light A, B, C and D.\n\nWhich of the following combinations match correctly with the data represented in the graph?\n\nA. A - Red, B - Green, C - Blue and D - Yellow.\n\nB. A - Green, B - Yellow, C - Red and D Blue.\n\nC. A - Blue, B - Red, C - Yellow and D - Green.\n\nD. A - Yellow, B - Red, C - Blue and D- Green."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Objective questions",
+     "problem": "Monozygotic twins have\n\nA. same genetic make up and different biological sex.\n\nB. same genetic make up and same biological sex.\n\nC. dissimilar genetic make up and different biological sex.\n\nD. dissimilar genetic make up but same biological sex."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Objective questions",
+     "problem": "The life cycle of plants shows two distinct phases: a diploid (sporophytic) phase and haploid (gametophytic) phase which alternate with each other. The generalized pattern can be represented as in the following diagram:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2013-1-11-fig1.png\n\nAfreen studied the life cycles of 3 different plants: I, II, III, and made the following observations.\n\nPlant I: Shows dominant gametophyte, sporophyte semi-parasitic on parent gametophyte.\n\nPlant II: Shows reduced gametophyte, dominant sporophyte. Both phases are independent.\n\nPlant III: Shows reduced gametophyte, dominant sporophyte. Gametophyte is produced within the sporophyte and not as separate generation.\n\nBased on the information provided, which of the following options do you think represents the correct sequence of plant groups to which plants I, II and III belong to?\n\nA. I: Gymnosperm, II: Pteridophyte, III: Bryophyte.\n\nB. I: Bryophyte, II: Pteridophyte, III: Gymnosperm.\n\nC. I: Bryophyte, II: Gymnosperm, III: Pteridophyte.\n\nD. I:Pteridophyte, II: Bryophyte, III: Gymnosperm."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Objective questions",
+     "problem": "A section of a tissue was studied for the composition of various cell organelles. It was found that the cells contained extensive Golgi apparatus. The organelle composition suggests predominance of which of the following activities within the cells?\n\nA. Synthesis of ATP molecules.\n\nB. Packaging of macromolecules.\n\nC. Production of protein molecules.\n\nD. Storage of large quantities of food."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Objective questions",
+     "problem": "Cartilage is a connective tissue that smoothens bone surfaces at the joints. It is also present in nose, ear, trachea and larynx. Matrix of hyaline cartilage is predominantly composed of\n\nA. proteins and sugars.\n\nB. calcium and phosphorus.\n\nC. calcium and fibres.\n\nD. sugars and calcium."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following statement(s) is(are) correct statement(s) with respect to motor neurons?\n\nI. They are multipolar.\n\nII. They are unipolar.\n\nIII. They carry messages from CNS (Central Nervous System) to muscle fibres or glands.\n\nIV. They carry messages from sensory receptors to CNS.\n\nA. I only.\n\nB. II only.\n\nC. I and III only.\n\nD. I and IV only."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "The transitional epithelium lines inner surface of urinary bladder and ureter. This epithelial layer is thinner and more stretchable as compared to the stratified epithelium. The best possible explanation for such a structural feature of transitional epithelium is that it\n\nA. prevents infection to the organs.\n\nB. accommodates fluctuation of volume of the liquid in an organ.\n\nC. enables re-absorption of salts from urine.\n\nD. helps in micturition (process of urination)."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "Anna is studying salt uptake (absorption) by the roots in a plant. Which of the following features DOES NOT play a role in the salt uptake in plants?\n\nA. pH of the soil.\n\nB. Temperature.\n\nC. Light conditions.\n\nD. Soil bacteria."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Objective questions",
+     "problem": "A rare plant in a botanical garden has been infected with specific fungi that feed on sugar molecules. After careful examination, a botanists suggested the following surgical intervention to get rid of the fungi and prevent its spread to apical portions: removing the infected portion so that a ring of bark about 2 inches in height and about 1-2 cms wide is removed. This will remove the cambial cells, phloem, endodermis, cortex and epidermis of the stem. Which of the following will be a consequence of such a surgical intervention?\n\nA. Flow of food will be affected but flow of water upwards will be maintained.\n\nB. Flow of water upward will be lost but flow of food will be maintained.\n\nC. Both flow of food and water upward will be lost\n\nD. Neither the flow of food nor water movement will be affected."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Objective questions",
+     "problem": "In a bee hive, there are thousands of worker bees performing number of day-to-day activities. Genetically, the worker bees are\n\nA. Sterile males.\n\nB. Fertile males.\n\nC. Fertile females.\n\nD. Sterile females."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Objective questions",
+     "problem": "In certain plant species, red flower colour is incompletely dominant to white flower colour (the hetrozygote is pink) and tall stems are completely dominant to dwarf stems. If the pink plant (TtRr) is crossed with a tall white plant(TTrr), which of the following types of plants would be produced in the offsprings?\n\nA. Dwarf pink and tall red.\n\nB. Tall pink and tall white.\n\nC. Dwarf red and tall pink.\n\nD. Tall pink and dwarf white."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Objective questions",
+     "problem": "Consider the following characters\n\nI. Flowers with trimerous symmetry.\n\nII. Vascular bundles scattered in ground tissue.\n\nIII. Leaves with reticulate venation.\n\nIV. Plant with tap root system.\n\nThe characters exhibited by monocotyledons are\n\nA. I and III only.\n\nB. III and IV only.\n\nC. I and II only.\n\nD. II and IV only."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following secretions of the alimentary canal in human DO NOT contain any enzymes?\n\nA. Salivary Juice.\n\nB. Gastric juice.\n\nC. Bile juice.\n\nD. Pancreatic juice."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Objective questions",
+     "problem": "Humans are called ureotalic animals as they excrete nitrogen primarily in the form of urea. However, urine of a healthy human being also contains traces of uric acid. The source of this waste product is:\n\nA. Metabolism of DNA and RNA.\n\nB. Lipid metabolism.\n\nC. Carbohydrate metabolism.\n\nD. Protein metabolism."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "Answer question number (23-25) based on the following passage.\n\nA farmer is growing a crop regularly in his field. He uses chemical fertilizers, pesticides, organic manure as well as bio-fertilizers. Very close to his field is a factory which emits smoke as a by product. There is also a huge lake in the nearby area.\n\nA considerable increase in plant life in the lake was noticed after the farming activity intensified. The most likely reason for this could be:\n\nA. Chemical fertilizers leached into the lake from the field.\n\nB. Pesticides leached into the lake from the field.\n\nC. Organic manure leached into the lake from the field.\n\nD. Smoke particles from the industry got settled in moist surroundings of the lake."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "Answer question number (23-25) based on the following passage.\n\nA farmer is growing a crop regularly in his field. He uses chemical fertilizers, pesticides, organic manure as well as bio-fertilizers. Very close to his field is a factory which emits smoke as a by product. There is also a huge lake in the nearby area.\n\nConsider the following food chain in the same lake.\n\nAquatic plant → Small fish → Big fish → Birds\n\nWhich of the above organisms is likely to show minimum amount of pesticide concentration in them after considerable time?\n\nA. Aquatic plants.\n\nB. Small fish.\n\nC. Big fish.\n\nD. Birds."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "Answer question number (23-25) based on the following passage.\n\nA farmer is growing a crop regularly in his field. He uses chemical fertilizers, pesticides, organic manure as well as bio-fertilizers. Very close to his field is a factory which emits smoke as a by product. There is also a huge lake in the nearby area.\n\nAn expert agriculturist suggests to the farmer to minimize the use of chemical fertilizers and instead use biofertilizers as they have many advantages over chemical fertilizers. Which of the following is NOT true for biofertilizers?\n\nA. They are economical.\n\nB. They help in reducing pollution in the lake\n\nC. They are renewable\n\nD. They require large set-up for their production."
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Objective questions",
+     "problem": "Sugarcane plants are one of the most efficient converters of one form of energy to another form. What type of energy conversion takes place in sugarcane plant?\n\nA. Biochemical energy to mechanical energy.\n\nB. Solar energy to chemical energy.\n\nC. Chemical energy to solar energy.\n\nD. Solar energy to magnetic energy."
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "If an axolotl larva of Mexican Salamander is kept in iodine depleted water; then\n\na) It will fail to metamorphose but become sexually mature\n\nb) There will be no effect on its metamorphosis\n\nc) It will metamorphose but remain sexually immature\n\nd) It will fail to metamorphose and will remain sexually immature"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "The immature male germ cells undergo division to produce sperms by the process of spermatogenesis. Which of the following sentences is correct regarding this process?\n\na) The primodial germ cells always undergo meiotic division.\n\nb) The primodial germ cells divide only by mitotic division.\n\nc) Secondary spermatocytes undergo second meiotic division only.\n\nd) Spermatozoa are formed from spermatids by meiotic division."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Objective questions",
+     "problem": "Which type of reproduction, from the following, gives evidence that the genetic information needed for the complete development of an individual is contained actually in a haploid set of chromosomes?\n\na) Budding in hydra\n\nb) Multiple fission in amoeba\n\nc) Development of male honey bee (Drone) from egg\n\nd) Binary fission in paramecium"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following statements regarding pollen grain is correct?\n\na) Tapetum nourishes the developing pollen.\n\nb) Sporogenous tissue in the anther is haploid\n\nc) Endothesium produces the microspores.\n\nd) Only pollen cannot produce a complete plant in any condition."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following can be categorized as a parasite in true sense?\n\na) The female Anopheles mosquito sucks blood from human\n\nb) Human foetus developing in uterus draws nourishment from mother\n\nc) Head louse lives on human scalp and lays eggs on hair.\n\nd) The cuckoo lays eggs in crow's nest for subsequent parental care."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Objective questions",
+     "problem": "A human T lymphocyte in the mitotic metaphase stage will contain how many DNA molecules? (Exclude the DNA of mitochondria)\n\n(a) 23\n\n(b) 46\n\n(c) 184\n\n(d) 92"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "In an mRNA the codons are read linearly and each codon consists of three consecutive nucleotides which codes for one amino acid. During a deletion mutation, a deletion of three consecutive bases in the coding region of a gene cannot result in one of the following.\n\na) Deletion of a single amino acid without any other change in the protein.\n\nb) Replacement of two adjacent amino acids by a single amino acid.\n\nc) Replacement of a single amino acid by another without any other change in sequence of the protein.\n\nd) Production of a truncated (shorter) protein."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Objective questions",
+     "problem": "The actual path followed by a glucose molecule in the process of aerobic respiration for production of 36 or 38 ATP would be\n\na) Cytoplasm → mitochondrial matrix → oxysomes\n\nb) Cytoplasm → cytoplasm → F1 particles\n\nc) Mitochondrial matrix → F1 particles → oxysomes\n\nd) Mitochondrial matrix → oxysomes → cytoplasm"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "During fertilization in amphibians, the fusion of egg and sperm plasma is preceded by\n\n(P) Release of enzymatic contents from the acrosomal vesicle through exocytosis.\n\n(Q) Binding and interaction of the sperm to vitelline membrane.\n\n(R) Chemo-attraction of the sperm to the egg by soluble factors secreted by egg.\n\n(S) Release of the sperm nucleus into the ooplasm.\n\nWhich of the following is the correct sequence?\n\na) P-Q-S-R\n\nb) Q-P-R-S\n\nc) R-P-Q-S\n\nd) R-Q-P-S"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "A short length linear DNA molecule has 110 thymine and 110 guanine bases. The total number of nucleotide in the DNA fragment will be\n\na) 110\n\nb) 880\n\nc) 440\n\nd) 220"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Objective questions",
+     "problem": "The given diagram represents a dividing cell stained with giemsa. From the options given below, identify the correct stage of cell division.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2014-1-30-fig1.png\n\na) Leptotene\n\nb) Zygotene\n\nc) Pachytene\n\nd) Diakinesis"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Objective questions",
+     "problem": "Stem cells in animals are plueropotent cells as they possess the potential of giving rise to many types of cell lineage. Presence of stem cell in a differentiated tissue gives it potential to regenerate. From the combination of tissues presented below, predict the best combination of tissues containing maximum and minimum amount of stem cells respectively.\n\na) Brain and kidney\n\nb) Kidney and brain\n\nc) Brain and liver\n\nd) Liver and brain"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Objective questions",
+     "problem": "Given below are few forces of evolution. Which of the following would be the best combination of primary forces of evolution?\n\na) Variation and mutation\n\nb) Mutation and isolation\n\nc) Variation and migration\n\nd) Migration and random genetic drift"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Objective questions",
+     "problem": "Which of the process increases in the absence of light in plants?\n\na) Rate of uptake of minerals\n\nb) Rate of uptake of water\n\nc) Rate of ascent of sap.\n\nd) Elongation of internodes"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Objective questions",
+     "problem": "Few statements related to genetic drift are given below. Find out the incorrect statement among the four.\n\na) There is a random change in the allele frequency in a given population.\n\nb) It is significant only in large population.\n\nc) It is a mechanism for evolution of new species.\n\nd) It may or may not help a species to adapt."
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "Objective questions",
+     "problem": "Out of the two X chromosomes of human female, one X chromosomes is inactivated and heterochromatinized. The inactive X-chromosome can be seen as a darkly stained spot and is called as Barr body. Identify the number of Barr bodies that would be seen in the following genotypes\n\n46 XO\n\n46 XY\n\n46 XXY\n\n46 XXXY\n\na) 0,1,1,2\n\nb) 0,0,1,2\n\nc) 0,1,2,3\n\nd) 0,0,1,1"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is an example of active acquired immunity?\n\na) Nursing mother transfers some antibodies to infant through colostrum (Breast milk).\n\nb) Person recovered from measles does not get measles again.\n\nc) Injection of antitetanus is given after injury.\n\nd) We do not suffer from Distemper, a fatal canine disease."
+    },
+    {
+     "day": 1,
+     "number": 53,
+     "paper_label": "Objective questions",
+     "problem": "One set of plants was grown at 12 h day and 12 h night period cycles and it flowered. While for another set of the same plant, the night period was interrupted by a flash of light at mid night and it did not flower. The plants used for the above set of experiments are\n\na) Long day plant\n\nb) Day neutral plant\n\nc) Short day plant\n\nd) Darkness neutral plant"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "Objective questions",
+     "problem": "BSA was injected into rabbit as antigen and polyclonal antibody was obtained. From this polyclonal antisera IgG fraction was purified by standard methods. If the same lot of IgG polyclonal antibodies are digested either with Pepsin or papain and subsequently incubated with the antigen (BSA); find out correct option from the following.\n\na) Pepsin digested IgG will precipitate the antigen.\n\nb) Papain digested antibody will precipitate the antigen.\n\nc) Both the antibody will precipitate antigen.\n\nd) None of them will precipitate."
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "Objective questions",
+     "problem": "T.H. Morgan discovered that all the genes in Drosophila are linked to four pairs of linkage groups which correspond to 4 pairs of chromosomes. Sometimes, the linkage of some genes, present at some specific distance, is broken and they show independent assortment. The most plausible reason for brake in the concept of linkage would be\n\na) Transposition\n\nb) Recombination\n\nc) Translocation\n\nd) Sister-chromatid exchange"
+    },
+    {
+     "day": 2,
+     "number": 62,
+     "paper_label": "Long-answer questions",
+     "problem": "In the A, B and O blood grouping system, the blood group 'O' is recessive to 'A' and 'B' and 'A' and 'B' are co-dominant. Three alleles, namely, $\\mathrm{I^A}$, $\\mathrm{I^B}$ and $\\mathrm{I^O}$ represent the \"A, B and O\" system of blood grouping.\n\nAnswer the following questions given below.\n\ni. X (Female) is married to Y (Male). They have three children: P (male child), Q (male child) and R (female child). The blood group of X and Y is 'A' and 'B' respectively. If the blood groups of P and R is 'B' and Q is 'AB', predict the possible genotypes for blood groups of all the five members of the family. [2 marks]\n\nii. What will be the possible phenotypes and genotypes of the off-springs if the father has 'O' blood group and the mother has 'A' blood group? [0.5 marks]\n\niii. Given below are different blood groups and their genotypes. Find out and write the antigens present on the RBC surface for each blood group (viz: A antigen or B antigen or nil antigen) and the antibody produced in the serum of each blood group (viz: anti-A or anti-B or nil antibody) in the table provided below. [2 marks]\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{BLOOD GROUP PHENOTYPE} & \\text{GENOTYPE} & \\text{ANTIGEN ON THE SURFACE OF RBC} & \\text{SERUM ANTIBODY} \\\\ \\hline \\text{O} & \\mathrm{I^{O}I^{O}} & & \\\\ \\hline \\text{A} & \\mathrm{I^{A}I^{A}}\\text{ or }\\mathrm{I^{O}I^{A}} & & \\\\ \\hline \\text{B} & \\mathrm{I^{B}I^{B}}\\text{ or }\\mathrm{I^{O}I^{B}} & & \\\\ \\hline \\text{AB} & \\mathrm{I^{A}I^{B}} & & \\\\ \\hline \\end{array}$$\n\niv. Which combinations of the following blood groups are the universal donors and universal recipients respectively? The letter A, B, O represent the blood group and +ve and -ve represent the Rh factor. [0.5 marks]\n\na) O +ve and AB +ve\n\nb) O +ve and AB -ve\n\nc) O -ve and AB +ve\n\nd) O -ve and AB -ve"
+    },
+    {
+     "day": 2,
+     "number": 63,
+     "paper_label": "Long-answer questions",
+     "problem": "Observe the Nitrogen cycle given below and answer the following questions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2014-2-63-fig1.png\n\ni. Beginning with free atmospheric nitrogen, arrange the following processes of nitrogen cycle in proper order. [1 mark]\n\na) Ammonification\n\nb) Nitrogen fixation\n\nc) Denitrification\n\nd) Nitrification\n\nii. State whether the following statements are true (T) or false (F). [3 marks]\n\na) Plants get their nitrogen supply as nitrates and ammonium ions dissolved in water.\n\nb) Ammonification refers to conversion of free nitrogen to ammonia.\n\nc) Nitrogen is fixed only by microorganisms.\n\nd) Rhizobium and Azotobacter are both found in root nodules of leguminous plants.\n\ne) Much of the efforts of nitrogen fixing organisms are neutralized by the action of denitrifying bacteria.\n\nf) Volcanic eruption adds free nitrogen to the atmosphere.\n\niii. If, in an experiment, all Nitrogenase enzymes in a field are inactivated by irradiation, what will be the immediate vital effect of it? [0.5 marks]\n\na) No Fixation of nitrogen in leguminous plants of the field.\n\nb) No Fixation of atmospheric nitrogen at all.\n\nc) No Conversion of nitrate to nitrite in leguminous plants of the field.\n\nd) No Conversion of nitrates to ammonia in soil of the field.\n\niv. Plants having mutualistic relation with nitrogen fixing bacteria would receive nitrogen in the form of [ ... ] from the bacteria. [0.5 marks]\n\na) Ammonium ions\n\nb) Amino acids\n\nc) Nitrates.\n\nd) Nitrites"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "The following graphs represent activities of different enzymes (A to D) at different temperature and pH:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-1-1-fig1.png\n\nObserve the graphs carefully and infer which of the following options given below (most likely) represents correctly the combinations A, B, C and D.\n\na) A-enzyme of thermophilic bacteria; B- typical human enzyme; C-pepsin (stomach enzyme); D-Trypsin (intestinal enzyme)\n\nb) A-enzyme of thermophilic bacteria; B- typical human enzyme; C-Trypsin (intestinal enzyme); D-pepsin (stomach enzyme)\n\nc) A-a typical human enzyme; B-enzyme of thermophilic bacteria; C-Trypsin (intestinal enzyme); D-pepsin (stomach enzyme)\n\nd) A-a typical human enzyme; B-enzyme of thermophilic bacteria; C-pepsin (stomach enzyme); D-Trypsin (intestinal enzyme)"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "A plant (parental) bearing red flowers is self-pollinated and two kinds of progeny are obtained: plants with red flowers and plants with white flowers in a ratio of 3:1. Based on this observation which one of the following statements regarding genes controlling the flower colour is correct?\n\na) The parental plant had one kind of allele for the flower colour.\n\nb) Two genes control the flower colour.\n\nc) The parental plant had two different alleles for the flower colour.\n\nd) All progeny plants with red flower colour have the same genotype as that of the parent."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Objective questions",
+     "problem": "Cabbage, Broccoli, Brussels sprouts are all derived from one species of wild mustard by the selection of desired traits. This has been developed by a process of:\n\na) Inheritance of acquired character\n\nb) Natural selection\n\nc) Adaptive selection\n\nd) Artificial selection"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Objective questions",
+     "problem": "Virulent forms (Methicillin-resistant) of the bacterium Staphylococcus aureus (MRSA) is a human pathogen. Some of these strains cause \"flesh-eating disease\" and are resistant to multiple antibiotics. The story of origin of these strains began in 1943 with the use of penicillin as an antibiotic. By 1945, 20% of the S. aureus strains in hospitals were resistant to penicillin. In 1959, doctors began using the powerful antibiotic methicillin. But within two years methicillin-resistant strains appeared followed by multidrug resistant strains.\n\nWhich one of the following statements regarding development of multi-drug resistance in MRSA is correct?\n\na) Antibiotics helped in the selection of bacteria with mutations in the DNA conferring drug resistance which was already present in the population.\n\nb) Antibiotics triggered DNA modification in the host cells that induced resistance among bacterial cells.\n\nc) Antibiotics first led to specific mutation in the DNA of the bacteria conferring drug resistance that was later selected for.\n\nd) MRSA would have developed in the same rate even if antibiotics were not used."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Objective questions",
+     "problem": "Seed of an angiosperm is composed of cells\n\na) Having diploid (2n) number of chromosomes only.\n\nb) Having triploid (3n) number of chromosomes only.\n\nc) Having diploid (2n) and triploid (3n) number of chromosomes.\n\nd) Having diploid (2n) and haploid (n) number of chromosomes."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "The following question refers to energy transfer between trophic levels in an ecosystem. Primary production is the amount of light energy converted to chemical energy (organic compounds) by the autotrophs in an ecosystem during a given time period. Net Secondary production is the amount of chemical energy in consumers' food that is converted to their own new biomass during a given period of time. The following figure represents the partitioning of energy by a caterpillar eating a leaf and consuming 200J of energy.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-1-16-fig1.png\n\nWhat percentage of the energy in the caterpillar's food is actually used for secondary production?\n\na) 16.5\n\nb) 33.0\n\nc) 33.5\n\nd) 50.0"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Objective questions",
+     "problem": "Students were studying cellular processes such as osmosis and plasmolysis. To make them understand the concept better, the teacher asked them to study the effect of a given solution on a specific plant cell. They placed the plant material in a given solution and studied the pattern of movement of water for about two hours duration. It was observed that there was no net movement of water during this period from the cell into the solution or vice a versa. Which of the following condition must be true in the given situation?\n\na) Turgor pressure is more than the wall pressure\n\nb) Turgor pressure is equal to the wall pressure.\n\nc) Turgor pressure is less than the wall pressure.\n\nd) Turgor pressure is zero and wall pressure has a negative value."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Objective questions",
+     "problem": "In Maize plant grafting cannot be done successfully because in this plant:\n\na) Cambium present is inactive.\n\nb) Cambium is absent.\n\nc) Cambium is short lived.\n\nd) Cambia of stock and scion are incompatible."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "Study the following ray diagram in which: 'A' represents atmosphere, 'B' represents green plants, 'C' represents decomposers and 'D' represents animals.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-1-25-fig1.png\n\nThe above ray diagram represents\n\na) Energy flow through the given ecosystem.\n\nb) Interconnections among different food chains in the given ecosystem.\n\nc) Movement of carbon among A, B, C and D.\n\nd) Movement of nitrogen among A, B, C and D"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Objective questions",
+     "problem": "Alka was walking through a forest. A leech caught one of her legs. It sucked blood and got detached from Alka's leg when it was full with blood. Find which of the following observations of the table in column 'A' will be true in this case. Further, from the options given below (a, b, c, d) find the correct option which matches the suitable explanation (in column 'B') to your selected answer in column 'A'.\n\nColumn A\n\ni. Bleeding from Alka's leg will stop immediately.\n\nii. Bleeding from Alka's leg will stop immediately but she will feel acute pain immediately after the leech detaches from her leg.\n\niii. Alka will continue to bleed for some time with acute pain in her leg after the leech detaches from her leg.\n\niv. Alka will continue to bleed for sometime without any pain after the leech detaches from her leg.\n\nColumn B\n\n1. Leech produces only anticoagulant when it attaches human body.\n\n2. Leech produces anticoagulant as well as anti-inflammatory substance (histamine like) when it attaches to human body.\n\n3. Leech plugs the blood vessel when it detaches from human body.\n\n4. Leech plugs the blood vessel and removes anti-inflammatory substance when it detaches from the human body.\n\na) i-3\n\nb) ii-4\n\nc) iii-1\n\nd) iv-2"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Long-answer questions",
+     "problem": "Theory question based on the need for different sizes of cells\n\nMetabolic requirements of a cell impose upper limits on its size that is practical for a single cell. The plasma membrane functions as a selective barrier that allows passage of oxygen, nutrients and wastes to service the cell. For each square micrometer of membrane, only a limited amount of material can cross per second, so the ratio of surface area to volume is critical. The following exercise asks you to calculate the volume and surface areas of two actual cells- a mature yeast cell and a cell budding from it.\n\nThe unicellular yeast Saccharomyces cerevisiae divides by budding off a small new cell that then grows to full size. During its growth, the new cell synthesizes new cytoplasm, which increases its volume and new plasma membrane which increases its surface area. In an experiment yeast cells were grown under conditions that promoted division by budding. The cells were then viewed with a differential interference contrast light microscope and photographed. The drawing below shows a budding yeast about to be released from the mature parent cell.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-2-31-fig1.png\n\n(i) Based on the above figure calculate the volume of the mature parent cell and the budding yeast cell. For calculations the shape of each cell can be considered to be a sphere. ($V=\\frac{4}{3}\\pi r^3$). Answers to be rounded off to whole numbers. [1 mark]\n\n(ii) Based on the above figure calculate the surface area of the mature parent cell and the budding yeast cell. ($A=4\\pi r^2$) [0.5 marks]\n\n(iii) Calculate the surface area to volume ratio for a mature yeast cell? [0.5 marks]\n\n(iv) Fill in the blanks from the given choice: [2 marks]\n\na) As the budding cell increases in size, it's surface area grows proportionally [ ... ] (less / more) than its volume.\n\nb) A smaller cell has a [ ... ] (lesser / greater) ratio of surface area to volume than a larger cell.\n\nc) Cells that exchange a lot of material with their surroundings are expected to have [ ... ]. (a high ratio of surface area to volume / a high ratio of volume to surface area)\n\nd) Between intestinal and mesophyll cells, the [ ... ] (intestinal / mesophyll) cells have higher ratio of surface area to volume.\n\n(v) Nine small cells have the same volume (take up the same amount of space) as a certain large cell. Which has more cell membrane for nutrients and wastes to pass? (the one large cell / the nine smaller cells) [1 mark]"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Long-answer questions",
+     "problem": "Answer the following questions.\n\ni. Study the following food web and answer the questions. [3 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-2-34-fig1.png\n\na) Name the producers:\n\nb) Which organisms are primary consumers?\n\nc) Which organisms will receive maximum energy in the ecosystem?\n\nd) Which organisms represent top level carnivores?\n\ne) Which organisms occupy more than one trophic levels in the given food web?\n\nii. Tropical rain forest biome is constituted by four very distinct layers of trees. These layers have been identified as the emergent layer, canopy, understory, and forest floor.\n\nThe emergent layer contains a small number of very large trees called emergents, which grow above the general canopy, reaching heights of 45-55 meters, or even larger. They withstand the hot temperatures and strong winds that occur above the canopy in some areas.\n\nThe canopy layer contains trees, typically 30 metres to 45 tall. The plants here are adapted to carry out photosynthesis efficiently in bright sunlight. Light is easily available at the top of this layer, but it greatly reduces the amount of light below it.\n\nThe understory layer lies between the canopy and the forest floor. This level is made up of shrubs, ferns and mosses, along with epiphytes growing on barks of trees, small trees growing in constant shade. Understory plants therefore are shade tolerant. They photosynthesize adequately using the little amount of light that reaches their leaves. They often are able to use wavelengths that canopy plants cannot. The forest floor is usually completely shaded, except where a canopy tree has fallen and created an opening. The forest floor, usually receives only 2% of the sunlight that is actually incident on earth surface. Only plants adapted to low light can grow in this region. A lot of litter falls on the ground where it is quickly decomposed by decomposers.\n\nAnswer the questions given below.\n\na) A study was conducted to find out the physiologic differences between the trees of the canopy and understory plants. Photosynthesis rate at various irradiance level ( i.e. photons of light that strike the leaf- measured in $\\mu\\mathrm{mol\\,m^{-1}s^{-1}}$) was measured and a graph was plotted to obtain a photosynthesis response curve for a leaf of a plant from the canopy and that from an understory as shown below (Rate of photosynthesis is measured as net $\\mathrm{O_2}$ evolution).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2015-2-34-fig2.png\n\nWhich curve shows the photosynthesis rate of a leaf of a plant that is growing in the understory? [1 mark]\n\nb) State whether the following statements are true or false. [1 mark]\n\nbi) Both the curves level off (reach saturation point) after certain irradiance level because the light dependent reaction gets limited by the products produced during light independent reaction.\n\nbii) On average, the rate of photosynthesis is higher for curve A when compared to curve B at lower level of irradiance."
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Long-answer questions",
+     "problem": "Answer the following questions.\n\ni. Name the region of alimentary canal where maximum digestion of carbohydrate takes place. [0.5 marks]\n\nii. Name the region of alimentary canal where lipid digestion starts. [0.5 marks]\n\niii. Which of the following event most likely would not happen in stomach? [0.5 marks]\n\na) Inactivation of salivary amylase\n\nb) Denaturation of proteins that helps in its subsequent digestion\n\nc) Activation of salivary amylase\n\nd) Activation of pepsin\n\niv. A biochemist isolated active amylase enzyme from human saliva. She was interested in assaying the enzyme activity of amylase. Which of the following buffer will she be most likely choosing? [0.5 marks]\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Name of the buffer} & \\text{Sodium acetate buffer} & \\text{Sodium Phosphate Buffer} & \\text{Tris-Hcl buffer} & \\text{CAPS buffer} \\\\ \\hline \\text{pH at room temperature} & 2.00 & 6.8 & 8.10 & 9.7 \\\\ \\hline \\end{array}$$\n\nv. A sprint runner was fasting a night before the running event due to spiritual reasons. On the day of the event also he did not take his breakfast and chose to run empty stomach. After he completed the running, he was given 300 ml of 10% glucose solution to drink. If the absorption efficiency of glucose through his intestine is 10%, then calculate the total number and mole of ATP that will be generated out of the glucose he had taken. Consider that complete oxidation of one glucose molecule generates 36 ATP. [3 marks]\n\n[Instructions: M.W. glucose: 180, M.W. ATP: 507, Consider 1 mole = $6\\times10^{23}$ molecule]\n\nImportant: Show steps of your calculations as they carry marks"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Long-answer questions",
+     "problem": "Origin of life in earth is traced back to about 3 billion years ago. Oparin (1924), and John Haldane (1929), independently suggested that if, the primitive atmosphere was reducing (as opposed to oxygen-rich), and if there was an appropriate supply of energy, such as lightning or ultraviolet light, then a wide range of organic compounds might be synthesized. Their hypothesis was proven by the famous Miller and Urey experiment. Using high voltage electric sparks they could experimentally generate bio-molecules from elemental gases.\n\nThese experiments helped us to understand the sequence of events that might have helped in origin of life in earth.\n\n(i) Considering the above information into account; predict which of the following combination makes the appropriate sequence of formation of bio-molecules and sub- cellular organelles. [1 mark]\n\na) amino acid---protein ---chlorophyll\n\nb) chlorophyll --starch- --glycogen\n\nc) nucleic acid-- amino acid- -chlorophyll\n\nd) chlorophyll--nucleic acid ----amino acid\n\n(ii) Which of the following components might be logically most abundant in primitive earth? [1 mark]\n\na) Ammonia and helium\n\nb) Juvenile water vapour\n\nc) Oxygen\n\nd) Hydrogen and Methane\n\n(iii) Which of the following energy source might have helped maximally for the formation of first life form in earth? [1 mark]\n\na) Sunlight\n\nb) UV rays and lightening energy\n\nc) Hydrostatic pressure of sea water\n\nd) All of these\n\n(iv) DNA or RNA is the genetic material for organisms. While RNA as the genetic material is mainly restricted to some viruses, DNA forms the genetic material from bacteria to higher organisms. The striking difference between DNA and RNA is in the pentose sugar (deoxy- ribose for DNA and ribose for RNA). This basic difference also brings about difference in their stability in water. The 2' OH of RNA (which do not form a part of the RNA chain) acts as a nucleophile and makes the RNA unstable in water. On the contrary, the absence of the 2' OH (instead presence of a 2'H in DNA) makes DNA more stable in water.\n\nThe Hypotheses for origin of life takes into account DNA and/or RNA as the genetic material. There are two schools of thought regarding the origin of life. One school of thought hypothesizes that life originated in water. In this process, different primary biomolecules after their formation were immersed in water to form a hot primodial soup. The second school proposes that life originated in some nitrogen rich medium. From the following statements given below, predict the statements supporting school 1 and the statements supporting school 2. Write either school 1 or 2 in the space provided for your answers. [2 marks]\n\na) DNA was the first genetic material\n\nb) RNA was the first genetic material\n\nc) DNA is chemically stable and makes the obvious choice for becoming the genetic material\n\nd) RNA is unstable inside the cell sap"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "Ingestion, digestion, absorption, assimilation and egestion are the steps in food processing in our body. Majority of absorption takes place in small intestine (villi) and which is transported to different organs through the circulatory system. Starting with villi, which of the following is the correct sequence of organs that the absorbed food passes through?\n\na) Liver → Other organs → Heart\n\nb) Heart → Liver → Other organs\n\nc) Heart → Other organs → Liver\n\nd) Liver → Heart → Other organs"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Objective questions",
+     "problem": "In case of mammals the volume of air inhaled and exhaled with each breath during normal breathing is called as tidal volume. The inhaled air at a time is not completely exhaled because the inlet and outlet for air is the same. The air that remains in the lungs after a forced exhalation is called a residual volume. As each inhalation mixes fresh air with oxygen depleted residual air the partial pressure of oxygen (PO2) is different from that of the atmosphere. The following statements were made with reference to the above information.\n\nA. PO2 in alveoli is higher than that of the atmosphere.\n\nB. PO2 in alveoli is lower than that of the atmosphere.\n\nC. An animal, e.g. bird, in which there is unidirectional flow of air into lungs (i.e. inhaled and exhaled air did not use the same pipe) the maximum PO2 in their lungs will be higher than that of mammals.\n\nD. An animal, e.g. bird in which there is unidirectional flow of air into lungs (i.e. inhaled and exhaled air did not use the same pipe) the maximum PO2 in their lungs will be lower than that of mammals.\n\nE. Birds will have less breathing problems at higher altitude than mammals.\n\nF. Birds will have more breathing problems at higher altitude than mammals.\n\nWhich one is the most correct combination of the above statements?\n\na) A, C, E\n\nb) B, C, E\n\nc) A, D, F\n\nd) B, C, F"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Objective questions",
+     "problem": "Following is a hypothetical example. In the forests of a mainland, jungle fowls showed variation in the color of their feathers. Fowls with brown feathers were better camouflaged from their predators than those with bright red feathers. Thus in the mainland more number of brown-feathered fowls were observed as compared to the bright red ones. A person transported a few red-feathered fowls to a nearby island that did not have any jungle fowls. Also, there were no predators for the jungle fowl. After several years the island had more red-feathered fowls than brown-feathered fowl. The observed variation in the frequency of red and brown feathered in island as compared to the mainland is due to:\n\na) Adaptation\n\nb) Natural selection\n\nc) Genetic Drift\n\nd) Competition"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Objective questions",
+     "problem": "The “chief cells” of stomach secrete hydrochloric acid. Consider a hypothetical situation in which the “chief cells” are destroyed resulting in complete inhibition of acid secretion in stomach. In comparison to a normal person, which one of the following is most likely to happen in the stomach during the above condition?\n\na) Digestion of proteins will increase\n\nb) Digestion of fats will start\n\nc) Digestion of carbohydrates will continue\n\nd) Digestion of fat will decrease"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "Female fruit flies with normal wings were mated with males having vestigial wings. All progeny had normal wings. Based on this observation the following conclusion(s) were proposed:\n\nI. Vestigial wing is a recessive character as compared to normal wing.\n\nII. Alleles for normal and vestigial wings segregate from each other.\n\nIII. While flies with normal wings are heterozygous for the alleles controlling the character, flies with vestigial wings are homozygous.\n\nWhich of the above statement(s) is/are correct from the above observations?\n\na) Only I\n\nb) Only III\n\nc) I and II both\n\nd) II and III both"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "In an experiment, plant and animal cells were placed in different solutions (A, B, C and D) as shown below. The outcome of placing them in these solutions is also indicated in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-1-25-fig1.png\n\nIdentify the nature of the solutions A, B, C and D.\n\na) A and C are hypotonic, B and D are hypertonic\n\nb) A and C are hypertonic, B and D are hypotonic\n\nc) A and D are hypotonic, B and C are hypertonic\n\nd) A and D are hypertonic, B and C are hypotonic"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Objective questions",
+     "problem": "Seema was observing cross section of an unknown plant material which as per her observation was a ‘Submerged Hydrophyte’. Which of the following features must have been observed by her to reach this conclusion?\n\nI. Water storage tissues\n\nII. Large air spaces\n\nIII. Absence of vascular tissues\n\nIV. Salt glands\n\nV. Sunken stomata\n\nVI. Thick cuticle\n\na) I, IV and V\n\nb) III and V\n\nc) II and III\n\nd) only V"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Objective questions",
+     "problem": "The ABO blood group in humans was first identified by Karl Landsteiner. The four blood groups were identified based on whether blood corpuscles (RBCs) clump (agglutinate) or do not clump in the presence of serum of another individual. Blood groups are defined based on the molecules (antigens) present on RBCs, i.e. A blood group has A antigen, B blood group has B antigen, AB blood group has both A and B antigen, while O blood group have neither A or B antigen. The serum contains antibodies. However, a normal person will not have antibodies for the antigen present on his own RBC. Agglutination occurs during transfusion if serum contains the antibody against the antigen present on the RBC. In the experiment by Landsteiner (Landst.), he mixed the blood corpuscles from five of his colleagues and himself with serum collected from them as shown in the table below. A ‘+’ sign indicated agglutination and ‘-‘indicates lack of agglutination.\n\n$$\\begin{array}{l|cccccc}\\hline \\text{Serum} & \\text{Blood corpuscles of} &  &  &  &  &  \\\\ \\hline  & \\text{Dr. St.} & \\text{Dr. Plecn.} & \\text{Dr. Strul.} & \\text{Dr. Erdh.} & \\text{Zar.} & \\text{Landst.} \\\\ \\hline \\text{Dr. St.} & \\text{–} & \\text{+} & \\text{+} & \\text{+} & \\text{+} & \\text{–} \\\\ \\hline \\text{Dr. Plecn.} & \\text{–} & \\text{–} & \\text{+} & \\text{+} & \\text{–} & \\text{–} \\\\ \\hline \\text{Dr. Strul.} & \\text{–} & \\text{+} & \\text{–} & \\text{–} & \\text{+} & \\text{–} \\\\ \\hline \\text{Dr. Erdh.} & \\text{–} & \\text{+} & \\text{–} & \\text{–} & \\text{+} & \\text{–} \\\\ \\hline \\text{Zar.} & \\text{–} & \\text{–} & \\text{+} & \\text{+} & \\text{–} & \\text{–} \\\\ \\hline \\text{Landst.} & \\text{–} & \\text{+} & \\text{+} & \\text{+} & \\text{+} & \\text{–} \\\\ \\hline \\end{array}$$\n\nDeduce the blood group of Landsteiner (Landst.).\n\na) A\n\nb) B\n\nc) O\n\nd) AB"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Objective questions",
+     "problem": "Plants show phototropism, wherein shoots respond by bending towards light. The plant hormone auxin is responsible for this phototropic effect. An experiment was carried out where the tip of growing seedling was cut and placed horizontally with its cut end in equal contact with two gelatin blocks as shown in the figure (P) below. Auxin diffuses into the gelatin blocks. After some time the gelatin blocks were placed on seedling stump as shown in the figure (R). The complete experiment was carried out in dark condition.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-1-30-fig1.png\n\nWhich one of the following represents the correct result after a few days?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-1-30-fig2.png"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Long-answer questions",
+     "problem": "In 1883, Theodor W. Engelmann carried out an experiment to determine which wavelengths of light are most effective in driving photosynthesis. He illuminated a filamentous alga with white light that had been passed through a refracting prism, exposing different segments of algae to different wavelengths of light. He used aerobic bacteria that concentrate near an oxygen source indicating different rates of O2 release. The picture below illustrates the result of the experiment.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-2-34-fig1.png\n\nI) From the above figure which of the following wavelength(s) (nm) of light drive the highest rate of photosynthesis:\n\n(i) 400 (ii) ~425 (iii) 500 (iv) ~550 (v) 600 (vi) ~680 (vii) 700\n\nII) What colors of the spectrum are absorbed in the wavelengths chosen by you in the above answer?\n\nIII) Which pigment in the leaves absorb the colors in the answer to (B) above?\n\nIV) Plant leaves appear green in color because pigments in leaves [ ... ] violet-blue and red light and [ ... ] green light. [Choose between absorb and transmit to fill in the blank. Provide only the correct option in the correct order in your answer sheet.]\n\nV) Can photosynthesis occur in red light? Yes/No\n\nVI) Why was oxygen sensing bacteria used in this experiment? Answer with the help of a chemical equation representing photosynthesis.\n\nVII) The ability of a pigment to absorb various wavelengths of light can be measured with an instrument called a [ ... ] [Fill in the blank. Provide only the correct option in your answer sheet]. [5 marks]"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Long-answer questions",
+     "problem": "By the process of mechanical breaking such as homogenization in a blender homogenizer, the membranes of cells can be broken to make a cell homogenate. Sub-cellular organelles such as nucleus, mitochondria, ribosome particles and membrane fractions remain present in the homogenate. The different organelles from the above homogenate can be separated from one other by a process called as cell fractionation. Since, these organelles vary in their size; they can be selectively pelleted (sedimented) by differential centrifugation. Experiments on cell fractionation have established the required relative centrifugal force (RCF) to pellet selectively one organelle while the other organelles remain in the supernatant. In the repeated centrifugation process of organelle isolation, the organelles are separated on the basis of their size, where the larger organelles are pelleted at low RCF (g) and smaller organelles are pelleted at higher RCF (g). Given below is a scheme of such an isolation process.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-2-40-fig1.png\n\nI) Predict which organelle(s) from the following: nuclei, mitochondria and ribosome, will be present in P1, P2 and P4 pellet fraction. P3 contains the membrane fractions. (Provide the correct answers in your answer script)\n\nII) Different organelles can selectively be stained by taking into consideration their composition and function. Below is a chart of different type of stains used for staining different organelles. Predict which stain can be used for staining the P1, P2 and P3 fractions, independently. (Choose only the best stain for each from the list below. (Provide the correct answers in your answer sheet.)\n\n$$\\begin{array}{|c|c|}\\hline \\text{Stain} & \\text{Specificity} \\\\ \\hline \\text{Redox dyes} & \\text{ATP generation centers} \\\\ \\hline \\text{Hematoxylin (basic dye)} & \\text{DNA and RNA} \\\\ \\hline \\text{Acidic stain} & \\text{Lysosome} \\\\ \\hline \\text{Lipophilic stains} & \\text{Lipid containing organelles} \\\\ \\hline \\end{array}$$\n\nIII) Slim tea presently used for shaping body, contains 2,4-Dinitrophenol ( DNP) which acts as a proton ionophore, an agent that can shuttle protons (hydrogen cations) across biological membranes. It dissipates the proton gradient across membranes, collapsing the proton motive force that the cell uses to produce most of its ATP (chemical energy). Now in the cell the energy of the proton gradient is lost as heat instead of producing ATP.\n\nWith this information, predict membranes of which sub-cellular organelle(s) of a plant and an animal cell will be mostly affected by consumption of slim tea.\n\nIV) A person unknowingly consumed some poisonous substance. Which sub-cellular organelle of the patient would contain the maximum concentration of the toxin? [5 marks]"
+    },
+    {
+     "day": 2,
+     "number": 41,
+     "paper_label": "Long-answer questions",
+     "problem": "During the study of factors affecting germination, Lata used 4 tubes P, Q, R and S. Seeds of green gram were subjected to different condition as described below\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-2-41-fig1.png\n\nP- Seeds soaked in water were kept on moist cotton wool and placed in a tube with water. The tube was closed with loose cotton wool and kept at 25°C\n\nQ- Same arrangement as above (P) but tube stored at 4°C\n\nR- Seeds soaked in water was kept on moist cotton wool and placed in a tube with Pyrogallol instead of water. Pryogallol removes oxygen. The tube was closed tightly with a wooden block and kept at 25°C\n\nS- Dry seeds kept on dry cotton wool, kept at 25°C without adding water.\n\nEvery experiment should have controls. A control can be positive or negative. Negative control is a condition where the phenomenon (germination of seeds in this example) is not expected to happen while in positive control the phenomenon is expected to happen with respect to the parameter being tested.\n\n(For questions I-V, provide only the correct option number in your answer sheet.)\n\nI) Which tube will have the highest frequency of germination\n\n(i) P (ii) Q (iii) R (iv) S\n\nII) Which tube serves as a positive control?\n\n(i) P (ii) Q (iii) R (iv) S\n\nIII) Which tube works as negative control for oxygen?\n\n(i) P (ii) Q (iii) R (iv) S\n\nIV) In the above experiment the influence of which of the following factor(s) on germination is/are being tested?\n\n(i) O2 and H2O only\n\n(ii) CO2 and Pyrogallol only\n\n(iii) O2, H2O and temperature\n\n(iv) Only H2O\n\nV) What is most likely to happen to the frequency of germination in tube R if the wooden block is replaced with loose cotton wool?\n\n(i) No change in germination frequency\n\n(ii) Increase in germination frequency\n\n(iii) Decrease in germination frequency\n\n[5 marks]"
+    },
+    {
+     "day": 2,
+     "number": 42,
+     "paper_label": "Long-answer questions",
+     "problem": "The nephron is a basic unit of kidney which is made of Bowman’s capsule, proximal convoluted tubule, loop of Henle and distal convoluted tubule. The proximal convoluted tubule absorbs major amount of water, glucose, other essential elements from the filtrate but still around 180 liters of filtrate passes through loop of Henle daily, out of which only 1 – 2 liters is thrown out of body in the form of concentrated urine. Hence Loop of Henle plays a crucial role in reabsorption of water and salts. The Loop of Henle is located in medulla part of kidney and consists of descending and ascending limb. The ascending one has thicker walls which are non permeable to water. It is important factor for creating concentration gradient throughout the loop’s length. The filtrate entering the loop has 300 units concentration and it keeps on changing as shown in the figure due to reabsorption process. Study the diagram and answer the following questions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2016-2-42-fig1.png\n\n(For questions I-V, provide only the correct option number in your answer sheet.)\n\nI) The concentration of filtrate increases as it passes down the descending tubule due to reabsorption of [ ... ] in the interstitial fluid:\n\n(i) NaCl\n\n(ii) Water\n\n(iii) Amino acids\n\n(iv) Glucose\n\nII) In ascending tubule the filtrate shows decrease in concentration as it reaches distal convoluted tubule. This is because of:\n\n(i) active transport of water from interstitial fluid to ascending tubule.\n\n(ii) active transport of salts from ascending tubule to interstitial fluid.\n\n(iii) passive transport of salts from interstitial fluid to ascending tubule.\n\n(iv) passive transport of water from interstitial fluid to ascending tubule.\n\nIII) In an animal ‘X’, Loop of Henle is shorter than normal length. The result would be:\n\n(i) It will excrete lesser amount of concentrated urine.\n\n(ii) It will excrete same amount of urine without any difference.\n\n(iii) It will excrete large amount of dilute urine.\n\n(iv) It will excrete lesser amount of dilute urine.\n\nIV) What is the likely habitat of such animal ‘X’?\n\n(i) Aquatic\n\n(ii) Hot, Arid desert\n\n(iii) Polar\n\n(iv) Grasslands\n\nV) An artificial kidney is a device to remove nitrogenous waste products from the blood during dialysis. The device contains tubes that are suspended in a tank filled with dialyzing fluid. The patient’s blood is passed through these tubes. During this passage, waste products from the blood pass into the dialyzing fluid.\n\nPick the correct options given below to fill the blanks in the following statement: “The tubes of the artificial kidney are [ ... ], while the dialyzing fluid is [ ... ] to the blood. The waste products from the blood pass into the dialyzing fluid by [ ... ] transport.”\n\n(i) semipermeable, isotonic, passive\n\n(ii) permeable, hypotonic, active\n\n(iii) permeable, isotonic, passive\n\n(iv) semipermeable, hypotonic, active\n\n[5 marks]"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Objective questions",
+     "problem": "In a hypothetical situation, a cell was found to lack rough endoplasmic reticulum. Which one of the following activities was all likely absent in this cell?\n\na) Transcription\n\nb) Translation\n\nc) Synthesis of secretory proteins\n\nd) Manufacture of fat molecules or lipids"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Objective questions",
+     "problem": "In liver transplantation, the first three months after transplantation is when the patient requires the most care and post-surgery monitoring. Which of the following statement is most suitable up to three months for a patient who has undergone liver-transplantation recently?\n\na) She will require no drugs but only care and follow ups.\n\nb) She will be treated with immunosuppressive drugs only.\n\nc) She will be treated with antibiotics only.\n\nd) She will be treated with combination of immunosuppressive drugs and antibiotics."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Objective questions",
+     "problem": "A group of biology students on excursion to Goa beaches collected the following animal samples.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-1-13-fig1.png\n\nWhile they were putting the animals in the jar with sea water, they noticed that one of the animal’s 1/3rd body part was missing. The injured animal (with only 2/3rd of its body) was brought to the lab and was allowed to grow in the laboratory in appropriate condition. To their surprise the lost body part of the animal had regenerated. Which of the above animal would have been collected?\n\na) Planaria\n\nb) Hermit crab\n\nc) Sepia\n\nd) Sea anemone"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Objective questions",
+     "problem": "Following are some statements about mitochondria and chloroplasts:\n\nI. Mitochondrion has double stranded DNA that replicates independently while chloroplast does not have the same.\n\nII. Both mitochondria and chloroplast have double stranded DNA that replicates independently.\n\nIII. Both mitochondria and chloroplast have single stranded DNA replicating independently.\n\nIV. Mitochondria and chloroplast have both RNA and ribosomes.\n\nWhich of the above statements are correct?\n\na) Both I and IV\n\nb) both III and IV\n\nc) both II and III\n\nd) both II and IV"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Objective questions",
+     "problem": "Fishes such as Salmon are called as anadromous fish. They are born in fresh water. However, then they migrate to the sea and spend most of their life in the sea. They return to fresh water to spawn. On the contrary, catadromous fishes such as Eels do the opposite. They live in fresh water for their entire life. They migrate to the sea to spawn.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-1-21-fig1.png\n\nWhich one of the following strategies will Salmon adopt in order to manage the problem of osmoregulation when it is in the sea?\n\na) Salmon drinks profusely in sea and it drinks feebly in fresh water.\n\nb) It produces large volume of dilute urine in sea water.\n\nc) In sea water, gills filter NaCl which is absorbed selectively into its body.\n\nd) The mode of excretion of Salmon is changed from ammonia to uric acid."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "In a hypothetical experiment the outer tissues of the woody part of the stem of a dicotyledonous plant is removed in the form of a ring, leaving only the xylem and pith intact. Which one of the statements is most likely to be correct?\n\na) Water transport from the root to leaves will be obstructed but food transport from leaves to stem will be unhindered.\n\nb) Water transport from root to leaves will not be obstructed but food transport from stem to leaves will be hindered.\n\nc) Water transport from root to leaves will not be obstructed but food transport down the leaves stops at the ring.\n\nd) Water transport from leaves to root is obstructed but food transport down from the leaves stops at the ring."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "In an experiment involving treatments to demonstrate transpiration, six experimental setups were as follows:\n\nI. Woody plant with only leaves coated with Vaseline jelly\n\nII. Woody plant with only stem coated with Vaseline jelly\n\nIII. Woody plant without any coating of Vaseline jelly\n\nIV. Herbaceous plant with only stem coated with Vaseline jelly\n\nV. Herbaceous plant with only leaf coated with Vaseline jelly\n\nVI. Herbaceous plant without any coating of Vaseline jelly\n\nCobalt chloride (CoCl2) paper (changes from blue to pink when wet) was attached to the leaves and stem. The plants were well watered and kept under adequate sunlight. The following were proposed:\n\n$$\\begin{array}{|l|l|l|}\\hline & \\text{Colour change of } \\mathrm{CoCl_2} \\text{ paper on} & \\\\ \\hline \\text{Plants} & \\text{Leaves} & \\text{Stem} \\\\ \\hline \\text{I} & \\text{Blue} & \\text{Blue} \\\\ \\hline \\text{II} & \\text{Pink} & \\text{Pink} \\\\ \\hline \\text{III} & \\text{Pink} & \\text{Blue} \\\\ \\hline \\text{IV} & \\text{Blue} & \\text{Blue} \\\\ \\hline \\text{V} & \\text{Blue} & \\text{Pink} \\\\ \\hline \\text{VI} & \\text{Pink} & \\text{Blue} \\\\ \\hline \\end{array}$$\n\nWhich of the above is/are correct?\n\na) I, II and V\n\nb) Only II\n\nc) III, IV and VI\n\nd) Only V"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "Bones, ligaments and muscles are structures that are considered to be lever system in the body for human movement. Classically, the levers are represented as: first, second and third (I, II and III), classes of levers depending on their relative positions of the fulcrum, effort and resistance (or load).\n\nGiven below are few body part movements (represented as P = backward bending of neck, Q = walking on toe and R = folding of arm) which can be compared to specific classes of levers. From the options below identify the correct combination of body part to that of a class of lever.\n\n[Three photographs, labelled P, Q and R: P — a person bending the head and neck backwards; Q — feet standing on the toes (heels raised); R — an arm folded at the elbow. The photographs are not reproduced here (third-party stock images); the description is ours.]\n\na) P-I, Q-II, R-III\n\nb) P-II, Q-III, R-I\n\nc) P-III, Q-I, R-II\n\nd) P-II, Q-I, R-III"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Objective questions",
+     "problem": "The chart represents the relationships between some plants. In the scheme (P) to (S) represent characters which distinguish one example from the rest.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-1-26-fig1.png\n\n(i) to (v) below represent some characters related to (P) – (S), but not necessarily in that order:\n\ni. Without vascular tissue\n\nii. Seeds have two cotyledons\n\niii. Seeds have one cotyledon\n\niv. Do not produce seeds\n\nv. Naked seeds\n\nWhich one of the following is a correct match between (P to S) with (i to v).\n\na) (P)-(i); (Q)-(iv); (R)-(v); (S)-(ii)\n\nb) (P)-(iv); (Q)-(i); (R)-(v); (S)-(ii)\n\nc) (P)-(i); (Q)-(v); (R)-(iv); (S)-(iii)\n\nd) (P)-(i); (Q)-(iv); (R)-(v); (S)-(iii)"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Objective questions",
+     "problem": "Which one of the following statements is true about the fate of glucose, following oxidation in the presence and in the absence of oxygen?\n\na) In absence of oxygen, glucose undergoes only up to glycolysis and pyruvate is converted to lactate, while in the presence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to acetyl-CoA in the cytosol.\n\nb) In absence of oxygen, glucose undergoes only up to glycolysis and pyruvate is converted to ethanol, while in the presence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to acetyl-CoA in the mitochondria.\n\nc) In absence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to acetyl-CoA, while in the presence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to lactate in the muscle.\n\nd) In absence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to lactate, while in the presence of oxygen glucose undergoes only up to glycolysis and pyruvate is converted to ethanol in bacterial cell."
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Long-answer questions",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-31-fig1.png\n\n[WBC: 7000/mm3, RBC: 5.2 million/mm3, Platelets: 3,75,000/mm3 of blood]\n\n31.A. The figure above represents the composition of human blood for an Indian individual weighing 70 kg. Assume the total fluid to be 70% of the total body weight and average density of whole blood = 1060g/l. With these considerations now calculate the following.\n\nI) Calculate the volume of blood present in a person weighing 70 kg. [1 mark]\n\nII) Calculate the total number of nuclear DNA molecules that will be present in the blood cells of the human. Consider that the human is genetically normal. [1 mark]\n\nIII) Calculate the total number of moles of albumin present in the total human blood as shown in the above figure. (M.W. of albumin is 66kDa and assume that 1 a.m.u = 1g) [2 marks]\n\n31.B. The following is a schematic representation of the circulatory system of humans.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-31-fig2.png\n\nFill the table below by selecting the correct option regarding composition of blood and direction of blood flow in regions labeled 1, 2, 3 and 4 [2 marks]\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Label} & \\text{Composition of blood (choose between oxygenated or deoxygenated)} & \\text{Direction of flow (choose between away from or towards the heart)} \\\\ \\hline 1 & & \\\\ \\hline 2 & & \\\\ \\hline 3 & & \\\\ \\hline 4 & & \\\\ \\hline \\end{array}$$\n\n[6 marks]"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Long-answer questions",
+     "problem": "(For question I – IV, provide only the correct option number in your answer sheet.)\n\nDrosophila melanogaster (fruit fly) is a favorite among geneticists to study inheritance of characters. Like other insects the life cycle of Drosophila consists of larvae, pupae and adults (see below).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-35-fig1.png\n\nIt can be easily maintained in the laboratory, has a short lifecycle, produces large number of progeny and has only four pairs of chromosomes. The inheritance of eye color and shape, have been studied by many geneticists. The eye shape could be round or slit-like (called Bar eyed).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-35-fig2.png\n\nThe allele that controls the Bar-eyed phenotype (B) is dominant over that which controls round shape (b). Although found in the laboratories, the occurrence of Bar-eyed fruit fly in nature is extremely rare.\n\nI) A geneticist wanted to study the inheritance of eye shape in Drosophila. Which one of the following is the necessary pre-requisite to study inheritance of any character? [1 mark]\n\na) Life cycle should be short.\n\nb) A homozygous line for the character should be available.\n\nc) Variation in character should be available in the population.\n\nII) From the information given in the write-up which of the following statement(s) is/are correct? [0.5 marks]\n\na) Bar eye is a mutant character because it is dominant over round.\n\nb) Bar eye is a mutant character because it is found rarely in the nature.\n\nc) Round eye is a mutant type character because it is recessive to Bar.\n\nIII) A bar-eyed Drosophila could be homozygous (BB) or heterozygous (Bb) for the gene controlling the bar-eye shape. In order to differentiate between the two genotypes a geneticist should cross it to a fly with the genotype [0.5 marks]\n\na) BB\n\nb) Bb\n\nc) bb\n\nIV) Variations in phenotypes in Drosophila can be generated in the laboratory by mutagenesis. X-ray is a known mutagen. In order to generate mutants in Drosophila which one of the following stages in its life cycle should be treated with X-ray? [0.5 marks]\n\na) Egg\n\nb) Larvae\n\nc) Pupae\n\nd) Adult\n\nV) The following is a hypothetical situation. A geneticist studies the inheritance of eye shape and color in a newly identified insect. Like Drosophila there are two eye shapes in this insect: round and bar. Round is dominant in this case. There are two eye colors: red and white, where red is dominant over white. Genes for eye-color and eye shape are present on the autosomes.\n\na) A cross is made between a red, round-eyed and bar, white-eyed insect. What will be the phenotype of the F1 progeny? [0.5 marks]\n\nb) When the F1 progeny were crossed, the following F2 progeny (phenotype: numbers) was obtained:\n\nRed, round eyed : 899\n\nRed, bar eyed : 301\n\nWhite, round eyed : 293\n\nWhite, bar eyed : 107\n\nBased on the above data do the genes for eye color and shape show independent assortment? Yes/No. [1 mark]\n\nc) Calculate the ratio obtained from the given F2 progenies provided as above to prove your choice in (ii). [1 mark]\n\n[5 marks]"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Long-answer questions",
+     "problem": "(Provide only the correct option number in your answer sheet.)\n\n37.A. Spermatogenesis and oogenesis are processes of formation of the male and the female gametes as shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-37-fig1.png\n\nAnswer the following questions, related to gamete formation.\n\nI) If accidentally the primary oocyte is fertilized with a sperm, the resulting zygote will have how many sets of chromosomes: [0.5 marks]\n\na) n\n\nb) 2n\n\nc) 3n\n\nd) 4n\n\nII) The middle piece of the sperm contains: [0.5 marks]\n\na) Mitochondrial DNA only\n\nb) No DNA at all\n\nc) Nuclear DNA only\n\nd) Nuclear and mitochondrial DNA both\n\nIII) The most plausible reason for the formation of polar bodies during oocyte development is [0.5 marks]\n\na) to retain large quantity of cytoplasm in the oocyte.\n\nb) to retain chromosomes in the oocyte.\n\nc) to retain both chromosomes and cytoplasm in the oocyte.\n\nd) to retain the egg membrane which is essential for fertilization.\n\nIV) Which one of the following statements is true regarding normal oocyte development? [0.5 marks]\n\na) Primary oocytes are produced after a female attains puberty (post puberty).\n\nb) Primary oocytes are already produced in the ovary when a girl is born.\n\nc) Primary oocytes are produced in the ovary just before the female attains puberty (pre puberty).\n\n37.B. ‘Triple parent’ is a novel concept of creating embryos using DNA from three people. This technique can prevent passing of genetic diseases due to defects in mitochondria from a mother to her babies. This technique involves removing the nuclear DNA from a healthy female donor's eggs and replacing it with the nuclear DNA of the prospective mother. After fertilization, the resulting child would inherit the mother's nuclear DNA and the donor's healthy mitochondrial DNA. If approved for use, the technique would allow a woman to give birth to a baby who would inherit the normal nuclear DNA but not the defective mitochondrial DNA.\n\nI) The concept of a triple parent involves: [0.5 marks]\n\na) Three females and no requirement of male\n\nb) One male and two females in which the other parent (female donor) is not genetically involved\n\nc) One male and two females all contributing genetically\n\nd) One female and two males all contributing genetically\n\nII) Given below are few statements regarding triple parent technique. Mark them as true (T) or false (F), by identifying them as either correct or incorrect statements. [2.5 marks]\n\na) This technique can also be useful for father with defective mitochondrial genes.\n\nb) This technique will not work for mother or father with defective nuclear genes.\n\nc) The child produced by the technique will contain some foreign genes from a third parent.\n\nd) The chance of transmission of foreign gene to the next generation (by normal reproduction involving two parents) will be almost zero if the triple parent technique generates a male.\n\ne) The offspring produced by the triple parent technique will be affected if the third parent has a genetic defect in the nuclear genes.\n\n[5 marks]"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Long-answer questions",
+     "problem": "(For question III – VI, provide only the correct option number in your answer sheet.)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2017-2-40-fig1.png\n\nI. Which of the following statements is TRUE or FALSE for state 1 and state 2? [0.75 marks]\n\na) State 1 is observed specifically on the adaxial surface of mesophytic leaf during day time.\n\nb) State 2 is obtained when guard cells absorb moisture from sub-stomatal space.\n\nc) Uneven thickness of guard cell wall favours the stomatal movement.\n\nII. Consider the above figures and fill in the blanks. [1.75 marks]\n\nThe labeled region designated as ‘A’ in the figure above is/are the epidermal cell(s) with (i) [ ... ] (chloroplast/rhodoplast/leucoplast). In daylight (the region labeled as ‘A’) makes carbohydrates by the process of (ii) [ ... ] (chemosynthesis/photosynthesis/ respiration). This (iii) [ ... ] (increases/decreases) the water potential of (the region ‘A’). Water enters cell by (iv) [ ... ] (endosmosis/diffusion/pinocytosis) whereby water moves from (v) [ ... ] (higher/lower) water potential to (vi) [ ... ] (higher/lower) water potential. Now, the region ‘B’ reaches state 1 due to (vii) [ ... ] (increase/decrease) in turgidity.\n\nIII. Closing of stomata is likely to cause the following physiological changes EXCEPT [0.25 marks]\n\na) Decrease in the rate of photosynthesis.\n\nb) Decrease in the rate of transpiration.\n\nc) Decrease in the rate of nitrogen fixation.\n\nd) Decrease in the rate of water uptake.\n\nIV. Which one of the following represents the correct statement about the tonicity of environment around cell A in state 1? [0.25 marks]\n\na) The environment is hypertonic with respect to cell A.\n\nb) The environment is hypotonic with respect to cell A.\n\nc) The environment is isotonic with respect to cell A.\n\nV. Water Potential is the difference in the free energy or chemical potential per unit molar volume of water in a system compared to that of pure water at the same temperature and pressure. Water potential of pure water at normal temperature and pressure is zero. This value is considered to be the highest. The presence of solid particles reduces the free energy of water and decreases the water potential. Therefore, water potential of a solution is always less than zero or it has negative value. If the water potential (Ψ) of guard cell placed in distilled water is measured as 0.0 MPa and the water potential (Ψ) of 0.1M glucose solution is – 0.23 MPa, what will be result if guard cells are placed in 0.1M glucose solution. [0.25 marks]\n\na) Glucose will flow into guard cells\n\nb) Water will flow into the guard cell\n\nc) Water will flow out from the guard cell\n\nd) Nothing will happen as the process will also depend on energy input.\n\nVI. When chemical “X” is sprayed on plants, it results in wilting. The probable explanation for this is: [0.75 marks]\n\na) Stoma remains in state 1 for an extended period of time.\n\nb) Stoma remains in state 2 for an extended period of time.\n\nc) The stomatal pore gets blocked by the chemical.\n\n[4 marks]"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "The DNA sequence of the genome of a virus is known and contains equal number of A, T G and C. The genome is composed of double stranded DNA molecule. It is 10Kb in length. If one searches the genome for the presence of the following sequence 5΄-AAAAAA-3΄/3΄-TTTTTT-5΄, predict the number of such stretches that are likely to occur. (1Kb = 1000 base pairs).\n\na) Two\n\nb) Eight\n\nc) Sixteen\n\nd) Thirty two"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Objective questions",
+     "problem": "Many proteins of the chloroplast are encoded by genes in the nucleus. In these cases the RNA is transcribed in the nucleus, translated by the cytoplasmic ribosomes and the protein transported to the chloroplast. For such a protein how many membrane(s) does the protein cross to reach the thylakoid space (lumen) of the chloroplast?\n\na) One\n\nb) Two\n\nc) Three\n\nd) Four"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Objective questions",
+     "problem": "A plant has pink flowers. When this plant was self pollinated, there were three types of progeny obtained; progeny with red flowers, pink flowers and white flowers that appeared in the ratio of 1:2:1. From the given information how many alleles are involved in the formation of these flower colours?\n\na) One\n\nb) Two\n\nc) Three\n\nd) Four"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "Which of the following is NOT a component of the theory of natural selection when Darwin proposed his theory?\n\na) Heritable variations allow some individuals to compete more successfully for resources.\n\nb) Selective pressure allows some individuals in a population to reproduce more than others.\n\nc) All new variations in a given population arise from spontaneous mutation in genes.\n\nd) Some new variations are passed on to the next generation."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "Some people face problems seeing distant objects clearly. They, however, have no problem seeing nearby objects. A person wears a spectacle with concave lenses to see distant objects. He is able to see nearby object clearly without using lenses. When this person is reading without using the spectacles the image will be formed [ ... ].\n\na) On the blind spot\n\nb) Behind the retina\n\nc) In front of the retina\n\nd) In the fovea region on the retina."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Objective questions",
+     "problem": "When two equimolar salt solutions are separated by a selectively permeable membrane, the movement of water molecule across the membrane depends on the water potential of the respective solutions. Water moves from higher water potential to lower water potential. Higher the concentration of ions in a solution; lower is its water potential. In an experiment, two compartments are separated by a specifically designed synthetic membrane that is permeable to water and urea and not to sodium chloride molecules.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2018-1-21-fig1.png\n\nHint: MW of NaCl: 58.4g/mol MW of Urea: 60 g/mol.\n\nIn the above condition, which one of the following options best represents the movement of water and its reason?\n\na) Water moves into P, because P has higher concentration of non-penetrating solutes.\n\nb) Water moves into P, because P has higher concentration of penetrating solutes.\n\nc) Water moves into Q, because Q has higher concentration of non-penetrating solutes.\n\nd) Water moves into Q, because Q has lower concentration of non-penetrating solutes."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "Cone cells in human eye are responsible for color vision. The cone cells are of three types: Red (R), Green (G) and Blue (B) cells. Each type of cone cell responds to a range of wavelengths, with a particular wavelength showing the maximum response. Given below is a graph showing relative response of rods and cone cells in different wavelengths of light.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2018-1-23-fig1.png\n\nWhich of the cone cell(s) will respond to wavelengths in the orange region?\n\na) Blue and red\n\nb) Red and green\n\nc) Blue and green\n\nd) only red"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Objective questions",
+     "problem": "Plant tissues where carbon fixation occurs are known as ‘source’. The product(s) formed is/are then transported to different parts of the plant body for its further utilization or storage, which is known as ‘sink’.\n\nWhich of the following can be categorized as ‘source (P)’ and ‘Sink (Q)’?\n\na) (P) endodermis of root; (Q) phloem cells of root\n\nb) (P) epidermal region of assimilatory root; (Q) meristematic region of assimilatory root\n\nc) (P) parenchyma of beet tuber; (Q) phloem cells of root\n\nd) (P) xylem tissue of a green leaf; (Q) phloem tissue of the adjacent green leaf"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Objective questions",
+     "problem": "Immunity is the state of protection against foreign agents. It can be conferred either actively by activating a person’s immune system or passively without activating his own immune system. Following are different examples of how immunity can be attained.\n\nI. Antibodies passed from mother to the child through breast feeding.\n\nII. Treatment of humans bitten by venomous snakes with antivenin, a serum from sheep or horses that have been immunized against the venom.\n\nIII. Infection with hepatitis A virus and subsequent recovery from it.\n\nIV. Administration of hepatitis A vaccines.\n\nWhich of the above are examples of passive immunity?\n\na) I & II only\n\nb) II & III only\n\nc) I only\n\nd) I & IV only"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Objective questions",
+     "problem": "The organism whose body develops from two germ layers are called diploblastic, whereas the organism developed from three germ layers are called triploblastic. In some triploblastic organism the body cavity or coelom is formed from mesoderm and endoderm. Such an organism is called as [P] and an example for it is [Q]. Choose the correct option to fill in the blanks in the above statement.\n\na) [P] – Coelomate; [Q]-Hydra\n\nb) [P] – Coelomate; [Q]-Planaria\n\nc) [P] – Pseudocoelomate; [Q]- Pila\n\nd) [P] – Pseudocoelomate; [Q]- Ascaris"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Long-answer questions",
+     "problem": "A sprint runner was running a 100 meter race. 10 min before starting his run in the race, he was given 200 ml of 5% glucose solution. [Assume M.W. of glucose = 180.0]. [5 marks]\n\nI) Calculate how many moles of glucose was given to the sprinter. [1.5 marks]\n\nII) If 100% of the glucose molecules was absorbed into his body and were used for production of pyruvic acid, calculate the moles of pyruvic acid that will be produced from these glucose molecules. [0.5 marks]\n\nIII) 25% of the total pyruvic acids generated from these glucose molecules are in muscle tissues and they subsequently form lactic acid. Calculate the total moles of lactic acid produced from these pyruvic acids. [0.5 marks]\n\nIV) If all the pyruvic acid generated (including the muscles and other parts of body) undergo aerobic oxidation to produce CO2 and water, calculate the total moles of CO2 produced from these pyruvic acid. [1 mark]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2018-2-33-fig1.png\n\nV) The figure above represents a pictorial representation of components of a cell. Based on the information above predict the sites where these products are formed when glucose is metabolized by aerobic or anaerobic oxidation. [1.5 marks]\n\ni. The site of formation of pyruvic acid is [ ... ] in the cell.\n\nii. The site of lactic acid formation is [ ... ] in the cell.\n\niii. The site of oxidation of pyruvic acid for generation of end products such as CO2 and H2O is [ ... ]."
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Long-answer questions",
+     "problem": "Inheritance of traits in humans is studied by analyzing the presence or absence of a trait in a family. This is then depicted as a chart showing different generations and indicating individuals who show the trait. The following is a pedigree for a rare genetic disorder representing parents (top row) and their three children. [5 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2018-2-36-fig1.png\n\nThe pedigree suggests that the genetic disorder could be either autosomal recessive or X-linked recessive.\n\nThe following statements were made about the genotypes (with respect to the gene responsible for the disorder) of the 5 individuals in this pedigree:\n\na. The mother is heterozygous.\n\nb. The daughters could be either homozygous or heterozygous.\n\nc. The daughters are only homozygous.\n\nI) Which of the above statement(s) is/ are correct if the genetic disorder is [No marks will be given for partially correct answers]\n\ni. Autosomal recessive? [2 marks]\n\nii. X-linked recessive?\n\nII) Assuming that both the parents carry the allele responsible for the disorder, what is the probability that the first daughter would carry the same allele?\n\na) 1/4\n\nb) 2/4\n\nc) 1/3\n\nd) 2/3\n\n[1 mark]\n\nIII) Assume that the trait is X-linked recessive. The affected son marries a woman who does not carry the allele for the disorder. When they have a child, what is the probability that child will carry the allele, if the child is a\n\ni. Son\n\nii. Daughter [2 marks]"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Long-answer questions",
+     "problem": "Some experiments were carried out using Croton sp. plants to understand the process of photosynthesis. It was observed that the leaves of the plant exposed to light for longer duration accumulated more starch. However, due to presence of pre-formed starch in the leaves, it was difficult to find the net productivity on a fixed exposure to light source. Therefore, it was necessary to obtain starch free leaves in the plant before starting the experiment. [5 marks]\n\n1. Which of the following would help obtain starch free leaves in the plant? [0.5 marks]\n\na) Expose the leaves to blue light for 48 hours before starting the experiment.\n\nb) Keep the plant in dark for about 48 hours before starting the experiment.\n\nc) Remove starch from the leaves by exosmosis, 48 hours before starting the experiment.\n\nd) Keep the leaves to red light for 48 hours before starting the experiment.\n\n2. After a period of illumination, the leaves were boiled in alcohol to make them colourless. Which of the following could be used to test the end product stored in the leaves? [0.5 marks]\n\na) Cobalt chloride paper\n\nb) Litmus paper\n\nc) Iodine solution\n\nd) Copper sulfate solution\n\n3. During the experiment it was also noted that the end product starch got accumulated only in the cells containing green plastid and upon their illumination to specific wavelengths of light. What is the immediate purpose of the specific wavelength of light used? [1 mark]\n\na) In reducing carbon dioxide\n\nb) For synthesis of glucose\n\nc) Excitation of chlorophyll\n\nd) Splitting water into oxygen and hydrogen ion.\n\n4. Some of the starch free leaves were coated with wax on both the surfaces. The plant was maintained under normal environmental conditions. At the end of the experiment, the wax coated leaves are likely to show [ ... ]. [1 mark]\n\na) Accumulation of more water.\n\nb) Wilting of the wax coated leaves.\n\nc) Increase in sucrose accumulation.\n\nd) Decrease in number of chloroplasts\n\n5. During the morning hours, using a fine blade, an incision was made to the leaves such that the phloem tissue was cut open. Analysis of the liquid oozing out was found to contain high amount of [1 mark]\n\na) Xylose\n\nb) Ribose\n\nc) Sucrose\n\nd) Galactose\n\n6. Leaves of the plant were homogenized in an appropriate buffer environment under appropriate temperature conditions in a test tube. In which of the following conditions is photosynthesis likely to happen in the homogenate? [1 mark]\n\na) As long as the test tube is illuminated by white light and oxygen concentration is high.\n\nb) As long as the test tube is illuminated by white light and sodium bicarbonate is present in it.\n\nc) As long as oxygen concentration is high and sodium carbonate is present in the test tube.\n\nd) As long as the test tube is illuminated by white light and potassium phosphate is present in it."
+    },
+    {
+     "day": 2,
+     "number": 42,
+     "paper_label": "Long-answer questions",
+     "problem": "A) An analysis of food chains and the energy flow within an ecosystem provides important understanding of contingencies and mutual dependencies of organisms. The following visual depicts the energy flow within some members of a grassland ecosystem.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2018-2-42-fig1.png\n\nThe grass in the above ecosystem transducer 120,000 J of sunlight and fixes it into 12,000 J of energy. It is established that 90% of the energy of one trophic level is not passed to the next trophic level. Further assume that the energy transferred from one trophic level to the next is equally shared among the different organisms at that trophic level. [5 marks]\n\nI) How many food chains are present in the food web depicted above? [0.5 marks]\n\nII) Based on the above information, indicate the amount of energy that an organism (A to F) may have received from an organism from the previous trophic level. [0.5 marks]\n\nIII) In the food web depicted above, identify the most energy efficient link for tertiary consumer? [1.5 marks]\n\nB) Assume that an insect eats plant seeds containing 100 J of energy. A part of this energy is lost or is unassimilated in the form of faeces; while the rest is assimilated through respiration and biomass production. It uses 36 J of that energy for respiration and excretes 52 J in its faeces. [1 mark]\n\ni) How much is the insect’s net secondary production?\n\n(a) 12 J\n\n(b) 48 J\n\n(c) 24 J\n\n(d) 36 J\n\n(ii) Production efficiency is the percentage of energy stored in assimilated food that is not used for respiration. In the case of the insect described above, what will be its production efficiency? [1 mark]\n\n(a) 5.8 %\n\n(b) 25 %\n\n(c) 75 %\n\n(d) 92 %\n\nC) Which of the following represents the correct sequence representing an increasing order of biomass production efficiencies? [0.5 marks]\n\n(a) Birds → Mammals → Fishes → Microorganisms\n\n(b) Microorganisms → Birds → Fishes → Mammals\n\n(c) Fishes → Birds → Mammals → Microorganisms\n\n(d) Mammals → Fishes → Birds → Microorganisms"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "Liver is an organ that maintains constant levels of different substances in the blood. Levels of one such substance entering the liver during three types of body activities (I – III) are shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-1-1-fig1.png\n\nThe substance and three activities I – III respectively must be:\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline & \\text{Substance} & \\multicolumn{3}{c|}{\\text{Activity}} \\\\ \\hline & & \\text{I} & \\text{II} & \\text{III} \\\\ \\hline \\text{(A)} & \\text{Glucose} & \\text{Exercise} & \\text{Resting} & \\text{Sleep} \\\\ \\hline \\text{(B)} & \\mathrm{CO_2} & \\text{Exercise} & \\text{Sleep} & \\text{After meals} \\\\ \\hline \\text{(C)} & \\text{Glucose} & \\text{After meals} & \\text{Resting} & \\text{Exercise} \\\\ \\hline \\text{(D)} & \\mathrm{O_2} & \\text{Exercise} & \\text{Sleep} & \\text{Resting} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Objective questions",
+     "problem": "Maintaining a proper internal fluid environment is essential for any organism. Marine invertebrates whose body fluids are isotonic to sea water can face several problems when exposed to brackish water of estuaries or fresh water of lakes and rivers. Variation of internal osmotic concentration with external osmotic concentration in three marine invertebrates is shown in the graph.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-1-2-fig1.png\n\nChoose the correct statement.\n\n(A) Nereis shows a better osmoregulatory capacity than shore crab.\n\n(B) Spider crab shows the most effective regulation of osmotic concentration of body fluids among the three invertebrates.\n\n(C) When in low salt conditions, body fluid of shore crab is hypertonic compared to surrounding medium.\n\n(D) In order to survive in low salt conditions, spider crab has to take in salts from surrounding water."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "A newly hatched chick grows to fully adult male or female in about 18 weeks’ time. During this time, different body parts show characteristic growth pattern. In an experiment, a pair of goggles were fixed on the eyes of a chick immediately after hatching such that only red wavelength of light passes through them. When the goggles are removed at the end of 7 days, the chick develops a peculiar eye defect. Given that longer wavelengths of light focus most posteriorly in the eye, the most likely defect that the chick has developed is:\n\n(A) Myopia\n\n(B) Hypermetropia\n\n(C) Astigmatism\n\n(D) Colour blindness"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "During extensive activity, there is accumulation of lactic acid in muscles. This could lead to cramps and fatigue. Training of any athletic activity helps body remove lactate from the muscles and shuttle it to other non-muscular parts. Lactate levels of 4 swimmers during recovery period are shown. Which of these represents the best quality of clearance?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-1-4-fig1.png\n\n(A) I\n\n(B) II\n\n(C) III\n\n(D) IV"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Objective questions",
+     "problem": "Study the following three reactions:\n\n(i) $\\mathrm{CO_2 + H_2S \\rightarrow (CH_2O)_n + 2S + H_2O}$\n\n(ii) $\\mathrm{CO_2 + S + H_2O \\rightarrow (CH_2O)_n + H_2SO_4}$\n\n(iii) $\\mathrm{CO_2 + H_2O \\rightarrow C_6H_{12}O_6 + O_2}$\n\nWhich reaction/s represent/s autotrophic nutrition?\n\n(A) (iii) only\n\n(B) (i) and (iii) only\n\n(C) (ii) and (iii) only\n\n(D) (i), (ii) and (iii)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Objective questions",
+     "problem": "The oxygen consumption for four animals is tabulated below.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Animal} & \\text{Oxygen consumption per kg body mass per hour (Litre } \\mathrm{O_2\\ kg^{-1}\\ h^{-1}}\\text{)} \\\\ \\hline \\text{I} & 0.68 \\\\ \\hline \\text{II} & 0.21 \\\\ \\hline \\text{III} & 1.65 \\\\ \\hline \\text{IV} & 0.07 \\\\ \\hline \\end{array}$$\n\nAnimals I – IV most likely could be respectively:\n\n(A) Elephant, Cat, Human and Mouse\n\n(B) Cat, Mouse, Elephant and Human\n\n(C) Human, Cat, Elephant and Mouse\n\n(D) Cat, Human, Mouse and Elephant"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Objective questions",
+     "problem": "It was 3.30 in the afternoon when Ajay reached the cinema hall after 20 minutes walk from his house. He entered the cinema hall in a hurry. It took him a few moments to see the surroundings clearly.\n\nWhat changes must have occurred in his eyes during this period?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-1-7-fig1.png\n\n(A) Circular muscles relax, radial muscles relax and pupil contracts.\n\n(B) Circular muscles relax, radial muscles contract and pupil dilates.\n\n(C) Circular muscles contract, radial muscle contract and pupil dilates.\n\n(D) Circular muscle contract, radial muscles relax and pupil contracts."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Objective questions",
+     "problem": "In case of kidney failure, dialysis is recommended using artificial kidneys. An artificial kidney contains numerous semipermeable tubes suspended in a dialyzing fluid. The dialyzing fluid is iso-osmotic to blood. These semi-permeable tubes are similar to the nephrons, the structural and functional units of kidney.\n\nWhile the artificial kidney simulates a normal kidney, which of the following processes does not occur in an artificial kidney?\n\n(A) Reabsorption of water\n\n(B) Filtration of urea\n\n(C) Retaining of plasma salts and clotting factors in the blood\n\n(D) Retaining of platelets in the blood"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Objective questions",
+     "problem": "A researcher centrifuged human blood at low speed to separate the red blood cells (RBCs) and white blood cells (WBCs). She then suspended the pellet of RBCs in saline (0.9% NaCl). She subsequently put a drop of the RBC suspension into three different solutions as indicated below. What will be her observations for solutions I, II and III respectively?\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Solution I} & \\text{Solution II} & \\text{Solution III} \\\\ \\hline \\text{Detergent} & \\text{Distilled water} & \\text{5% NaCl} \\\\ \\hline \\end{array}$$\n\n(A) Lysis, lysis, swelling.\n\n(B) Swelling, no change, shrinkage.\n\n(C) Lysis, lysis, shrinkage.\n\n(D) No change, shrinkage, swelling."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Objective questions",
+     "problem": "The thyroid gland secretes thyroxine ($\\mathrm{T_4}$) and triiodothyronine ($\\mathrm{T_3}$), together known as thyroid hormone. The secretion of thyroid hormone is regulated by thyrotropin-releasing hormone (TRH) and thyroid-stimulating hormone (TSH) as schematically represented below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-1-10-fig1.png\n\nOne of the actions of thyroid hormone is to increase the basal metabolic rate (BMR) of a person. A person who has suddenly gained weight and has a swollen neck goes to a doctor. The person also feels tired and mentally dull. Clinical analysis shows that the person has low levels of $\\mathrm{T_4}$. The doctor feels that either the pituitary or the thyroid is non-functional. In order to identify the impaired organ the person is given TSH stimulation. Which one of the following observations and the conclusions made is correct?\n\n(A) If there is no change in the $\\mathrm{T_4}$ levels, it indicates problem of the pituitary.\n\n(B) If it leads to increase in the $\\mathrm{T_4}$ levels, it indicates problem of the pituitary.\n\n(C) If it leads to increase in the $\\mathrm{T_4}$ levels, it indicates problem of the thyroid.\n\n(D) If it leads to further decrease in the $\\mathrm{T_4}$ levels, it indicates problem of the thyroid."
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Long-answer questions",
+     "problem": "In an experiment, a student exposed seedlings of a plant species to two different light conditions:\n\ni. Full sun\n\nii. Shade (50% of full sun).\n\nAssume that all the remaining conditions are same for both the groups. Plants from both the groups were collected at the end of 6 weeks and various parameters were measured. The mean value for each parameter is given in the table. [9 marks]\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Parameter} & \\text{Sun} & \\text{Shade} \\\\ \\hline \\text{Leaf area (cm}^2\\text{)} & 42 & 24 \\\\ \\hline \\text{Leaf weight (g)} & 0.126 & 0.061 \\\\ \\hline \\text{Stem weight (g)} & 0.283 & 0.138 \\\\ \\hline \\text{Root weight (g)} & 0.239 & 0.089 \\\\ \\hline \\text{Total weight (g)} & 0.648 & 0.288 \\\\ \\hline \\end{array}$$\n\nA student made the following hypotheses (statements about the possible effect of different conditions on plants). You have to say whether these hypotheses are supported by the data given in the table or not.\n\nHypothesis 1: Plants grown in sun will show more shoot growth than root growth as compared to plants grown in shade.\n\n(A) Which of the following ratios can help to test hypothesis 1? [1.5 marks]\n\na. Leaf weight/root weight\n\nb. Leaf area/leaf weight\n\nc. (Leaf weight + stem weight) /root weight\n\nd. Stem weight /Root weight.\n\n(B) Calculate the values of the ratios for sun and shade plants based on the option selected by you in (A).\n\n(i) Value of the ratio obtained for plants in the sun: [1.5 marks]\n\n(ii) Value of the ratio obtained for plants in shade condition: [1.5 marks]\n\n(C) Select the correct statement. [1.5 marks]\n\n(i) The values obtained in (B) support Hypothesis 1.\n\n(ii) The values obtained in (B) do not support Hypothesis 1.\n\n(Questions (B) and (C) will be given marks only if the answer to (A) is correct.)\n\nHypothesis 2: Leaves produced by plants in shade condition will be thicker than those produced in sunny conditions.\n\n(D) Which of the following ratios can help to test hypothesis 2? [1.5 marks]\n\na. Leaf weight/leaf area\n\nb. Leaf area/shoot weight\n\nc. Leaf weight /total plant weight\n\nd. Shoot weight /total plant weight\n\n(E) In another experiment the growth of plants was studied under two conditions as given below, (under sufficient light in both): [1.5 marks]\n\n(I) Condition X: water is supplied in sufficient quantity required for normal growth.\n\n(II) Condition Y: 50% of the required quantity of water is supplied.\n\nWhat would be the expected results?\n\na. Increase in leaf weight to stem weight ratio in Y as compared to X.\n\nb. Decrease in leaf thickness in Y as compared to X.\n\nc. Decrease in shoot weight to root weight ratio in Y as compared to X.\n\nd. Increase in leaf weight to stem weight ratio in X as compared to Y."
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Long-answer questions",
+     "problem": "Rajesh went to a doctor to check his blood glucose level. Doctor used a reagent which is colourless and turns pink in presence of glucose. More the concentration of glucose, greater the intensity of color. This color intensity can be quantitated using an instrument ‘colorimeter’. Following table gives colorimeter readings for four standard glucose concentrations. [12 marks]\n\n$$\\begin{array}{|c|c|}\\hline \\text{mg\\%} & \\text{Reading} \\\\ \\hline 20 & 0.15 \\\\ \\hline 40 & 0.29 \\\\ \\hline 80 & 0.61 \\\\ \\hline 120 & 0.91 \\\\ \\hline \\end{array}$$\n\nNote that all colorimeter reading values above 0.05 are considered positive. Rajesh’s blood sample showed a reading 0.75.\n\nA standard graph of OD values against the concentration of glucose is given.\n\n(A) What is the molar concentration of glucose in Rajesh’s blood? Show extrapolation in the graph and calculations. [3 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2019-2-32-fig1.png\n\nDoctor then gave Rajesh 100 g glucose to eat and tested his urine and blood samples at the intervals of 30, 60, 90 and 120 min. The readings in the colorimeter were as follows:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Min} & \\text{Reading for blood sample} & \\text{Reading for urine sample} \\\\ \\hline 30 & 0.55 & 0.03 \\\\ \\hline 60 & 0.75 & 0.15 \\\\ \\hline 90 & 1.0 & 0.25 \\\\ \\hline 120 & 1.2 & 0.35 \\\\ \\hline \\end{array}$$\n\n(B) Plot graphs of glucose concentration in blood and urine against time. [3 marks]\n\n(C) What is the concentration of glucose (in mg%) in the blood reaching nephron at 80 min? [2 marks]\n\n(D) What is the concentration of glucose above which the kidneys start removing it in urine? [4 marks]"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Long-answer questions",
+     "problem": "Consider a self-sustaining ecosystem consisting of three components X, Y and Z set up in a laboratory for several weeks. During a 26-day observation period, it was disturbed by human intervention on a particular day. The population size of the three components during this period is tabulated below. [9 marks]\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Day} & \\text{Component X} & \\text{Component Y} & \\text{Component Z} \\\\ \\hline 1 & 10 & 40 & 200 \\\\ \\hline 4 & 11 & 42 & 220 \\\\ \\hline 7 & 15 & 54 & 210 \\\\ \\hline 10 & 14 & 53 & 190 \\\\ \\hline 13 & 14 & 43 & 220 \\\\ \\hline 17 & 0 & 120 & 100 \\\\ \\hline 20 & 0 & 130 & 30 \\\\ \\hline 23 & 0 & 30 & 30 \\\\ \\hline 26 & 0 & 15 & 150 \\\\ \\hline \\end{array}$$\n\n(A) Assign the correct component alphabet to each of the following:\n\ni. Primary producer [1.5 marks]\n\nii. Herbivore [1.5 marks]\n\niii. Carnivore [1.5 marks]\n\n(B) The average biomass of a producer is 0.0060 g and that of a herbivore is 0.0025 g. Using the population sizes on day 1, calculate the transfer of energy in the form of biomass (in %) from producers to herbivores occurring in the ecosystem. [3 marks]\n\n(C) Indicate the day and the most likely activity that has disturbed the balance of the ecosystem. [1.5 marks]\n\nOptions for activity:\n\na) Removal of component X.\n\nb) Addition of component Y.\n\nc) Partial removal of component Z."
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Objective questions",
+     "problem": "In case of diarrhea, oral rehydration salts (ORS) mixed with water is used as a simple therapy to rehydrate the patient. Rehydration occurs only if glucose and NaCl (both present in ORS) are added to water and given to the patient. Which of the diagrams given below correctly represents the initial steps in the working of ORS in the intestine?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-1-11-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Objective questions",
+     "problem": "Two populations of a land species were effectively isolated from each other for a long period of time. Which of the following would demonstrate that the two populations have evolved into separate species?\n\nA. The two populations differ in at least five morphological traits.\n\nB. Sterile hybrids are produced when members of the two populations mate.\n\nC. Organisms of both the populations do not willingly mate with each other.\n\nD. DNA sequences are different for the two populations."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Objective questions",
+     "problem": "The figure on the right represents the cell cycle for Schwann cells. As Schwann cells grow, they remain metabolically active for a certain period of time and then either undergo apoptosis (cell death) or divide and form new daughter cells. Actively dividing cells undergo a normal cell cycle as shown in the diagram. A newly formed cell passes through $G_1$, $S$, $G_2$ phases, together called ‘interphase’, before entering mitotic division phase ($M$ phase). Mitosis gives rise to two new daughter cells which are genetically identical to the mother cell.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-1-13-fig1.png\n\nAmong the graphs shown below, one represents the trend shown by the ‘cell volume’ during the cell cycle and another represents the trend shown by the ‘amount of genomic DNA’. Identify the two graphs in the same order.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-1-13-fig2.png\n\nA. Y and W\n\nB. Y and X\n\nC. Z and X\n\nD. Z and W"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Objective questions",
+     "problem": "Chromophores are commonly used as biological stains to view cell organelles better. When an epithelial cell (e.g. skin cell) is stained with a basic dye like methylene blue and observed under a light microscope (total magnification of 100X), the visible cell organelle(s) will be\n\nA. Blue nucleus and blue mitochondria.\n\nB. Blue nucleus and blue endosomes.\n\nC. Blue nucleus and pink mitochondria.\n\nD. Blue nucleus."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Objective questions",
+     "problem": "Alleles are variant forms of a gene that are located at the same position, or genetic locus, on a chromosome. An allele frequency is calculated by dividing the number of times the allele of interest is observed in a population by the total number of all the alleles at that particular genetic locus in the population.\n\nA cross is made between two pea plants, one bearing round seeds and the other bearing wrinkled seeds. All pea plants in the $F_1$ progeny had round seeds. When the $F_1$ progeny were self-pollinated and the $F_2$ progeny analyzed, it was observed that 300 plants had round seeds while 100 plants had wrinkled seeds. What is the frequency of the dominant allele that is responsible for seed shape in the $F_2$ progeny?\n\nA. 25%\n\nB. 50%\n\nC. 75%\n\nD. 100%"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Objective questions",
+     "problem": "Karl Landsteiner (1868-1943) discovered the A, B and O blood groups in 1901, which was followed by the identification of AB blood group in 1902 by his student Struli. The ABO blood group system is based on the presence or absence of antigen A and/or B on the RBCs. Antibodies to A and B antigens are present or absent in the plasma, depending on the antigen which is present on the RBCs of an individual. Antibodies are generated in an individual against a foreign antigen, but not against an antigen that is inherently present in the individual. If RBCs carrying an antigen (say A) is mixed with a plasma carrying antibodies against the antigen (say anti-A), the RBCs will agglutinate (clump).\n\nIn an experiment, the RBCs and plasma were separated from five different individuals (P to T) and were mixed in different combinations as shown in the table below, which either resulted in agglutination (+) or no agglutination (-).\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline & \\multicolumn{5}{c|}{\\text{Plasma from individuals}} \\\\ \\hline & \\text{P} & \\text{Q} & \\text{R} & \\text{S} & \\text{T} \\\\ \\hline \\text{RBC from P} & - & + & + & - & + \\\\ \\hline \\text{RBC from Q} & + & - & + & - & - \\\\ \\hline \\text{RBC from R} & - & - & - & - & - \\\\ \\hline \\text{RBC from S} & + & + & + & - & + \\\\ \\hline \\text{RBC from T} & + & - & + & - & - \\\\ \\hline \\end{array}$$\n\nIf it is known that individual Q has antibodies against antigen A, identify the blood groups of all the five individuals."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Objective questions",
+     "problem": "Molecular phylogeny is used to trace the changes in DNA or protein backwards in time to find out when each change led to divergence. The following are the amino acid sequences of a protein derived from the DNA sequences of 5 different organisms (sequences A to E).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-1-23-fig1.png\n\nHow would you label the tree diagram below, which explains the evolution of this protein?\n\nNote: The most ancestral form of the sequence should be at the origin (leftmost box). Assume that each step involves one change."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Objective questions",
+     "problem": "An ecological pyramid is a diagrammatic representation of the relationship between various organisms in an ecosystem. These pyramids can be drawn to represent the organic material (biomass), or number, or energy at each trophic level.\n\nWe list here four different ecosystems (i to iv) and five different ecological pyramids (P to T). Match the ecosystems with the correct pyramids.\n\nEcosystems:\n\ni. Number pyramid of an ecosystem consisting of grasses, snails and mice.\n\nii. Number pyramid of an ecosystem consisting of a tree, caterpillars and mynas.\n\niii. Biomass pyramid of an ecosystem consisting of a tree, caterpillars and mynas.\n\niv. Number pyramid of an ecosystem consisting of a rose bush, aphids and parasites.\n\nPyramids:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-1-24-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Long-answer questions",
+     "problem": "The malarial parasite (Plasmodium) matures into an infective form inside the mosquito gut and is then transmitted to humans by mosquito bites. A survey monitored the number of malarial infections per individual in different regions of India, over a 5 year period. In this survey, certain pockets of India were deemed to be endemic, i.e. these regions showed higher incidence of the disease than average. One reason for such endemic pockets could be higher numbers of mosquito larvae in the waterlogged bodies often found in these areas.\n\nHowever, we also know that people who suffer from sickle cell anemia (a genetic disorder) seem to possess some inherent resistance to the malarial infection. This is particularly evident in endemic African populations, where sickle cell anemia is also common. It is probable that sickle cell anemia was naturally selected over generations in these populations.\n\nThe results of the study, with randomly selected 100,000 individuals from all over the country, are shown in graph I. The L group (dashed box) were people with lower susceptibility to malaria, while the H group (solid box) had high susceptibility to malaria. Geographical areas (localities / towns / districts) where most of the population fell in either L group or H group were carefully identified.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-2-32-fig1.png\n\nAfter 10 years the study was repeated, for 5 more years, in two states [Eastern and Western]. In each state, the population was resampled in a randomised way from the areas identified previously as belonging to L and H groups. Each sample again consisted of 100,000 individuals. Graph II corresponds to the Eastern state and Graph III corresponds to the Western state. Here the dashed line shows the L group sample and the solid line shows the H group sample. Scale/axis is same for all three graphs.\n\nThe researchers of this study want to discuss the biological basis of these differences. The following statements were considered by them for inclusion in their final report. Which of these statements may be true, based on the evidence you have? [10 marks]\n\nFor each statement write True/False. Each answer must be accompanied with a short (1-2 lines) justification for your claim.\n\n(i) Graph I clearly indicates that there is no genetic basis for malarial resistance in India.\n\n(ii) From graph I, it can be said that the chance of mosquito bites for an individual in the Indian population is totally random.\n\n(iii) Susceptibility of individuals to malaria in the eastern state is pre-dominantly random.\n\n(iv) In the western state, susceptibility among the H group individuals may have a genetic basis.\n\n(v) If there is a global malarial epidemic, the H individuals in the western state have a higher chance of infection than the H individuals in the eastern state.\n\n(vi) If there is a global malarial epidemic, the graph of malarial susceptibility of the L individuals in the western state is likely to remain unchanged.\n\n(vii) If there is a random breakout of flu, both the L and H groups in the western state will be equally susceptible to flu.\n\n(viii) Among the individuals who have recovered from malaria, the individuals of the H group in the western state are more likely to have scurvy than the H group individuals in the eastern state.\n\n(ix) Some areas in the western state probably have a high incidence of waterlogging.\n\n(x) Chances of finding people having sickle cell anemia will be higher in the western state than in the eastern state."
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Long-answer questions",
+     "problem": "In any plant body, movement of the water highly depends on water potential of cells, denoted by $\\Psi_w$. The $\\Psi_w$ of pure water is zero by definition. Typically, when solutes dissolve in water, $\\Psi_w$ becomes negative. [7 marks]\n\nIn a cellular environment, pressure exerted by the cell wall on the inner aqueous system also contributes to $\\Psi_w$ along with the dissolved solutes. Thus $\\Psi_w$ is comprised of $\\Psi_s$ and $\\Psi_p$ (solute potential and pressure potential). Due to the difference in solute potentials of adjacent cells, water moves from high $\\Psi_w$ to low $\\Psi_w$ until equilibrium is attained. This movement is also restricted by the pressure potential created by the water entering from one cell to another. Therefore, solute potential and pressure potential both play a role in equilibrating $\\Psi_w$ in adjacent cells.\n\nIn a hypothetical situation, plant cells P, Q and R were placed in the arrangement as shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-2-33-fig1.png\n\n(a) Based on the values given for the cells P and R at time zero, fill the missing values in the table below.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Cell} & \\Psi_s \\text{ (MPa)} & \\Psi_p \\text{ (MPa)} & \\Psi_w \\text{ (MPa)} \\\\ \\hline \\text{P} & \\text{-8} & \\text{2} &  \\\\ \\hline \\text{R} &  & \\text{2} & \\text{-3} \\\\ \\hline \\end{array}$$\n\n(b) At a stage when the system is at equilibrium and there is no external solute being added or pressure acting on above three cells, the water potential of the system is close to $-7$. What would be the $\\Psi_w$ of Q at time zero?\n\n(c) Show the water movement immediately after time zero, using an arrow diagram. Draw all possible interactions in a single diagram.\n\n(d) At time zero, which one of these three cells is most likely to represent guard cells when the stomata needs to be opened?"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Long-answer questions",
+     "problem": "Lions can feed on different wild animals such as zebra, wildebeest, pigs and gazelles. The efficiency of catching any particular prey will depend on a number of factors such as the net energy (E) gained by eating the prey, number of hours (s) required to search for the prey and handling time (h), i.e. the time taken to capture, kill and eat the prey. In order to maximize its overall rate of energy gain, a predator must consider the profitability (P) of the prey. It is defined as the ratio of energy gained to the time spent. Answer the following questions with a short justification (1-2 lines). Support your arguments with the data available to you. [5 marks]\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Species} & \\text{kg} & \\text{h} & \\text{s} \\\\ \\hline \\text{Wildebeest} & 85 & 12.5 & 2.6 \\\\ \\hline \\text{Zebra} & 80 & 11.3 & 4.1 \\\\ \\hline \\text{Pig} & 37 & 6.8 & 17.8 \\\\ \\hline \\text{Grant's Gazelle} & 27 & 8.0 & 10 \\\\ \\hline \\end{array}$$\n\n(a) During the rainy season, both wildebeest and zebra are abundant. Which of them would be the preferred prey of the lion?\n\n(b) On a regular hunt, while searching for its most preferred prey, the lion encounters a gazelle. Will it be more profitable for the lion to hunt the gazelle or leave it and continue the search?\n\n(c) During a particular summer, all zebras and wildebeest from a jungle have migrated to another jungle. Thus, a lion is reduced to hunting either pigs or gazelles. In this situation, which would be the more profitable prey?"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Long-answer questions",
+     "problem": "Any change in an environmental parameter can have a large effect on an ecosystem. Consider a pond ecosystem. Some researchers designed an experiement to study the effect of certain treatments on food webs in pond ecosystems. [8 marks]\n\nFour artificial identical ponds (P, Q, R and S) were created and each was independently subjected to three treatments (W, N and F).\n\n• W: warming of the water body\n\n• N: addition of nutrients to the water\n\n• F: introduction of predator fish.\n\nFollowing the above treatments, each pond was studied for one of the following components.\n\ni. Number of floating plants.\n\nii. Number of invertebrates.\n\niii. Number of plants at the bottom of the pond.\n\niv. Number of bacterial species.\n\nThe data obtained is represented in four graphs, where the horizontal dashed line in each figure indicates the baseline data.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2020-2-35-fig1.png\n\nMatch the components (i, ii, iii, iv) with the graphs (P, Q, R and S). You MUST give a brief justification (2-3 lines) for each match."
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Objective questions",
+     "problem": "One of the major challenges in creating “Dolly” the first cloned organism/animal, was the process of creating an enucleated egg (nucleus removed), as the artificial removal of the nucleus damaged the egg cell. The cloning of Dolly in 1996 was achieved by inserting the nucleus of a mammary epithelial cell, precisely into such an enucleated egg cell. If you were to choose to activate a naturally occurring molecular mechanism of enucleation in an egg cell, which of the following cell type would you study to mimic the mechanism?\n\nA. Neurons / Neuroblasts\n\nB. Erythrocytes / Erythroblasts\n\nC. Muscle cell / Myoblasts\n\nD. Bone tissue cells / Osteoblasts"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Objective questions",
+     "problem": "Which of these phenomena has not yet been observed in wild chimpanzees?\n\nA. Demonstration of the ability to use stone and/or wooden tools\n\nB. Demonstration of the ability to use of fire to process food\n\nC. Demonstration of the ability to communicate using primitive language\n\nD. Demonstration of ability to grieve in groups at the death of a member"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Objective questions",
+     "problem": "Some microbes produce diffusible metabolites that can be used by other microbes for their growth. Three such microorganisms were tested for their nutritional growth requirements (under +/- light, scheme below) either on minimal salt media (lacking any organic sources of carbon and nitrogen) OR on complete or rich media containing salts with organic carbon and nitrogen.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-1-3-fig1.png\n\nBased on the growth patterns shown after 24hrs, pick the correct option:\n\nA. P - Autotrophs, Q - Heterotroph, R - Heterotroph\n\nB. P – Photoautotroph, Q – Chemoheterotroph, R - Chemoautotroph\n\nC. P - Chemoautotrophs, Q - Chemoautotrophs, R – Heterotroph\n\nD. P - Photoautotroph, Q - Chemoheterotroph, R - Saprophyte"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Objective questions",
+     "problem": "A breed of dogs show Black, Chocolate, and Golden coat colors due to the interaction of products of two genes, one that produces pigment and another that distributes the pigment to hair follicles. The final coat color is due to the interaction of products of these two genes. In this kind of gene interaction, the alleles of one gene in homozygous recessive condition masks/suppresses the expression of the allele of another gene either in dominant or recessive state. This kind of interaction is known as the epistasis. The gene that masks the expression is epistatic and the one that gets masked is hypostatic. Assume that the allele that produces pigment is represented by ‘A’, so the ‘a’ would be the allele that cannot produce pigment and the allele that is responsible for pigment distribution is ‘B’ and the allele that is responsible for reduced distribution is ‘b’.\n\nNow, consider the following pictorial demonstration of a cross.\n\n[Pictorial cross, with a photograph of a dog for each genotype. Parental cross: AABB (Chocolate) × aabb (Golden). F1 generation: AaBb (Black). Cross between F1 individuals with the same genotype: AaBb (Black) × AaBb (Black). F2 generation: ?. The photographs are not reproduced here (third-party images); the description is ours.]\n\nWhich of the following ratios will be obtained in the F2 progeny due to this kind of interaction?\n\nA. 9:3:4 (Black:Chocolate:Golden)\n\nB. 12:3:1 (Black:Chocolate:Golden)\n\nC. 15:1 (Chocolate:Golden)\n\nD. 9:6:1 (Chocolate:Black:Golden)"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Objective questions",
+     "problem": "Movement of ions in and out of guard cells in plants is responsible for the stomatal activity (i.e. opening and closing of stomata). An experiment was carried out on two broad bean plants (Plant I and II) using a radioactive isotope of potassium. The concentration of potassium ions in the two guard cells of each plant was measured using a radioactivity counter. The graph below shows the $\\mathrm{K^+}$ concentration (indicated as potassium X-ray counts per sec) in each of the guard cells in respective plants, I and II.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-1-5-fig1.png\n\nBased on the results, which of the following is true?\n\nA. I has open stomata most likely for transpiration.\n\nB. II has open stomata most likely due to exposure to light.\n\nC. II has open stomata most likely due to absence of light.\n\nD. I has open stomata for uptake of carbon dioxide."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Objective questions",
+     "problem": "A food chain and a food web from ecosystems 1 and 2 are represented below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-1-16-fig1.png\n\nConsider the two pyramids shown below and from the options, identify what they would represent:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-1-16-fig2.png\n\nA. M could be the number pyramid of food web 2 while N could be the number pyramid of food chain 1\n\nB. M could be the energy pyramid of food web 2 and N could be the energy pyramid of food chain 1.\n\nC. M could be the number pyramid as well as energy pyramid for food chain 1.\n\nD. M could be the number pyramid as well as energy pyramid of food web 2."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Objective questions",
+     "problem": "In the laboratory, bacteria are grown in a liquid nutrient medium. They reproduce asexually by successive cycles of binary fission. When such populations are grown in a flask, bacteria show a predictable growth pattern known as a growth curve. The following graph represents such a typical growth curve with the different phases of growth, as indicated.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-1-17-fig1.png\n\nChoose the correct option(s) that describe(s) the condition for each annotated point on the graph:\n\n(i) Lowest concentration of nutrients, highest growth rate\n\n(ii) Highest number of bacterial cells, lower concentration of nutrients\n\n(iii) Lowest number of dividing bacterial cells, slow growth rate\n\n(iv) Highest growth rate, lesser toxic by-products\n\n(v) Highest concentration of nutrients, highest number of bacterial cells\n\n(vi) Highest concentration of nutrients, low numbers of bacterial cells\n\n(vii) Highest concentration of toxic by-products, least number of dividing bacterial cells\n\nA. p-(vii) q-(iv) r-(ii) s-(iii)\n\nB. p-(vi) q-(i) r-(vii) s-(iii)\n\nC. p-(vi) q-(iv) r-(ii) s-(vii)\n\nD. p-(vi) q-(ii) r-(iii) s-(vii)"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Objective questions",
+     "problem": "In temperate regions, woody plants undergo dormant condition to adapt to the extreme winter season. Physiologically they show periodic changes in the cellular activity. For example, cambium tissue is actively dividing in normal conditions. During winter dormancy, cells show changes in the protoplasm, their metabolic activity and cellular content. Which of the following feature/s can be seen in dormant cambium cell as compared to actively dividing cell.\n\nA. Very few golgi bodies\n\nB. Lesser amount of rough endoplasmic reticulum\n\nC. Large vacuole occupying much of the cell volume.\n\nD. Increased hydration of cellulose microfibrils of the cell wall."
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Long-answer questions",
+     "problem": "Four bowls of milk were incubated at room temperature under different conditions (schematic below – either boiled or unboiled milk was mixed and incubated either with a ripe piece of tamarind OR a spoon full of curd). The results of curd formation after 20 hrs is tabulated below, where a number of characteristics are recorded (the more the number of ‘ + ‘ signs, the better the firmness of the curd formed, rancid = unpleasant/old taste): [8 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-2-25-fig1.png\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Bowl} & \\text{Coagulation of milk into curd like solids} & \\text{Total Acidity} & \\text{Flavour} \\\\ \\hline \\text{A} & \\text{++} & \\text{Medium} & \\text{Good} \\\\ \\hline \\text{B} & \\text{+++} & \\text{Medium} & \\text{Great} \\\\ \\hline \\text{C} & \\text{++} & \\text{High} & \\text{Rancid smell} \\\\ \\hline \\text{D} & \\text{+/-} & \\text{Low} & \\text{Rancid smell} \\\\ \\hline \\end{array}$$\n\n(a) Based on your knowledge of milk to curd formation, interpret which of the following is true?\n\nA. Lactic acid and other bacteria are already present in the milk.\n\nB. Controlled/desired fermentation of milk occurred in Bowls A, B and C.\n\nC. The spoon of curd introduces lactic acid bacteria into the milk.\n\nD. Bacteria from the air settled into sample D and prevented curd formation.\n\n(b) A scientist claimed that the acid from tamarind helped in the curdling of milk. If you were the experimenter and had the option comparing unboiled/untreated samples versus those boiled for 10 min, which of the following observations would help you evaluate that the claim is false:\n\n$$\\begin{array}{|l|p{6cm}|p{5cm}|}\\hline & \\text{Experiment} & \\text{Outcome} \\\\ \\hline \\text{A} & \\text{The juice/ tamarind extract from that same piece was boiled and added (instead of whole piece)} & \\text{didn’t curdle the milk} \\\\ \\hline \\text{B} & \\text{The juice/tamarind extract from the same piece of tamarind was added directly.} & \\text{curdled the milk.} \\\\ \\hline \\text{C} & \\text{Tamarind extract was added to the boiled milk sample versus unboiled milk.} & \\text{resulted in the unboiled milk curdling faster.} \\\\ \\hline \\text{D} & \\text{A raw piece of tamarind added to the boiled milk.} & \\text{resulted in slower fermentation and curd formation.} \\\\ \\hline \\end{array}$$\n\n(c) Below are a few facts about the nature of milk and clues to the curdling process:\n\ni. Milk is made up of proteins which in turn are made up of amino acids that contain varying amounts of weak acids–COOH and weak bases-NH2 depending on the amino acid content. These help act like a buffer that resists sudden changes of pH in milk.\n\nii. As bacteria grow in milk, they can either break down these proteins (putrefaction) or utilize lactose to produce acids that contribute to the spoilage of milk.\n\niii. Upon acid accumulation, proteins slowly tend to lose their overall structure, leading to aggregation and coagulation of milk. This is similar to the coagulation of egg albumin protein upon heating.\n\nBased on this and the experiments above, which of the following statements is/are true?\n\nA. Milk protein acts like a buffer and hence takes a long time to curdle, as bacterial acids produced, accumulate slowly.\n\nB. Tamarind normally contain bacteria that utilize lactose to produce acids, which accumulate slowly eventually leading to curdling of milk.\n\nC. Weak acids are released from the small piece of tamarind, and take a long time to denature the milk protein that leads to the curdling of milk.\n\nD. Tamarind tends to inhibit spoilage of milk as the acids prevent putrefaction of milk proteins due to coagulation."
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Long-answer questions",
+     "problem": "The effects that organisms in a community have on each other are referred to as ecological interactions. Different types of ecological interactions exist based on the types of relationships between the same (intraspecific interactions) or different species (interspecific interactions). Consider the following situations: [8 marks]\n\nSituation I: The African buffalo feeds on the grasses growing in the Savannas. The buffalo’s hide (skin) is infested with ticks. Oxpecker birds ride on the buffalo and feed on the ticks. While grazing, this large mammal unknowingly destroys insects and their nests present on the ground. These insects which fly around after they are disturbed are eaten by egret birds in the vicinity.\n\nSituation II: Carnivores such as timberwolves hunt and kill herbivorous mammals. Grizzly bears in the vicinity attempt to take over the wolf’s prey/kill.\n\nSituation III: Some kinds of detrivorous mites that need to feed on dung but cannot fly in search of fresh dung attach themselves to the bodies of dung beetles which are not only good at flying but are also good at locating fresh dung.\n\n(a) For each of the situation (I – III), fill in the table to indicate the various type/s of interaction/s present, where ‘+’ indicates positive effect, ‘–’ indicates negative effect and ‘0’ indicates no effect. Put tick marks ( ✓ ) against the appropriate interaction to indicate presence and cross mark (X) to indicate absence.\n\n$$\\begin{array}{|c|c|c|l|c|c|c|}\\hline \\text{Serial No.} & \\text{Effect on species 1} & \\text{Effect on species 2} & \\text{Type of interaction} & \\text{Situation I} & \\text{Situation II} & \\text{Situation III} \\\\ \\hline \\text{1} & \\text{+} & \\text{-} & \\text{Predation} &  &  &  \\\\ \\hline \\text{2} & \\text{+} & \\text{-} & \\text{Herbivory} &  &  &  \\\\ \\hline \\text{3} & \\text{0} & \\text{-} & \\text{Amensalism} &  &  &  \\\\ \\hline \\text{4} & \\text{+} & \\text{0} & \\text{Commensalism} &  &  &  \\\\ \\hline \\text{5} & \\text{-} & \\text{-} & \\text{Competition} &  &  &  \\\\ \\hline \\text{6} & \\text{+} & \\text{-} & \\text{Parasitism} &  &  &  \\\\ \\hline \\text{7} & \\text{+} & \\text{+} & \\text{Mutualism} &  &  &  \\\\ \\hline \\end{array}$$\n\n(b) Antagonistic interactions are those in which one species benefits and the other is harmed. Choose the antagonistic interactions from the list of interactions given in the table in Q.26(a) and provide the solution with the corresponding serial numbers.\n\n(c) Fill in the table below with the type of antagonistic interaction/s observed in each of the situations I, II and III (as referred in the table - Q26a) and also indicate the species/organism that is benefited (indicated by + in the table) and the species that is harmed (indicated by – in the table). Indicate the absence of an antagonistic interaction by writing NONE in the table under the column type of antagonistic interaction.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Situation} & \\text{Type of antagonistic interaction} & \\text{Species 1 (+)} & \\text{Species 2 (–)} \\\\ \\hline \\text{I} &  &  &  \\\\ \\hline \\text{II} &  &  &  \\\\ \\hline \\text{III} &  &  &  \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Long-answer questions",
+     "problem": "Our body organs are adapted to gravitational force present on earth’s surface. Our circulatory system, skeletal system, muscle structure and functions all are adapted according to normal gravitational force on the earth’s surface. Longer stay in space results in many physical and physiological changes in human body. Astronauts staying on the International Space Station (ISS) for extended periods of time face changes in regular bodily functions. For example, weight-bearing parts, balancing mechanisms, body fluids do not have to counter gravitational force in microgravity condition. [6 marks]\n\n(a) Which one of the following changes in circulatory system occur(s) in case of an astronaut staying on ISS?\n\nA. Heart shape changes under the influence of microgravity. It gets vertically elongated resulting in increased cardiac output.\n\nB. Longer stay in space leads to gain in ventricular muscle mass as heart has to work harder to pump blood all over the body.\n\nC. Heart rate of an individual on ISS is similar to the rate while lying down on the earth.\n\nD. Astronaut continuously feel light headedness (dizziness) due to postural hypotension* during their stay in space but the feeling diminishes after landing on earth.\n\n*Postural hypotension is a condition of low blood pressure that happens when standing after sitting or lying down.\n\n(b) The skeletal system also gets affected due to microgravity. The functioning of osteoblasts (that make and regulate bone matrix) and osteoclasts (that breakdown and absorb bone matrix) are programmed as per the gravitational load present on the earth. During prolonged stay on ISS, both these types of cells show altered function. The ‘weightless’ condition results in 2-4% loss of bone matter. Interestingly, 97% of this loss is from part/s like: (Put a tick in correct box/es)\n\nA. Wrist bones (Carpels)\n\nB. Hip bone\n\nC. Skull\n\nD. Rib cage\n\nE. Vertebral column"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Long-answer questions",
+     "problem": "A plasmid is an extrachromosomal DNA present in bacteria, imparting them with additional function, for example those imparted by antibiotic resistance genes. In recombinant DNA technology, a foreign gene of interest is usually inserted at a site present within the antibiotic resistance gene. This helps screen the bacterial cells that contain the engineered recombinant plasmid. [8 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-2-28-fig1.png\n\nIn an experiment, plasmid pBR322 is used, which has both tetracycline (tet) and ampicillin (amp) resistance genes. A foreign gene is inserted in this plasmid at a site present within the tetracycline resistance gene.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-2-28-fig2.png\n\n(a) Bacterial cultures with these recombinant plasmids were grown on solid media plates each containing a different combination of antibiotics. Based on the observations after the growth period, state which of the following statements would be true/false-\n\ni. Bacterial cells with recombinant plasmid grow on media containing both ampicillin and tetracycline.\n\nii. Bacterial cells with recombinant plasmid grow on media containing ampicillin only.\n\niii. Bacterial cells that lose the plasmid grow on media containing tetracycline only.\n\niv. Bacterial cells with recombinant plasmids will grow on media containing tetracycline only.\n\n(b) Growth of the bacterial culture on ampicillin containing media would not be observed in which of the following cases of the same experiment-\n\nA. A successful recombination where the DNA gets inserted at the expected locus.\n\nB. A failed recombination where the DNA gets inserted outside both the antibiotic resistance genes.\n\nC. No recombination at all.\n\nD. Complete loss of plasmid from all the cells.\n\n(c) As per the sequential flow of the above experiment, insert the corresponding roman numerals for each of the following statements at the correct places in the diagram below, as shown by the examples in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/injso-2023-2-28-fig3.png\n\ni. Foreign gene\n\nii. Bacterial culture plated on media plate containing ampicillin\n\niii. Bacterial culture plated on media containing both ampicillin & tetracycline.\n\niv. Bacterial cells with pBR322\n\nv. Purify plasmid and cut at Tet gene for genetic engineering\n\nvi. Isolate the bacteria with the desired recombinant plasmid"
+    }
+   ]
+  }
+ ]
+}
