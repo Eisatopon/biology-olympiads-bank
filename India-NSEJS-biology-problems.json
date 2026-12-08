@@ -1,0 +1,1053 @@
+{
+ "competition": "National Standard Examination in Junior Science (NSEJS), India — biology questions",
+ "years": [
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Exam",
+     "problem": "In humans, the digestion of carbohydrates happens/takes place in the following parts of the digestive system:\n\na) Mouth, stomach and small intestine\n\nb) Mouth and small intestine\n\nc) Small intestine alone\n\nd) Stomach and small intestine"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Exam",
+     "problem": "Photosynthesis in plants is carried out in\n\na) leaves\n\nb) leaves and stems\n\nc) leaves, stems and aerial roots\n\nd) stems and roots"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Exam",
+     "problem": "The following technique that can be used for deciphering the arrangement of nucleotides in genes.\n\na) karyotyping\n\nb) nucleic acid sequencing\n\nc) DNA finger printing\n\nd) transcription"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Exam",
+     "problem": "When a red blood cell was placed in an animal cell (RBC) in 3 different solutions, the following morphological observations were made under a microscope.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Solution 1} & \\text{Solution 2} & \\text{Solution 3} \\\\ \\hline \\text{Normal morphology} & \\text{Swollen and hemolysed} & \\text{Shrunken or cremated} \\\\ \\hline \\end{array}$$\n\nThe above three solutions can be classified in the order of\n\na) isotonic, hypotonic and hypertonic\n\nb) hypotonic, isotonic and hypertonic\n\nc) hypotonic, hypertonic and isotonic\n\nd) isotonic, hypertonic and hypotonic"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Exam",
+     "problem": "Genetic material (DNA) in plants occurs in which of the following cell organelles?\n\na) Nucleus\n\nb) Nucleus and chloroplast\n\nc) Nucleus, chloroplast and mitochondria\n\nd) Chloroplast and mitochondria"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Exam",
+     "problem": "The equation given below represents the process of photosynthesis.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2015-1-24-fig1.png\n\nIdentify (i) and (ii).\n\na) (i) $6\\mathrm{H_2O}$, (ii) $6\\mathrm{O_2}$\n\nb) (i) $6\\mathrm{O_2}$, (ii) $6\\mathrm{H_2O}$\n\nc) (i) $4\\mathrm{H_2O}$, (ii) $4\\mathrm{O_2}$\n\nd) (i) $4\\mathrm{O_2}$, (ii) $4\\mathrm{H_2O}$"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Exam",
+     "problem": "Which of the following sequence depicts the flow of blood in human circulatory system?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2015-1-28-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Exam",
+     "problem": "Choose the right combination of heart types and animals.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2015-1-32-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Exam",
+     "problem": "Raju Sharma, a 10th standard student participated in 100 meter sprint. During running he developed painful muscle contraction and fell down. The physical education teacher rushed to him and gave a hot water massage. Raju Sharma slowly recovered from the cramp. The teacher explained the physiology behind the cramp and the sudsequent relief.\n\nIdentify the right explanation.\n\na) Because of the quick movement, the muscles looses its elasticity and are stressed. The inflammation developed during this process causes cramp. After hot water massage the inflammation subsides and the pain gets relieved.\n\nb) During vigorous physical activity, aerobic respiration in the muscles increases which leads to the accumulation of more $\\mathrm{CO_2}$ in the muscles. This causes cramps. Later $\\mathrm{CO_2}$ was relieved upon hot water massage resulting in pain relief.\n\nc) During vigorous physical activity, lactic acid accumulates in the muscles due to anaerobic respiration. This causes the cramps. Hot water massage improves the circulation of blood and $\\mathrm{O_2}$ in the muscles. As a result lactic acid is converted into $\\mathrm{CO_2}$ and water. Thus the pain gets relieved.\n\nd) During quick movements, the nerves will not co-operate with the muscles. There is a stimulus which is taken to spinal cord and the effector function was done by motor neurons which cause cramp. On hot water massage the stimulus was subsided. Thus the pain gets relieved."
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Exam",
+     "problem": "The various parts of the human respiratory system are given below:\n\n(i) Nasal passage\n\n(ii) Pharynx\n\n(iii) Wind pipe\n\n(iv) Bronchus\n\n(v) Bronchioles\n\n(vi) Alveoli\n\nIdentify the right sequence of air passage during exhalation.\n\na) vi, v, ii, iv, iii, I\n\nb) vi, iv, v, iii, ii, i\n\nc) vi, v, iv, iii, ii, i\n\nd) vi, v, ii, iii, iv, i"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "paper_label": "Exam",
+     "problem": "The testes of men lie in a small muscular pouch called scrotum located outside the abdominal cavity; choose the correct reason.\n\na) Sperm formation in testes requires a higher temperature than the normal body temperature.\n\nb) Seminal vesicles requires lower temperature to produce nutrients for sperm.\n\nc) Sperm formation in testes requires a lower temperature than the normal body temperature.\n\nd) Sperm produced in scrotum is easily released out without going into abdominal cavity."
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "paper_label": "Exam",
+     "problem": "Which of the following is NOT produced by microbial activity?\n\na) Yoghurt\n\nb) Bread\n\nc) Vinegar\n\nd) Antiseptics"
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "Exam",
+     "problem": "Among the following, which is not true about vaccines?\n\na) Vaccines contain dead microbial cells or their parts.\n\nb) Vaccines contain antibiotics to prevent diseases.\n\nc) Vaccine contain special proteins which evoke immune system against disease.\n\nd) Vaccines contain inactivated micro-organisms."
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "Exam",
+     "problem": "Gram positive bacteria will have one of the specific characters. Identify it.\n\na) They have more peptidoglycon in their cell walls.\n\nb) They show red colour on gram staining.\n\nc) Flagella found all over the body.\n\nd) They will have mesosomes as the extension of cell membrane."
+    },
+    {
+     "day": 1,
+     "number": 62,
+     "paper_label": "Exam",
+     "problem": "Mitochondrial equivalent in prokaryotic bacterial cell is\n\na) ribosomes\n\nb) thylakoid\n\nc) cytoplasmic plasma membrane\n\nd) cyanosomes"
+    },
+    {
+     "day": 1,
+     "number": 65,
+     "paper_label": "Exam",
+     "problem": "Endemic species refers to\n\na) threatened wild animals and plants which belong to different areas.\n\nb) species which are capable of inter breeding.\n\nc) those species of flora and fauna which are found exclusively in a particular area.\n\nd) all the plants and animals mentioned in the red data book."
+    },
+    {
+     "day": 1,
+     "number": 68,
+     "paper_label": "Exam",
+     "problem": "Which of the following option is not true about the viruses?\n\na) Viruses have either DNA or RNA as these genetic material.\n\nb) Viruses will not infect bacteria, fungi and algae.\n\nc) Viruses use host machinery to produce their own proteins.\n\nd) Viruses are useful in the preparation of vaccines."
+    },
+    {
+     "day": 1,
+     "number": 72,
+     "paper_label": "Exam",
+     "problem": "Regeneration in animal kingdom is observed in which of the following animals?\n\na) Frog\n\nb) Planaria\n\n(C) Birds\n\n(D) Snakes"
+    },
+    {
+     "day": 1,
+     "number": 76,
+     "paper_label": "Exam",
+     "problem": "In biology, Polymerase Chain Reaction (PCR) refers to which of the following option?\n\na) In vitro multiplication of nucleic acids molecules.\n\nb) In vivo multiplication of nucleic acids molecules.\n\nc) Continuous protein synthesis from peptide.\n\nd) Synthesis of mRNA from DNA in vitro."
+    },
+    {
+     "day": 1,
+     "number": 80,
+     "paper_label": "Exam",
+     "problem": "Each chromosome contains\n\na) one long DNA molecule\n\nb) one long RNA molecule\n\nc) one long sequence of amino acids\n\nd) a single gene for a protein"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Exam",
+     "problem": "Rhodoferax fermentans is a species of photosynthetic bacteria. From your knowledge about bacteria in general, identify the components that CANNOT be present in this organism.\n\na) Chloroplasts\n\nb) ATP\n\nc) Ribosomes\n\nd) Cell wall"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Exam",
+     "problem": "If atmospheric humidity decreases, transpiration rate\n\na) Decreases because the concentration gradient between the mesophyll and the atmosphere decreases.\n\nb) Stays the same because active transport does not depend on humidity\n\nc) increases because of the higher concentration gradient between the air spaces of the mesophyll and the atmosphere\n\nd) Decreases because the concentration of water vapour decreases"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Exam",
+     "problem": "Which of the following is NOT produced by the endoplasmic reticulum?\n\na) Lipids\n\nb) Proteins\n\nc) Monosaccharides\n\nd) Hormones"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Exam",
+     "problem": "Vaccines prevent infections by pathogens by:\n\na) Presenting the body's immune system with antigens in a controlled manner, so that it is prepared to counter the pathogen producing it when it attempts to infect the body\n\nb) Affecting the reproductive cycle of the invading pathogen\n\nc) Binding to antigens on the surface of the pathogen and inactivating it\n\nd) Affecting the metabolic pathways of the pathogen"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Exam",
+     "problem": "Which of the following does NOT contain living cells?\n\na) Bone tissue\n\nb) Xylem sieve tubes\n\nc) Phloem\n\nd) Epidermis"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Exam",
+     "problem": "If DNA was made of 6 nucleotides instead of 4, what are the total number of triplet codons possible?\n\na) 24\n\nb) 18\n\nc) 64\n\nd) 216"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Exam",
+     "problem": "Which of these is a mollusc?\n\na) Lobster\n\nb) Scorpion\n\nc) Crab\n\nd) Octopus"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Exam",
+     "problem": "What is the mechanism used by the kidneys to remove waste products from the body?\n\na) Nephrons convert nitrogenous waste to uric acid and pass it out as urine\n\nb) Nephrons actively transport uric acid and other nitrogenous waste into the proximal and distal convoluted tubules, from where it is collected to form urine.\n\nc) The blood is filtered to retain cells and large plasma proteins within the blood. The remaining filtrate passes through the proximal and distal convoluted tubules, where needed substances are reabsorbed.by active transport\n\nd) Nephrons filter out the nitrogenous waste which is passed through the proximal and distal convoluted tubules and collected by the collecting duct as urine."
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Exam",
+     "problem": "Penicillin cannot be used to treat influenza because:\n\na) It only helps to bring the temperature down, and does not reduce the infection\n\nb) The penicillin is broken down by the organism\n\nc) Viruses do not have cell walls\n\nd) Reproduction of protozoans is not affected by penicillin"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Exam",
+     "problem": "Thin cuboidal strips are made by slicing a potato. They are all made to be exactly 8 cm long and 2 mm wide. Each strip is placed in sugar solutions of different concentration. After soaking it for 5 hours, their lengths are measured again. The following graph shows the results of the experiment. What concentration of sugar solution is isotonic with the conntents of the cells of the potato.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2016-1-40-fig1.png\n\na) 0.2\n\nb) 0.4\n\nc) 0.6\n\nd) 0.1"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "paper_label": "Exam",
+     "problem": "Antibodies play an important role in defending the body against infections by which of the following mechanisms:\n\na) They engulf the bacteria and make them harmless\n\nb) They bind to the surface of pathogens, so that they can be easily identified and removed by other cells of the immune system\n\nc) They enter the pathogen and prevent cell division\n\nd) They are highly reactive and chemically react with the DNA of the pathogen"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "paper_label": "Exam",
+     "problem": "The figure shows a food web, where A, B, C, D etc. are different species. And the direction of the arrows symbolizes the direction of flow of nutrients\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2016-1-48-fig1.png\n\nAn increase in the population of which species is likely to decrease the population of species A\n\na) Species D\n\nb) Species F\n\nc) Species G\n\nd) Species E"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "Exam",
+     "problem": "In a human cell undergoing Meiosis, what are the total number of cellular DNA molecules present during Prophase-I\n\na) 23\n\nb) 46\n\nc) 69\n\nd) 92"
+    },
+    {
+     "day": 1,
+     "number": 56,
+     "paper_label": "Exam",
+     "problem": "During gaseous exchange in the alveoli, what happens to nitrogen?\n\na) There is no net nitrogen exchange, as nitrogen is filtered out by the alveoli.\n\nb) The nitrogen is absorbed by the alveolus to form amino acids.\n\nc) The nitrogen is filtered out by the alveolus, as the nitrogen molecule is too large to cross the gaps in the capillaries\n\nd) There is no net nitrogen exchange, as the blood is saturated with nitrogen"
+    },
+    {
+     "day": 1,
+     "number": 63,
+     "paper_label": "Exam",
+     "problem": "Which of the following is true about ATP\n\na) It is a derivative of one of the nitrogenous bases that form DNA\n\nb) It splits into ADP and phosphate, and the energy produced is used by muscle cells to contract\n\nc) It is produced in both aerobic and anaerobic conditions.\n\nd) All of the above"
+    },
+    {
+     "day": 1,
+     "number": 64,
+     "paper_label": "Exam",
+     "problem": "Which of the following statements is true regarding communication in neurons\n\na) Free electrons are moved along the plasma membrane of the axon and control the expression of neurotransmitters\n\nb) A chemical signal travels along the axon and is converted into an electric impulse at the synapse\n\nc) An electric impulse travels along the length of the axon. The electric impulse is converted to a chemical signal at the synapse,\n\nd) An electrical signal is converted to a chemical signal by the Myelin sheath before it reaches the synnapse"
+    },
+    {
+     "day": 1,
+     "number": 71,
+     "paper_label": "Exam",
+     "problem": "How many times would a red blood cell pass through the heart during one complete cycle?\n\na) Once\n\nb) Twice\n\nc) 4 times\n\nd) 72 times"
+    },
+    {
+     "day": 1,
+     "number": 72,
+     "paper_label": "Exam",
+     "problem": "A gene has two alleles P(dominant) and p(recessive). The homozygous recessive combination leads to death in the embryo stage. If two individuals with genotype Pp are mated, out of the offspring that survive to adulthood, what is the probability of the genotype to be Pp?\n\na) 0.75\n\nb) 0.33\n\nc) 0.5\n\nd) 0.67"
+    },
+    {
+     "day": 1,
+     "number": 79,
+     "paper_label": "Exam",
+     "problem": "Plants absorb nitrates from the soil, which are most essential to produce:\n\na) Proteins\n\nb) Carbohydrates\n\nc) Fats\n\nd) Cell wall"
+    },
+    {
+     "day": 1,
+     "number": 80,
+     "paper_label": "Exam",
+     "problem": "The dry mass (mass excluding water) of a seed in the process of germination:\n\na) increases over time until the first leaves appear\n\nb) decreases over time until the first leaves appear\n\nc) stays constant until the frst leaves appear\n\nd) first increases and then decreaes until the first leaves appear."
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "Exam",
+     "problem": "True coelom is not present in animals of:\n\n(a) Platyhelminthes\n\n(b) Annelida\n\n(c) Echinodermata\n\n(d) Arthropoda"
+    },
+    {
+     "day": 1,
+     "number": 62,
+     "paper_label": "Exam",
+     "problem": "The intracellular organelle that is responsible for formation of acrosomal vesicle is:\n\n(a) endoplasmic reticulum\n\n(b) Golgi apparatus\n\n(c) mitochondrion\n\n(d) none of the above"
+    },
+    {
+     "day": 1,
+     "number": 63,
+     "paper_label": "Exam",
+     "problem": "The genetically modified (GM) brinjal in India has been developed for:\n\n(a) enhancing shelf life\n\n(b) insect-resistance\n\n(c) drought-resistance\n\n(d) enhancing mineral content"
+    },
+    {
+     "day": 1,
+     "number": 64,
+     "paper_label": "Exam",
+     "problem": "A scientist observed few cells under a microscope with following characters:\n\ni. Cells divided by binary fission or fragmentation, or budding\n\nii. Cells moved with the help of flagella\n\niii. Ether lipids were observed in cell membranes\n\niv. Peptidoglycans were noted in the cell walls\n\nWhich of the following category do the cells belong to?\n\n(a) Archaea\n\n(b) Plant cells\n\n(c) Unicellular eukaryotes\n\n(d) Cyanobacteria"
+    },
+    {
+     "day": 1,
+     "number": 65,
+     "paper_label": "Exam",
+     "problem": "Character(s) of acquired immunity is (are):\n\n(a) differentiation between self and non-self\n\n(b) specificity of antigen\n\n(c) retains memory\n\n(d) all the above"
+    },
+    {
+     "day": 1,
+     "number": 66,
+     "paper_label": "Exam",
+     "problem": "Instead of using chemical fertilizers in a paddy field, a farmer thought of employing nitrogen fixation technique. Amongst the following which would be beneficial for his cause?\n\n(a) Glycine max - Rhizobium\n\n(b) Cycas – Nostoc\n\n(c) Casuarina – Frankia\n\n(d) Azolla-Anabaena"
+    },
+    {
+     "day": 1,
+     "number": 67,
+     "paper_label": "Exam",
+     "problem": "An action potential in the nerve fibre is produced when positive and negative charges on outside and inside of the axon membrane are reversed because:\n\n(a) all potassium ions leave the axon\n\n(b) more potassium ions enter the axon as compared to sodium ions leaving it\n\n(c) more sodium ions enter the axon as compared to potassium ions leaving it\n\n(d) all sodium ions enter the axon"
+    },
+    {
+     "day": 1,
+     "number": 68,
+     "paper_label": "Exam",
+     "problem": "A geneticist was studying the pathway of synthesis of an amino acid ‘X’ in an organism. The presence (either synthesized de novo or externally added) of ‘X’ is a must for the survival of that organism. She isolated several mutants that require ‘X’ to grow. She tested whether each mutant would grow when different additives, P, Q, R, S and T were used. ‘+’ indicates growth and ‘-’ indicates the inability to grow in the mutants tested. Find out the correct sequence of additives in the biosynthetic pathway of ‘X’.\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Organisms} & \\text{Additives} &  &  &  &  \\\\ \\hline  & \\text{P} & \\text{Q} & \\text{R} & \\text{S} & \\text{T} \\\\ \\hline \\text{Wild-type} & + & + & + & + & + \\\\ \\hline \\text{Mutant 1} & - & - & - & - & + \\\\ \\hline \\text{Mutant 2} & - & + & + & + & + \\\\ \\hline \\text{Mutant 3} & - & - & + & - & + \\\\ \\hline \\text{Mutant 4} & - & + & + & - & + \\\\ \\hline \\end{array}$$\n\n(a) P → Q → R → S → T\n\n(b) P → R → S → Q → T\n\n(c) T → P → Q → S → R\n\n(d) P → S → Q → R → T"
+    },
+    {
+     "day": 1,
+     "number": 69,
+     "paper_label": "Exam",
+     "problem": "In a case of mammalian coat color, the principal gene identified is ‘C’ which codes for a tyrosinase enzyme. In case of rabbits four different phenotypes are observed Full Color>Chinchilla>Himalayan>Albino (in order of the expression of gene ‘C’ and its alleles). In a progeny obtained after crossing two rabbits, the percentages of Chinchilla, Himalayan and Albino rabbits were 50, 25 and 25 respectively. What must have been the genotypes of the parent rabbits?\n\n(a) $C^{ch}C^{ch}$ X $C^{ch}c$\n\n(b) $C^{ch}C^{h}$ X $C^{ch}c$\n\n(c) $C^{ch}c$ X $C^{h}c$\n\n(d) $C^{h}C^{h}$ X $C^{ch}C^{ch}$"
+    },
+    {
+     "day": 1,
+     "number": 70,
+     "paper_label": "Exam",
+     "problem": "It was observed in a group of tadpoles of a mutant frog reared in a laboratory that their development was arrested at a particular stage. The exact tissue that was affected by the mutation is unknown. The development was then resumed and accelerated by injecting the tadpoles with the extracts prepared from various tissues of the wild type frogs. The observations of the experiment are given below.\n\n$$\\begin{array}{|c|l|l|}\\hline \\text{Experiment No.} & \\text{Tissue Extract} & \\text{Observations} \\\\ \\hline 1 & \\text{Anterior lobe of pituitary} & \\text{Development resumed} \\\\ \\hline 2 & \\text{Posterior lobe of pituitary} & \\text{Development did not resume} \\\\ \\hline 3 & \\text{Thyroid gland} & \\text{Development resumed} \\\\ \\hline 4 & \\text{Anterior lobe of pituitary + Thyroid gland} & \\text{Development resumed} \\\\ \\hline 5 & \\text{Anterior + posterior lobe of pituitary} & \\text{Development resumed} \\\\ \\hline 6 & \\text{Posterior lobe of pituitary + Thyroid gland} & \\text{Development did not resume} \\\\ \\hline \\end{array}$$\n\nFrom the above observations, find out the tissue that is affected by the mutation.\n\n(a) Anterior lobe of pituitary\n\n(b) Posterior lobe of pituitary\n\n(c) Thyroid gland\n\n(d) Both pituitary and thyroid gland"
+    },
+    {
+     "day": 1,
+     "number": 71,
+     "paper_label": "Exam",
+     "problem": "$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{Salmon} & \\text{Alpine salamander} \\\\ \\hline \\text{Bullfrog} & \\text{Spiny anteater} \\\\ \\hline \\text{Platypus} & \\text{Common toad} \\\\ \\hline \\text{Bull shark} & \\text{Crocodile} \\\\ \\hline \\end{array}$$\n\nIdentify the odd ones from each group (A and B) based on same criterion.\n\n(a) Platypus, Alpine Salamander\n\n(b) Bull shark, Alpine salamander\n\n(c) Bullfrog, Crocodile\n\n(d) Platypus, Common toad"
+    },
+    {
+     "day": 1,
+     "number": 72,
+     "paper_label": "Exam",
+     "problem": "A patient was administered a chemical agent called Guanfacine hydrochloride after the patient showed the symptoms like shortness of breath and headache. Guanfacine hydrochloride is a known stimulant of central α2-adrenergic receptors of the medulla regulating the sympathetic nervous system. The patient in this case must be suffering from__.\n\n(a) Hypertension\n\n(b) Hyperstimulation\n\n(c) Hyperpolarization\n\n(d) None of the above"
+    },
+    {
+     "day": 1,
+     "number": 73,
+     "paper_label": "Exam",
+     "problem": "A bacterial dsDNA molecule, 2988 bp in length, was found to have the following composition:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline  & \\text{T} & \\text{C} & \\text{A} & \\text{G} \\\\ \\hline \\text{Strand I} & 348 & \\text{X} &  & 1400 \\\\ \\hline \\text{Strand II} & 650 &  &  & \\text{Y} \\\\ \\hline \\end{array}$$\n\nThe respective values of X and Y are:\n\n(a) 1400 and 590\n\n(b) 590 and 1400\n\n(c) 590 and 590\n\n(d) None of the above"
+    },
+    {
+     "day": 1,
+     "number": 74,
+     "paper_label": "Exam",
+     "problem": "What would be the length of a polypeptide translated from mRNA which is encoded by 2988 bp of a bacterial gene?\n\n(a) 989\n\n(b) 992\n\n(c) 995\n\n(d) 998"
+    },
+    {
+     "day": 1,
+     "number": 75,
+     "paper_label": "Exam",
+     "problem": "A student recorded the data for five types of cells as given below:\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Character} & \\text{P} & \\text{Q} & \\text{R} & \\text{S} & \\text{T} \\\\ \\hline \\text{Cell wall} & + & + & - & - & + \\\\ \\hline \\text{Centrioles} & - & - & - & + & - \\\\ \\hline \\text{Chloroplast} & - & + & - & - & - \\\\ \\hline \\text{Mitochondrion} & - & + & - & + & + \\\\ \\hline \\text{Nucleus} & - & + & - & + & + \\\\ \\hline \\text{Plasma membrane} & + & + & - & + & + \\\\ \\hline \\text{RNA / DNA} & + & + & + & + & + \\\\ \\hline \\text{Vacuoles} & + & + & - & + & + \\\\ \\hline \\end{array}$$\n\nThe five cell types P, Q, R, S and T are:\n\n(a) P- Bacterium, Q- Plant, R- Virus, S- Animal, T- Fungus\n\n(b) P- Bacterium, Q- Plant, R- Virus, S- Fungus, T- Animal\n\n(c) P- Fungus, Q- Plant, R- Bacterium, S- Animal, T- Virus\n\n(d) P- Plant, Q- Bacterium, R- Virus, S- Animal, T- Fungus"
+    },
+    {
+     "day": 1,
+     "number": 76,
+     "paper_label": "Exam",
+     "problem": "An environment conservation group performed a survey of some diverse locations in the country and represented it as under:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2018-1-76-fig1.png\n\nWhich amongst these sites should be included as a biodiversity hotspot?\n\n(a) Site A\n\n(b) Site B\n\n(c) Site C\n\n(d) Site D"
+    },
+    {
+     "day": 1,
+     "number": 77,
+     "paper_label": "Exam",
+     "problem": "A bacterium has a generation time of 50 minutes. A culture containing $10^8$ cells per mL is incubated for 300 minutes. What will be the number of cells after 300 minutes?\n\n(a) 64 x $10^3$ cells\n\n(b) 6.4 x $10^8$ cells\n\n(c) 64 x $10^9$ cells\n\n(d) 6.4 x $10^9$ cells"
+    },
+    {
+     "day": 1,
+     "number": 78,
+     "paper_label": "Exam",
+     "problem": "The blood grouping system is an example of ‘multiple allelism’. In order to find out the gene products of various gene variants, different enzymes (codes used for the purpose of experimentation are X and Y) from four blood samples were assayed. The enzymes were quantified and the information obtained from these experiments is given in percentages in the following table. ‘+’ indicates presence of an enzyme and ‘-’ indicates the absence of that enzyme from the blood sample. The standard codes for dominant and recessive alleles are considered. Identify the blood groups of subjects and choose the correct option of their genotypes from given options. (In table: P means present, A means absent)\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|}\\hline \\text{Subjects →} & \\text{Ramesh} &  & \\text{Ali} &  & \\text{Sophia} &  & \\text{Balwinder} &  \\\\ \\hline \\text{Enzymes ↓} & \\text{P / A} & \\% & \\text{P / A} & \\% & \\text{P / A} & \\% & \\text{P / A} & \\% \\\\ \\hline \\text{X} & + & 50 & + & 50 & + & 100 & - & - \\\\ \\hline \\text{Y} & - & - & + & 50 & - & - & + & 100 \\\\ \\hline \\end{array}$$\n\n(a) $I^A i$, $ii$, $I^B i$, $I^A I^B$\n\n(b) $I^A i$, $I^A I^B$, $I^A I^A$, $I^B I^B$\n\n(c) $I^B i$, $I^A I^B$, $ii$, $I^B i$\n\n(d) $I^B i$, $ii$, $I^A I^B$, $I^A i$"
+    },
+    {
+     "day": 1,
+     "number": 79,
+     "paper_label": "Exam",
+     "problem": "In an experiment, a scientist discovered a darkly stained chromatin body on the periphery of nucleus of epithelial cells obtained from an eight year old boy. This is indicative of a particular syndrome. Find out the best possible chromosome combination of their parents from the options given below; which have the highest probability of producing the child under investigation. ‘A’ indicates autosome. ‘X’ and ‘Y’ represent the sex chromosomes.\n\n(a) 22AA+XY, 22AA+XXX\n\n(b) 22AA+XXY, 22AA+XXX\n\n(c) 22AA+XY, 22AA+XX\n\n(d) 22AA+XXY, 22AA+XX"
+    },
+    {
+     "day": 1,
+     "number": 80,
+     "paper_label": "Exam",
+     "problem": "A millionaire Mr. Jim, died recently. Two women, Mary and Lou, claiming to have a child by Jim approached the police demanding a share in his wealth. Fortunately Jim’s semen sample was cryopreserved. The scientists used DNA fingerprinting technique to study the three highly variable chromosome regions. The results obtained are shown in the adjoining figure:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2018-1-80-fig1.png\n\nAfter studying the DNA profile, which of the alleged heirs are children of Jim?\n\n(a) Mary’s child\n\n(b) both are children of Jim\n\n(c) Lou’s child\n\n(d) none are children of Jim"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Exam",
+     "problem": "Gymnosperms are called ‘naked seed bearing plants’ because they lack:\n\n(a) Male gamete\n\n(b) Ovule\n\n(c) Ovary\n\n(d) Seeds"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Exam",
+     "problem": "In case of mice coat colour, two genes are responsible for colour of the hair. Gene ‘A’ is responsible for distribution of pigments on shaft of hair. Wild type allele of ‘A’ produces a yellow band on dark hair shaft (agouti), whereas recessive allele produces no yellow band. There is another allele of A, known as $A^Y$, which is embryonic lethal in homozygous condition only. In an experiment, two yellow mice were crossed to obtain a progeny of 6 pups. What would be the most probable number of agouti mice among them?\n\n(a) 0\n\n(b) 2\n\n(c) 4\n\n(d) None of the above"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Exam",
+     "problem": "A stain was developed by a group of scientists to stain a particular cell organelle. The stain was tested on various tissues derived from an autopsy sample from a mammal. The organelles were counted. The results showed maximum number of the organelles in cells of brain, lesser in cells of heart, least in mature sperms and absent in erythrocytes. Identify the organelles from following options.\n\n(a) Nissl bodies\n\n(b) Mitochondria\n\n(c) Golgi bodies\n\n(d) Endoplasmic reticulum"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Exam",
+     "problem": "Pinus sylvestris grows at low temperatures in Russia. The plant survives under such freezing conditions due to the presence of:\n\n(a) Saturated lipids in plasma membrane\n\n(b) Glycoproteins in plasma membrane\n\n(b) Glycolipids in plasma membrane\n\n(d) Polyunsaturated lipids in plasma membrane"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Exam",
+     "problem": "In an experimental setup, certain pathogen caused a disease in primates with nasal congestion, sore throat and fever being the common symptoms. The scientists injected an extract from blue-green mold as the first line of action. However, the symptoms did not subside. The possible causative agents of the disease were listed out as follows.\n\ni. a virus\n\nii. a fungus\n\niii. a conjugation deficient bacterium\n\niv. a tapeworm\n\nChoose the correct option from the following that indicate the pathogen.\n\n(a) i, ii\n\n(b) i, iii\n\n(c) ii, iv\n\n(d) iii only"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Exam",
+     "problem": "An organism has 27 pairs of homologous chromosomes. In each daughter cell after completion of mitosis and in each gamete after completion of meiosis II, [ ... ] and [ ... ] chromosomes would be present respectively.\n\n(a) 27 and 27\n\n(b) 54 and 27\n\n(c) 108 and 54\n\n(d) 54 and108"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Exam",
+     "problem": "A group of students was studying development of an organism under controlled laboratory conditions. Following observations were made by them.\n\ni. The larvae had a rod-like supporting structure that separated the nervous system and the gut.\n\nii. A prominent central cavity was present in the transverse section of the part of the nervous system of the larvae; while the adults had cerebral ganglia as the main component of the nervous system.\n\niii. The eyes were prominently seen in larvae.\n\niv. The tails were absent in the adults, which the larvae had.\n\nv. A lot of phagocytic activity was observed before conversion of larvae into adults.\n\nvi. The adults had a cuticular exoskeleton.\n\nThe organism under study must be belonging to:\n\n(a) Amphibia\n\n(b) Pisces\n\n(c) Protochordata\n\n(d) Arthropoda"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Exam",
+     "problem": "A process is represented in the adjacent figure. The arrows indicate the flow of a biochemical reaction. The arrowhead points to the product, while the base of the arrow indicates the template biomolecule. What do P, Q, R, and S represent?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2019-1-28-fig1.png\n\n(a) P : Replication, Q : Translation, R : Transcription, S : Reverse Transcription\n\n(b) P : Transcription, Q : Replication, R : Reverse Transcription, S : Translation\n\n(c) P : Reverse Transcription, Q : Replication, R : Translation, S : Transcription\n\n(d) P : Reverse Transcription, Q : Replication, R : Transcription, S : Translation"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Exam",
+     "problem": "The whooping cranes were on the verge of extinction with only 21 individuals in wild in 1941. After conservation measures, the cranes are now included in the endangered category by IUCN. The highlight of the conservation efforts is the reintroduction of the whooping cranes in wild. This was possible due to raising of the young cranes in absence of their parents by biologists dressed in crane costumes. Aircraft Guided bird migration technique was used for teaching the captive-bred cranes to follow the scientists to learn the migratory route. What type of animal behaviour might be responsible for these captive-bred cranes to follow the crane costume dressed scientists?\n\n(a) Cognitive learning\n\n(b) Habituation\n\n(c) Operant conditioning\n\n(d) Genetic Imprinting"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Exam",
+     "problem": "In the baking industry, when the dough is prepared, various ingredients are mixed together with the flour. At one instance, the dough was fermented, but failed to rise sufficiently during the baking process. Choose the correct cause(s) from following possibilities.\n\ni. The salt was mixed before the fermentation process was completed\n\nii. The sugar was added in excess\n\niii. Yeast granules were not activated prior to mixing with the flour.\n\n(a) i, iii\n\n(b) iii only\n\n(c) i, ii, iii\n\n(d) i, ii"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "Exam",
+     "problem": "Given below are four statements.\n\nI. Prokaryotic cells are unicellular while eukaryotes are multicellular.\n\nII. Histones are present in eukaryotes and absent in prokaryotes.\n\nIII. The nucleoid contains the genetic material in prokaryotes and eukaryotes.\n\nIV. Prokaryotic flagellum is composed of flagellin while eukaryotic flagellum is composed of tubulin.\n\nIdentify which amongst these are false.\n\n(a) I and II\n\n(b) III and IV\n\n(c) II and III\n\n(d) I and III"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "Exam",
+     "problem": "The students of a college were working on regeneration using Planaria (Platyhelminthes) and Asterias (Echinodermata). Planaria was cut in three pieces, namely, a piece with head, with tail and the middle piece. Asterias (bearing five arms) was cut in such a way that after separation, six pieces were obtained, namely, an arm with a portion of the central disc, four pieces cut from tips of each of the remaining arms and the remaining body. The animals were allowed to regenerate completely. How many Planaria and Asterias respectively will be obtained after the completion of regeneration in both?\n\n(a) 1, 1\n\n(b) 3, 2\n\n(c) 3, 6\n\n(d) 1, 2"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "Exam",
+     "problem": "Fecundity in animal world is the maximum possible ability of an individual to produce offsprings during its entire lifetime. Following factors were checked for their effect on fecundity of different animal models.\n\ni. Availability of food during breeding season\n\nii. Mode of fertilization\n\niii. Population density\n\nWhich of these factor(s) can regulate fecundity?\n\n(a) i, ii\n\n(b) ii, iii\n\n(c) i, ii, iii\n\n(d) None of the above"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "Exam",
+     "problem": "Rahul sprayed a chemical ‘X’ on a plant with rosette habit. After few days, he found the internodal distances to have increased suddenly. The chemical ‘X’ might be:\n\n(a) Ethylene\n\n(b) Abscisic acid\n\n(c) Auxin\n\n(d) Gibberellic acid"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "Exam",
+     "problem": "In case of peppered moths, pale and dark moths are observed. Pale variety is known to be the wild type variety. During industrial revolution, industrial melanism led to prevalence of dark variety around the cities and pale variety continued to be in majority in areas away from the industries. After enforcement of regulations for controlling pollution, reappearance of pale moths in majority was observed around cities again. Driving force(s) for these adaptive changes is/are:\n\ni. Increased pollution around industries\n\nii. A stable transposition of a gene in moths\n\niii. Limitations of the vision of birds to differentiate dark moths on darkened barks and pale moths in presence of lichens\n\niv. Ability of lichens to grow on barks in less polluted areas only.\n\n(a) i, iv\n\n(b) i, iii, iv\n\n(c) i, ii\n\n(d) i, ii, iii and iv"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "Exam",
+     "problem": "Any damage or injury to a particular area causes nociceptors to release some chemicals, which carry the signal to the higher centres in the nervous system for the processing and a subsequent action. However, there is a difference in the way in which the stimulus is received which is related to the acuity of the detection. Fingertips are more sensitive as compared to the forearm. Following reasons for the observed phenomenon were suggested.\n\ni. The receptive fields in the fingertip are smaller\n\nii. The number of nociceptors per receptive field in the forearm is lesser\n\niii. The amount of prostaglandins released by the nociceptors per receptive field is more in fingertips\n\nThe most probable reason(s) for this may be:\n\n(a) i\n\n(b) i, iii\n\n(c) ii, iii\n\n(d) i, ii, iii"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "Exam",
+     "problem": "On a study tour, plants with leathery leaves with thick cuticle, vivipary, salt glands, apogeotropic roots, and stomata limited to abaxial surface were observed. The plants might be:\n\n(a) Bromeliads\n\n(b) Cycads\n\n(c) Mangroves\n\n(d) None of the above"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "Exam",
+     "problem": "Rate of photosynthesis in hydrophytes depends on various parameters. The adjacent graph shows the effect of one parameter (while keeping all the others constant) on the rate of photosynthesis. Rate of photosynthesis is plotted on Y axis. Identify the parameter which is plotted along X axis:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2019-1-38-fig1.png\n\n(a) light intensity\n\n(b) wavelength\n\n(c) temperature\n\n(d) $\\mathrm{CO_2}$ concentration"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "Exam",
+     "problem": "A 4 µm long bacterial cell was magnified and drawn to a dimension of 6 cm. How many times has it been magnified?\n\n(a) 1.5 x $10^3$\n\n(b) 15 x $10^4$\n\n(c) 1.5 x $10^4$\n\n(d) 1.5"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "Exam",
+     "problem": "Four different human body fluid samples were subjected to quantification of hydrogen ion concentration. mEq/L is the unit of measurement for hydrogen ion concentration. The results of the experiment were as follows:\n\nSample A: 1.6 X $10^{2}$ units\n\nSample B: 4.5 X $10^{-5}$ units\n\nSample C: 1 X $10^{-3}$ units\n\nSample D: 3 X $10^{-2}$ units\n\nIdentify the samples in sequence from A to D.\n\n(a) Gastric HCl, Venous blood, Intracellular Fluid, Urine\n\n(b) Venous blood, Intracellular Fluid, Gastric HCl, Urine\n\n(c) Urine, Gastric HCl, Venous blood, Intracellular Fluid\n\n(d) Intracellular Fluid, Urine, Gastric HCl, Venous blood"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "IOQJS Part I",
+     "problem": "Which of the following is not a function of mature RBCs?\n\n(a) Help in classifying blood in different blood groups\n\n(b) Help in transport of gases\n\n(c) Synthesis of immunoglobulins\n\n(d) Help in maintaining acid base balance in the body"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "IOQJS Part I",
+     "problem": "In which of the following classes of vertebrates there are groups of animals without limbs?\n\n(a) Fish, reptiles and mammals\n\n(b) Reptiles only\n\n(c) Reptiles and Amphibians\n\n(d) Amphibians only"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "IOQJS Part I",
+     "problem": "Which of the following groups have only one pair of wings?\n\n(a) Honey bee, beetle, ant\n\n(b) Butterfly, housefly, fruitfly\n\n(c) Dragonfly, butterfly, fruitfly\n\n(d) Housefly, fruitfly, mosquito"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "IOQJS Part I",
+     "problem": "During an expedition to planet ‘Imagitica’, scientists analysed the genetic material of the organisms found there and noted the following features:\n\ni. Amount of purines and pyrimidines is unequal\n\nii. Absence of thymine\n\niii. Unstable genetic material, with high frequency of mutation\n\niv. Rapid degradation at pH above 12\n\nFrom the above data, what genetic material might the Imagitica inhabitants contain?\n\n(a) ssDNA\n\n(b) dsDNA\n\n(c) ssRNA\n\n(d) dsRNA"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "IOQJS Part I",
+     "problem": "Which of the following is most likely to show aerenchyma?\n\n(a) Leaf base of mango\n\n(b) Petiole of water hyacinth\n\n(c) Seta of moss\n\n(d) Stem of Opuntia"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "IOQJS Part I",
+     "problem": "Given below are three statements about bryophytes:\n\ni. Bryophytes are lower plants with plant body differentiated into root, stem and leaves.\n\nii. Bryophytes are devoid of xylem and phloem.\n\niii. Bryophytes require water for completion of their life cycle.\n\nWhich of the above statement/s is/are true with respect to bryophytes?\n\n(a) ii only\n\n(b) i and ii\n\n(c) i and iii\n\n(d) ii and iii"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "IOQJS Part I",
+     "problem": "Carbon fixation in most of the succulent plants takes place through which pathway?\n\n(a) Calvin cycle\n\n(b) Glycolate pathway\n\n(c) Crassulacean acid metabolism pathway\n\n(d) Hatch-Slack pathway"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "IOQJS Part I",
+     "problem": "If a flower is large, wide-mouthed, white, showing anthesis after sunset, and emitting fruity or musky fragrance, it is most likely to be pollinated by:\n\n(a) Birds\n\n(b) Bats\n\n(c) Insects\n\n(d) Baboons"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "IOQJS Part I",
+     "problem": "Given below are four statements about viruses. Which of the following statement/s is/are incorrect?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) All known viruses contain RNA as the genetic material.\n\n(b) During viral multiplication, a complementary DNA is produced in riboviruses.\n\n(c) Viruses are the smallest, freely living cells found on the planet.\n\n(d) DNA containing viruses are more susceptible to mutations when compared to RNA containing viruses and hence show a very rapid evolution."
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "IOQJS Part I",
+     "problem": "During a race, Ramesh was thrown off the horse back and suffered an injury in the front part of head. Upon thorough examination, Ramesh was found to have injury to the front part of the head. Which of the following can be the possible outcome/s of this injury?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Trouble in speaking properly\n\n(b) Inability to smell\n\n(c) Inability to walk on a narrow path\n\n(d) Inability to maintain blood pressure"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "IOQJS Part I",
+     "problem": "Which of the following molecules are primarily responsible for structural support and motility?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Actin\n\n(b) Tubulin alpha\n\n(c) Lamins\n\n(d) Desmin"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Exam",
+     "problem": "In animals, heart is the main pumping station, supplying and collecting blood from various parts of the body. In mammals, which of the following structures regulates the unidirectional flow of blood and found between left auricle and ventricle?\n\n(a) Tricuspid valve\n\n(b) Aortic semilunar valve\n\n(c) Pulmonary seminular valve\n\n(d) Mitral valve"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Exam",
+     "problem": "Which of the following refer to the units involved in most of the Reflex Arcs?\n\n(a) Stimulus receptor, afferent nerve, efferent nerve and an effector neuron\n\n(b) Two receptor neurons, one or more internuncial neuron(s) and an effector neuron\n\n(c) One receptor neuron, one or more internuncial neuron(s) and an effector neuron\n\n(d) One receptor neuron, afferent nerve and an effector neuron"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Exam",
+     "problem": "Through the process of cross-breeding/mutation breeding or cytoplasmic hybridization of animals and plants, new improved, high yielding varieties or exclusively distinct hybrids are obtained. Which of the following are cytoplasmic hybrids/cybrids?\n\n(a) Triticale & Fairchild Mule\n\n(b) Tigon & Leopon\n\n(c) Pomato & Bromato\n\n(d) Jaya & Ratna Rice"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Exam",
+     "problem": "In a kind of animal tissue all cells rest on a basement membrane, but the basal cells do not reach the free surface of the epithelium. Two layers of cells and two layers of nuclei are, therefore, observable. Thus, without being stratified, the epithelium appears to have 2 or 3 layers of cells. Such epithelia are mostly ciliated and contain mucus-secreting goblet cells. These epithelia are characteristic to which of the following?\n\n(a) Thin bronchioles, Uriniferous tubules, Ciliary body\n\n(b) Bile ducts, lining of stomach, Trachea\n\n(c) Skin epidermis, Anal canal, Cornea of eye\n\n(d) Trachea, Vasa deferentia, Epididymes"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Exam",
+     "problem": "Phenylthiocarbamide (PTC) has a bitter taste. Non-tasting ability is reported to be due to recessive allele of the taster gene. In random populations about 30% people lack the ability to taste PTC. A non-taster woman is married to a PTC taster man and has three children. The first two children are born as non-tasters. What is the probability that their third child will be born a non-taster?\n\n(a) 0.25\n\n(b) 0.50\n\n(c) 0.15\n\n(d) 0.75"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Exam",
+     "problem": "The diagram presented here is a sectional view of an endocrine gland. Its histologically characteristic layers are labeled as 1, 2, 3 and 4. Which of these is/are responsible for the secretion of $\\mathrm{C_{21}}$ Cortisol and Corticosterone hormones?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2023-1-6-fig1.png\n\n(a) 1\n\n(b) 1 and 3\n\n(c) 2 and 4\n\n(d) 2 and 3"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Exam",
+     "problem": "Which of the following eye defects, arises due to gradual weakening of the ciliary muscles and diminishing flexibility of the eye lens?\n\n(a) Hyperopia\n\n(b) Presbyopia\n\n(c) Astigmatism\n\n(d) Myopia"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Exam",
+     "problem": "Which of the following is an Angoumois grain moth, causing severe damage to the stored grains, like paddy or wheat?\n\n(a) Sitophilus sp.\n\n(b) Sitotroga sp.\n\n(c) Gnorimoschema sp.\n\n(d) Plodia sp."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Exam",
+     "problem": "To effect fertilization in angiosperms, pollen grains germinate on the stigma and give out pollen tubes which grow through the style and reach the ovule where the male gametes are discharged close to the egg. Suppose a brinjal plant has to produce 300 seeds in a particular fruit. How many cell divisions will be required to produce the desired fruit?\n\n(a) 250 Meiotic divisions\n\n(b) 375 Meiotic divisions\n\n(c) 375 Mitotic divisions\n\n(d) 300 Mitotic and 125 Meiotic divisions."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Exam",
+     "problem": "In the Kingdom Plantae, which of the following examples is considered peculiar for the anatomical characters namely Carinal canals and Vallecular canals?\n\n(a) Magnolia\n\n(b) Gnetum\n\n(c) Equisetum\n\n(d) Lycopodium"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Exam",
+     "problem": "The secondary constriction on the chromosomes always has a constant position. Therefore, it can be used as marker to identify specific chromosomes. In addition to the centromere, one or more secondary constrictions can be observed in Metaphase stage chromosomes. These chromosomes are called Satellite or SAT chromosomes. In man they are usually associated with the short arm of acrocentric chromosomes. Select the correct option for such types of chromosomes\n\n(a) 1, 10, 15, 16 and Y\n\n(b) 13, 14, 15, 21 and 22\n\n(c) 13, 14, 16, 18 and 21\n\n(d) 13, 14, 18 and 22"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Exam",
+     "problem": "In some plants the secondary cell wall has depressions or pits. Adjacent pits are separated by the middle lamella and the primary cell wall, together forming the pit membrane. Which of the following is the thickening formed on the pit membrane by circular deposition of microfibrils?\n\n(a) Margo\n\n(b) Torus\n\n(c) Zona occludens\n\n(d) Sclereid"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Exam",
+     "problem": "The arrangement of flowers and their mode of distribution on the shoot system is characteristic to a particular plant. The diagrammatic presentation given herewith, illustrates various types of inflorescences. Select the option exemplifying a kind of Cymose type:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2023-1-13-fig1.png\n\n(a) 2 and 4\n\n(b) 1 and 6\n\n(c) 1 and 3\n\n(d) 3 and 5"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Exam",
+     "problem": "Genes that are normally important in mammalian embryogenesis include members of all of the following classes, EXCEPT:\n\n(a) Proto-oncogenes\n\n(b) Growth factor genes\n\n(c) Tumor suppressor genes\n\n(d) Hox genes"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Exam",
+     "problem": "During a type of Carbon dioxide fixation occurring at night while the stomata are still open, the first step is the combination of $\\mathrm{CO_2}$ with phosphoenolpyruvate (PEP) to form 4-carbon oxaloacetate in the chloroplast of mesophyll cells. To which kind of ecological type of plant this process is related to?\n\n(a) Cocos\n\n(b) Rhizophora\n\n(c) Aloe\n\n(d) Vallisneria"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Exam",
+     "problem": "Some plants are specifically called hemiparasitic epiphytes. Included among them are the plants called as mistletoes. Which of the following is the most common hemiparasitic mistletoe occurring in India?\n\n(a) Monotropa uniflora\n\n(b) Dendrophthoe falcata\n\n(c) Orobanche cernua\n\n(d) Cuscuta reflexa"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "Exam",
+     "problem": "In a classroom, students were taught typical mammalian characters along with the names of Orders and representative examples. In the Table given below, column 1 includes the names of examples or Orders whereas column 2 shows related characteristics.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Order/ Representative example} & \\text{Characteristics} \\\\ \\hline \\text{1. Lagomorpha} & \\text{(i) First finger clawed, tail enclosed in an interfemoral membrane.} \\\\ \\hline \\text{2. Microchiroptera} & \\text{(ii) Toothless and Polyembryony.} \\\\ \\hline \\text{3. Armadillo} & \\text{(iii) Baleen.} \\\\ \\hline \\text{4. Proboscidea} & \\text{(iv) Incisors open-rooted and continue to grow throughout life.} \\\\ \\hline \\end{array}$$\n\nChoose the option(s) that has the correct match in the above table.\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) 1 → (iv)\n\n(b) 2 → (i)\n\n(c) 3 → (ii)\n\n(d) 4 → (iii)"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Exam",
+     "problem": "Continuous inheritance of some characteristics in certain human families had attracted the attention of scientists. To improve human race by selective breeding led Sir Francis Galton to collect and statistically analyze genealogies or pedigrees of a number of families where some or the other traits were regularly transmitted through generations. Which of the following relate(s) to pedigree of beggars and scoundrels?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Bach family of Germany\n\n(b) Zero family of Switzerland\n\n(c) Kallikaks of America\n\n(d) Jukes of New York"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "Exam",
+     "problem": "An important feature of plants is the ability to adapt their growth towards or away from external stimuli such as light, water, temperature and gravity. The physiological process of root gravitropism comprises gravity perception, signal transmission, growth response and the reestablishment of normal growth. Following are some of the modern concept(s) explaining the mechanism of root gravitropism. Which of the following best explain(s) the root gravitropism ?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Statoliths within columella cells of root cap sediment in the direction of gravity, resulting in the generation of a signal that causes asymmetric growth.\n\n(b) Auxin influx and efflux carriers facilitate creation of a differential auxin gradient between the upper and lower side of gravi-stimulated roots. This causes differential growth responses in the gravi-responding tissue of the elongation zone, leading to root curvature.\n\n(c) Curvature in geo-stimulated roots is due the lateral redistribution of an inhibitor formed in the root cap.\n\n(d) Proplastids in root cap containg carotenoids and protochlorophyll respond to gravity."
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "Exam",
+     "problem": "Photosynthesis is the process in which the phosphorylation of ADP to generate ATP occurs with the help of sunlight energy. The process is known as photo-phosphorylation. Only two sources of energy are accessible to living organisms: sunlight and reduction-oxidation (redox) reactions. Following are the requirements of cyclic and noncyclic phosphorylations occurring in green plants. Choose the correct option(s) related to cyclic photo-phosphorylation:\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Photo system II is not involved\n\n(b) Only ATP molecules are generated but no NADH\n\n(c) Water is required\n\n(d) P 680 is the active reaction center"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Exam",
+     "problem": "In bilaterally symmetrical animals, segmentation of body into a linear series of similar parts is called metamerism. In which of the following, did it appear for the first time?\n\n(a) Platyhelminthes\n\n(b) Arthropoda\n\n(c) Vertebrata\n\n(d) Annelida"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Exam",
+     "problem": "While discussing human evolution generally Hominid stocks, Prehistoric and species of Modern Man are described on the basis of fossil records. Select the correct option showing the pair member of a Hominid stocks and a Prehistoric man:\n\n(a) Homo erectus pekinensis & Homo habilis\n\n(b) Homo heidelbergensis & Homo sapiens neanderthalensis\n\n(c) Australopithecus & Homo habilis\n\n(d) Ramapithecus & Homo sapiens fossilis"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Exam",
+     "problem": "The median longitudinal section of human brain given here under is marked with important parts as 1 to 4.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-1-3-fig1.png\n\nFollowing are the functions/disorders related to these parts:\n\n(i) Controls the sleep cycle, manages pain signals and is the pneumotaxic center involved in breathing rhythm regulation. Double vision (diplopia) can be a consequence of damage to this part.\n\n(ii) It maintains homeostasis by directly influencing autonomic nervous system or by managing hormones. Besides controlling hunger and thirst, it senses fullness when eating etc. It secretes feel-good hormone (Dopamine). Malfunctioning causes Prader-Willi Syndrome.\n\n(iii) Plays an important role in controlling emotions and making decisions. Damage to this part can interfere with judging the size of or distance from objects; makes it harder to learn new words or skills; causes trouble in reaching for objects. Responsible for congenital disorder like Chiari malformation.\n\n(iv) Largest structure of white matter; allows perception of depth and enables the two sides of brain to communicate. Related with coordination and complex problem-solving. Disfunction may cause Schizophrenia, dementia and other psychiatric disorders.\n\nCorrelate the above referred characteristics (i) – (iv) with the parts labeled (1 – 4) in the diagram above and choose the correct option:\n\n(a) (i)-2; (ii)-3; (iii)-1 and (iv)-4\n\n(b) (i)-4; (ii)-1; (iii)-2 and (iv)-3\n\n(c) (i)-3; (ii)-2; (iii)-4 and (iv)-1\n\n(d) (i)-4; (ii)-2; (iii)-1 and (iv)-4"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Exam",
+     "problem": "Many insects are serious pests of crop plants. Sap-sucking insects can be controlled by spraying systemic insecticides, like:\n\n(a) Chloropyriphos\n\n(b) Malathion\n\n(c) Metasystox\n\n(d) Chlorantraniliprole"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Exam",
+     "problem": "What kind of joint is found between the odontoid process of the 2nd vertebra of mammals and the atlas vertebra?\n\n(a) Pivotal Joint\n\n(b) Saddle Joint\n\n(c) Sliding Joint\n\n(d) Hinge Joint"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Exam",
+     "problem": "Match the items given under Column-1 with those of Column-2:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column-1} & \\text{Column-2} \\\\ \\hline \\text{1. Hexacanth} & \\text{(i) Goose Flesh} \\\\ \\hline \\text{2. Renette Cell} & \\text{(ii) Ascaris} \\\\ \\hline \\text{3. Respiratory Tree} & \\text{(iii) Sea Cucumber} \\\\ \\hline \\text{4. Piloerectum} & \\text{(iv) Taenia} \\\\ \\hline \\end{array}$$\n\n(a) 1- (i), 2- (iii), 3- (ii) & 4- (iv)\n\n(b) 1- (i), 2- (ii), 3- (iv) & 4- (iii)\n\n(c) 1- (iv), 2- (ii), 3- (iii) & 4- (i)\n\n(d) 1- (iii), 2- (i), 3- (iv) & 4- (ii)"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Exam",
+     "problem": "The tympanic cavity is connected with the auditory capsule through very fine openings. Choose the correct option for such openings:\n\n(a) Fossa ovalis and Fenestra ovalis\n\n(b) Fenestra rotundus and Fossa ovalis\n\n(c) Foramen ovale and Fenestra ovalis\n\n(d) Fenestra ovalis and Fenestra rotundus"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Exam",
+     "problem": "In the flow chart given below, accumulation of various products (marked 1 to 4) results in some inborn diseases in man.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-1-9-fig1.png\n\nGive the correct sequence of diseases caused by accumulation of products marked as 1 to 4:\n\n(a) Phenylketonuria, Tyrosinosis, Alkaptonuria & Albinism\n\n(b) Alkaptonuria, Albinism, Tyrosinosis & Phenylketonuria\n\n(c) Tyrosinosis, Alkaptonuria, Phenylketonuria & Albinism\n\n(d) Phenylketonuria, Alkaptonuria, Albinism & Tyrosinosis"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Exam",
+     "problem": "Match the Plants mentioned in Column-1 with their characteristics in Column-2:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column-1} & \\text{Column-2} \\\\ \\hline \\text{1. Wheat} & \\text{(i) Pseudostem and monocarpy} \\\\ \\hline \\text{2. Banyan Tree} & \\text{(ii) Glumes and lodicules} \\\\ \\hline \\text{3. Banana} & \\text{(iii) Seeds but no fruits} \\\\ \\hline \\text{4. Pine Tree} & \\text{(iv) Prop roots and hypanthia} \\\\ \\hline \\end{array}$$\n\nChoose the correct option:\n\n(a) 1-(iv), 2-(i), 3-(ii) & 4-(iii)\n\n(b) 1-(ii), 2-(iii), 3-(i) & 4-(iv)\n\n(c) 1-(ii), 2-(iv), 3-(i) & 4-(iii)\n\n(d) 1-(i), 2-(ii), 3-(iv) & 4-(iii)"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Exam",
+     "problem": "Under the electron microscope ‘Chromatin’ appears to have a string of bead like structures, as a number of repeating units, called ‘Nucleosomes’. The adjoining diagram shows one such unit. The labeled parts 1 and 2 are its important constituents made up of a total of 5 components. Choose the correct option showing the correct sequence of the 5 component units included in the labeled parts 1 and 2:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-1-11-fig1.png\n\n(a) H1, H2a, H2b, H3 and H4\n\n(b) H1, H2b, H3a, H3b and H4\n\n(c) H2a, H2b, H3, H4 and H1\n\n(d) H1, H2, H3a, H3b and H4"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Exam",
+     "problem": "Two statements marked as ASSERTION (A) and REASON (R) are given below. Choose the correct answer as per the given codes:\n\nASSERTION (A): The eyes of nocturnal, cave and deep water dwelling animals have only rods in their retina.\n\nREASON (R): Rods provide high sensitivity to light, but with relatively low spatial discrimination and no ability to distinguish different wavelengths of light.\n\nChoose the correct option:\n\n(a) Both assertion (A) and reason (R) are true and the reason (R) is the correct explanation of the assertion (A).\n\n(b) Both assertion (A) and reason (R) are true and the reason (R) is not the correct explanation of the assertion(A).\n\n(c) Assertion (A) is true but reason (R) is false.\n\n(d) Both assertion (A) and reason (R) are false."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Exam",
+     "problem": "In the diagram given below, what are the maximum kinds of ploidy levels of the various parts labeled?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-1-13-fig1.png\n\n(a) Only Haploid\n\n(b) Only Diploid\n\n(c) Haploid and Diploid\n\n(d) Haploid, Diploid and Polyploid"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Exam",
+     "problem": "According to Cohesion Theory for the ascent of sap in tall trees, all the forces together which create obstacle in the ascent of sap are about 50 atm. What is the cohesive force of water which helps continuous rise of sap in tallest trees?\n\n(a) 350 atm.\n\n(b) 200 atm.\n\n(c) 140 atm.\n\n(d) 600 atm."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Exam",
+     "problem": "Some human males show hypertrichosis of ear pinna. Which of the following is the cause of this genetic characteristic?\n\n(a) A dominant gene in male and a recessive allele in female\n\n(b) Aneuploidy\n\n(c) Holandric gene\n\n(d) Trisomy of an autosome"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Exam",
+     "problem": "Which of the following is the agreement to protect the stratospheric ozone layer by phasing-out the production and consumption of ozone-depleting substances?\n\n(a) Kyoto Protocol\n\n(b) Montreal Protocol\n\n(c) Rio Summit\n\n(d) Stockholm Convention"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "Exam",
+     "problem": "Which of the following plant(s) has/have edible aril?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Litchi (Litchi chinensis)\n\n(b) Rambutan (Nephelium lappaceum)\n\n(c) Cashew (Anacardium occidentale)\n\n(d) Nutmeg (Myristica fragrans)"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Exam",
+     "problem": "Which of the following statement(s) regarding Viruses is/are incorrect?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Usually potentially infectious\n\n(b) Reproduction by genetic material only\n\n(c) Envelope made of Glycolipids\n\n(d) Presence of Ribosomes"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "Exam",
+     "problem": "Which of the following major Division(s) of Algae is/are characterised by two flagella?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Rhodophyta\n\n(b) Phaeophyta\n\n(c) Chlorophyta\n\n(d) Cyanophyta"
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "Exam",
+     "problem": "Which of the following statement(s) is/are true?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) All immunoglobulins are glycoproteins\n\n(b) Eosinophils are not polymorphonuclear phagocytes\n\n(c) Cilia in the windpipe are mechanical barriers\n\n(d) Human β cells bear IgM and IgD immunoglobulins on their surface"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "The mature megagametophyte (Embryo sac) generally has 8 nuclei; 3 egg cells, 1 secondary nucleus and 3 antipodal cells. What kind of embryo sac is found in Polygonum?\n\n(a) Monosporic\n\n(b) Bisporic\n\n(c) Trisporic\n\n(d) Tetrasporic"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Various plant parts respond to different stimuli e.g., light, gravity, moisture, touch, chemical etc. by growing unequally on the two sides of their organs. A student observed a bottle gourd plant twined around the branches of an adjacent tree while growing close to it. What type of response is it?\n\n(a) Gravitropism\n\n(b) Thigmotropism\n\n(c) Nyctinasty\n\n(d) Thigmonasty"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "DNA can exist in various double helical forms. Characteristics of these different forms of DNA are given in the following table under the CODES – Q, R, S and T, respectively.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Helix Form} & \\text{Base pairs per turn} & \\text{Rotation per base pair} & \\text{Vertical Rise per base pair (h)} & \\text{Helix Diameter} \\\\ \\hline \\text{Q} & 12 & -30.0^\\circ & 5.7\\,\\text{Å} & 18.4\\,\\text{Å} \\\\ \\hline \\text{R} & 10 & +36.0^\\circ & 3.4\\,\\text{Å} & 23.7\\,\\text{Å} \\\\ \\hline \\text{S} & 10 & +38.6^\\circ & 3.3\\,\\text{Å} & 23.7\\,\\text{Å} \\\\ \\hline \\text{T} & 11 & -32.7^\\circ & 2.3\\,\\text{Å} & 25.5\\,\\text{Å} \\\\ \\hline \\end{array}$$\n\nCorrelate the characteristics with the CODE which shows left-handed helix and which follows the Watson - Crick Model. Choose the correct option:\n\n(a) R & S\n\n(b) S & T\n\n(c) Q & S\n\n(d) Q & R"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Which of the following statements is not correct?\n\n(a) Two or more species living in common habitats are called allopatric species.\n\n(b) Two or more species living in common habitats are called sympatric species.\n\n(c) Species reproducing asexually are called agamo species.\n\n(d) Species which are morphologically similar but are found in different yet adjacent habitats are called Sibling species."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Which of the following is considered a secondary pollutant in the atmosphere?\n\n(a) Nitrogen oxides (NOx)\n\n(b) Carbon monoxide (CO)\n\n(c) Ozone (O₃)\n\n(d) Particulate matter (PM2.5)"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "While studying the characteristics of various animals, the character of ‘SKELETON’, whether external or internal, is started being described with which of the following groups?\n\n(a) Vertebrata\n\n(b) Arthropoda\n\n(c) Mollusca\n\n(d) Protozoa"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Given below are two statements, one labeled as Assertion A and other labeled as Reason R.\n\nAssertion (A): The hypothalamus helps regulate body temperature by acting on the autonomic nervous system and other mechanisms like sweating or shivering.\n\nReason (R): The hypothalamus plays a key role in regulating the release of hormones from the pituitary gland, which controls various functions like growth, reproduction and metabolism.\n\nSelect the correct answer from the codes given below:\n\nCODES:\n\n(a) Both A and R are true and R is the correct explanation of A\n\n(b) Both A and R are true but R is not the correct explanation of A\n\n(c) A is true but R is false\n\n(d) R is true but A is false"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Some bacteria glide and travel in swarms. Which of the following bacteria conform to these characteristics?\n\n(a) Oscillatoria\n\n(b) Spirulina\n\n(c) Myxobacteria\n\n(d) Chlamydia"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "The Chlorophyll molecules make use of visible radiations by absorbing wavelengths of light which are effective in photosynthesis. When a photon of light collides with chlorophyll molecules, it gets excited and when it comes back to ground state, the released energy is utilized in photosynthetic phosphorylation. Different wavelengths of light give different amount of light reaction products. Following are the absorption spectra of various wavelengths of visible light.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-2-9-fig1.png\n\nWhich of the following lights will yield maximum photosynthesis?\n\n(a) Red\n\n(b) Blue\n\n(c) White\n\n(d) Green"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Match the items of Column I with the name of Genus mentioned in Column II:\n\n$$\\begin{array}{|l|l|}\\hline \\text{COLUMN I} & \\text{COLUMN II} \\\\ \\hline \\text{1. Smallest fish} & \\text{(i) Microcebus} \\\\ \\hline \\text{2. Smallest Toad} & \\text{(ii) Mellisuga} \\\\ \\hline \\text{3. Smallest Reptile} & \\text{(iii) Paedocypris} \\\\ \\hline \\text{4. Smallest Bird} & \\text{(iv) Brachycephalus} \\\\ \\hline \\text{5. Smallest Primate} & \\text{(v) Brookesia} \\\\ \\hline \\end{array}$$\n\nChoose the correct option:\n\n(a) 1- (v), 2- (iv), 3- (ii), 4- (i), 5- (iii)\n\n(b) 1- (iv), 2- (iii), 3- (v), 4- (i), 5- (ii)\n\n(c) 1- (iii), 2- (iv), 3- (v), 4- (ii), 5- (i)\n\n(d) 1- (ii), 2- (i), 3- (iv), 4- (v), 5- (iii)"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Based on one of the types of Mendel’s hybridization experiments, F2 Phenotype number obtained was 8 whereas the genotype number was 27. Which kind of cross it was?\n\n(a) Monohybrid cross\n\n(b) Tetrahybrid cross\n\n(c) Trihybrid cross\n\n(d) Dihybrid cross"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Vascular systems are normally regarded as first evolving in Pteridophytes. The central vascular cylinder of it is called as stele.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-2-12-fig1.png\n\nWhich of the above steles evolved in Dicotyledons?\n\n(a) (1)\n\n(b) (2)\n\n(c) (3)\n\n(d) (4)"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Study the diagram given below. Some anatomically observed parts of this important organ are labeled with numbers 1 to 5. Following structural or functional characters, numbered (i) to (v), are related to these parts:\n\n(i) Sensitive to a gradient of frequencies.\n\n(ii) A membrane called Vestibular or Reissner’s membrane.\n\n(iii) The tips of the outer hair cells’ stereocilia are embedded in it.\n\n(iv) This part starts at the oval window.\n\n(v) Supporting cells include Deiters’ cells and pillar cells.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2024-2-14-fig1.png\n\nChoose the correct option showing the correct matching of 1 to 5 with (i) to (v):\n\n(a) 1-(ii), 2-(i), 3- (iii), 4- (v), 5 (iv)\n\n(b) 1-(iii), 2-(ii), 3- (i), 4- (iv), 5 (v)\n\n(c) 1-(iv), 2-(i), 3- (ii), 4- (v), 5 (iii)\n\n(d) 1-(v), 2-(iii), 3- (iv), 4- (i), 5 (ii)"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Glyceraldehyde-3-phosphate is oxidized during Glycolysis. What happens to the ‘H’ atoms and the electrons (e) that are removed during oxidation?\n\n(a) They oxidize NAD+\n\n(b) They are transferred to Pyruvic Acid\n\n(c) They reduce NAD+\n\n(d) They are eliminated in the form of Methane"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Both Jean Baptiste de Lamarck and Charles Darwin believed in the idea that particles come together from all parts of the body to form eggs and semen. This concept is popularly known as:\n\n(a) Spontaneous generation\n\n(b) Biogenesis\n\n(c) Pangenesis\n\n(d) Sexual Inheritance"
+    },
+    {
+     "day": 2,
+     "number": 49,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Choose the appropriate answers related with components of reproductive organs in mammals:\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Corpus Allatum\n\n(b) Corpus Albicans\n\n(c) Corpus Cardiacum\n\n(d) Corpus Luteum"
+    },
+    {
+     "day": 2,
+     "number": 50,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Find out the correct pair(s):\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Parathormone - Metamorphosis\n\n(b) Thyroxine-Calorigenic action\n\n(c) Adenohypophysis-Intermedin\n\n(d) Adrenal Cortex - Fight and Flight Reaction"
+    },
+    {
+     "day": 2,
+     "number": 51,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Which of the following plant pairs resemble in their inflorescence and fruit types?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Coriander (Coriandrum sativum) and Fennel (Foeniculum vulgare)\n\n(b) Coconut (Cocos nucifera) and Mango (Mangifera indica)\n\n(c) Marigold (Tagetes patula) and Parthenium (Parthenium hysterophorus)\n\n(d) Apple (Malus sylvestris) and Pear (Pyrus communis)"
+    },
+    {
+     "day": 2,
+     "number": 52,
+     "paper_label": "Exam (22 December 2024)",
+     "problem": "Which of the following statements is/are true regarding the differences between Algae and Fungi?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Parenchyma cells in Algae and Pseudoparenchyma in Fungi\n\n(b) Algal cell wall of Cellulose and Fungal cell wall of Chitin and β-1, 3 glucan\n\n(c) Algae produce sporangia and sporangiospores while Fungi do not produce them\n\n(d) Algae have autotrophic nutrition while Fungi are heterotrophic"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Exam",
+     "problem": "Which National Park derives its name from the abundance of Red Silk Cotton Trees?\n\n(a) Keoladeo\n\n(b) Simlipal\n\n(c) Sunderban\n\n(d) Kaziranga"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Exam",
+     "problem": "Some algae live as endophytes in sea-weeds. Which of the following alga is endophytic to the aquatic fern, Azolla?\n\n(a) Sarcodia\n\n(b) Anabaena\n\n(c) Nostoc\n\n(d) Chondrus"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Exam",
+     "problem": "St. Anthony’s Fire disease is caused by consumption of infected grains of rye. Which of the following is responsible for this disease?\n\n(a) Candida\n\n(b) Aspergillus\n\n(c) Russula\n\n(d) Claviceps"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Exam",
+     "problem": "Given below are two statements, one labeled as Assertion (A) and the other labeled as Reason (R). Choose the correct option from the codes given below.\n\nAssertion (A): Each of the two strands of the original DNA molecule serves as a template for the synthesis of a new complementary strand. The result is two DNA molecules, each composed of one old (parental) strand and one new (daughter) strand.\n\nReason (R): During replication, the original DNA molecule is broken into fragments and each fragment is replicated. The newly synthesized DNA fragments and the original fragments are then interspersed, resulting in both strands of the daughter DNA containing a mix of old (parental) and new (daughter) DNA segments.\n\nCode:\n\n(a) Both A and R are true and R is the correct explanation of A\n\n(b) Both A and R are true but R is not the correct explanation of A\n\n(c) A is true but R is false\n\n(d) R is true but A is false"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Exam",
+     "problem": "Who among the following is the launching leader of the Human Genome Project?\n\n(a) Alec Jeffreys\n\n(b) Francis Collins\n\n(c) Craig Venter\n\n(d) John Sulston and Bob Waterston"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Exam",
+     "problem": "Which of the following is often referred to as the Old Man of the Jungle?\n\n(a) Orangutan\n\n(b) Gibbon\n\n(c) Gorilla\n\n(d) Chimpanzee"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Exam",
+     "problem": "In the following experimental set-up, a twig of a succulent plant (Crassula) was inserted in the glass tube. The apparatus was kept in sun light for 6 hours. The inserted bubble will:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2025-1-7-fig1.png\n\n(a) Move very fast to show high rate of transpiration.\n\n(b) Move slowly to show lower rate of transpiration.\n\n(c) Not move at all.\n\n(d) Move according to temperature of water."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Exam",
+     "problem": "Singly or in combination with other nucleotides, which of the following produce co-enzymes for oxidation-reduction reactions?\n\n(a) Vitamin B2 and B5\n\n(b) Vitamin B1 and B3\n\n(c) Vitamin B2 and B6\n\n(d) Vitamin B7 and B9"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Exam",
+     "problem": "Match the characteristics (V-Z) listed in Column I with the Groups (i-v) listed under Column II:\n\n$$\\begin{array}{|l|l|}\\hline \\text{CHARACTERISTICS} & \\text{GROUPS} \\\\ \\hline \\text{(V) Presence of gelatinous mesogloea.} & \\text{(i) Nematoda} \\\\ \\hline \\text{(W) Presence of syncytial epidermis.} & \\text{(ii) Platyhelminthes} \\\\ \\hline \\text{(X) Presence of parapodia.} & \\text{(iii) Cnidaria} \\\\ \\hline \\text{(Y) Presence of parenchymatous tissue.} & \\text{(iv) Mollusca} \\\\ \\hline \\text{(Z) Presence of Radula.} & \\text{(v) Annelida} \\\\ \\hline \\end{array}$$\n\nChoose the option showing the correct matches:\n\n(a) V-iii, W-i, X-v, Y-ii & Z-iv\n\n(b) V-iv, W-iii, X-ii, Y-i & Z-v\n\n(c) V-i, W-ii, X-iv, Y-v & Z-iii\n\n(d) V-v, W-iv, X-iii, Y-ii & Z-i"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Exam",
+     "problem": "In the animal Kingdom some examples of structures (internal or external) with similar name and function are found in distantly related animals. This is a fascinating example of convergent evolution. Choose the correct option exhibiting such similarity by possessing an organ called ‘CROP’:\n\n(a) Taenia, Prawn and Toad\n\n(b) Earthworm, Nereis and Balanoglossus\n\n(c) Leech, Cockroach and Bird\n\n(d) Ascaris, Crab and Fish"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Exam",
+     "problem": "Identify the animals X and Y:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2025-1-12-fig1.png\n\nChoose the correct option showing their diagnostic characteristic of scales:\n\n(a) X-Ctenoid Scale; Y-Cycloid Scale\n\n(b) X-Placoid Scale; Y-Ctenoid Scale\n\n(c) X-Ganoid Scale; Y-Cosmoid Scale\n\n(d) X-Elasmoid Scale; Y-Placoid Scale"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Exam",
+     "problem": "Which of the following is not only the most abundant biopolymer on earth but a Nitrogenous Polysaccharide, too?\n\n(a) Inulin\n\n(b) Hyaluronic Acid\n\n(c) Chitin\n\n(d) Trehalose"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Exam",
+     "problem": "The mathematical relationship called ‘Fibonacci Series’ is commonly observed in the arrangement of:\n\n(a) Stipules on twig\n\n(b) Leaves\n\n(c) Stamens\n\n(d) Flowers in an inflorescence"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Exam",
+     "problem": "Santalin, Red Brasilin and Haematoxylin dyes are naturally found in:\n\n(a) Alburnum\n\n(b) Rhytidome\n\n(c) Duramen\n\n(d) Phelloderm"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Exam",
+     "problem": "Although, profiles of different types of soil differ markedly with respect to their physico-chemical and biological properties; the following diagram shows a typical hypothetical soil profile with its 5 principal horizons [O to R].\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/nsejs-2025-1-16-fig1.png\n\nStudy the given diagram. The characteristics [Q to U] related to various horizons and the names of horizons [i to v] are tabulated below:\n\n$$\\begin{array}{|l|l|}\\hline \\text{CHARACTERISTICS} & \\text{HORIZONS} \\\\ \\hline \\text{(Q) Solum} & \\text{(i) O2} \\\\ \\hline \\text{(R) Podsolic Zone} & \\text{(ii) A1} \\\\ \\hline \\text{(S) Fairly decomposed matter – ‘Duff’} & \\text{(iii) A + B} \\\\ \\hline \\text{(T) Melanized Region} & \\text{(iv) A} \\\\ \\hline \\text{(U) Zone of Eluviation} & \\text{(v) A2} \\\\ \\hline \\end{array}$$\n\nMake the correct matches of the characteristics [Q to U] with the horizons [i to v] and choose the correct option:\n\n(a) Q-i, R-iv, S- v, T-iii, U-ii\n\n(b) Q-v, R-ii, S-iv, T-iii, U-i\n\n(c) Q-iii, R-v, S- i, T-ii, U-iv\n\n(d) Q-ii, R-iv, S-iii, T-i, U-v"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "Exam",
+     "problem": "Fine structure of striated muscle fibres has been elucidated with the help of electron microscope. Study the following statements and choose the incorrect ones:\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) The dark and light bands of myofibrils have been respectively, named as ‘A’ [Anisotropic under polarized light] and ‘I’ [Isotropic under polarized light] bands.\n\n(b) The ‘A’ bands contain about 120Å thick and 18Å long actin filaments.\n\n(c) Each ‘I’ band is divided into two equal halves by a thin, fibrous and transverse zig-zag partition called ‘Z’ band.\n\n(d) The major middle lighter region of ‘A’ band is called ‘M’ zone"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "Exam",
+     "problem": "The autonomic nervous system is divided into two parts- [A] Sympathetic and [B] Parasympathetic. Some effects of these systems are given below, respectively. Choose the correct option(s)\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Pupil constricts; Glycogen converted into glucose\n\n(b) Salivation decreases; Bladder constricts\n\n(c) Adrenaline released; Glucose converted into glycogen\n\n(d) Bronchii constrict; Gastric activity stimulated"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "Exam",
+     "problem": "Study the following statements regarding Haemophilia and choose the incorrect option(s)\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) It follows criss-cross pattern of inheritance\n\n(b) It is a Y-linked dominant trait\n\n(c) It is common in women but rare in man\n\n(d) It is also called royal disease"
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "Exam",
+     "problem": "Which of the following trees does/do not show cheiropterophily?\n\n[Any number of options 4, 3, 2 or 1 may be correct.]\n\n(a) Sausage tree\n\n(b) Kadamb\n\n(c) Coral tree\n\n(d) Silk Cotton"
+    }
+   ]
+  }
+ ]
+}

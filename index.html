@@ -89,6 +89,7 @@
     --nzibo: #0f766e; --nzibo-ink: #134e4a; --nzibo-tint: #ccfbf1;
     --inbo: #c2410c; --inbo-ink: #7c2d12; --inbo-tint: #fde8dc;
     --injso: #ea580c; --injso-ink: #7c2d12; --injso-tint: #ffedd5;
+    --nsejs: #d97706; --nsejs-ink: #78350f; --nsejs-tint: #fef3c7;
     --ibop: #9d174d; --ibop-ink: #6b0f34; --ibop-tint: #fbe3ee;
     --ibo: #be185d; --ibo-ink: #831043; --ibo-tint: #fce7f1;
     --gr: #1f5fbf; --gr-ink: #163f82; --gr-tint: #e6eefb;
@@ -316,6 +317,7 @@
 .f-nbc { --f: var(--nbc); --f-ink: var(--nbc-ink); --f-tint: var(--nbc-tint); }
 .f-ijso { --f: var(--ijso); --f-ink: var(--ijso-ink); --f-tint: var(--ijso-tint); }
 .f-injso { --f: var(--injso); --f-ink: var(--injso-ink); --f-tint: var(--injso-tint); }
+.f-nsejs { --f: var(--nsejs); --f-ink: var(--nsejs-ink); --f-tint: var(--nsejs-tint); }
 .f-jbo { --f: var(--jbo); --f-ink: var(--jbo-ink); --f-tint: var(--jbo-tint); }
 .f-grbio { --f: var(--grbio); --f-ink: var(--grbio-ink); --f-tint: var(--grbio-tint); }
 .f-usnsb { --f: var(--usnsb); --f-ink: var(--usnsb-ink); --f-tint: var(--usnsb-tint); }
@@ -999,7 +1001,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://aristotle.eisatopon.gr/#dataset",
    "name": "Aristotle – World Biology Olympiads Bank",
-   "description": "13,692 biology questions from 22 international, national and regional biology olympiads and university-entrance exams, 2000–2026, in English (with the original-language text where the paper was translated): every question with all its options, data tables and figures. Statements only — no answers. Competitions: Australian Science Olympiad Exam — Biology; Cyprus — Pancyprian examinations (Παγκύπριες Εξετάσεις), Biology; Greece — Panhellenic university-entrance exams, Biology; Indian National Biology Olympiad (INBO); Indian National Junior Science Olympiad (INJSO) — biology questions; International Biology Olympiad (IBO) — practical exams; International Biology Olympiad (IBO) — theoretical papers; International Junior Science Olympiad (IJSO) — biology questions; Japan Biology Olympiad (JBO) — 1st and 2nd rounds (English translation); Latvia — Biology Olympiad 2016/17 (regional and state rounds); Mexico — UNAM, Olimpiada Universitaria del Conocimiento (OUC), Biología; National Standard Examination in Biology (NSEB), India; New Zealand International Biology Olympiad (NZIBO) — national exams; Spain (Andalucía) — PAU / PEvAU university-entrance exams, Biología; Spain (Catalonia) — PAU university-entrance exams, Biologia; Spain (Madrid) — EvAU / PAU university-entrance exams, Biología; Swiss Biology Olympiad (SBO) — 1st and 2nd rounds (English translation); Taiwan — university-entrance exams (分科測驗 / 指定科目考試), Biology; U.S. National Science Bowl (DOE) — Biology / Life Science questions; USA (Massachusetts) — MCAS High School Biology (state exam), released items; USA — NAEP Science (The Nation's Report Card), released Life Science questions, grades 8 and 12; University of Toronto National Biology Competition (NBC).",
+   "description": "13,860 biology questions from 23 international, national and regional biology olympiads and university-entrance exams, 2000–2026, in English (with the original-language text where the paper was translated): every question with all its options, data tables and figures. Statements only — no answers. Competitions: Australian Science Olympiad Exam — Biology; Cyprus — Pancyprian examinations (Παγκύπριες Εξετάσεις), Biology; Greece — Panhellenic university-entrance exams, Biology; Indian National Biology Olympiad (INBO); Indian National Junior Science Olympiad (INJSO) — biology questions; International Biology Olympiad (IBO) — practical exams; International Biology Olympiad (IBO) — theoretical papers; International Junior Science Olympiad (IJSO) — biology questions; Japan Biology Olympiad (JBO) — 1st and 2nd rounds (English translation); Latvia — Biology Olympiad 2016/17 (regional and state rounds); Mexico — UNAM, Olimpiada Universitaria del Conocimiento (OUC), Biología; National Standard Examination in Biology (NSEB), India; National Standard Examination in Junior Science (NSEJS), India — biology questions; New Zealand International Biology Olympiad (NZIBO) — national exams; Spain (Andalucía) — PAU / PEvAU university-entrance exams, Biología; Spain (Catalonia) — PAU university-entrance exams, Biologia; Spain (Madrid) — EvAU / PAU university-entrance exams, Biología; Swiss Biology Olympiad (SBO) — 1st and 2nd rounds (English translation); Taiwan — university-entrance exams (分科測驗 / 指定科目考試), Biology; U.S. National Science Bowl (DOE) — Biology / Life Science questions; USA (Massachusetts) — MCAS High School Biology (state exam), released items; USA — NAEP Science (The Nation's Report Card), released Life Science questions, grades 8 and 12; University of Toronto National Biology Competition (NBC).",
    "url": "https://aristotle.eisatopon.gr/",
    "keywords": [
     "biology",
@@ -1018,6 +1020,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "Latvia — Biology Olympiad 2016/17 (regional and state rounds)",
     "Mexico — UNAM, Olimpiada Universitaria del Conocimiento (OUC), Biología",
     "National Standard Examination in Biology (NSEB), India",
+    "National Standard Examination in Junior Science (NSEJS), India — biology questions",
     "New Zealand International Biology Olympiad (NZIBO) — national exams",
     "Spain (Andalucía) — PAU / PEvAU university-entrance exams, Biología",
     "Spain (Catalonia) — PAU university-entrance exams, Biologia",
@@ -1306,10 +1309,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261202-injso';
+const DATA_VERSION = '20261208-nsejs';
 const FIRST = 1990, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ibo: 'world', ibop: 'world', inbo: 'asia', injso: 'asia', aso: 'oceania', nbc: 'americas', nzibo: 'oceania', nseb: 'asia', ijso: 'world', sbo: 'europe', jbo: 'asia', grbio: 'europe', cybio: 'europe', catpau: 'europe', andpau: 'europe', madpau: 'europe', twbio: 'asia', lvbo: 'europe', usnsb: 'americas', mcasbio: 'americas', unamouc: 'americas', naepsci: 'americas' };
+const REGION_OF = { ibo: 'world', ibop: 'world', inbo: 'asia', injso: 'asia', nsejs: 'asia', aso: 'oceania', nbc: 'americas', nzibo: 'oceania', nseb: 'asia', ijso: 'world', sbo: 'europe', jbo: 'asia', grbio: 'europe', cybio: 'europe', catpau: 'europe', andpau: 'europe', madpau: 'europe', twbio: 'asia', lvbo: 'europe', usnsb: 'americas', mcasbio: 'americas', unamouc: 'americas', naepsci: 'americas' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-biology:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1331,6 +1334,7 @@ const COUNTRIES = [
     { key: 'cybio', name: 'Cyprus – Pancyprian Exams', flag: '🇨🇾', file: 'Cyprus-pancyprian-biology-problems.json', kind: 'years', scope: 'entrance', full: 'Cyprus Pancyprian university entrance exams, Biology (Greek original and English translation) · © the Cyprus Ministry of Education (Examinations Service) · not affiliated with, endorsed by or supported by the Ministry' },
     { key: 'lvbo', name: 'Latvia – Biology Olympiad', flag: '🇱🇻', file: 'Latvia-biology-olympiad-problems.json', kind: 'years', full: 'Latvian Biology Olympiad 2016/17 — regional round 2016 and state round 2017 (Latvian original and English translation) · © Valsts izglītības satura centrs, 2021; collection published by VIAA, translated with VIAA’s written permission · not affiliated with or endorsed by the organisers of the Latvian Biology Olympiad' },
     { key: 'sbo', name: 'Switzerland SBO', flag: '🇨🇭', file: 'Switzerland-SBO-problems.json', kind: 'years', scope: 'national', full: 'Swiss Biology Olympiad, 1st and 2nd rounds (English translations, with permission) · not affiliated with, endorsed by or supported by the Swiss Biology Olympiad', credit: 'English translation of the German original · © Swiss Biology Olympiad; translated with permission' },
+    { key: 'nsejs', name: 'India NSEJS (biology)', flag: '🇮🇳', file: 'India-NSEJS-biology-problems.json', kind: 'years', scope: 'national', full: 'National Standard Examination in Junior Science (India, IAPT), biology questions of the question papers; 2021: IOQJS Part I · not affiliated with, endorsed by or supported by IAPT' },
     { key: 'nseb', name: 'India NSEB', flag: '🇮🇳', file: 'India-NSEB-problems.json', kind: 'years', scope: 'national', full: 'National Standard Examination in Biology (India, IAPT / ATBS), first stage of the Indian biology olympiad · not affiliated with, endorsed by or supported by IAPT' },
     { key: 'injso', name: 'India INJSO (biology)', flag: '🇮🇳', file: 'India-INJSO-biology-problems.json', kind: 'years', scope: 'national', full: 'Indian National Junior Science Olympiad, biology questions of the question papers · not affiliated with, endorsed by or supported by HBCSE-TIFR' },
     { key: 'inbo', name: 'India INBO', flag: '🇮🇳', file: 'India-INBO-problems.json', kind: 'years', scope: 'national', full: 'Indian National Biology Olympiad · not affiliated with, endorsed by or supported by HBCSE-TIFR' },
@@ -2484,6 +2488,7 @@ const CREDITS = {
     ibop: () => '© International Biology Olympiad (CC BY-NC-SA 4.0)',
     inbo: () => '© HBCSE-TIFR',
     injso: () => '© HBCSE-TIFR',
+    nsejs: () => '© IAPT',
     nseb: () => '© IAPT / ATBS (India)',
     aso: () => '© Australian Science Innovations',
     nbc: () => '© University of Toronto',
