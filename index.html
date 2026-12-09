@@ -70,6 +70,7 @@
 
     /* Country -> colour */
     --aso: #0369a1; --aso-ink: #0c4a6e; --aso-tint: #e0f2fe;
+    --tasbio: #047857; --tasbio-ink: #064e3b; --tasbio-tint: #d1fae5;
     --nbc: #b91c1c; --nbc-ink: #7f1d1d; --nbc-tint: #fee2e2;
     --ijso: #4d7c0f; --ijso-ink: #365314; --ijso-tint: #ecfccb;
     --jbo: #be123c; --jbo-ink: #881337; --jbo-tint: #ffe4e6;
@@ -315,6 +316,7 @@
 }
 .f-aso { --f: var(--aso); --f-ink: var(--aso-ink); --f-tint: var(--aso-tint); }
 .f-nbc { --f: var(--nbc); --f-ink: var(--nbc-ink); --f-tint: var(--nbc-tint); }
+.f-tasbio { --f: var(--tasbio); --f-ink: var(--tasbio-ink); --f-tint: var(--tasbio-tint); }
 .f-ijso { --f: var(--ijso); --f-ink: var(--ijso-ink); --f-tint: var(--ijso-tint); }
 .f-injso { --f: var(--injso); --f-ink: var(--injso-ink); --f-tint: var(--injso-tint); }
 .f-nsejs { --f: var(--nsejs); --f-ink: var(--nsejs-ink); --f-tint: var(--nsejs-tint); }
@@ -1001,13 +1003,14 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://aristotle.eisatopon.gr/#dataset",
    "name": "Aristotle – World Biology Olympiads Bank",
-   "description": "13,860 biology questions from 23 international, national and regional biology olympiads and university-entrance exams, 2000–2026, in English (with the original-language text where the paper was translated): every question with all its options, data tables and figures. Statements only — no answers. Competitions: Australian Science Olympiad Exam — Biology; Cyprus — Pancyprian examinations (Παγκύπριες Εξετάσεις), Biology; Greece — Panhellenic university-entrance exams, Biology; Indian National Biology Olympiad (INBO); Indian National Junior Science Olympiad (INJSO) — biology questions; International Biology Olympiad (IBO) — practical exams; International Biology Olympiad (IBO) — theoretical papers; International Junior Science Olympiad (IJSO) — biology questions; Japan Biology Olympiad (JBO) — 1st and 2nd rounds (English translation); Latvia — Biology Olympiad 2016/17 (regional and state rounds); Mexico — UNAM, Olimpiada Universitaria del Conocimiento (OUC), Biología; National Standard Examination in Biology (NSEB), India; National Standard Examination in Junior Science (NSEJS), India — biology questions; New Zealand International Biology Olympiad (NZIBO) — national exams; Spain (Andalucía) — PAU / PEvAU university-entrance exams, Biología; Spain (Catalonia) — PAU university-entrance exams, Biologia; Spain (Madrid) — EvAU / PAU university-entrance exams, Biología; Swiss Biology Olympiad (SBO) — 1st and 2nd rounds (English translation); Taiwan — university-entrance exams (分科測驗 / 指定科目考試), Biology; U.S. National Science Bowl (DOE) — Biology / Life Science questions; USA (Massachusetts) — MCAS High School Biology (state exam), released items; USA — NAEP Science (The Nation's Report Card), released Life Science questions, grades 8 and 12; University of Toronto National Biology Competition (NBC).",
+   "description": "13,942 biology questions from 24 international, national and regional biology olympiads and university-entrance exams, 2000–2026, in English (with the original-language text where the paper was translated): every question with all its options, data tables and figures. Statements only — no answers. Competitions: Australia (Tasmania) — TASC Biology BIO315124 external exam; Australian Science Olympiad Exam — Biology; Cyprus — Pancyprian examinations (Παγκύπριες Εξετάσεις), Biology; Greece — Panhellenic university-entrance exams, Biology; Indian National Biology Olympiad (INBO); Indian National Junior Science Olympiad (INJSO) — biology questions; International Biology Olympiad (IBO) — practical exams; International Biology Olympiad (IBO) — theoretical papers; International Junior Science Olympiad (IJSO) — biology questions; Japan Biology Olympiad (JBO) — 1st and 2nd rounds (English translation); Latvia — Biology Olympiad 2016/17 (regional and state rounds); Mexico — UNAM, Olimpiada Universitaria del Conocimiento (OUC), Biología; National Standard Examination in Biology (NSEB), India; National Standard Examination in Junior Science (NSEJS), India — biology questions; New Zealand International Biology Olympiad (NZIBO) — national exams; Spain (Andalucía) — PAU / PEvAU university-entrance exams, Biología; Spain (Catalonia) — PAU university-entrance exams, Biologia; Spain (Madrid) — EvAU / PAU university-entrance exams, Biología; Swiss Biology Olympiad (SBO) — 1st and 2nd rounds (English translation); Taiwan — university-entrance exams (分科測驗 / 指定科目考試), Biology; U.S. National Science Bowl (DOE) — Biology / Life Science questions; USA (Massachusetts) — MCAS High School Biology (state exam), released items; USA — NAEP Science (The Nation's Report Card), released Life Science questions, grades 8 and 12; University of Toronto National Biology Competition (NBC).",
    "url": "https://aristotle.eisatopon.gr/",
    "keywords": [
     "biology",
     "olympiad problems",
     "biology olympiad",
     "university entrance exams",
+    "Australia (Tasmania) — TASC Biology BIO315124 external exam",
     "Australian Science Olympiad Exam — Biology",
     "Cyprus — Pancyprian examinations (Παγκύπριες Εξετάσεις), Biology",
     "Greece — Panhellenic university-entrance exams, Biology",
@@ -1056,6 +1059,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    ],
    "isBasedOn": [
     "https://asi.edu.au/",
+    "https://assets.tasc.tas.gov.au/",
     "https://biocomp.utoronto.ca/",
     "https://biology.olympiad.ch/",
     "https://iapt.org.in/",
@@ -1309,10 +1313,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261208-nsejs';
+const DATA_VERSION = '20261209-tasbio';
 const FIRST = 1990, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ibo: 'world', ibop: 'world', inbo: 'asia', injso: 'asia', nsejs: 'asia', aso: 'oceania', nbc: 'americas', nzibo: 'oceania', nseb: 'asia', ijso: 'world', sbo: 'europe', jbo: 'asia', grbio: 'europe', cybio: 'europe', catpau: 'europe', andpau: 'europe', madpau: 'europe', twbio: 'asia', lvbo: 'europe', usnsb: 'americas', mcasbio: 'americas', unamouc: 'americas', naepsci: 'americas' };
+const REGION_OF = { ibo: 'world', ibop: 'world', inbo: 'asia', injso: 'asia', nsejs: 'asia', aso: 'oceania', tasbio: 'oceania', nbc: 'americas', nzibo: 'oceania', nseb: 'asia', ijso: 'world', sbo: 'europe', jbo: 'asia', grbio: 'europe', cybio: 'europe', catpau: 'europe', andpau: 'europe', madpau: 'europe', twbio: 'asia', lvbo: 'europe', usnsb: 'americas', mcasbio: 'americas', unamouc: 'americas', naepsci: 'americas' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-biology:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1329,6 +1333,7 @@ const COUNTRIES = [
     { key: 'madpau', name: 'Spain (Madrid) – PAU', flag: '🇪🇸', file: 'Spain-Madrid-PAU-biology-problems.json', kind: 'years', scope: 'entrance', full: 'University entrance exams of the public universities of the Comunidad de Madrid (EvAU / PAU, Evaluación para el acceso a la universidad), Biología (Spanish original and English translation) · source: Comunidad de Madrid (www.comunidad.madrid), retrieved 24 Nov 2026, reused under the reuse terms of its legal notice · not sponsored or endorsed by the Comunidad de Madrid or the Madrid universities' },
     { key: 'unamouc', name: 'Mexico – UNAM Olympiad', flag: '🇲🇽', file: 'Mexico-UNAM-OUC-biology-problems.json', kind: 'years', scope: 'national', full: 'Olimpiada Universitaria del Conocimiento of the Universidad Nacional Autónoma de México (UNAM), Biology exams (Spanish original and English translation) · source: UNAM, www.olimpiadas.unam.mx, reproduced without commercial purpose and without alteration under the terms of the site · not affiliated with, endorsed by or supported by UNAM' },
     { key: 'twbio', name: 'Taiwan – AST Biology', flag: '🇹🇼', file: 'Taiwan-AST-biology-problems.json', kind: 'years', scope: 'entrance', full: 'Taiwan university entrance exams, Biology: Advanced Subjects Test (分科測驗, from 2022; 指定科目考試, 2002–2021) (Chinese original and English translation) · source: College Entrance Examination Center (CEEC) · examination questions are not subject to copyright under Article 9(1)(5) of Taiwan’s Copyright Act · not affiliated with, endorsed by or supported by the CEEC' },
+    { key: 'tasbio', name: 'Australia (Tasmania) – TASC Biology', flag: '🇦🇺', file: 'Australia-Tasmania-TASC-biology-problems.json', kind: 'years', scope: 'entrance', full: 'Tasmanian Assessment, Standards and Certification (TASC): Biology BIO315124 external exam (Year 12 state exam) · Government of Tasmania, TASC, CC BY 4.0 · figures credited to third parties keep their own credit · not affiliated with, endorsed by or supported by TASC' },
     { key: 'mcasbio', name: 'USA (Massachusetts) – MCAS Biology', flag: '🇺🇸', file: 'USA-Massachusetts-MCAS-biology-problems.json', kind: 'years', scope: 'entrance', full: 'Massachusetts MCAS — High School Biology (state exam): released items of the paper-based test · © Massachusetts Department of Elementary and Secondary Education, copied under its permission for non-commercial educational use · not affiliated with, endorsed by or supported by the Department' },
     { key: 'naepsci', name: 'USA – NAEP Science', flag: '🇺🇸', file: 'USA-NAEP-science-life-science-problems.json', kind: 'years', scope: 'entrance', full: 'NAEP — The Nation’s Report Card (U.S. Department of Education, NCES): released Life Science questions of the science assessments, grades 8 and 12 · public domain · not affiliated with, endorsed by or supported by NCES or NAGB' },
     { key: 'cybio', name: 'Cyprus – Pancyprian Exams', flag: '🇨🇾', file: 'Cyprus-pancyprian-biology-problems.json', kind: 'years', scope: 'entrance', full: 'Cyprus Pancyprian university entrance exams, Biology (Greek original and English translation) · © the Cyprus Ministry of Education (Examinations Service) · not affiliated with, endorsed by or supported by the Ministry' },
@@ -2479,6 +2484,7 @@ const MADPAU_PDF = { '2020.1': '2020/09/18/biologia-julio_2020.pdf', '2020.2': '
 const madpauPdf = p => MADPAU_PDF[`${p.year}.${p.day}`] ? 'https://www.comunidad.madrid/docs/assets/' + MADPAU_PDF[`${p.year}.${p.day}`] : '';
 // Official UNAM OUC Biology exams (www.olimpiadas.unam.mx/anteriores/), one per year.
 const UNAMOUC_PDF = { 2012: '2012/OUC2012-EXAM-BIO.pdf', 2013: '2013/OUC2013-EXAM-BIO.pdf', 2014: '2014/OUC2014-EXAM-BIO.pdf', 2015: '2015/OUC2015-EXAM-BIO.pdf', 2016: '2016/OUC2016-EXAM-BIO.pdf', 2017: '2017/OUC2017-EXAM-BIO.pdf', 2018: '2018/OUC2018-EXAM-BIO.pdf', 2019: '2019/OUC2019-EXAM-BIO.pdf', 2021: '2021/OUC2021-EXAM-BIO.pdf', 2022: '2022/OUC11_2022_EXAM_BIO.pdf', 2023: '2023/OUC12_2023_EXAM_BIO.pdf', 2024: '2024/OUC13_2024_EXAM_BIO.pdf', 2025: '2025/OUC14_2025_EXAM_BIO.pdf' };
+const TASBIO_PDF = { 2024: 'https://assets.tasc.tas.gov.au/uploads/2026/05/BIO315124-Biology-TASC-Exam-Paper-2024.pdf', 2025: 'https://assets.tasc.tas.gov.au/uploads/2026/05/BIO315124-Biology-TASC-Exam-Paper-2025.pdf', 2026: 'https://assets.tasc.tas.gov.au/uploads/2026/11/BIO315124-Biology-2026-TASC-Exam-Paper.pdf' };
 const MCASBIO_PDF = { '2022': 'hs-bio.pdf', '2023': 'hs-bio.pdf', '2024': 'hs-bio.pdf', '2025': 'hs-bio.pdf', '2026': 'hs-biology.pdf' };
 const mcasbioPdf = p => MCASBIO_PDF[p.year] ? `https://www.doe.mass.edu/mcas/${p.year}/release/${MCASBIO_PDF[p.year]}` : '';
 const jboPdf = p => JBO_PDF[`${p.year}.${p.day}`] ? 'https://www.jbo-info.jp/exam/pdf_exam/pdf_jbo_exam/' + JBO_PDF[`${p.year}.${p.day}`] : '';
@@ -2487,6 +2493,7 @@ const CREDITS = {
     ibo: () => '© International Biology Olympiad (CC BY-NC-SA 4.0)',
     ibop: () => '© International Biology Olympiad (CC BY-NC-SA 4.0)',
     inbo: () => '© HBCSE-TIFR',
+    tasbio: p => `Source: Government of Tasmania, Tasmanian Assessment, Standards and Certification (TASC), Biology BIO315124 External Assessment ${p.year}, accessed 9 Dec 2026 · CC BY 4.0 · figures credited to third parties remain theirs`,
     injso: () => '© HBCSE-TIFR',
     nsejs: () => '© IAPT',
     nseb: () => '© IAPT / ATBS (India)',
@@ -2519,6 +2526,7 @@ function creditHtml(p) {
     if (p.country === 'andpau') return `<p class="p-credit">${esc(t)} · ${creditLink(`https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/examanes_anios_anteriores/selectividad/sel_${p.year}_biologia.zip`, 'Original papers (ZIP)')} · ${creditLink('https://www.juntadeandalucia.es/informacion/legal.html', 'Licence')}</p>`;
     if (p.country === 'unamouc') return `<p class="p-credit">${esc(t)}${UNAMOUC_PDF[p.year] ? ' · ' + creditLink('https://www.olimpiadas.unam.mx/anteriores/' + UNAMOUC_PDF[p.year], 'Original exam (PDF)') : ''} · ${creditLink('https://www.olimpiadas.unam.mx/', 'Source and terms')}</p>`;
     if (p.country === 'madpau') return `<p class="p-credit">${esc(t)} · ${madpauPdf(p) ? creditLink(madpauPdf(p), 'Original paper (PDF)') + ' · ' : ''}${creditLink('https://www.comunidad.madrid/atencion-ciudadano/aviso-legal-privacidad', 'Reuse terms')}</p>`;
+    if (p.country === 'tasbio') return `<p class="p-credit">${esc(t)} · ${creditLink(TASBIO_PDF[p.year] || 'https://www.tasc.tas.gov.au/students/courses/science/bio315124-2/', 'Original exam (PDF)')} · ${creditLink('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}</p>`;
     if (p.country === 'twbio') return `<p class="p-credit">${esc(t)}${twbioPdf(p) ? ` · ${creditLink(twbioPdf(p), 'Original PDF')}` : ''}</p>`;
     if (p.country === 'mcasbio') return `<p class="p-credit">${esc(t)}${mcasbioPdf(p) ? ` · ${creditLink(mcasbioPdf(p), 'Original PDF')}` : ''}</p>`;
     if (p.country === 'naepsci') return `<p class="p-credit">${esc(t)} · ${creditLink('https://www.nationsreportcard.gov/nqt/', 'NAEP Questions Tool')}</p>`;

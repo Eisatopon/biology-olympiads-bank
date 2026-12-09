@@ -1,0 +1,512 @@
+{
+ "competition": "Australia (Tasmania) — TASC Biology BIO315124 external exam",
+ "years": [
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "A student wanted to investigate the effect of temperature on the rate of respiration in yeast. Their hypothesis was stated as follows:\n\nRespiration rate in yeast will double for each 10°C increase in temperature.\n\na) From the hypothesis, identify the:\n\nIndependent variable (IV):\n\nDependent variable (DV):\n\nThe student set up four test tubes with the following conditions:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline  & \\text{Test tube 1} & \\text{Test tube 2} & \\text{Test tube 3} & \\text{Test tube 4} \\\\ \\hline \\text{Amount of yeast added (g)} & \\text{1.0} & \\text{1.0} & \\text{1.0} & \\text{1.0} \\\\ \\hline \\text{Amount of glucose added (g)} & \\text{10} & \\text{15} & \\text{10} & \\text{15} \\\\ \\hline \\text{Water temperature (°C)} & \\text{10} & \\text{20} & \\text{30} & \\text{40} \\\\ \\hline \\end{array}$$\n\nTable 1\n\nb) Discuss one (1) problem with this experimental design.\n\nc) Suggest two (2) improvements to increase the validity and/or reliability of this experiment."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "The following experiment (shown in Figure 1) was set up to investigate the effect of the enzyme catalase which is found in potatoes. Hydrogen peroxide of different concentrations was placed in a conical flask and the amount of oxygen given off in 20 minutes was measured.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-2-fig1.png\n\nFigure 1: Diagram of an experiment investigating effects of catalase on different concentrations of hydrogen peroxide.\n\na) Formulate an appropriate hypothesis for this experiment.\n\nb) Describe a suitable control treatment for this experiment, including the expected results for this control.\n\nc) Identify two (2) variables which would need to be kept constant in the experiment.\n\nThe results from the experiment are summarised in Table 2:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline & \\text{Amount of oxygen released (mL)} & & & \\\\ \\hline \\text{Concentration of hydrogen peroxide (M)} & \\text{Replicate 1} & \\text{Replicate 2} & \\text{Replicate 3} & \\text{Mean} \\\\ \\hline 0.1 & 3.0 & 3.6 & 3.2 & 3.3 \\\\ \\hline 0.2 & 5.8 & 6.2 & 6.1 & 6.0 \\\\ \\hline 0.3 & 2.5 & 8.8 & 9.2 & 6.8 \\\\ \\hline 0.4 & 10.1 & 10.5 & 10.6 & 10.4 \\\\ \\hline \\end{array}$$\n\nTable 2\n\nd) i. Circle one (1) result in Table 2 that appears to be an outlier.\n\nii. Explain how you would deal with this outlier in your data analysis.\n\ne) Evaluate whether the hypothesis is supported by the results."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "Some scientists wanted to evaluate the effect of new antibiotics on the growth of bacteria. They placed seven paper discs (A-G), each soaked in a different antibiotic, on an agar plate streaked with a common gut bacterium, E. coli. The results of the experiment are shown in Figure 2 – clear areas show where bacteria have not grown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-3-fig1.png\n\nFigure source: By Dr Graham Beards at en.wikipedia CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=25206097\n\nFigure 2: Photograph of experiment results showing the effect of new antibiotics on E. coli growth.\n\na) State the letters identifying two (2) new antibiotics most effective at stopping the growth of E.coli.\n\nb) Explain whether or not there is a control treatment in this experiment.\n\nc) Describe one (1) method of increasing the reliability of this experiment.\n\nd) Discuss the advantages and disadvantages of using a laboratory experiment rather than directly testing the new antibiotics in human subjects."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "It has been suggested that green tea can help lower cholesterol levels. High levels of low-density cholesterol (LDL) are associated with increased risk of heart attacks and strokes.\n\nA study in 2003 recruited 240 patients from urban hospitals in China with high cholesterol levels. Half of the patients were given an extract of green tea and the other half were given a placebo. Levels of cholesterol were measured before the study and twelve weeks later – results are shown in Figure 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-4-fig1.png\n\nFigure source: Modified from Maron et al. (2003)\n\nFigure 3: Diagram of experiment results showing cholestrol levels after green tea extract consumption.\n\na) Summarise the results of the experiment.\n\nb) i. Explain the purpose of a placebo in this experiment.\n\nii. Describe how the green tea extract and placebo could be given to patients.\n\nc) Describe one (1) precaution the researchers would need to take to ensure the study was valid.\n\nd) Identify two (2) weaknesses in the study that a doctor might consider before recommending green tea to their patients."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "To investigate the effect of light intensity on photosynthesis, you prepared 100 algal balls, each one containing the same amount of the alga Chlorella suspended in alginate. When the balls are placed in hydrogen carbonate indicator, the solution will change colour from yellow to purple as photosynthesis proceeds as shown in Figure 4.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-5-fig1.png\n\nFigure source: Modified from Science and Plants in Schools CC-SA 4.0\n\nFigure 4: Photograph of vials containing algal balls showing change in colour of indicator due to photosynthesis.\n\na) Describe your experimental setup in detail including your treatments (with a suitable control), replication, controlled variables and your measurement methods.\n\nb) Describe the expected data from your experiment that would support your hypothesis."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Figure 5 show three stages in a model of an enzyme-catalysed reaction.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-6-fig1.png\n\nFigure 5: Diagram of three stages of an enzyme-catalysed reaction.\n\na) Identify the components of the reaction labelled A–D in Table 3 below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Letter} & \\text{Component} \\\\ \\hline \\text{A} &  \\\\ \\hline \\text{B} &  \\\\ \\hline \\text{C} &  \\\\ \\hline \\text{D} &  \\\\ \\hline \\end{array}$$\n\nTable 3\n\nb) Referring to Figure 5, describe how enzymes catalyse biological reactions.\n\nFigure 6 shows inhibition of the same enzyme reaction.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-6-fig2.png\n\nFigure 6: Diagram of the inhibition of the same enzyme reaction.\n\nc) State the type of inhibition shown.\n\nd) Describe another type of enzyme inhibition."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "a) State one (1) environmental factor that can cause mutations in DNA.\n\nb) Circle or shade the codon mutations in the mRNA sequences shown in Figure 7 compared with the original mRNA sequence.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-7-fig1.png\n\nFigure 7: Diagram of three mRNA sequences.\n\nc) Using Figure 8, explain the difference between mutation 1 and mutation 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-7-fig2.png\n\nFigure 8: Codon Chart."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "Figure 9 shows a diagram of a chloroplast, the organelle used for photosynthesis.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-8-fig1.png\n\nFigure source: Wikimedia Foundation CC 4.0\n\nFigure 9: Diagram of a chloroplast.\n\na) Identify the structures labelled A and B.\n\nA:\n\nB:\n\nb) State where the light-dependent reaction for photosynthesis occurs in the chloroplast.\n\nc) Figure 10 shows the results of an experiment measuring the rate of photosynthesis in a plant in a greenhouse at 20°C with 0.03% carbon dioxide. On the graph sketch the curve if the experiment was conducted at 20°C with 0.05% carbon dioxide.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-8-fig2.png\n\nFigure 10: Graph measuring the rate of photosynthesis.\n\nd) Explain the concept of limiting factors in photosynthesis."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Figure 11 shows a summary of protein synthesis in a eukaryotic cell.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-9-fig1.png\n\nFigure source: Modified from Wikimedia Commons CC 4.0\n\nFigure 11: Image of protein synthesis in a eukaryotic cell.\n\na) Identify each of the following components in Figure 11.\n\nProcess A:\n\nSection 1:\n\nSection 2:\n\nMolecule C:\n\nb) Describe fully how molecule C is produced in process C."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "Figure 12 shows DNA replication including some of the enzymes involved.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-10-fig1.png\n\nFigure source: Wikimedia Commons CC 4.0\n\nFigure 12: An image of DNA replication with labelled enzymes.\n\na) State the term for this replication where each new pair of DNA strands contains one of the two parental strands.\n\nb) In Table 4 below, state the letter corresponding to each named enzyme.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Letter} & \\text{Name of Enzyme} \\\\ \\hline  & \\text{DNA Polymerase} \\\\ \\hline  & \\text{Helicase} \\\\ \\hline  & \\text{Ligase} \\\\ \\hline  & \\text{RNA Primase} \\\\ \\hline \\end{array}$$\n\nTable 4\n\nc) Explain the importance of DNA replication to multicellular organisms."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "The lac operon in the bacterium E. coli is a group of linked genes that encodes for three enzymes involved in the metabolism of the sugar lactose. The structure of the lac operon is shown below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-11-fig1.png\n\nFigure 13: Diagram of the structure of the lac operon.\n\na) State the identity of Enzyme A.\n\nb) Explain how the lacI gene functions to regulate the lac operon when lactose is present and glucose is absent.\n\nc) The bacterium E. coli lives in the digestive system of many different animals. Explain the importance of the lac operon to the survival of E. coli in these different habitats."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "Some scientists investigated the rate of transpiration of a plant in a small greenhouse. They measured the rate of transpiration as the temperature increased. All other conditions remained the same and the plant’s roots had access to excess water. Figure 14 shows their results.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-12-fig1.png\n\nFigure 14: Graph showing the rate of transpiration in a small greenhouse.\n\na) Explain the shape of the graph.\n\nb) Explain any changes you would expect to see in the plant’s response if there was only a small amount of water available to its roots."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "Figure 15 shows the normal range of glucose and insulin levels in the plasma (bloodstream) of non-diabetic individuals over a 24-hour period.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-13-fig1.png\n\nFigure source: Modified from Jacobs 1997 CC-SA 4.0\n\nFigure 15: Graphs showing glucose and insulin levels in the plasma of non-diabetic individuals.\n\na) Using Figure 15 estimate the normal upper and lower levels of blood glucose.\n\nb) Meals were consumed at the times indicated by arrows on the x-axis of the top graph. Using information from the graphs, suggest what might have been different between breakfast and lunch.\n\nFigure 16 shows homeostatic control of blood glucose.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-13-fig2.png\n\nFigure source: Adapted from Wikimedia Commons CC-SA 4.0\n\nFigure 16: Diagram showing homeostatic control of blood glucose.\n\nc) State the identity of these components shown in Figure 16:\n\nOrgan A:\n\nOrgan B:\n\nTissue C:\n\nCompound B:\n\nd) Using the diagram, explain how control of plasma glucose is an example of negative feedback."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "a) State the approximate temperature range within which the core temperature of the human body is controlled.\n\nb) Identify the structure in the brain responsible for temperature regulation.\n\nc) Describe how two (2) specific responses will increase body temperature if receptors detect that the body temperature is too low.\n\nd) Explain why temperature regulation within narrow limits is vital for the survival of endothermic (warm-blooded) organisms."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "External exam",
+     "problem": "Antidiuretic hormone (ADH) is produced by the pituitary gland in response to changes in the osmotic potential of blood and other intracellular fluids. ADH travels in the bloodstream to its effector organ. The half life of ADH (time taken for half of the ADH to be used or removed) is about 20 minutes.\n\na) State the effector organ upon which ADH operates.\n\nb) A gardener has been working hard outside on a hot day for two hours without drinking. Explain the changes in ADH production and its subsequent effects on the gardener’s body."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Figure 17 shows the idealised action potential of a single neuron.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-16-fig1.png\n\nFigure 17: Graph showing idealised action potential of a single neuron.\n\na) i. State the name given to the voltage difference marked A on the diagram in Figure 17.\n\nii. Describe the importance of this voltage difference to the progression of the action potential.\n\nb) Describe what is happening during the period marked B in Figure 17.\n\nc) Estimate the approximate duration of the whole action potential shown.\n\nThe following diagram (Figure 18) shows a cross section through the membrane of the axon of a neuron at the resting potential of -70mV. The transmembrane ion channels are also shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-16-fig2.png\n\nFigure source: Adapted from Wikimedia Commons CC-SA 4.0\n\nFigure 18: Diagram showing a cross section through the membrane of the axon of a neuron.\n\nd) Describe the changes that occur on both sides of the membrane in the course of the depolarisation and repolarisation of the axon during the action potential."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "Figure 19 shows a signal travelling from neuron A to neuron B across a synapse. Some of the structures associated with the synapse are numbered.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-17-fig1.png\n\nFigure source: Modified from Wikimedia Commons CC-SA 3.0\n\nFigure 19: Diagram of a signal travelling from neuron A to neuron B across a synapse.\n\na) State the name of one neurotransmitter.\n\nb) In Table 5 complete the missing names and functions of parts of the synapse shown in Figure 19.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Number} & \\text{Name} & \\text{Function} \\\\ \\hline \\text{1} & \\text{Mitochondrion} &  \\\\ \\hline \\text{2} &  &  \\\\ \\hline \\text{3} & \\text{Neurotransmitter} &  \\\\ \\hline \\text{4} &  &  \\\\ \\hline \\text{5} & \\text{Voltage-gated calcium channel} &  \\\\ \\hline \\text{6} & \\text{Neurotransmitter reuptake pump} &  \\\\ \\hline \\end{array}$$\n\nTable 5"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Figure 20 shows the process of infection of a human lung cell with the influenza (flu) virus.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-18-fig1.png\n\nFigure source: Public Domain image – National Science Foundation\n\nFigure 20: Diagram showing the process of infection of a human lung cell with the influenza virus.\n\na) Describe one (1) similarity and one (1) difference between a prion and a virus.\n\nb) Using Figure 20, explain how flu viruses can infect new individuals. Include information on transmission from person to person."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "a) For each of the categories of the immune system’s first line of defence provide one (1) example and describe how that example prevents infection by pathogens.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Type of defence} & \\text{Example} & \\text{Mode of Action} \\\\ \\hline \\text{Physical} &  &  \\\\ \\hline \\text{Chemical} &  &  \\\\ \\hline \\text{Microbiological} &  &  \\\\ \\hline \\end{array}$$\n\nTable 6\n\nb) State one (1) way that pathogens can overcome or bypass the first line of defence.\n\nc) The first and second lines of defence in the immune system are also known as innate responses. Describe two (2) differences between innate and adaptive responses.\n\nIn the second line of defence, a bacterial pathogen may encounter one of the cells of the immune system and undergo phagocytosis as shown in Figure 21. Three sequential stages in the process are numbered 1, 2 and 3 on the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-19-fig1.png\n\nFigure source: Modified from Mango Slices on Wikimedia Commons CC BY-SA 4.0\n\nFigure 21: Diagram showing phagocytosis\n\nd) State one (1) immune cell that might perform phagocytosis.\n\ne) Describe the three (3) stages of phagocytosis shown in Figure 21.\n\nStage 1:\n\nStage 2:\n\nStage 3:"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "Figure 22 shows the life cycle of the multicellular parasite Schistosoma mansoni. This parasite causes schistosomiasis (bilharzia) which has negative effects including abdominal pain, diarrhoea and long-term kidney damage. The parasite is passed through faeces and infects snails living in freshwater before passing into humans when they enter the water.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-20-fig1.png\n\nFigure source: Modified from http://www.hegasy.de CC BY-SA 4.0\n\nFigure 22: Diagram of the life cycle of the multicellular parasite.\n\na) Adult S. mansoni are not found in snails. State the general term for an organism such as the snail which is infected by non-reproductive stages of a pathogen.\n\nb) Describe, in detail, two (2) methods which could reduce the impacts of S. mansoni on human populations in countries where it is endemic (established).\n\nc) Schistosomiasis is not currently found in Australia. Explain how the parasite could become established."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Figure 23 shows the response of the adaptive immune system to infection by a pathogen.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-21-fig1.png\n\nFigure source: Modified from Sciencia58 on Wikimedia Commons CC BY-SA 4.0\n\nFigure 23: Diagram showing the response of the adaptive immune system to an infection by a pathogen.\n\na) In Table 7 use the terms from the following list to identify the immune cells shown in Figure 23:\n\nAntigen-presenting cell\n\nB-lymphocyte\n\nCytotoxic (killer) T-cell\n\nMemory B-cell\n\nPlasma cell\n\nT-lymphocyte\n\nImmune Cell 1:\n\nImmune Cell 2:\n\nImmune Cell 3:\n\nImmune Cell 4:\n\nImmune Cell 5:\n\nImmune Cell 6:\n\nTable 7\n\nb) Explain two (2) ways in which Immune Cell Product 1 contributes to the adaptive immune response.\n\nc) Describe the changes in the levels of circulating immune cells after the body has recovered from the pathogen.\n\nd) Explain how the adaptive immune response is different when the body is exposed to a pathogen which it has encountered previously."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "External exam",
+     "problem": "Governments often encourage immunisation programs in response to infectious diseases. Figure 24 shows three scenarios with different levels of immunisation.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-22-fig1.png\n\nFigure 24: Diagram showing three scenarios with different levels of immunisation.\n\na) Circle two (2) terms from the following list that describe the type of immunity produced by vaccination:\n\nActive\n\nAcquired\n\nNatural\n\nPassive\n\nb) Explain how babies can have immunity to some pathogens without vaccination.\n\nc) Using information in Figure 24, explain the concept of herd immunity."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "External exam",
+     "problem": "Figure 25 shows a simplified version of the cell cycle in animal cells. Five different stages of the cell cycle are represented in the inner ring.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-23-fig1.png\n\nFigure source: David O Morgan CC-SA 4.0\n\nFigure 25: Diagram of a simplified version of the cell cycle in animal cells.\n\na) State which number or letter represents the following stages of the cell cycle.\n\nAnaphase:\n\nCytokinesis:\n\nInterphase:\n\nMetaphase:\n\nProphase:\n\nTelophase:\n\nb) Explain the importance of metaphase to the process of cell division.\n\nA different type of cell division, meiosis, occurs during sexual reproduction. A simplified version of meiosis is shown in Figure 26.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-23-fig2.png\n\nFigure source: Laboratoires Servier CC-SA 3\n\nFigure 26: Diagram of a simplified version of meiosis.\n\nc) Describe the processes that occur during interphase.\n\nd) Explain how two (2) differences between mitosis and meiosis create variation in the final cells produced."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "External exam",
+     "problem": "Peas show a wide variety of traits that exhibit simple patterns of inheritance. Two of these characteristics are the shape of the seed (round or wrinkled) and the colour of the seed (yellow or green). If true-breeding peas with round, yellow seeds are crossed with true-breeding peas with wrinkled, green seeds all of the offspring (F1 generation) have round and yellow seeds.\n\na) Identify the recessive alleles for shape and colour.\n\nb) If two of the F1 generation are crossed, list the expected ratio of phenotypes of the resulting offspring.\n\nc) Explain how you would determine the genotype of an unknown individual with a dominant phenotype.\n\nd) Using the ABO classification of blood types, explain one (1) form of multiple allele inheritance."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "External exam",
+     "problem": "Thomas Hunt Morgan was the first scientist to demonstrate the existence of sex-linked traits, where the allele is found only on the X chromosome. In fruit flies, eye colour is one such trait, with red eye colour dominant to white.\n\na) State the genotype of the following fruit flies.\n\nWhite-eyed female:\n\nWhite-eyed male:\n\nb) Complete the following Punnett Square in Figure 27.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-25-fig1.png\n\nFigure 27: Punnett Square for answering Question 25 b)\n\nPhenotype ratio:\n\nGenotype ratio:"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "External exam",
+     "problem": "People with Marfan syndrome are usually tall and thin, with unusually long arms, legs, fingers and toes. One example of a pedigree for a family with Marfan syndrome is shown in Figure 28.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-26-fig1.png\n\nFigure 28: Diagram of a pedigree for a family with Marfan syndrome.\n\na) From the pedigree, provide one (1) example of:\n\nAffected male:\n\nNon-affected female\n\nb) Using evidence from the pedigree, explain the pattern of inheritance of Marfan syndrome.\n\nc) Explain why you would use a pedigree in some circumstances and a Punnett Square in other cases."
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "External exam",
+     "problem": "Figure 29 shows the evolution of antibiotic resistance in a population of bacteria.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-27-fig1.png\n\nFigure 29: Diagram of the evolution of antibiotic resistance in a population of bacteria.\n\na) State one (1) way a mutation might arise in a bacterium.\n\nb) Explain why mutations are necessary for evolution to occur.\n\nc) Using the diagram in Figure 29, explain how the frequency of antibiotic resistance in the population increases over time."
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "External exam",
+     "problem": "Figure 30 shows the change in a population of beetles due to habitat loss and fragmentation.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-28-fig1.png\n\nFigure source: Wikimedia Commons Gohar7 CC-SA 4.0\n\nFigure 30: Diagram showing the change in population of beetles due to habitat loss and fragmentation.\n\na) State the term used to describe this form of evolution.\n\nb) Explain the consequences of these changes for the two (2) daughter populations over time."
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "Catalase is an enzyme that releases oxygen from hydrogen peroxide. Four (4) groups of students investigated the presence of catalase in different bacteria. Each group set up a petri dish with an inoculation of E.coli, then 5 ml of 3% hydrogen peroxide was added, and the rate of reaction was recorded.\n\nThis procedure was then repeated by each group using different bacteria. The results from the four (4) groups are given in the table below:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Bacteria} & \\text{Reaction Rate (0, 1, 2, 3)} &  &  &  \\\\ \\hline  & \\text{Group 1} & \\text{Group 2} & \\text{Group 3} & \\text{Group 4} \\\\ \\hline \\text{Escherichia coli} & \\text{3} & \\text{3} & \\text{3} & \\text{3} \\\\ \\hline \\text{Staphylococcus aureus} & \\text{3} & \\text{2} & \\text{3} & \\text{2} \\\\ \\hline \\text{Enterococcus faecalis} & \\text{0} & \\text{1} & \\text{0} & \\text{1} \\\\ \\hline \\text{Listeria monocytogenes} & \\text{3} & \\text{3} & \\text{2} & \\text{3} \\\\ \\hline \\end{array}$$\n\nTable 1: Rate of reaction measured by the release of oxygen bubbles from different bacteria.\n\nKey: no reaction = 0, slight reaction = 1, medium reaction = 2, fast reaction = 3\n\na) i. State the independent variable in this experiment.\n\nii. State the dependent variable in this experiment.\n\nb) State one (1) hypothesis that this experiment is likely to have been designed to test.\n\nThe volume and strength of the hydrogen peroxide, and the size and the shape of the petri dishes were kept constant in this investigation.\n\nc) i. State two (2) other factors that must be kept constant.\n\nii. Outline why it is important to keep one (1) of these specific factors constant.\n\nd) Explain why a well-designed experiment has only one (1) independent variable."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "AIDS is a potentially fatal disease. It is caused by a virus, HIV. Newborn babies whose mothers are infected with HIV can acquire the infection from their mothers at birth. Clinical trials showed that a baby would have a reduced chance of becoming infected with HIV if a pregnant woman took the drug AZT in the last 12 weeks of pregnancy. Later it was discovered that researchers had used a placebo with one (1) group of pregnant women infected with HIV who participated in a trial. The protest from the community was enormous, and the use of placebos in human clinical trials came under much scrutiny.\n\na) Explain the purpose of using a placebo in these investigations.\n\nb) i. Explain one (1) problem with using placebos in human clinical trials.\n\nii. Outline two (2) best practices in implementing these trials."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "Two (2) types of bacteria, A and B, were isolated from a patient’s throat swab and grown in pure culture on separate agar plates. On each plate there were four (4) different antibiotic discs: W, X, Y and Z.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-3-fig1.png\n\nFigure source: https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2019-hsc-biology.pdf\n\nFigure 1: Bacterial plates with antibiotic discs.\n\na) Explain which antibiotic disc is best at slowing the growth of Bacteria A only.\n\nb) If the patient is to be given only one (1) antibiotic, justify which is the best choice.\n\nc) Outline two (2) ways the laboratory employee could improve the reliability of the patient’s results."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "Four (4) groups of students carried out an experiment in which the effect of glucose concentration on the fermentation rate of yeast was measured. The fermentation rate was determined by the rate of temperature change of the fermenting mixture.\n\nBefore beginning the experiment, each group practised measuring the temperature of water and checked the group’s thermometer (A, B, C, D) against an electronic thermometer that gave a true measure of temperature. The following results were obtained during the practice as shown in Table 2.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Group Number (and assigned thermometer)} & \\text{Each group’s thermometer readings (°C)} &  &  & \\text{Electronic thermometer reading (°C)} \\\\ \\hline  & \\text{1st measurement} & \\text{2nd measurement} & \\text{3rd measurement} &  \\\\ \\hline \\text{Group 1 (used thermometer A)} & \\text{16.0} & \\text{16.0} & \\text{16.0} & \\text{18.0} \\\\ \\hline \\text{Group 2 (used thermometer B)} & \\text{14.0} & \\text{19.0} & \\text{22.4} & \\text{19.2} \\\\ \\hline \\text{Group 3 (used thermometer C)} & \\text{22.0} & \\text{21.0} & \\text{18.3} & \\text{21.2} \\\\ \\hline \\text{Group 4 (used thermometer D)} & \\text{22.7} & \\text{22.8} & \\text{22.2} & \\text{22.7} \\\\ \\hline \\end{array}$$\n\nTable 2: Temperature readings from four (4) student groups and the electronic thermometer reading (°C).\n\nTable source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2018/2018biology-cpr-w.pdf Q.11\n\na) Explain which group is the most precise in their measurements.\n\nb) Explain which group is the most accurate in their measurements.\n\nc) Assuming the precision of the thermometers remains the same when the experiment is to be conducted, state which group (1, 2, 3 or 4) and which thermometer (A, B, C, D) you would select to produce the most reliable results. Give a reason for your choice.\n\nGroup:\n\nThermometer:\n\nReason:"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "A respirometer is a device that can be used to measure the rate of oxygen consumption of individual bees. A scientist wanted to measure the health of a hive. They theorised that the higher the average rate of respiration of the bees the better the health of the hive. They decided to select different bees from the hive and measure their respiration rates using the respirometer.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-5-fig1.png\n\nFigure source: https://rb.gy/htnnr2\n\nFigure 2: Respirometer with a bee.\n\na) With some reference to Figure 2, give step by step instructions advising the scientist how to set up their experiment to collect meaningful results.\n\nb) Outline two (2) weaknesses of this approach to measuring hive health."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Anaerobic respiration is followed by aerobic respiration in eukaryotic cells.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-6-fig1.png\n\nFigure source: https://www.ahmadcoaching.com/2020/10/what-is-a-mitochondria-structure-function.html\n\nFigure 3: The mitochondrion.\n\na) Using Figure 3, state the location where the Krebs cycle and electron transport chain occur.\n\nKrebs cycle:\n\nElectron transport chain:\n\nb) Outline three (3) key differences between aerobic and anaerobic respiration."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "The following table shows the percentage of DNA bases found in one (1) DNA strand.\n\na) Complete the table.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Base} & \\text{A} & \\text{C} & \\text{G} & \\text{T} \\\\ \\hline \\text{DNA Template Strand} & \\text{19} &  &  & \\text{26} \\\\ \\hline \\text{DNA Complementary Strand} & \\text{26} & \\text{32} &  &  \\\\ \\hline \\end{array}$$\n\nTable 3: Percentage (%) of each DNA base.\n\nDuring DNA replication, enzyme A was responsible for unwinding the double helix by breaking hydrogen bonds and enzyme B was responsible for adding daughter nucleotides onto the DNA template strand.\n\nb) Name the two (2) enzymes.\n\nEnzyme A\n\nEnzyme B\n\nThe semi-conservative model is currently the accepted model of how DNA replicates.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-7-fig1.png\n\nFigure source: Modified from https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2022-hsc-biology.pdf\n\nFigure 4: Semi-conservative model of DNA replication.\n\nc) Using Figure 4, describe the semi-conservative model.\n\nRefer to the Figure 5 diagram which shows a process that occurs in a eukaryotic cell.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-7-fig2.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2007biol2.pdf\n\nFigure 5: Model of protein synthesis.\n\nd) Outline what happens in the nucleus during step F.\n\ne) Describe how stage II leads to the production of the polypeptide chain."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "Figure 6 below shows part of an original DNA sequence and a mutated DNA sequence.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-8-fig1.png\n\nFigure 6: Original and mutated DNA sequence.\n\na) Determine what impact this mutation may have on the resulting protein by giving the amino acid sequences in the table below and outlining the impact.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Original DNA sequence} &  &  &  &  \\\\ \\hline \\text{Mutated DNA sequence} &  &  &  &  \\\\ \\hline \\end{array}$$\n\nTable 4: Amino acid sequences.\n\nImpact:\n\nb) Analyse why more codons exist than amino acids."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Dihydrofolate reductase (DHFR) is an enzyme that catalyses the decomposition of folic acid in the human body.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-9-fig1.png\n\nFigure 7: Enzyme and its substrate.\n\nTwo (2) different types of inhibitors, A and B, are shown in Figure 8 below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-9-fig2.png\n\nFigure 8: Inhibitors.\n\na) State which inhibitor is a competitive inhibitor and which one is a non-competitive inhibitor.\n\nCompetitive inhibitor:\n\nNon-competitive inhibitor:\n\nb) Analyse the effect that an increase in folic acid is likely to have on the action of inhibitor B.\n\nThe two (2) graphs in Figure 9 below show the activity of DHFR on the hydrolysis of folic acid.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-9-fig3.png\n\nFigure source: Modified from https://www.monash.edu/student-academic-success/biology/regulation-of-biochemical-pathways/factors-\n\nFigure 9: Optimum conditions for activity of DHFR.\n\nc) Give two (2) conditions where the reaction will be fastest.\n\nThe DHFR solution was refrigerated overnight at 4° Celsius. The next day after warming up to 30° C, a strong acid (HCl) was added to the solution along with more folic acid.\n\nd) Explain why the folic acid did not hydrolyse."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "The amount of $\\mathrm{CO_2}$ used by a shade plant at different light intensities is shown in Figure 10.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-10-fig1.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2011biology1-w.pdf\n\nFigure 10: The effect of absorbed light on $\\mathrm{CO_2}$ used in shade plants.\n\na) Outline how the respiration rate of this plant can be measured.\n\nb) Explain what is happening at point M where the plant is not using any $\\mathrm{CO_2}$.\n\nc) Assuming all reactants are in excess, explain why the graph flattens out."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "The bacterium E.coli lives in the guts of mammals and feeds on sugars such as lactose and glucose. E.coli prefers to use glucose as an energy source but can use lactose if required by firstly converting it into galactose and glucose.\n\nThe following Figure 11 outlines the significant regions of the E.coli genome (DNA) that enable the regulation of sugars required for cellular respiration.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-11-fig1.png\n\nFigure 11: Regions of the E.coli genome.\n\na) When there is no lactose present explain how the lac repressor prevents the transcription of the Lac Z gene.\n\nb) By referring to Figure 11, when glucose levels are low and lactose is present, explain how the lac operon ensures the continued production of glucose required for cellular respiration through the transcription of Lac Z.\n\nThe Lac Y gene codes for the enzyme permease, which travels to become an integral protein in the cell membrane of E.coli.\n\nc) Outline the function of permease."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "a) Fill in the following flow chart to demonstrate your understanding of thermoregulation.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-12-fig1.png\n\nFigure source: Modified from https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2019-hsc-biology.pdf\n\nFigure 12: Temperature homeostasis.\n\nb) Explain negative feedback in relation to temperature homeostasis."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "Some plants have leaves that are adapted to dry environments to better enable them to conserve water. Two (2) such plants are shown in Figures 13 and 14 below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-13-fig1.png\n\nFigure 13: Zygophyllum spp.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-13-fig2.png\n\nFigure 14: Cross section of a leaf.\n\na) Name the process by which water vapour escapes from the leaf.\n\nb) Explain how two (2) features, shown in either Figure 13 or 14, help minimise water loss in plant leaves."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "a) Describe the process by which water is transported through a plant. In your answer, include:\n\n• the direction of water movement\n\n• the role of root pressure\n\n• the cohesion of water molecules.\n\nb) Outline how the following two (2) factors influence transpiration rate in plants.\n\nIncrease in light intensity\n\nDecrease in humidity"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "External exam",
+     "problem": "Insulin is a hormone produced to control blood glucose levels. With reference to an increase and decrease in blood sugar, describe the role of insulin in controlling glucose in the blood."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "A nerve consists of many neurons. The action potential of a single neuron is shown below in Figure 15.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-16-fig1.png\n\nFigure source: https://teachmephysiology.com/nervous-system/synapses/action-potential/\n\nFigure 15: Action potential of a single neuron.\n\na) i. Identify the voltage required to initiate action potential.\n\nii. Once the threshold is reached, explain what happens to the ions across the neuron membrane in depolarisation.\n\niii. Explain how the sodium potassium pump re-establishes the resting state after the refractory period.\n\nConsider that the action potential has now reached the terminal end of a neuron.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-16-fig2.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2021/2021biology-cpr-w.pdf\n\nFigure 16: Action potential and the terminal end.\n\nb) Describe how the action potential results in the target cell receiving the signal."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "Antidiuretic hormone (ADH) is a hormone involved in the regulation of blood plasma solute concentration. The graph in Figure 17 below shows the concentration of ADH in human blood at different plasma solute concentrations.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-17-fig1.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2016/2016biology-w.pdf\n\nFigure 17: Concentration of ADH at different plasma solute concentrations.\n\na) Stimulation of ADH release requires the plasma solute concentration to be above a certain value. Give that value.\n\nOsmoreceptors detect changes in blood plasma solute concentration and stimulate magnocellular neurons. Magnocellular neurons are special neurons that synthesise ADH, storing ADH in vesicles until stimulated to release it. ADH diffuses across a gap and into a capillary. This process is shown in Figure 18.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-17-fig2.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2016/2016biology-w.pdf\n\nFigure 18: Neuron and hormone transmission.\n\nSeveral forms of message transmission are shown in Figure 18.\n\nb) Predict with a reason which form of transmission would be the slowest.\n\nWhen ADH is released into the capillary it travels to the effectors and this maintains water homeostasis.\n\nc) Give a detailed account of how the action of this hormone maintains water homeostasis."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Malaria is a disease caused by a single-celled Plasmodium species. It is transmitted by female mosquitoes.\n\na) State the term used to identify the role of the mosquitoes in transmission.\n\nb) Give one (1) similarity and one (1) difference between a parasite and a virus.\n\nc) Outline how one (1) physical and one (1) chemical barrier assist in preventing malaria infection.\n\nd) With named examples discuss two (2) different ways, other than your answer to Question 18 part a), in which an infectious disease can be transmitted."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "Whilst not much research currently exists around the types of immunity in Tasmanian snakes, Table 5 describes possible ways that natural immunity may be acquired by individuals in a Tasmanian snake population.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Letter} & \\text{Description of Immunity} \\\\ \\hline \\text{A} & \\text{Passing of antibodies to offspring through egg yolk, providing temporary immunity.} \\\\ \\hline \\text{B} & \\text{Development of immunity to certain bacteria over time.} \\\\ \\hline \\end{array}$$\n\nTable 5: Tasmanian snake immunity.\n\na) Using examples from Table 5, compare and contrast the two (2) types of natural immunity.\n\nA human was bitten by a Tasmanian snake and a serum was administered.\n\nb) Circle the key word/s that indicate the type of treatment required:\n\nnatural artificial passive active"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "Macrophages and neutrophils are white blood cells that operate in the innate immune system. One such white blood cell is shown in Figure 19.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-20-fig1.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2019/2019biology-cpr-w.pdf\n\nFigure 19: Phagocytosis in white blood cells.\n\na) Briefly outline the steps involved in phagocytosis.\n\nFigure 20 shows what happens in the second line of defence when an unknown pathogen enters the human body through an injury and phagocytes move towards the pathogen.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-20-fig2.png\n\nFigure source: https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2022-hsc-biology.pdf\n\nFigure 20: Inflammatory response.\n\nb) Explain the response to the injury which leads to the redness, swelling, warmth and pain to the area."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Immune cells have many kinds of receptors on their plasma membranes as well as different kinds of self-antigens. By examining other cells for the presence of self and non-self-antigens, immune cells can determine the kind of threat other cells might pose to the organism. The more non-self-antigens an immune cell detects, the greater will be its reaction against a cell it encounters. Examine the immune cell in Figure 21, for non-self-antigens and receptors.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-21-fig1.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/biol1_exam_2007.pdf\n\nFigure 21: Immune cell X.\n\nImmune cell X encounters the following three (3) cells:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-21-fig2.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/biol1_exam_2007.pdf\n\nFigure 22: Other cells, P, Q and R.\n\nJustify which cell, in Figure 22 (P, Q or R) is likely to cause the greatest immune response and which is likely to cause the least immune response."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "External exam",
+     "problem": "In the cell-mediated response, different immune cells work together to identify and respond to foreign antigens that have infiltrated human cells. The process is outlined in Figure 23.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-22-fig1.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024biology-w.pdf\n\nFigure 23: Cell-mediated response.\n\na) Select four (4) names from the list below to fill in Table 6.\n\nImmune cell list\n\nCytotoxic (killer) T-cell\n\nMast cell\n\nT lymphocyte\n\nB lymphocyte\n\nNeutrophil\n\nDendritic cell\n\nHuman tissue cell\n\nMemory B cell\n\nMemory T cell\n\n$$\\begin{array}{|l|l|}\\hline \\text{Immune cells shown in Figure 23} & \\text{Name of immune cells (selected from the list)} \\\\ \\hline \\text{Antigen presenting cell} &  \\\\ \\hline \\text{Cell Type 1} &  \\\\ \\hline \\text{Cell Type 2} &  \\\\ \\hline \\text{Infected cell} &  \\\\ \\hline \\end{array}$$\n\nTable 6: Name of immune cells found in Figure 23.\n\nb) Beginning with the antigen presenting cell in Figure 23, describe in detail the process of the cell-mediated response and how it leads to the destruction of infected cells."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "External exam",
+     "problem": "The diagram in Figure 24 shows the changes in concentration of an antibody produced in response to a particular pathogen.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-23-fig1.png\n\nFigure source: Modified from https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2019-hsc-biology.pdf\n\nFigure 24: Antibody concentration over time.\n\nTwo (2) students, X and Y, were exposed to the pathogen at the same time. Student X had previously been vaccinated against the pathogen and Student Y had never been exposed to it. Only one (1) blood sample from both students was taken, soon after exposure.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Blood Samples} & \\text{Student X} & \\text{Student Y} \\\\ \\hline \\text{A} & \\text{250} & \\text{1500} \\\\ \\hline \\text{B} & \\text{1500} & \\text{1000} \\\\ \\hline \\text{C} & \\text{1000} & \\text{1500} \\\\ \\hline \\text{D} & \\text{1500} & \\text{250} \\\\ \\hline \\end{array}$$\n\nTable 7: Blood samples showing the concentration of antibody in blood (mg L⁻¹).\n\nTable source: Modified from https://www.nsw.gov.au/sites/default/files/noindex/2025-02/2019-hsc-biology.pdf\n\na) State the letter in Table 7 corresponding to the correct blood sample results for students X and Y.\n\nb) Using the information in Figure 24, justify your answer to part a)."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "External exam",
+     "problem": "a) i. Complete the following table giving the correct order and names of the stages in the cell cycle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-24-fig1.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2012/2012biology2-w.pdf\n\nTable 8: Stages of mitosis.\n\nii. List two (2) differences between mitosis and meiosis.\n\nA diagram of the cell cycle is shown in Figure 25.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-24-fig2.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2011biology2-w.pdf\n\nFigure 25: Cell cycle.\n\nStages two, three and four are not part of cell division.\n\nb) Explain whether a cell is likely to be larger when it is in stage two or stage four."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "External exam",
+     "problem": "Syndactyly is a condition in which two (2) or more fingers or toes do not separate during foetal development. An individual may have either complete or partial webbing.\n\nFigure 26 shows a hand from two (2) individuals who have each been born with syndactyly.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-25-fig1.png\n\nFigure source: Modified from https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2012/2012biology2-w.pdf\n\nFigure 26: Phenotype of syndactyly.\n\nSyndactyly is inherited as an autosomal dominant trait. Ruby and her father have syndactyly. Ruby’s mother has fingers and toes without syndactyly. Ruby marries Jonah, who has normal fingers and toes.\n\nRuby and Jonah decide to have a baby.\n\na) Using a Punnett square give the expected genotypes and phenotypes of the offspring, and determine the chance that the baby will have syndactyly.\n\nIn Biston spp. colour is sometimes inherited in a non-Mendelian way. The simplified pedigree in Figure 27 shows that 100% of the offspring born are all the same colour, yet all offspring are a different colour to both parents.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-25-fig2.png\n\nFigure 27: Pedigree for Biston spp.\n\nb) Using a Punnett square, explain how colour is inherited in Biston spp.\n\nErythrocytes are highly specialised cells that form in the bone marrow. These cells have the primary function of transporting oxygen and carbon dioxide. A person’s ABO blood type can be determined by the presence or absence of specific antigens on the surface of their erythrocytes.\n\nc) Using appropriate notation, complete a Punnett square to determine how four (4) different blood types can be inherited from just two (2) parents."
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "External exam",
+     "problem": "Figure 28 shows a human pedigree. Shaded individuals in the pedigree have a genetic condition. Individuals marrying into the family, that is individuals II–1, II–4 and II–6, have no history of the condition in their families.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-26-fig1.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2008biol2-w.pdf\n\nFigure 28: Human pedigree for a genetic condition.\n\nDetermine whether the inheritance is most likely to be recessive or dominant, autosomal or sex-linked by referring to specific examples in the pedigree."
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "External exam",
+     "problem": "Female jack jumper ants (Myrmecia pilosula) have a single pair of chromosomes. During meiosis, crossing over occurs. Figure 29 shows the crossing over and the position of three (3) genes on the chromosomes.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-27-fig1.png\n\nFigure source: https://www.nsw.gov.au/sites/default/files/noindex/2025-07/2024-hsc-biology-cc.pdf\n\nFigure 29: Crossing over in meiosis I.\n\na) Define the term ‘homologous’ with reference to Figure 29.\n\nb) Analyse the significance of crossing over for the jack jumper ants.\n\nc) Name another way in which genetic variation is usually increased in the gametes of:\n\nSexually reproducing organisms\n\nAsexually reproducing organisms\n\nd) Draw the chromosomes of the four (4) possible gametes after Meiosis II has occurred for the jack jumper ants. Include the alleles for each gene.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-27-fig2.png\n\nFigure source: https://www.nsw.gov.au/sites/default/files/noindex/2025-07/2024-hsc-biology-cc.pdf\n\nFigure 30: Gametes in jack jumper ants."
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "External exam",
+     "problem": "In the mid-1960s, DDT was widely used as an insecticide against mosquitoes. The sensitivity to insecticide in mosquitoes is determined by a single gene that has two (2) alleles.\n\nallele 1: resistant to DDT\n\nallele 2: sensitive to DDT\n\nOver several years genotypic frequencies were measured in a population of mosquito larvae. Figure 31 below shows the results.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2025-1-28-fig1.png\n\nFigure source: https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/biology/2010biology2-w.pdf\n\nFigure 31: Genotypic frequencies in mosquito larvae.\n\na) Explain why the percentage of homozygous sensitive mosquitoes plummeted after 1965.\n\nb) Analyse the change in homozygous resistant mosquitoes after DDT spraying was reduced."
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "External exam",
+     "problem": "Rock wallabies, Petrogale lateralis pearsoni, on Pearson Island off the coast of South Australia have had no genetic contact with mainland rock wallabies since they were isolated by rising sea levels at the end of the last glacial period, around 10 000 years ago. Scientists have shown that the current Pearson Island population has low genetic diversity.\n\na) Explain how a small, isolated population such as Petrogale lateralis pearsoni may have a lower genetic diversity than mainland populations.\n\nDespite the Pearson Island rock wallabies’ lack of genetic diversity, the population size has been maintained over many generations. In fact, the wallabies appear to be thriving.\n\nb) Suggest one (1) reason as to why the wallabies appear to be thriving.\n\nc) Explain how geographical isolation of Petrogale lateralis pearsoni could lead to the eventual speciation from the mainland wallaby populations."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "A student investigated the rate of anaerobic respiration in yeast using four (4) different types of sugar: glucose, lactose, maltose and sucrose.\n\nThe student measured the volume of carbon dioxide ($\\mathrm{CO_2}$) produced for each sugar over 7 minutes and plotted the results on a graph. The student obtained one (1) set of results (shown in Figure 1).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-1-fig1.png\n\nFigure source: Adapted from Quizlet. (n.d.). Respiration practicals [Study flash cards]. Quizlet. https://quizlet.com/gb/699663778/respiration-practicals-flash-cards/\n\nFigure 1: Graph showing the total volume of $\\mathrm{CO_2}$ collected using different types of sugars.\n\na) State the independent variable in this experiment.\n\nb) State the dependent variable in this experiment.\n\nc) Formulate an appropriate hypothesis for this experiment.\n\nd) State two (2) factors that would need to be kept constant in this experiment.\n\ne) Outline why it is important to keep one (1) of these factors constant.\n\nf) Using values from Figure 1, describe two (2) differences in $\\mathrm{CO_2}$ production when comparing maltose to glucose.\n\ng) The student suggested to the teacher that “the results showed clear differences and that valid conclusions could be made”.\n\nEvaluate the validity of the design and suggest at least two (2) improvements."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "A student wants to investigate the effect of a range of temperatures on the rate of transpiration in a certain plant species for their 10-hour project using a potometer. The student has access to 10 school potometers. One of these is shown in Figure 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-2-fig1.png\n\nFigure source: Revisely. (n.d.). 3.3 Transport in Plants question paper [PDF]. Revisely. https://files.revisely.com/documents/question-booklets/alevel/biology/ocr/3.3%20Transport%20in%20Plants%20QP.pdf\n\nFigure 2: Diagram of a potometer used to measure the rate of transpiration in a leafy shoot.\n\nThe student planned to calculate the rate of transpiration by measuring the distance moved by the air-water meniscus over time.\n\na) Identify four (4) variables that the student would need to control to make the experiment valid.\n\ni.\n\nii.\n\niii.\n\niv.\n\nb) Describe in detail how the student could prepare the treatment groups for this investigation. In your answer, include: the equipment required including the potometer, how the independent variable would be manipulated, the use of replicates, and the duration of the experiment.\n\nc) The student decided to repeat the experiment two (2) more times. Explain how repeating an experiment would help the student to determine if the data was reliable.\n\nd) The student knew that a control was needed to act as a comparison for the treatment groups. Justify a suitable control that the student should set up."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "The effect of pH on the activity of two (2) protein-digesting enzymes, A and B, was investigated. The enzymes, adjusted to the required pH, were placed in holes made in the middle of a layer of protein jelly in large separate Petri dishes. An example of the equipment is shown in Figure 3. The procedure was carried out for enzymes A and B for a range of pH from 1 to 11. All other variables were kept constant.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-3-fig1.png\n\nFigure source: Physics & Maths Tutor. (n.d.). WJEC Biology GCSE Unit 1 (Higher Tier) specimen question paper [PDF]. Physics & Maths Tutor. https://pmt.physicsandmathstutor.com/download/Biology/GCSE/Past-Papers/WJEC-Wales/Unit-1H/Specimen%20QP%20-%20Unit%201%20%28H%29%20WJEC%20Biology%20GCSE.pdf\n\nFigure 3: Diagram of an experiment investigating the effect of pH on enzyme activity.\n\nAfter one (1) hour, the activity of each enzyme was estimated by measuring the area of a clear zone around the hole showing that protein jelly had been digested by the enzyme.\n\nThe results are shown in the following graph (Figure 4).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-3-fig2.png\n\nFigure source: Physics & Maths Tutor. (n.d.). WJEC Biology GCSE Unit 1 (Foundation Tier) specimen question paper [PDF]. Physics & Maths Tutor. https://pmt.physicsandmathstutor.com/download/Biology/GCSE/Past-Papers/WJECWales/Unit1F/Specimen%20QP%20%20Unit%201%20%28F%29%20WJEC%20Biology%20GCSE.pdf\n\nFigure 4: Graph showing area of digested protein jelly.\n\na) i. Refer to Figure 4 and state the value of pH where both enzymes were equally active.\n\nii. It was suspected that one (1) of the results may have been due to experimental error. Identify this result.\n\nEnzyme\n\npH\n\niii. Suggest a reason for this experimental error.\n\nb) Evaluate the use of the protein jelly Petri dish method to measure the activity of protein-digesting enzymes in this investigation. In your answer, include two (2) strengths and two (2) weaknesses."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "Stroke is a medical emergency where a clot interrupts blood flow in an artery to the brain. Stroke mostly affects older adults in their 70s and 80s. Warfarin was the standard drug treatment for stroke prevention from the 1950s onwards to prevent blood clotting. In 2006 a clinical trial was designed to test whether Apixaban, a new drug, could match or surpass Warfarin in efficacy.\n\nIn this randomised, double-blind trial, Apixaban was compared with Warfarin in 18,201 patients across 39 countries to test both effectiveness and safety. Participants were randomly assigned to the groups shown in Table 1:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group} & \\text{Substance they received} \\\\ \\hline \\text{Treatment group} & \\text{Apixaban} \\\\ \\hline \\text{Placebo group} & \\text{Warfarin} \\\\ \\hline \\end{array}$$\n\nTable 1: Groups involved in drug trial.\n\na) Explain why Warfarin was used in place of a standard placebo.\n\nb) Using information provided in Question 4 and your knowledge of good experimental design, identify four (4) main considerations the scientists would have considered when choosing patients for the trial.\n\nA double-blind trial is created so that neither the participants nor the researchers know who is receiving the treatment or the placebo.\n\nc) Explain two (2) ways in which a double-blind design is important in clinical trials to improve validity."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "DNA and RNA are nucleic acids.\n\nTable 2 contains a number of statements relating to nucleic acids.\n\na) Complete the table, using a letter D, R or B, to show whether each statement applies to:\n\n• (D) DNA only\n\n• (R) RNA only\n\n• (B) both DNA and RNA.\n\nThe first one has been done for you.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Statement} & \\text{(D) DNA only or (R) RNA only or (B) both DNA and RNA} \\\\ \\hline \\text{Consists of two chains connected to each other with hydrogen bonds} & \\text{D} \\\\ \\hline \\text{Contains ribose and uracil} &  \\\\ \\hline \\text{Has a sugar phosphate backbone} &  \\\\ \\hline \\text{Found in both the nucleus and cytoplasm} &  \\\\ \\hline \\text{Composed of nucleotides} &  \\\\ \\hline \\end{array}$$\n\nTable 2: Table comparing DNA and RNA.\n\nProtein synthesis is the process by which cells use genetic information to produce proteins. One (1) molecule involved in this process is shown in Figure 5.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-5-fig1.png\n\nFigure 5: Diagram of molecule involved in protein synthesis.\n\nb) Describe how the molecule shown in Figure 5 plays an important role in the production of proteins in cells.\n\nc) Explain why mature mRNA can not always be used to determine the original DNA template sequence."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "The lac operon is a functional group of genes in E. coli bacteria that controls the transport and breakdown of lactose into usable energy.\n\nScientists initially identified the function of the lac operon by placing E. coli in a mixture of a glucose and lactose solution and measuring the growth rate of the E. coli. Results from these experiments are shown in Figure 6.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-6-fig1.png\n\nFigure source: Study.com. (n.d.). Analyzing sample conditions and determining if the lac operon is activated [Educational resource]. Study.com. https://study.com/skill/practice/analyzing-sample-conditions-and-determining-if-the-lac-operon-is-activated-questions.html\n\nFigure 6: Relative growth of bacteria (E. coli) and amount of carbohydrates after 8 hours.\n\na) Refer to Figure 6 and identify:\n\ni. The time period during which glucose is the primary carbohydrate source used by the bacteria.\n\nii. The approximate time at which the structural genes of the lac operon would start to be expressed or translated.\n\nb) Refer to Figure 6 and explain how changes in glucose and lactose concentrations between 4 and 8 hours regulate expression of the lac operon, allowing E. coli to continue to grow."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "In the production of cheese, a protease enzyme is used to solidify a protein found in cow’s milk called casein. The time it takes for the enzyme to solidify the milk protein is affected by the pH of the mixture.\n\nTable 3 shows the average time taken for milk protein to solidify over a range of pH values.\n\n$$\\begin{array}{|c|c|}\\hline \\text{pH value} & \\text{Average time for milk protein to solidify (seconds)} \\\\ \\hline \\text{5.0} & \\text{80} \\\\ \\hline \\text{5.5} & \\text{20} \\\\ \\hline \\text{5.7} & \\text{30} \\\\ \\hline \\text{6.1} & \\text{50} \\\\ \\hline \\text{6.6} & \\text{170} \\\\ \\hline \\text{6.9} & \\text{Milk did not solidify} \\\\ \\hline \\end{array}$$\n\nTable 3: Average time taken for milk protein to solidify over a range of pH values.\n\na) Identify:\n\ni. the substrate in the reaction\n\nii. the optimum pH for the protease\n\nb) Explain why the milk did not solidify at pH 6.9.\n\nc) To reduce the number of harmful bacteria, the milk used to make cheese is heated to around 72°C for 15–20 seconds and then cooled to 40°C before protease is added.\n\ni. Outline why heating the milk to 72°C is effective.\n\nii. Explain why the milk is cooled to 40°C before the protease is added.\n\nd) Apart from pH and temperature, state two (2) other factors that can affect enzyme activity."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "Figure 7 represents the stages, inputs and outputs of photosynthesis in a chloroplast.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-8-fig1.png\n\nFigure source: Teachers Pay Teachers. (n.d.). Photosynthesis chloroplast diagram labeling worksheet [Worksheet]. Teachers Pay Teachers. https://www.teacherspayteachers.com/Product/Photosynthesis-Chloroplast-Diagram-Labeling-Worksheet-2392133\n\nFigure 7: Diagram of stages, inputs and outputs of photosynthesis in a chloroplast.\n\na) Complete Table 4 by matching the description with the corresponding number or letter from Figure 7. The first one has been done for you.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Description} & \\text{Letter or number} \\\\ \\hline \\text{Stroma} & \\text{8} \\\\ \\hline \\text{Carbon dioxide enters the chloroplast} &  \\\\ \\hline \\text{Water enters the chloroplast} &  \\\\ \\hline \\text{Light energy} &  \\\\ \\hline \\text{Thylakoid} &  \\\\ \\hline \\text{Light dependent stage} &  \\\\ \\hline \\text{Glucose is produced} &  \\\\ \\hline \\end{array}$$\n\nTable 4: Answer table for 8 a).\n\nb) Name the output of the light dependent stage that is not used in the light independent stage.\n\nc) Outline the process in the light dependent stage that leads to the production of ATP and $\\mathrm{H^+}$ ions.\n\nd) Explain why ATP and $\\mathrm{H^+}$ are essential for the production of glucose."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Figure 8 shows the levels of glucose, carbon dioxide, and oxygen over two (2) continuous time intervals, Interval A and Interval B. The data for the graph came from an experiment in which active cells were added to a container of nutrient solution. The container was then sealed.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-9-fig1.png\n\nFigure source: Tasmanian Qualifications Authority. (2004). BIO5C External Assessment 2004, Part 2 [Examination paper]. Tasmanian Qualifications Authority.\n\nFigure 8: Levels of glucose, carbon dioxide, and oxygen over two (2) continuous time intervals.\n\na) Name the process occurring during:\n\nInterval A:\n\nInterval B:\n\nb) i. Identify the types of cells used in this experiment, by circling the correct answer.\n\nYEAST    ANIMAL    PLANT\n\nii. State the product that would be formed during Interval B.\n\niii. Both processes release energy in the form of ATP. Which process releases more energy? Explain your answer.\n\nProcess:\n\nExplanation:"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "CAMT is a rare, inherited disorder caused by a mutation in the MPL gene, where bone marrow no longer makes platelets. Platelets are proteins that are important for clotting of blood and preventing bleeding.\n\nTable 5 shows the DNA sequence that codes for the platelet protein in an unaffected individual. The DNA sequence of an individual with CAMT is also shown.\n\nUse the codon chart in the TASC Biology Information Sheets on page 3 provided to answer the following questions.\n\n$$\\begin{array}{|l|l|l|}\\hline  & \\text{DNA Nucleotide Sequence} & \\text{Amino Acid Sequence} \\\\ \\hline \\text{Unaffected Individual} & \\text{--GTC ATA CAG CTG --} & \\text{Gln – Tyr – Val – Asp} \\\\ \\hline \\text{CAMT Individual} & \\text{--GTC ATA TAG CTG --} &  \\\\ \\hline \\end{array}$$\n\nTable 5: DNA sequences and answer table for Q10.a).\n\na) Identify:\n\ni. The corresponding mRNA sequence for a CAMT individual.\n\nii. The amino acid sequence for a CAMT individual.\n\nb) Explain the effect of the MPL gene mutation on the production of platelets in a person affected by CAMT."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "Figure 9 below represents a typical neuron.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-11-fig1.png\n\nFigure source: Michigan State University. (n.d.). The neuron. Open Books at Michigan State University. https://openbooks.lib.msu.edu/neuroscience/chapter/the-neuron/\n\nFigure 9: Diagram of a typical neuron.\n\na) Identify the parts of a neuron from the diagram by placing the corresponding letter in the Table 6 row below which matches the description.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Part of neuron} & \\text{Letter} \\\\ \\hline \\text{Myelin sheath} &  \\\\ \\hline \\text{Axon} &  \\\\ \\hline \\text{Axon terminal} &  \\\\ \\hline \\text{Dendrites} &  \\\\ \\hline \\text{Cell body or soma} &  \\\\ \\hline \\text{Schwann cell} &  \\\\ \\hline \\end{array}$$\n\nTable 6: Answer table for Q11 a).\n\nThe nervous system is involved in the maintenance of core body temperature.\n\nb) Give the most suitable word or term that has the same meaning as each of the following descriptions:\n\ni. the part of the brain where the thermoregulatory centre is located.\n\nii. nerve endings or sensors that detect change in temperature.\n\nA person is exposed to a cold environment for an extended period of time, causing their body temperature to begin to decrease.\n\nc) i. State two (2) responses that may occur as body temperature decreases.\n\nSome people think that alcohol should be given to people exposed to cold temperatures as they believe it makes them feel warm. Alcohol causes vasodilation.\n\nii. Using your knowledge of thermoregulation, explain why it is not a good idea to give alcohol to someone exposed to cold temperatures."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "A group of students wanted to investigate how a nerve responds to different electrical stimuli. They gradually increased the stimulus from 0.2 milliamperes (mA) to 2.0 (mA) and recorded whether an action potential was produced. The students produced a graph showing the relationship between the strength of the stimuli and generation of an action potential (Figure 10).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-12-fig1.png\n\nFigure source: WJEC. (n.d.). GCSE Biology. WJEC. https://www.wjec.co.uk/qualifications/biology-gcse/\n\nFigure 10: Relationship between strength of stimulus and generation of action potentials.\n\na) i. Refer to Figure 10 and explain the relationship between the stimulus intensity and the generation of action potentials.\n\nii. Using values from Figure 10, explain the changes occurring to the membrane potential at X.\n\nA synapse allows communication from one cell to another where nerve impulses are transmitted. An anaesthetic blocks voltage-gated calcium channels at the synapse, to reduce pain during surgery.\n\nb) Explain how blocking the voltage-gated calcium channels at a synapse reduces pain."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "The chemical messengers involved with the endocrine system are called hormones.\n\na) Name two (2) hormones produced in the pancreas involved in the control of blood glucose.\n\nFigure 11 represents the blood glucose levels of a non-diabetic individual after eating a meal high in carbohydrates.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-13-fig1.png\n\nFigure source: WJEC. (n.d.). GCSE Biology. WJEC. https://www.wjec.co.uk/qualifications/biology-gcse/\n\nFigure 11: Blood glucose levels of a non-diabetic individual after eating.\n\nb) i. Identify the time where blood glucose concentration starts to decrease.\n\nii. Explain why the level of blood glucose starts to decrease.\n\niii. Explain why the level of blood glucose returns to homeostasis target after 95 minutes without a meal.\n\nc) Type 1 diabetes affects blood glucose regulation in humans. Explain two (2) changes you would expect to see in Figure 11 for a person with Type 1 diabetes who is not being treated."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "Figure 12 is a diagram of a single nephron.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-14-fig1.png\n\nFigure source: Northwestern University CT-STEM Program. (n.d.). CT-STEM curriculum resource [Educational resource]. Northwestern University. https://ct-stem.northwestern.edu/curriculum/preview/170/page/6/\n\nFigure 12: Diagram of a single nephron.\n\na) Complete Table 7 using the appropriate letter L to O from Figure 12, to show which part of the nephron corresponds to each of the statements.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Statement} & \\text{Letter} \\\\ \\hline \\text{Location of Bowman’s capsule} &  \\\\ \\hline \\text{Reabsorption of glucose occurs in this location} &  \\\\ \\hline \\text{Antidiuretic hormone acts primarily on this structure} &  \\\\ \\hline \\text{Ultrafiltration of the blood occurs in this location} &  \\\\ \\hline \\end{array}$$\n\nTable 7: Answer table for Q14 a).\n\nb) A student drinks a large volume of water in a short amount of time. Explain the role of antidiuretic hormone (ADH) and the kidneys in returning blood water levels to normal.\n\nTable 8 shows examples of adaptations found in desert animals.\n\nc) Identify the type of adaptation described in each example by stating whether it is structural, physiological or behavioural.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Adaptation} & \\text{Type of adaptation} \\\\ \\hline \\text{Shelters in burrows during the hottest part of the day} &  \\\\ \\hline \\text{Has large ears that increase heat loss} &  \\\\ \\hline \\text{Has thick, waxy skin that reduces water loss} &  \\\\ \\hline \\text{Produces highly concentrated urine} &  \\\\ \\hline \\end{array}$$\n\nTable 8: Answer table for Q14 c).\n\nTable source: WJEC. (n.d.). GCSE Biology. WJEC. https://www.wjec.co.uk/qualifications/biology-gcse/"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "External exam",
+     "problem": "Transpiration is the biological process where plants lose water vapour through their leaves which helps to draw water up from the roots. An increase in light intensity can increase transpiration rate.\n\na) Describe how two (2) environmental factors, other than light intensity, can affect the rate of transpiration in plants.\n\n1.\n\n2.\n\nA student used a potometer to investigate the effect of light intensity on the rate of transpiration in a healthy leafy shoot. The results are shown in Table 9.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Light intensity in arbitrary units (a.u.)} & \\text{Rate of transpiration (mm min}^{-1}\\text{)} \\\\ \\hline \\text{10} & \\text{5.2} \\\\ \\hline \\text{20} & \\text{5.7} \\\\ \\hline \\text{30} & \\text{11.7} \\\\ \\hline \\text{40} & \\text{24.3} \\\\ \\hline \\text{50} & \\text{32.3} \\\\ \\hline \\end{array}$$\n\nTable 9: Results from the potometer experiment.\n\nb) Using Table 9, describe the trend shown in the rate of transpiration as light intensity increases from 10 to 50 a.u.\n\nc) Explain why plants growing in high light intensity require more water than plants growing in shade."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Tuberculosis (TB) is an infectious disease caused by the bacterium Mycobacterium tuberculosis that primarily affects the lungs. Infected people have symptoms, such as persistent cough and fever, which are similar to flu symptoms, so diagnosis can often be delayed.\n\na) State the difference between an infectious disease and non-infectious disease.\n\nWhen doctors diagnose a patient with a persistent cough and fever they need to determine whether the type of pathogen causing the symptoms is a bacteria or virus.\n\nb) Describe two (2) structural features that distinguish bacteria from viruses.\n\nc) Mycobacterium tuberculosis is spread when an infected person with active TB coughs, sneezes or speaks.\n\ni. State the type of transmission described.\n\nii. Describe how two (2) natural first line body defences would help to protect the body against Mycobacterium tuberculosis.\n\nThe BCG vaccine can provide protection against TB although it does not give complete immunity.\n\nd) Outline two (2) other ways, apart from a vaccine, that could reduce the spread of TB within the community."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "A person suffers a deep cut on their arm while gardening. Within minutes, the area becomes red and swollen as seen in Figure 13.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-17-fig1.png\n\nFigure source: StoryMD. (n.d.). Inflammatory response. StoryMD. https://storymd.com/journal/rjykeq4uyw-inflammation/page/zga45f4yrb-inflammatory-response\n\nFigure 13: Some aspects of the inflammatory response.\n\na) Explain how histamine and phagocytes help to prevent infection.\n\ni. Histamine\n\nii. Phagocytes\n\nb) Another sign of inflammation apart from redness and swelling is heat. Outline two (2) ways that an increase in temperature around the wound is beneficial."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Figure 14 shows the relationship between the viral load and the immune responses over time during an infection.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-18-fig1.png\n\nFigure source: Piret, J., & Boivin, G. (2022). Innate immune response during viral infection [Journal article]. Viruses, 14(5), 933. https://www.mdpi.com/1999-4915/14/5/933\n\nFigure 14: Graph showing viral load and generalised immune response.\n\na) Refer to Figure 14 to identify one (1) difference between the innate and adaptive immune responses in relation to time of response.\n\nb) State four (4) cells that would be involved with the innate immune response.\n\n1.\n\n2.\n\n3.\n\n4.\n\nFigure 14 suggests that an increase in antibodies reduces the viral load over time.\n\nc) Use your knowledge of adaptive immunity to explain:\n\ni. how antibodies are produced.\n\nii. how antibodies function to reduce viral load."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "Measles is a highly contagious viral infection caused by the measles virus. Measles cases surged in Australia during 2025 with 181 reported cases, the highest number since 2019, driven by international travel and unvaccinated individuals.\n\nChildhood vaccination rates for two-year-olds in Australia have dipped to roughly 90%, falling below the 95% threshold required.\n\na) Explain how a combination of an increase of cases coming into Australia and low vaccination rates may increase measles numbers in children.\n\nFigure 15 shows the concentration of antibodies in the blood of a child who has been newly vaccinated with the measles vaccine, on day 0. Their primary immune response is shown on Figure 15.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-19-fig1.png\n\nFigure source: OCR. (n.d.). Unit H420/02: Biological diversity sample assessment materials [PDF]. OCR. https://www.ocr.org.uk/Images/171738-unit-h420-02-biological-diversity-sample-assessment-materials.pdf\n\nFigure 15: Graph showing concentration of antibodies in a child’s blood.\n\nb) On day 30, this individual was again infected with the same pathogen. Sketch a trend line on Figure 15 to show the expected secondary immune response from day 30 to day 60.\n\nc) Explain the shape of the trend line you have sketched on Figure 15.\n\nA child with a weak immune system is exposed to measles but has not been vaccinated. The child is at high risk for serious health complications.\n\nChildren in this situation are often treated with measles antibodies which are given as an injection, instead of using a vaccine.\n\nd) Identify the two (2) different types of immunity mentioned above.\n\ni. measles antibodies\n\nii. vaccine for measles\n\ne) Explain why a measles antibody injection would be a preferred treatment for a child with a weak immune system."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "a) Outline two (2) differences between the humoral and cell-mediated immune responses.\n\nA special type of T lymphocyte known as the T helper cell is one of the most important cells of the adaptive immune response.\n\nb) Analyse the relationship of the T helper cell with the adaptive immune response, including both the humoral and cell mediated responses."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Figure 16 represents plant cells in different stages of mitotic cell division. Cells have been labelled W, X, Y, and Z.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-21-fig1.png\n\nFigure source: Wilson, E. B. (1900). The cell in development and inheritance (2nd ed., Fig. 2) [Illustration]. The Macmillan Company. Wikimedia Commons. https://commons.wikimedia.org/w/index.php?curid=3155599\n\nFigure 16: Diagram of plant cells in different stages of cell division.\n\na) Refer to Figure 16 and identify the stage of the cell cycle for each of the cells labelled W, X, Y and Z.\n\nW:\n\nX:\n\nY:\n\nZ:\n\nFigure 17 represents the changes in DNA content within a cell as it progresses through the cell cycle. The total cycle shown here lasts approximately 24 hours.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-21-fig2.png\n\nFigure source: Quizlet. (n.d.). Unit test: Cellular structure/function [Study flash cards]. Quizlet. https://quizlet.com/519803258/unit-test-cellular-structurefunction-flash-cards/\n\nFigure 17: Changes in DNA content within a cell over 24 hours.\n\nb) Refer to Figure 17 and determine which of the labelled sections A, B, C or D corresponds to the ‘S’ phase of the cell cycle. Circle the correct letter and explain your choice.\n\nSection:    A    B    C    D\n\nExplanation:"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "External exam",
+     "problem": "a) Complete Table 10 to indicate the differences between mitosis and meiosis.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Characteristic} & \\text{Mitosis} & \\text{Meiosis} \\\\ \\hline \\text{Number of divisions} &  &  \\\\ \\hline \\text{Number of daughter cells produced} &  &  \\\\ \\hline \\text{Where the process occurs in the body} &  &  \\\\ \\hline \\text{Stage where chromatids are pulled apart} &  &  \\\\ \\hline \\end{array}$$\n\nTable 10: Answer Table for Q22 a).\n\nFigure 18 shows a single pair of homologous chromosomes at different times during meiotic cell (nuclear) division. Each diagram represents a single stage of the division.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-22-fig1.png\n\nFigure source: Chegg. (n.d.). Crossing over between homologous chromosomes [Educational resource]. Chegg. https://www.chegg.com/homework-help/questions-and-answers/ii-iii-iv-es-11-s-figures-depicts-following-statement-crossing-homologous-chromosomes-prop-q96165134\n\nFigure 18: Series of diagrams of a single pair of homologous chromosomes at different times during meiotic cell (nuclear) division.\n\nb) State the sequence in which cell division would occur using the roman numerals (numbers) indicated above each diagram.\n\nc) Identify when Stage IV occurs. Circle the correct answer.\n\nAnaphase 1    Metaphase 2    Prophase 1    Anaphase 2\n\nd) Explain the significance of Stage IV in relation to gamete formation, sexual reproduction and long-term survival of a species."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "External exam",
+     "problem": "In rabbits, black fur is typically dominant to white fur.\n\nA male that is heterozygous for black fur is crossed with a female with white fur, producing 12 offspring.\n\na) Predict the expected number of offspring with white fur. Justify your response using a Punnett square.\n\nIn some rabbit species when a black rabbit is crossed with a white rabbit 100% of the offspring have a combination of white and black fur, commonly known as broken pattern (Figure 19).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-23-fig1.png\n\nFigure source: Hutch Happiness. (n.d.). Medium breeds [Web page]. Hutch Happiness. https://hutchhappiness.com/medium-breeds/\n\nFigure 19: Photograph of a broken pattern rabbit.\n\nb) i. Name this type of inheritance in rabbits.\n\nA rabbit breeder was interested in this type of inheritance. She found that when she crossed two (2) broken pattern rabbits, 12 rabbits were produced in total: three (3) black, six (6) broken and three (3) white.\n\nii. Calculate the phenotypic ratio of this cross.\n\niii. When the same breeder crossed two (2) broken pattern rabbits again she noticed that only black and broken pattern rabbits were produced and no white rabbits. Explain how this is possible."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "External exam",
+     "problem": "Figure 20 shows a human pedigree. Shaded individuals in the pedigree have a genetic condition.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-24-fig1.png\n\nFigure 20: Human pedigree diagram for a genetic condition.\n\na) Justify whether the inheritance is most likely autosomal recessive or autosomal dominant.\n\nb) Using one (1) piece of evidence from the pedigree, explain why this genetic condition is not X linked. Use appropriate genotypes with the correct notation in your answer.\n\nc) Calculate the probability of individuals F and G having a child with the genetic condition. Show your workings in the Punnett square below."
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "External exam",
+     "problem": "The only surviving Australian emu species is a large flightless bird found across Australia, except in Tasmania.\n\nApproximately 10,000 years ago sea levels rose causing a small population of emus to become geographically isolated on King Island. Small islands, like King Island, often have limited food and resources in comparison to larger land masses.\n\nThe King Island emu was a smaller subspecies which unfortunately became extinct. Figure 22 shows a comparison in size of the Australian emu and King Island emu.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-25-fig1.png\n\nFigure source: ResearchGate. (n.d.). A map of Bass Strait and the Bass Strait Islands [Map]. ResearchGate. https://www.researchgate.net/figure/A-map-of-Bass-Strait-and-the-Bass-Strait-Islands_fig1_346698480\n\nFigure 21: A map of Bass Strait and the Bass Strait Islands.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2026-1-25-fig2.png\n\nFigure source: Wikipedia contributors. (n.d.). King Island emu. Wikipedia. https://en.wikipedia.org/wiki/King_Island_emu\n\nFigure 22: Diagram comparing the size of the Australian emu, King Island emu and a human.\n\na) i. Define geographical isolation.\n\nii. Analyse how natural selection and genetic drift may have contributed to the evolution of the King Island emu's smaller body size following geographical isolation.\n\nb) Describe one (1) difference between natural selection and genetic drift."
+    }
+   ]
+  }
+ ]
+}
