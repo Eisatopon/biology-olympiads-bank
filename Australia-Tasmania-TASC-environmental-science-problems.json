@@ -1,0 +1,653 @@
+{
+ "competition": "Australia (Tasmania) — Tasmanian Assessment, Standards and Certification (TASC) Environmental Science ESS315118 external exam, biology and ecology questions",
+ "years": [
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "The table below shows data for the number of whales hunted over a period of 60 years up until most countries stopped commercial whaling.\n\nStatistics of whaling kills by species between 1910 and 1969.\n\n$$\\begin{array}{|l|r|r|r|r|r|r|r|}\\hline \\text{Year} & \\text{Blue} & \\text{Fin} & \\text{Humpback} & \\text{Sei} & \\text{Sperm} & \\text{Others} & \\text{Total for period} \\\\ \\hline 1910\\text{–}19 & 26\\,819 & 42\\,410 & 52\\,113 & 7\\,160 & 6\\,112 & 37\\,246 & \\mathbf{171\\,860} \\\\ 1920\\text{–}29 & 69\\,330 & 78\\,473 & 16\\,320 & 13\\,628 & 11\\,881 & 10\\,226 & \\mathbf{199\\,858} \\\\ 1930\\text{–}39 & 170\\,855 & 141\\,988 & 34\\,632 & 7\\,724 & 29\\,031 & 8\\,164 & \\mathbf{392\\,394} \\\\ 1940\\text{–}49 & 46\\,199 & 110\\,860 & 9\\,267 & 8\\,715 & 54\\,071 & 1\\,969 & \\mathbf{231\\,081} \\\\ 1950\\text{–}59 & 29\\,618 & 263\\,121 & 32\\,618 & 29\\,180 & 147\\,172 & 1\\,483 & \\mathbf{503\\,192} \\\\ 1960\\text{–}69 & 7\\,434 & 170\\,180 & 12\\,449 & 143\\,313 & 248\\,801 & 2\\,436 & \\mathbf{584\\,613} \\\\ \\hline \\text{Total whales killed 1910–1969} & 350\\,255 & 807\\,032 & 157\\,399 & 209\\,720 & 497\\,068 & 61\\,524 & \\mathbf{2\\,082\\,998} \\\\ \\hline \\end{array}$$\n\nTable source: Compiled from detailed yearly whaling statistics from http:luna.pos./whale/sta.html\n\na) Which species accounts for the most whales killed?\n\nb) What trend is visible in the total number of whales killed over the sixty years?\n\nc) State the trends shown in the numbers of Blue Whales and Fin Whales over the sixty years and provide reasons for these trends."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "In the midlands of Tasmania, agriculture has altered the climate so that revegetation programs have been largely unsuccessful. Currently there are more frosts than previously. Frosts kill the eucalypt seedlings, particularly in shallow valleys or “frost hollows”. In an effort to reduce the severity of frost in some areas, large patches of introduced Monterey Pines (Pinus radiata) have been planted and, when these trees mature, eucalypt seedlings are then being planted.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-2-fig1.png\n\nPatchwork planting of Pinus radiata to reverse the climatic effects resulting from tree clearing\n\nScientists appear to be testing the hypothesis:\n\n“The severity of frost in midlands ‘frost hollows’ is reduced due to the planting of Monterey Pines.”\n\na) Identify the independent variable in the hypothesis above and state how it could be manipulated.\n\nb) Identify the dependent variable in the above hypothesis and state how this could be measured.\n\nc) Outline an experimental method that investigates whether or not it is the severity of frosts that causes the death of eucalypt seedlings."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "In an area where there has been a large number of Tasmanian Devils (Sarcophilus harrisii) recorded as roadkill, the authorities have experimented with two designs of “judder bars”, small speed humps as shown below. The judder bars are designed to shake the vehicle and therefore force it to slow down whilst travelling through the area, in an effort to reduce the number of Tasmanian Devils being killed.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-3-fig1.png\n\nType A – Transverse Judder Bars\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-3-fig2.png\n\nType B – Diagonal Checkerboard Pattern\n\na) State a control needed in this experiment. Why would it be necessary?\n\nb) State two (2) uncontrolled variables in this experiment and describe a method by which the effect of these could be minimised or eliminated.\n\nc) Identify one (1) way in which the experimental testing of speed control devices could be improved."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "A student was studying the vegetation on the tropical island shown in the photograph below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-4-fig1.png\n\nView of the vegetation on a tropical island\n\nThe following diagram shows the observations made in the student’s notebook.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-4-fig2.png\n\na) Describe how this study may have been carried out using any appropriate terms for the methods used.\n\nb) Using the information from the sketch map, produce a table with column headings for further study (data not required in the table).\n\nc) Outline one (1) improvement that could be made to this survey to make it more valid."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "The Tasmanian Giant Freshwater Crayfish or Lobster (Astacopsis gouldii) is only found in the rivers of northwest Tasmania that drain to Bass Strait and the nearby Arthur River that drains west into the Southern Ocean. The conservation status of Astacopsis gouldii is “endangered”, with populations threatened by the disturbance of the pristine riverine environment necessary for its survival.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-5-fig1.png\n\nThe Tasmanian Giant Crayfish may grow to 80 cm and over 6 kg\n\na) Why could Astacopsis gouldii be considered an Index Species?\n\nb) State two (2) abiotic factors of a stream with water quality suitable for crayfish habitation. Justify your choices."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "The following diagram represents a marine food chain.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-6-fig1.png\n\nA marine food chain\n\na) Sketch and label a Pyramid of Biomass for this food chain in the space below.\n\na) Which group of organisms are missing from this marine food chain and outline their role?\n\nb) State the original source of energy in this ecosystem and describe what happens to the flow of energy through the food chain shown in the diagram."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "Population ecology looks specifically at the factors that affect one particular species to determine whether the impact of this factor is causing the population to increase or decrease. Systematically it can be represented as shown in the diagram below.\n\nComplete the diagram by giving one example of each factor in the boxes below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-7-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "The Kookaburra (Dacelo novaeguineae) is a species introduced to Tasmania. It is an ambush predator that is often seen sitting on powerlines watching the grassy habitat around drains at the sides of roads. The native Swamp Harrier (Circus approximans) also hunts in this modified habitat and can often be seen gliding above the roadside drains before it swoops on its prey. Both the Kookaburra and the Swamp Harrier live off lizards, frogs and small mammals such as mice and rats.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-8-fig1.png\n\nRoadside habitat\n\na) i. State the relationship of the Kookaburra to the lizard.\n\nii. State the relationship of the Kookaburra to the Swamp Harrier.\n\nb) Observations seem to indicate that both species of birds, the Kookaburra and the Swamp Harrier, occupy the same niche. With respect to these two species, describe the meaning of the term niche, and explain how both the Kookaburra and the Swamp Harrier can survive in this habitat even if they seem to be hunting for the same prey."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "The diagram below shows the population growth of species of organism that has colonised a new habitat. The curve is referred to as an S-Curve and the section at the top right indicates that the species is at its carrying capacity.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-9-fig1.png\n\na) Define what is meant by the term carrying capacity.\n\nb) Explain why the line showing the population fluctuates around the carrying capacity.\n\nc) All populations tend to expand their range until they find themselves in a place where they are subject to physiological stress. Outline what is meant by physiological stress, giving an example of how the range of a particular species may be limited."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "The following maps show the distribution of the three main forest types in Tasmania.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-10-fig1.png\n\na) Explain how rainfall accounts for the distribution, species and structure of these forests.\n\nb) How does fire assist forest regeneration AND does fire have the same effect on the three forest types shown on the map on page 10?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "For many decades the Swift Parrot (Lathamus discolor) has been endangered in Tasmania. Initially it was thought that this was due to habitat loss as a result of the clearing of Tasmanian Blue Gums (Eucalyptus globulus). Recent hidden camera footage has revealed that one of the greatest threats to Swift Parrots is predation from Sugar Gliders (Petaurus briviceps), which were introduced to the Tasmanian mainland in the 1830s. The Sugar Gliders raid the Swift Parrot nests for eggs and young chicks.\n\nThere are no Sugar Gliders on Bruny Island and Swift Parrot numbers are not declining.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-12-fig1.png\n\nSugar Glider\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-12-fig2.png\n\nSwift Parrot\n\na) Explain why introduced species such as the Sugar Glider are able to thrive in a new habitat.\n\nb) Explain why attempted eradication programs for introduced species are often unsuccessful."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "The diagram shows, in a simplified manner, changes in the relative abundance of 5 species since the European settlement of Australia.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-13-fig1.png\n\na) Complete the table for each species from the diagram above:\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\textbf{Species} & \\textbf{1} & \\textbf{2} & \\textbf{3} & \\textbf{4} & \\textbf{5} \\\\ \\hline \\begin{array}{l}\\textbf{Is the species}\\\\ \\textbf{introduced}\\\\ \\textbf{(Yes/No)}\\end{array} & & & & & \\\\ \\hline \\end{array}$$\n\nb) Provide an explanation for the shape of the graphs for the following species:\n\nSpecies 2:\n\nSpecies 3:"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "Urban development along some rivers has changed the ecosystem from that shown in Figure 1 to that shown in Figure 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-14-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-14-fig2.png\n\na) Describe ways in which changes from Figure 1 to Figure 2 could alter the manner in which the ecosystem functions.\n\nb) Many rivers in Tasmania flow through land which has been developed for agriculture in the last 100 years. Describe the changes in these rivers which may have been brought about by:\n\ni. Damming of rivers:\n\nii. Allowing cattle access to the river:"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "External exam",
+     "problem": "The Arid Recovery Area covers a 123 km² area of inland South Australia. The area is fenced to stop invasive feral species. Within the fenced area, feral species have been eliminated and endangered native species reintroduced. People can only visit the area under special circumstances, usually to conduct conservation work and scientific studies. The project is trying to recreate the community of organisms and complex food webs that existed in the area prior to settlement.\n\nExplain how a complete community of organisms within an area such as this contributes to the three types of biodiversity.\n\nGenetic:\n\nSpecies:\n\nEcosystem:"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "In many overseas countries Honey Bee (Apis mellifera) populations are under threat from the parasitic mite (Varroa destructor). This may lead to local extinction of bees on most continents other than Australia, which is so far free of this pest.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-16-fig1.png\n\nA bee carrying a parasitic Varroa Mite (L) and a close-up of the Varroa Mite (R)\n\nOutline the ecosystem’s services and consequences that would be lost if bees became extinct."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "Aquaculture, particularly the farming of Atlantic Salmon (Salmo salar) is a profitable Tasmanian industry where the right environmental conditions are available. Recently there has been some public concern about the industry.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-17-fig1.png\n\nA typical Tasmanian fish farm\n\nExplain two (2) environmental impacts of intensive fish farming in the waters around Tasmania, stating the cause and how these impacts may alter the ecosystem.\n\nImpact 1:\n\nImpact 2:"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "Mice have become a significant problem throughout much of Australia this year and are occurring in plague portions, impacting the agriculture sector. One solution suggested is to use a powerful bait to control the mice plague. This powerful bait has currently been outlawed for use in fields.\n\nDiscuss some of the environmental impacts on the ecosystem of using this bait."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Marine debris is a growing threat to hundreds of marine animal species. To understand the consequences of marine debris to wildlife populations, researchers investigated a group of seabirds (albatrosses, shearwaters and prions) that are globally threatened. 63.2% of species are currently known to ingest plastic.\n\nMarine debris digestion was examined in 972 seabirds. One aspect of this study investigated the composition of ingested debris.\n\nThe graphs A, B, C and D show the mean numbers (± standard error) of differing types of marine debris items ingested by immature and adult seabirds across four diet groups.\n\nThe shape of the natural food is shown in grey on the graphs.\n\na) State the dominant food type that is only eaten by immature birds.\n\nb) Compare the diet of immature seabirds with adult seabirds in terms of:\n\ni. Type of food.\n\nii. Type of plastics found in their gut.\n\nc) Explain the relationship between the food they eat and the plastic debris in both immature and adult seabirds.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2021-1-21-fig1.png\n\nd) From other results it was concluded that hard plastic caused a higher mortality in the smaller prions than in the larger albatrosses. Give a reason as to why that might be?"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "External exam",
+     "problem": "One proposal to save the Tasmanian Devil (Sarcophilus harrisii) from extinction in Tasmania, due to the effects of the Tasmanian Devil Facial Tumour Disease (TFTD), was to introduce Tasmanian Devils onto Maria Island. This initiative was opposed by conservationists in Tasmania.\n\nConservationists are often criticised because they seem to oppose almost all developments and changes. The conservationists would justify their opposition by referring to the Precautionary Principle.\n\na) Use the example of introducing Tasmanian Devils to Maria Island to explain what is meant by the Precautionary Principle.\n\nb) Justify whether introducing Tasmanian Devils to Maria Island is ecologically sustainable."
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "The seeds of some plants require a period of cold exposure in order to germinate.\n\nA student decided to investigate the effect of cold exposure on seeds of the swamp gum Eucalyptus regnans. She placed 10 seeds of E. regnans on moist filter paper in each petri dish, which she then placed in a refrigerator at 2°C for varying periods of time. When each petri dish was removed from the refrigerator it was left on a laboratory bench for two weeks.\n\nThe results from the experiment are given in the following table:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Dish Number} & \\text{Time in refrigerator} & \\text{Number of seeds germinating} \\\\ \\hline 1 & \\text{1 day} & 0 \\\\ \\hline 2 & \\text{1 week} & 0 \\\\ \\hline 3 & \\text{2 weeks} & 1 \\\\ \\hline 4 & \\text{3 weeks} & 6 \\\\ \\hline 5 & \\text{4 weeks} & 8 \\\\ \\hline 6 & \\text{2 months} & 7 \\\\ \\hline \\end{array}$$\n\na) Identify the independent variable in this experiment.\n\nb) Identify the dependent variable in this experiment.\n\nc) Write a hypothesis for this experiment.\n\nd) i. State two (2) other variables which would need to be controlled in this experiment.\n\nii. Explain why these variables need to be controlled.\n\ne) Discuss whether the results of the experiment support or negate your hypothesis.\n\nf) Describe two (2) modifications to improve the validity of this experiment."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "The National Waterbug Blitz is a citizen science program that monitors the health of waterways (rivers, streams, lakes and dams) in Australia. Participants identify and collect stream invertebrates. This data is used to provide a score for each site, known as SIGNALT.\n\na) Describe an appropriate method for collecting stream invertebrates.\n\nb) Populations of mayflies contribute to the SIGNALT score. Mayflies, such as the one shown below, are only found in areas of high water quality. State the term used for this kind of species.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-2-fig1.png\n\nc) i. State two (2) abiotic variables that could affect the stream invertebrates present at a particular site.\n\nii. State how both of these abiotic variables could be measured.\n\nThis chart shows SIGNALT data from one site near the mouth of the Don River in northern Tasmania for 13 years.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-2-fig2.png\n\nd) Describe the trends shown in the dataset with respect to the pollution status of the Don River.\n\ne) Explain the purpose of monitoring the same site over a long period."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "A student learned that some herbicides can affect the growth of tadpoles at a concentration of only a few mg/L.\n\nThe student wanted to test the following hypothesis:\n\nIncreasing concentrations of herbicide will result in decreased growth of the tadpoles in size.\n\nDesign a suitable laboratory experiment to test this hypothesis. Make sure you provide details of your experimental setup, independent and dependent variables, control treatment and replication."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "Foxgloves are a popular garden flower because of their large, brightly coloured flowers. They are an environmental weed in Tasmania. Numbers have increased considerably in the last five years, particularly in some areas of the state.\n\nLow-cost drones can be used to remotely assess populations of foxgloves. These surveys are normally conducted in summer.\n\na) Suggest a reason why the surveys are conducted in summer.\n\nb) Explain two (2) advantages of using drone surveys rather than other methods.\n\nc) Data from the surveys are used to help inform the control of foxgloves. Describe two (2) factors that would need to be taken into account when designing a survey to cover the whole of Tasmania."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "Two groups of students wanted to investigate the population of dandelion plants on their 100m x 50m school sports ground as shown in the diagram below. One group chose to use quadrats and count all the dandelions in each quadrat. The other used a transect from goal to goal and counted all the dandelions within the transect.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-5-fig1.png\n\na) Suggest a suitable quadrat size for this study.\n\nb) The first group of students decided to use 20 quadrats. Explain how the students should select where these quadrats are placed on the sports ground.\n\nc) Describe one (1) advantage and one (1) disadvantage of using the transect method for this study."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "The following diagram shows part of the Carbon Cycle concerning the formation of fossil fuels.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-6-fig1.png\n\na) Name the processes represented by the letters A, B, C and D.\n\nb) Describe one (1) other process not shown in the diagram which removes atmospheric carbon dioxide.\n\nc) Carbon and nitrogen are found both in the atmosphere and in living organisms. Outline the major differences in how plants obtain each of these elements."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "The following diagram shows an Antarctic marine food web.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-7-fig1.png\n\na) Identify one (1) producer in this food web.\n\nb) In the past, baleen whales were hunted extensively, almost to extinction in some cases. Describe one (1) effect on krill and one (1) effect on another species in the food web due to decreases in baleen whale populations.\n\nc) Using information from the food web, construct and label a food chain containing five (5) organisms.\n\nd) Using the laws of thermodynamics, explain why it is not possible to have a ‘super-predator’ that feeds on sperm whales and smaller toothed whales.\n\ne) Explain whether the food web shows an open or closed ecosystem."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "In a systems approach to ecology, feedback occurs when the outputs of a particular process affect the inputs. Both negative and positive feedbacks can occur in ecosystems.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-8-fig1.png\n\nIn the following two examples, identify the type of feedback that is occurring and explain what will happen in the system as time goes on.\n\na) Rabbits are herbivores and are preyed upon by foxes. Following a period of extended rainfall, there is an abundance of grass.\n\nType of feedback:\n\nExplanation:\n\nb) Methane, a potent greenhouse gas, is produced by microorganisms. Under warmer conditions microorganisms produce methane faster.\n\nType of feedback:\n\nExplanation:"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "a) Interactions between organisms of different species can be positive (+), neutral (0) or negative (-). In the table below, read the description of the interaction, identify the effect of the interaction on each species and state the type of interaction.\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Description} & \\text{Effect on species 1} & \\text{Effect on species 2} & \\text{Type of interaction} \\\\ \\hline \\text{Two animal species. Great white shark (species 1) eats Australian fur seal (species 2)} & & & \\\\ \\hline \\text{Two tree species. Native cherry (species 1) inserts its roots into the roots of blue gum (species 2) and extracts water} & & & \\\\ \\hline \\text{Two animal species. Blind pistol shrimp (species 1) makes a burrow. Goby (species 2) lives in the burrow and warns the shrimp when another organism approaches} & & & \\\\ \\hline \\text{After fire, two young tree species growing next to each other. White gum (species 1) and stringybark (species 2)} & & & \\\\ \\hline \\end{array}$$\n\nb) Consider the two Tasmanian waterbirds shown below, one of which is a specialist and the other a generalist.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-9-fig1.png\n\ni. Suggest which species is the specialist:\n\nii. Explain your choice with respect to visible features of the birds:\n\nc) Explain why two species cannot occupy the same ecological niche."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "The diagram below shows the pyramid of numbers for two different ecosystems:\n\n1. Rainforest ecosystem. The primary producers are trees, primary consumers are insects and secondary consumers are birds.\n\n2. Savannah ecosystem. The primary producers are grasses, primary consumers are antelopes and secondary consumers are lions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-10-fig1.png\n\na) i. Match the description of the ecosystem with the appropriate diagram.\n\nEcosystem A:\n\nEcosystem B:\n\nii. Justify your choice using the information provided.\n\nb) Explain what the pyramid of biomass might look like for both ecosystems. Sketches can be used in your answer."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "In 2013, Tasmanian devils were introduced to Maria Island as part of a plan to establish an ‘insurance population’ of healthy animals not infected with Devil Facial Tumour Disease (DFTD). No devils were present on Maria Island before the introduction.\n\nInitially, 15 Tasmanian devils were relocated from the mainland. Surveys of the number of devils were conducted every year. Data from these surveys are shown below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-11-fig1.png\n\na) State which portion of the graph,(A, B or C) represents exponential growth of the population.\n\nb) Estimate the approximate carrying capacity of the population.\n\nc) Explain the changes in the population of devils for the entire period shown on the graph."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "The Great Southern Reef (GSR) is an enormous series of reefs that extends around Australia’s southern coastline covering more than 70 000 km² from New South Wales to Western Australia and around Tasmania. The GSR is home to hundreds of unique species such as the weedy seadragon Phyllopteryx taeniolatus, see photo to right.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-12-fig1.png\n\nThe GSR is subject to many environmental influences, both natural and anthropogenic.\n\na) For each of the time periods provided, describe one (1) natural abiotic change affecting the ecosystem:\n\ni. Diurnal (daily)\n\nii. Seasonally (yearly)\n\niii. Irregularly\n\nb) Explain two (2) effects that diurnal or seasonal changes might have on the organisms living in the Great Southern Reef.\n\nc) Explain the concept of biodiversity with respect to the Great Southern Reef."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "The following diagram shows a representation of three types of forest in Tasmania.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-14-fig1.png\n\na) Referring to the diagram, describe two (2) differences between rainforest and dry sclerophyll forest.\n\nb) Fire regime has a major influence on forests in Tasmania. Explain how the frequency and severity of fires determines the distribution of the three forest types shown."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Habitat loss is the single biggest threat to biodiversity in Australia. Dark areas in the following map shows the loss of habitat for threatened species since the year 2000.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-16-fig1.png\n\na) Describe what is meant by the term ‘threatened species’.\n\nb) Explain two (2) ways in which habitat loss can negatively affect a species.\n\nc) Describe how climate change can increase habitat loss.\n\nd) State an introduced species in Australia and describe its impact in detail.\n\nSpecies:\n\nImpact:\n\ne) Describe two (2) control methods to eliminate or reduce populations of an invasive species."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "a) i. Explain the difference between renewable and non-renewable resources.\n\nii. Provide an example of each.\n\nEcosystem services can be divided into four categories: provisioning, regulating, supporting and cultural services.\n\nb) In the table below, define each of these categories (½ mark each) and provide one (1) specific example of a service from each category that could be provided by a forest (1 mark each).\n\n$$\\begin{array}{|l|l|l|}\\hline \\textbf{Category} & \\textbf{Definition} & \\textbf{Specific Forest Example} \\\\ \\hline \\text{Provisioning} & & \\\\ \\hline \\text{Regulating} & & \\\\ \\hline \\text{Supporting} & & \\\\ \\hline \\text{Cultural} & & \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "DDT (or dichlorodiphenyltrichloroethane) is a synthetic chemical compound that has been used widely as an insecticide to control pests in food crops. DDT washes from crops into rivers.\n\nA farmer applied DDT to their wheat crop. The diagram below shows the amounts of DDT found in different organisms in a nearby riverine ecosystem.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-19-fig1.png\n\na) Circle the correct four (4) characteristics of DDT in this system from the choices given below:\n\n1. Primary pollutant OR Secondary pollutant\n\n2. Point source of pollution OR Diffuse source of pollution\n\n3 Biodegradable OR Non-biodegradable\n\n4 Persistent OR Transient\n\nb) Explain the observation that fish-eating birds were found dead beside the river.\n\nc) Over time, the farmer found that they had to use increasing amounts of DDT to control the insect pests. Describe the process which is occurring.\n\nd) Outline two (2) alternatives to using DDT to control insect populations in food crops."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "The graph below shows the global production of fish from wild (capture) fisheries and aquaculture from 1950-2017.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2022-1-20-fig1.png\n\na) Estimate the increase in aquaculture production between 1990 and 2015. Show your working.\n\nb) Explain why capture fisheries have remained approximately constant since 1985.\n\nc) Aquaculture is predicted to expand to meet increased demand over the next 50 years. Identify two (2) environmental problems associated with aquaculture and suggest potential solutions for each.\n\nProblem 1:\n\nPotential Solution:\n\nProblem 2:\n\nPotential Solution:"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "Scientists were concerned about the levels of heavy metals, particularly lead, in sewage effluent released from a sewage treatment plant. They conducted an experiment using five (5) tanks containing water with different concentrations of lead. They placed 10 freshwater amphipods (a small type of crustacean) in each tank. The experiment’s results are shown in Table 1:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-1-fig1.png\n\nFigure 1: Close-up photo of a freshwater amphipod.\n\n$$\\begin{array}{|c|c|c|}\\hline \\textbf{Tank Number} & \\textbf{Lead concentration (mg/L)} & \\textbf{Number of amphipods alive after two days} \\\\ \\hline 1 & 0 & 9 \\\\ \\hline 2 & 0.01 & 10 \\\\ \\hline 3 & 0.02 & 9 \\\\ \\hline 4 & 0.10 & 1 \\\\ \\hline 5 & 0.20 & 0 \\\\ \\hline \\end{array}$$\n\nTable 1\n\na) Identify the independent variable in this experiment.\n\nb) Identify the dependent variable in this experiment.\n\nc) Write an appropriate hypothesis for this experiment.\n\nd) Explain whether this experiment has a control.\n\ne) Identify four (4) variables that the scientists would need to keep constant in the experiment.\n\nf) Explain one (1) problem that reduces the reliability or validity of this experiment."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "Every year in Tasmania since 1975, nocturnal spotlight surveys have been conducted by the State Government. Staff drive slowly along 10 km stretches of road at night shining powerful lights. They count and identify all the mammals that they see along the route.\n\nFigure 2 below shows the estimated number of brushtail possums from 2002 – 2020 recorded in these surveys, together with a linear trendline (dotted line).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-2-fig1.png\n\nFigure 2: Graph of the estimated number of brushtail possums (per km²).\n\nFigure source: Redrawn from Annual Statewide Spotlight Surveys Tasmania 2020/2021, DPIPWE 2021\n\na) Explain the purpose of this type of monitoring.\n\nb) Describe why it is important to use the same method every year.\n\nc) Suggest two (2) reasons why this method might not provide an accurate estimate of the numbers of animals.\n\nd) Referring to the data, describe the patterns in the numbers of brushtail possums over the period 2002 – 2020.\n\ne) Spotlight surveys are expensive and time-consuming. Suggest an alternative method that could be used to monitor the population density of brushtail possums."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "A group of students noticed that a tomato plant growing in a shady corner of a room was taller and yellower than a tomato plant growing on the window ledge. They formulated the following hypothesis:\n\n“Why are plants yellower and taller? It is colder and darker in the corner of the room.”\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-3-fig1.png\n\nFigure 3: Photo of two (2) tomato plants, highlighting their different appearances.\n\na) Identify two (2) reasons why this is not a valid hypothesis.\n\nb) Construct a valid hypothesis from the information given.\n\nc) Outline a laboratory experiment that could be used to test your hypothesis. Make sure that you include details of independent, dependent and controlled variables; replication; experimental procedure and data collection."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "A local council is proposing to build a mountain bike track through a forested ecosystem. Ecological consultants have told them they must undertake a baseline study.\n\na) State the importance of a baseline study.\n\nb) i. State one (1) example of a biotic variable and one (1) example of an abiotic variable that should be measured in the baseline study.\n\nBiotic:\n\nAbiotic:\n\nii. Explain how you would measure one (1) of the variables identified in item i."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "A student wanted to know how many snails were in her garden. She decided to use a capture-recapture study using small, numbered discs which she glued to the snails’ shells.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-5-fig1.png\n\nFigure 4: Close-up photo of a snail with a small, numbered disc on its shell.\n\na) State two (2) assumptions of a capture-recapture study.\n\nb) State an advantage of using a capture-recapture method rather than another method, such as direct counting.\n\nc) Explain how a capture-recapture study can be used to estimate the size of a population of organisms."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Figure 5 shows a representation of a soil food web:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-6-fig1.png\n\nFigure 5: Diagram of the soil food web, highlighting a variety of organisms.\n\nFigure source: Image adapted from USDA Natural Resources Conservation Service, Creative Commons 3.0\n\na) Explain what the arrows represent in the food web.\n\nb) Provide one (1) example of each of the following organisms:\n\ni. Producer:\n\nii. Organism in the third trophic level:\n\niii. Decomposer:\n\niv. Tertiary consumer:\n\nc) To control an outbreak of caterpillars, a farmer applied a large amount of pesticide which specifically affected the predatory arthropods in this food web. Describe two (2) changes that might occur in the ecosystem.\n\nd) Food chains are regularly taught in class. Explain why food webs are a better way of representing relationships between organisms.\n\ne) Explain why there is a maximum number of trophic levels in any food web."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "a) To supply water to a vineyard, the owner constructs a small dam. Six (6) months later, the owner notices it is full of waterweed. They introduce six (6) fast-growing fish (three (3) males and three (3) females) to eat the waterweed. The owner monitors the populations of waterweed and fish regularly over the next two (2) years. Using the axes in Figure 6 below, sketch the changes in both the population of waterweed and fish before and after the fish were introduced.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-7-fig1.png\n\nFigure 6: Graphs for sketching answer to Question 7 a).\n\nb) Outline how the term ‘carrying capacity’ applies to the fish population in the dam.\n\nc) Describe the changes that would occur if a predatory species of fish was introduced into the dam, using the concept of negative feedback."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "Figure 7 shows the nitrogen cycle for a terrestrial ecosystem.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-8-fig1.png\n\nFigure 7: Diagram of the nitrogen cycle for a terrestrial ecosystem, highlighting A – C.\n\nFigure source: Modified from United States Geological Survey, Creative Commons 3.0\n\na) State the identity of the chemical compound A.\n\nb) State the process occurring at C.\n\nc) Describe why process B is required for plants.\n\nd) Antibiotics are widely used in some countries to kill certain types of bacteria and promote animal growth. Explain what effect these antibiotics might have on the nitrogen cycle if they pass into the environment."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Tree hollows are very important habitats for many Tasmanian animals. Table 2 provides information about some animals which use hollows in blue gums:\n\n$$\\begin{array}{|l|c|l|}\\hline \\textbf{Name} & \\textbf{Body Size (cm)} & \\textbf{Diet} \\\\ \\hline \\text{Little forest bat} & \\text{4-5} & \\text{Flying insects – moths, beetles, flies} \\\\ \\hline \\text{Louse fly} & \\text{1-2} & \\text{Blood of birds and mammals} \\\\ \\hline \\text{Musk lorikeet} & \\text{21-23} & \\text{Nectar} \\\\ \\hline \\text{Ring-tailed possum} & \\text{30-35} & \\text{Eucalyptus leaves from a range of species} \\\\ \\hline \\text{Sugar glider} & \\text{12-21} & \\text{Eucalyptus sap, honeydew, insects, eggs, baby birds, lizards} \\\\ \\hline \\text{Swift parrot} & \\text{23-26} & \\text{Nectar} \\\\ \\hline \\end{array}$$\n\nTable 2\n\na) From the information given, identify one (1) generalist and one (1) specialist.\n\nGeneralist:\n\nSpecialist:\n\nb) Using two (2) species from the table, describe the concept of niche overlap and interspecific competition.\n\nc) Describe one (1) other type of interspecific relationship shown by the animals in the table.\n\nd) Little forest bats hibernate in winter, where they go into a dormant state to conserve energy. Suggest a reason for this behaviour."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "Tasmania has some unique and diverse ecosystems. Table 3 shows the biomass in different trophic levels in two (2) of these ecosystems.\n\n$$\\begin{array}{|l|l|c|l|c|}\\hline \\textbf{Trophic Level} & \\textbf{Marine Ecosystem: Organism} & \\textbf{Biomass (g/m}^{-2}\\textbf{)} & \\textbf{Forest Ecosystem: Organism} & \\textbf{Biomass (g/m}^{-2}\\textbf{)} \\\\ \\hline \\text{Producers} & \\text{Phytoplankton} & 4 & \\textit{Eucalyptus}\\text{ spp.} & 585 \\\\ \\hline \\text{Primary Consumer} & \\text{Zooplankton} & 8 & \\text{Insects} & 77 \\\\ \\hline \\text{Secondary Consumer} & \\text{Small fish} & 12 & \\text{Insectivores} & 12 \\\\ \\hline \\text{Tertiary Consumer} & \\text{Large fish} & 16 & \\text{Tasmanian devil} & 1.1 \\\\ \\hline \\end{array}$$\n\nTable 3\n\na) State the ultimate source of energy for each ecosystem.\n\nb) Describe how energy is captured and stored in one (1) of the ecosystems.\n\nc) Construct labelled pyramids of biomass for both ecosystems in the space below.\n\nd) Explain how both of these two (2) ecosystems can be sustainable with such large differences in producer biomass."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "Figure 9 shows the course of the River Derwent in southern Tasmania from Lake St. Clair to the sea in Hobart. Four (4) different locations along the course of the river are shown. Salt water from the sea extends as far as Murphy’s Flat.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-12-fig1.png\n\nFigure 9: Diagram of the River Derwent course from Lake St. Clair to the sea in Hobart.\n\na) Describe one (1) seasonal abiotic change that would be the same at locations A and D.\n\nb) Describe one (1) seasonal abiotic change that would be different at locations A and D.\n\nc) Explain which location (A, B, C or D) would be the most challenging for aquatic organisms to live in."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "a) In Table 4, identify the type of biodiversity shown in each image and provide a definition. Two (2) answers have been provided for you:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-13-fig1.png\n\nTable 4: Table for entering information about three (3) biodiversity types to answer Question 13 a).\n\nb) Explain how habitat loss or degradation can reduce genetic diversity."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "Fallow deer were introduced to Tasmania from Europe in the 1830s. They feed on grasses, herbs and shrubs in close proximity to cover. In 2019, their population in the state was estimated to be about 54 000. This number could increase to more than 200 000 within 10 years if no control measures are taken.\n\na) Explain why fallow deer have thrived in Tasmania.\n\nb) Describe negative effects that fallow deer might have on native Tasmanian plants and animals.\n\nc) Evaluate one (1) method to reduce the impact of fallow deer in Tasmania."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Ecosystems provide humans with goods and services. One example of an ecosystem is shown in Figure 11 below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-16-fig1.png\n\nFigure 11: Diagram of an ecosystem, with various features highlighted.\n\nFigure source: Wikimedia Commons\n\na) Describe three (3) ecosystem services provided by this ecosystem.\n\nb) Explain how cultural services might be disrupted by the construction of a road through this ecosystem."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "To boost agricultural productivity, farmers often use superphosphate fertilisers which they spread mechanically over their fields. Phosphate from these activities can be washed from the soil by heavy rain events into waterways such as ponds and rivers.\n\na) State whether superphosphate is a pollutant or a contaminant in both the soil and the water.\n\nIn soil:\n\nIn water:\n\nb) Complete Table 6 for phosphate in the waterways by circling the correct answer:\n\n$$\\begin{array}{|l|c|}\\hline \\textbf{Property} & \\textbf{Answer} \\\\ \\hline \\text{Point source} & \\text{YES / NO} \\\\ \\hline \\text{Biodegradable} & \\text{YES / NO} \\\\ \\hline \\text{Persistent} & \\text{YES / NO} \\\\ \\hline \\text{Biomagnification} & \\text{YES / NO} \\\\ \\hline \\end{array}$$\n\nTable 6\n\nc) Explain the effects of phosphate on aquatic organisms once it enters the waterway.\n\nd) Pesticides such as neonicotinoids are also used on agricultural land. Describe the similarities and differences between superphosphate and pesticides in their interactions with the ecosystem and effects on organisms."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "Orange roughy is a small fish that lives in cold, deep (180 – 1800 m) waters around the world including the seamounts south of Tasmania. Orange roughy can live to be more than 200 years old. Figure 12 shows global catches of orange roughy around the world.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-19-fig1.png\n\nFigure 12: Graph of global catches of orange roughy (tonnes).\n\nFigure source: Fisheries and Agricultural Organization of the United Nations\n\na) With reference to Figure 12, explain the changes in the catches of orange roughy over the period shown.\n\nb) Outline two (2) strategies to make wild capture fisheries more sustainable."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Aquaculture is regarded as a vital contributor to human food production. However, there have been many concerns about the environmental effects of marine aquaculture. One proposed solution is the use of land-based recirculating aquaculture systems such as that shown in Figure 14 below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-21-fig1.png\n\nFigure 14: Diagram of a land-based recirculating aquaculture system.\n\nFigure source: Wikimedia Commons\n\nEvaluate the use of land-based aquaculture as a sustainable alternative to marine aquaculture."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "External exam",
+     "problem": "Tasmania has more than 680 species listed as ‘Threatened’ under the Tasmanian Threatened Species Protection Act 1995.\n\na) Explain how providing legal protection may help protect an endangered species.\n\nTwo (2) of the species protected are the graveside leek orchid and the swift parrot. Details of these species are shown in Table 7:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2023-1-22-fig1.png\n\nTable 7: Table of information about the graveside leek orchid and the swift parrot.\n\nb) Explain the advantages and disadvantages of using protected areas or reserves for each species."
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "Local councils in Tasmania often conduct controlled management burns in autumn or winter. A class of environmental science students noticed that some species of plants appear to be more abundant in the years following these burns. They were each asked to develop a hypothesis to explain the observations. Four of the students’ hypotheses are given in Table 1.\n\na) For each hypothesis in Table 1, state whether it is valid or not and explain your decision.\n\n$$\\begin{array}{|l|c|l|}\\hline \\textbf{Hypothesis} & \\textbf{Valid (Y/N)} & \\textbf{Explanation} \\\\ \\hline \\text{Fire makes plants grow better.} & & \\\\ \\hline \\text{Why do plants grow better after a burn? Because there are more nutrients available.} & & \\\\ \\hline \\text{Burns in autumn and winter make plants grow better than burns in spring.} & & \\\\ \\hline \\text{Smoke water increases seed germination in }\\textit{Banksia}\\text{ species.} & & \\\\ \\hline \\end{array}$$\n\nTable 1\n\nb) Some of the students collected data on the number of plants in different burned areas. Describe two (2) potential issues that might affect the validity or reliability of their results."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "Black soldier flies convert kitchen scraps into high quality protein and fat to feed to other animals. Scientists are researching ways to decrease the hatching time of fly eggs to increase efficiency in production. The results of their experiment are shown in Figure 1.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-2-fig1.png\n\nFigure 1: Graph of number of days until egg hatching of soldier flies.\n\nFigure source: Adapted from Chia et al. (2018), PLoS One 13(11)\n\na) Summarise the results of their experiment.\n\nb) i. Using Figure 1, circle one (1) potentially anomalous (unexpected or strange) result in the data.\n\nii. Describe how you could determine if a particular result was anomalous.\n\nc) i. Identify one (1) problem with the way the researchers have displayed their data.\n\nii. Describe a better method of displaying the data.\n\nd) Suggest a hypothesis that the researchers were testing.\n\ne) Explain the importance of controlling two (2) other variables in the experiment."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "Two students have decided to investigate which wavelength (colour) of light makes cucumber plants grow faster. They have two lights, one producing blue light and the other producing red light. One student takes the red light home with a cucumber plant, while the other student takes the blue light home with another cucumber plant. After two weeks they bring their plants back to the laboratory and measure the length of the stem. The plant grown with blue light measures 15 cm, while the plant grown with red light measures 10 cm.\n\na) The students conclude that blue light makes cucumber plants grow faster. Describe how one (1) problem with this experiment could affect the validity of the results.\n\nb) Using dot points, propose a better design to investigate the effect of light colour on the growth of cucumber plants.\n\nc) Explain whether this experiment has a control treatment."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "Tasmanian devils have been suffering from Devil Facial Tumour Disease (DFTD) for the past 25–30 years. The disease was first discovered on the east coast of Tasmania in 1996. The disease is fatal and infected animals can pass the disease on to uninfected animals. Since 1996, scientists and volunteers have used traps such as the one shown in Figure 3 to conduct surveys at locations all around Tasmania.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-5-fig1.png\n\nFigure 3: Photograph of a Tasmanian devil emerging from a trap.\n\nFigure source: https://www.abc.net.au/news/2015-12-15/captive-bred-tasmanian-devil-program-loses-a-quarter-of-release/7028318\n\na) Suggest a reason for conducting surveys of Tasmanian devils all over Tasmania.\n\nb) Discuss two (2) ethical issues involved with surveys of Tasmanian devils."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Figure 4 shows a representation of the carbon cycle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-6-fig1.png\n\nFigure 4: Diagram of the carbon cycle\n\nFigure source: Adapted from USGS, no copyright\n\na) State the identity of the following:\n\nProcess A:\n\nProcess B:\n\nb) The majority of atmospheric carbon is in the form of carbon dioxide. State the identity of another form of atmospheric carbon.\n\nc) Explain why Process C is bi-directional – involving both carbon moving from the atmosphere into the ocean and moving from the ocean into the atmosphere.\n\nd) Discuss the similarities and differences between the carbon cycle and other biogeochemical cycles such as the nitrogen or phosphorus cycles."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "A simplified version of a coral reef food web is shown in Figure 5.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-7-fig1.png\n\nFigure 5: Diagram of a coral reef food web.\n\nFigure source: Created from various sources on Wikimedia Commons CC-SA 4.0\n\na) State two (2) primary producers shown in the food web.\n\nb) Identify the following from the food web.\n\nOne (1) example of a 1st order consumer:\n\nOne (1) example of a 3rd order consumer:\n\nc) The source of the detritus in the food web is not shown. Explain where this material comes from.\n\nd) Explain why it is not possible to provide a single trophic order for the tiger shark.\n\ne) Fishing on coral reefs targets larger fish including sharks and barracuda as well as reef squid. Explain the effects of removing most of these individuals on the rest of the ecosystem.\n\nf) Discuss whether the food web shown requires external inputs of both matter and energy."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "Macquarie Island is a subantarctic island about 1500 km southeast of Tasmania. It is home to large populations of seabirds, penguins and seals. European rabbits and cats were both introduced to Macquarie Island in the 1800s. The cats ate the rabbits and also ate seabirds. An eradication program killed the last cat in 2001. Figure 6 shows an estimate of the population of rabbits from 1984–2006.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-8-fig1.png\n\nFigure 6: Graph of rabbit numbers (thousands) on Macquarie Island.\n\nFigure source: Adapted from data in Bergstrom et al. (2009), Journal of Applied Ecology 46: 73-81\n\na) Estimate the equilibrium population of rabbits before cats were eradicated in 2001.\n\nb) Explain one (1) reason that the population of rabbits fluctuated above or below this equilibrium level between 1984 and 1998.\n\nc) State the type of population growth that the rabbits showed from 2001–2006.\n\nd) i. On the graph (Figure 7) sketch how the population of rabbits might change over the following 10 years from 2007–2017.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-8-fig2.png\n\nFigure 7: Graph for sketching your answer to Question 8 d).\n\nii. Explain the shape of your graph with respect to the ecology of the rabbit."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Figure 8 shows the pyramid of numbers and the pyramid of biomass for a grassland ecosystem.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-9-fig1.png\n\nFigure 8: Pyramids of numbers and biomass for a grassland ecosystem diagram.\n\na) State the energy source for the ecosystem.\n\nb) Explain why both of these pyramids are misleading in terms of their representation of the ecosystem.\n\nc) Sketch a pyramid of energy for the grassland ecosystem.\n\nFigure 9 shows the pyramid of numbers for a forest ecosystem which has the form of a spindle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-9-fig2.png\n\nFigure 9: Pyramid of numbers for a forest ecosystem diagram.\n\nd) Although the pyramid of numbers for the grassland and forest ecosystem are different, explain why the pyramid of energy for both ecosystems must be similar."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "Arc-eye hawkfish exist in three different colour forms as shown in Figure 10 – dark (A), light (C) and intermediate (B). Figure 10 shows the density of the different colour forms along one particular axis of resource use.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-10-fig1.png\n\nFigure 10: Graph of resource use of different colour forms of arc-eye hawkfish.\n\nFigure source: Adapted from Whitney et al. (2018), Ecosphere 9 e02015 CC-BY 3.0\n\na) State the term used to describe the range of conditions in which a species is found.\n\nb) State the type of relationship that occurs between the different colour forms of the arc-eye hawkfish.\n\nc) Explain how all the different forms of the arc-eye hawkfish can live in the same habitat."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "The Tarn Shelf is in Mount Field National Park in southern Tasmania at an altitude of more than 1000 m. The ecosystem consists of a patchwork of small lakes, alpine grassland and short (<2 m tall), stunted conifers (Figure 11).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-11-fig1.png\n\nFigure 11: View of Tarn Shelf in Mount Field National Park.\n\nFigure source: Brendan Heatley-Hart CC-SA 4.0\n\na) Describe how one (1) abiotic factor will change on a daily basis on the Tarn Shelf.\n\nb) Explain which seasonal abiotic change will have the greatest influence on the Tarn Shelf."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "Table 2 shows some population characteristics of selected Tasmanian species of animal and plant.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\textbf{Species} & \\textbf{Population size} & \\textbf{Number of offspring per year} & \\textbf{Life Span (years)} & \\textbf{Only breeds in Tasmania (Y/N)} \\\\ \\hline \\text{Orange-bellied parrot} & \\text{<100} & \\text{3-5} & 10 & \\text{Y} \\\\ \\hline \\text{Humpback whale} & \\text{60 000} & \\text{0.5-1} & \\text{80-90} & \\text{N} \\\\ \\hline \\text{Blue gum} & \\text{>1 000 000} & \\text{>1000} & \\text{>200} & \\text{N} \\\\ \\hline \\text{Forty-spotted pardalote} & \\text{1500} & \\text{3-5} & \\text{3-5} & \\text{Y} \\\\ \\hline \\end{array}$$\n\nTable 2\n\na) On the basis of this information, rank these species from most endangered (1) to least endangered (4).\n\nOrange-bellied parrot:\n\nHumpback whale:\n\nBlue gum:\n\nForty-spotted pardalote:\n\nb) State one (1) other factor that can affect the extinction risk of an organism.\n\nc) Explain one (1) type of biodiversity that is not shown in Table 2."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "External exam",
+     "problem": "The National Council for Fire and Emergency Services (AFAC) produces seasonal bushfire outlooks each year. Figure 15 shows the bushfire risk across Australia for Summer 2023.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-15-fig1.png\n\nFigure 15: Diagram of seasonal bushfire risk in Australia for Summer 2023.\n\nFigure source: Modified from AFAC CC-BY 4.0\n\nb) Explain how the changes in the frequency of bushfires affects the type of forest present in different parts of Tasmania."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Cane toads were introduced into Queensland from tropical South America in 1935 to control beetles in sugarcane fields. Eggs, tadpoles and adult cane toads are all toxic.\n\nSince their introduction, cane toads have spread from Queensland into parts of the Northern Territory, New South Wales and Western Australia.The life cycle of the cane toad is shown in Figure 16.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-16-fig1.png\n\nFigure 16: Diagram of the life cycle of cane toads.\n\nFigure source: Adapted from Wikimedia Commons CC-SA 4.0\n\na) Describe two (2) possible impacts cane toads might have on Australian biodiversity.\n\nb) Explain why native predators have not been able to control cane toads.\n\nc) Explain why cane toads are not likely to establish breeding populations in Tasmania."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "External exam",
+     "problem": "Pecten fumatus (scallops) are a popular catch, particularly in the D’Entrecasteaux Channel between Bruny Island and mainland Tasmania. Fisheries scientists have conducted regular surveys of scallop numbers since 2005 – shown in Figure 17. The fishery was closed in 2011 and has not reopened since.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-17-fig1.png\n\nFigure 17: Scallop density in the D’Entrecasteaux Channel 2005–2022.\n\nFigure source: Redrawn from data in Ewing et al. (2022)\n\na) Estimate the approximate density of scallops in 2007.\n\nb) Explain why the scientists closed the fishery in 2011.\n\nc) If the fishery was reopened, suggest two (2) methods that could be used to ensure sustainable catches."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Two types of rat poison are available in Australia known as First Generation (FGARs) and Second Generation (SGARs). Rats that have been poisoned can be eaten by predatory animals, particularly birds of prey. Owls will usually eat the rat whole, while other birds of prey often avoid parts of the rat with high concentrations of poison, such as the gut.\n\nTable 3 shows a summary of the two types of poison.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\textbf{Type of poison} & \\textbf{Number of doses needed} & \\textbf{Kills other vertebrates (Y/N)} & \\textbf{Found in owl droppings (Y/N)} & \\textbf{Found in fish tissue (Y/N)} \\\\ \\hline \\text{FGAR} & \\text{multiple} & \\text{Y} & \\text{N} & \\text{N} \\\\ \\hline \\text{SGAR} & \\text{one} & \\text{Y} & \\text{Y} & \\text{Y} \\\\ \\hline \\end{array}$$\n\nTable 3\n\na) Based on the information given, suggest which type of rat poison bioaccumulates.\n\nb) Explain why SGARs might be a particular problem for owls.\n\nc) Fish do not eat rats. Explain how rat poison can be found in fish tissue.\n\nd) Describe one (1) potential alternative to using rat poison."
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "External exam",
+     "problem": "Saltmarshes are unique environments which are covered with seawater during the high tide and exposed to the air at low tide. Figure 20 shows a representation of some of the ecosystem services provided by saltmarshes.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-21-fig1.png\n\nFigure 20: Diagram showing ecosystems services provided by saltmarshes.\n\nFigure source: Modified from Hudson et al. (2021) CC-BY 4.0\n\na) State two (2) regulating services provided by saltmarshes.\n\nb) Describe one (1) difference and one (1) similarity between the ecosystem services provided by a saltmarsh ecosystem and a forest ecosystem.\n\nSimilarity:\n\nDifference:\n\nc) One important group of ecosystem services is missing from the diagram in Figure 20. Identify this group and explain why it is important."
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "External exam",
+     "problem": "Household liquid waste in Australia is normally treated in sewage treatment plants. However, during heavy rain, the extra storm water flows through the same pipe system and the total amount of liquid can overflow. The mix of storm water and household waste will then flow untreated into the environment (Figure 21).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2024-1-22-fig1.png\n\nFigure 21: Diagram showing waste water system.\n\nFigure source: Modified from Wikimedia Commons CC-SA 4.0\n\na) Circle four (4) correct terms for this type of pollution from the following list.\n\nPERSISTENT / BIODEGRADABLE / PRIMARY / INORGANIC / DIFFUSE SOURCE / SECONDARY / POINT SOURCE / SYNTHETIC / ORGANIC\n\nb) Describe what will happen to the Biological Oxygen Demand (BOD) downstream of the outflow.\n\nc) Explain two (2) other negative effects of the sewage spill."
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "Scientists are interested in how drought conditions affect the survival of eucalyptus seedlings in a certain region. In a typical year, the region receives approximately 600 mm of rainfall. Recently, rainfall dropped to 180 mm during summer with long dry spells and higher-than-average temperatures.\n\nScientists are planning a laboratory experiment to examine how drought conditions affect the survival of eucalyptus seedlings. They propose the hypothesis:\n\nLower rainfall reduces the survival of eucalyptus seedlings.\n\na) Identify the:\n\ni. Independent variable (IV):\n\nii. Dependent variable (DV):\n\nb) Describe an appropriate control group that could be used in this experiment.\n\nc) List four (4) variables that should be controlled in this experiment.\n\nd) Discuss one (1) limitation of a laboratory experiment in terms of two (2) of the controlled variables.\n\nControlled variable 1:\n\nControlled variable 2:"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "External exam",
+     "problem": "A group of Environmental Science students conducted a field experiment to investigate how different types of fertiliser affect the growth of barley. They planted 60 barley seedlings in identical plots of soil. The seedlings were divided into three groups of 20.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-2-fig1.png\n\nFigure 1: Image of a typical mature barley crop.\n\nFigure source: https://www.farminguk.com/news/two-new-barley-plant-genes-discovered_36541.html\n\n• Group A received organic fertiliser (composted cow manure)\n\n• Group B received synthetic fertiliser (Nitrogen Phosphorus Potassium (NPK) blend)\n\n• Group C received no fertiliser.\n\nAll plots were equally spaced and received the same amount of water and sunlight. The experiment ran for 8 weeks, and plant height was measured weekly.\n\na) State the independent and dependent variables.\n\nIV:\n\nDV:\n\nb) Construct a valid hypothesis for this experiment.\n\nc) Describe two (2) features of the experimental design that make this a good scientific experiment for valid results.\n\nd) Explain two (2) possible improvements to the experimental design."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "Salvinia molesta is an invasive aquatic plant. It floats on the surface of water and can form dense mats that take over waterways and reduce water quality.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-3-fig1.png\n\nFigure 2: Salvinia molesta (left) and a wetland covered over by Salvinia molesta (right).\n\nFigure source: https://plants.ces.ncsu.edu/plants/salvinia-molesta/\n\nThe Peel-Harvey Estuary in Western Australia has experienced rapid spread of S. molesta. Researchers used quadrat sampling across 10 estuary sites to assess the impact of S. molesta on native aquatic plant biodiversity. S. molesta was present at 5 estuary sites (Sites 1 to 5). S. molesta was not present at 5 sites (Sites 6 to 10).\n\nTable 1 shows the mean (average) number of species found at each of the ten sites.\n\n$$\\begin{array}{|l|c|l|c|}\\hline \\multicolumn{2}{|c|}{\\textit{Salvinia molesta}\\text{ was present}} & \\multicolumn{2}{c|}{\\textit{Salvinia molesta}\\text{ was not present}} \\\\ \\hline \\text{Wetland site} & \\text{Mean number of native aquatic plant species} & \\text{Wetland site} & \\text{Mean number of native aquatic plant species} \\\\ \\hline \\text{Site 1} & 3 & \\text{Site 6} & 7 \\\\ \\hline \\text{Site 2} & 2 & \\text{Site 7} & 6 \\\\ \\hline \\text{Site 3} & 4 & \\text{Site 8} & 8 \\\\ \\hline \\text{Site 4} & 3 & \\text{Site 9} & 7 \\\\ \\hline \\text{Site 5} & 2 & \\text{Site 10} & 6 \\\\ \\hline \\end{array}$$\n\nTable 1: Mean (average) number of species at estuary sites.\n\na) State the sites that showed the greatest number of aquatic plant species with and without S. molesta.\n\ni. With:\n\nii. Without:\n\nb) List four (4) abiotic factors that the researchers are likely to have measured at each site.\n\nc) Explain two (2) reasons for the use of a quadrat sampling technique for this study.\n\nd) Evaluate if the researchers should, based on this study alone, conclude that the presence of S. molesta reduces the native aquatic plant diversity.\n\ne) Outline how additional information could be gained about the spread of S. molesta in the 120 km² Peel-Harvey Estuary."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "The brush-tailed rock-wallaby (Petrogale penicillata) is a shy, nocturnal marsupial found in rocky outcrops and escarpments in eastern Australia.\n\nEcologists undertook a capture-mark-recapture study in a national park in New South Wales. Before a fox control program, they estimated the rock-wallaby population to be 130.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-4-fig1.png\n\nFigure 3: Brush-tailed rock-wallaby.\n\nFigure source: NSW National Parks and Wildlife Service, www.nationalparks.nsw.gov.au (photograph brush-tailed-rock-wallaby-02.jpg)\n\na) State the term for data collected before any management action.\n\nb) Explain why it is important to establish the population size of the brush-tailed rock-wallaby prior to the introduction of a fox control program.\n\nc) Evaluate the positive, negative and ethical considerations when conducting multiple recapture sessions."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "An individual species can benefit another species (+), harm another species (-), or have no effect (o) on another species.\n\na) In Table 2, two (2) different species interactions are provided. Complete the table by stating the type of interaction between Species A and Species B.\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\textbf{Species Interactions} & \\textbf{Effect on Species A} & \\textbf{Effect on Species B} & \\textbf{Type of Relationship} \\\\ \\hline \\textbf{Species A: }\\text{European rabbit (}\\textit{Oryctolagus cuniculus}\\text{)}\\ \\textbf{Species B: }\\text{Common brushtail possum (}\\textit{Trichosurus vulpecula}\\text{)} & - & - & \\\\ \\hline \\textbf{Species A: }\\text{Dog tapeworm (}\\textit{Echinococcus granulosus}\\text{)}\\ \\textbf{Species B: }\\text{Dingo (}\\textit{Canis lupus dingo}\\text{)} & + & - & \\\\ \\hline \\end{array}$$\n\nTable 2: Species interactions.\n\nb) Describe the interaction between:\n\ni. The European rabbit (O. cuniculus) and the common brushtail possum (T. vulpecula).\n\nii. The dog tapeworm (E. granulosus) and the dingo (C. lupis).\n\nc) Outline an example of two (2) species that demonstrate a commensalism interaction."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Kati Thanda-Lake Eyre, located in northern South Australia, is Australia’s largest salt lake and lies below sea level. The lake floods infrequently. The following food web represents a simplified aquatic food web for Kati Thanda-Lake Eyre.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-6-fig1.png\n\nFigure 4: Aquatic food web for Kati Thanda-Lake Eyre.\n\na) Identify the following in the food web:\n\ni. A producer:\n\nii. A herbivore:\n\niii. A second-order consumer:\n\niv. The maximum number of trophic levels:\n\nb) Identify a group of organisms that is not included in this food web.\n\nc) Construct a food chain with at least four (4) trophic levels from the food web.\n\nd) Construct below a labelled pyramid of energy for the Kati Thanda-Lake Eyre aquatic ecosystem.\n\ne) Discuss potential differences between a pyramid of energy and a pyramid of biomass for the Kati Thanda-Lake Eyre aquatic ecosystem.\n\nf) Discuss reasons why this inland saltwater ecosystem has fewer trophic levels than a tropical marine reef ecosystem."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "Phosphorus is an essential component in living organisms. The following diagram depicts the phosphorus cycle for a natural area, away from human interference.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-7-fig1.png\n\nFigure 5: Phosphorus cycle in natural area.\n\nFigure source: https://thescienceway.blogspot.com/2014_09_01_archive.html\n\na) State two (2) inputs of phosphates into the soil.\n\nb) State two (2) outputs of phosphates from soils.\n\nc) If a phosphorus cycle diagram was depicted for an agricultural area where large scale crops such as wheat are grown:\n\ni. State one (1) likely additional input of phosphates into the soil.\n\nii. State one (1) likely additional output of phosphates from the local ecosystem.\n\nd) Describe two (2) similarities and two (2) differences between the phosphorus cycle and the nitrogen cycle."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "The European honeybee (Apis mellifera), an introduced species, and the green carpenter bee (Xylocopa aerata), a native and endangered species, are both pollinators and inhabit Kangaroo Island in South Australia. Their characteristics are shown in Table 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-8-fig1.png\n\nFigure 6: European honeybee (left) and green carpenter bee (right).\n\nFigure source: edis.ifas.ufl.edu; https://www.wheenbeefoundation.org.au/news-events/buzz/the-green-carpenter-bee/\n\n$$\\begin{array}{|l|l|l|}\\hline \\textbf{Characteristic} & \\textbf{European honeybee (}\\textbf{\\textit{Apis mellifera}}\\textbf{)} & \\textbf{Green carpenter bee (}\\textbf{\\textit{Xylocopa aerata}}\\textbf{)} \\\\ \\hline \\text{Social structure} & \\text{Highly social (lives in colonies)} & \\text{Solitary} \\\\ \\hline \\text{Reproductive rate} & \\text{High (multiple queens, swarming)} & \\text{Low (few offspring per season)} \\\\ \\hline \\text{Foraging} & \\text{Many plant species} & \\text{Specific native plant species} \\\\ \\hline \\text{Nesting behaviour} & \\text{Cavities in trees, walls, or hives} & \\text{Tunnels in soft, dead wood} \\\\ \\hline \\text{Habitat and climate} & \\text{Urban, rural, wild; temperate to warm climates} & \\text{Dry bushland; temperate to warm climates} \\\\ \\hline \\end{array}$$\n\nTable 3: Characteristics of European honeybee and green carpenter bee.\n\na) State which of the two (2) species is the specialist.\n\nb) State which of the two (2) species has the greatest zone of tolerance.\n\nc) Discuss the extent to which the green carpenter bee and the European honeybee compete for resources.\n\nd) Using the niche concept, evaluate the effect of the European honeybee on the green carpenter bee."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "Over the past twenty years the number of galahs (Eolophus roseicapilla) has increased in the grassland and woodland areas of Tasmania from a low initial population. These areas have plenty of dead and dying trees that provide nest hollows, as well as paddocks that provide grass seeds for food. The extension of the galah’s range and increase in population may be a result of global warming.\n\na) On the axes in Figure 7 draw and label a graph of the likely population of the galah over the last 20 years and then into the future as the population reaches carrying capacity.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-9-fig1.png\n\nFigure 7: Galah population in Tasmania over time.\n\nb) State the term used to describe the shape of your graph.\n\nc) In recent years the number of raptors (birds of prey) such as eagles and hawks has increased. Explain why this is a good indicator of healthy ecosystems."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "The Tarkine is located in a high rainfall part of Tasmania and incorporates a variety of ecosystems including coastal areas, sedge, wet sclerophyll, mixed forests and one of the largest temperate rainforest systems in the world.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-11-fig1.png\n\nFigure 8: Image of Tasmania showing Tarkine region (left) and photo of Huon pine growing on a riverbank (right).\n\nFigure source: https://www.roamingdownunder.com/tarkine.html; https://www.huonpine.com/huon-pine-in-the-flesh/ (photo courtesy of Jill Smith Salamanca Images)\n\nHuon pines are found within the Tarkine. They are slow growing and some Huon pines are estimated to be thousands of years old. They are drought sensitive and bushfires usually result in tree death.\n\na) Describe two (2) likely reasons why older Huon pines are usually found along riverbanks within rainforest areas.\n\nb) Discuss the effect of fire frequency on the distribution of forest types in the Tarkine.\n\nc) Outline why protecting rainforests containing Huon pine is considered important, in terms of forest regeneration."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "Salvinia molesta is a declared aquatic weed in Australia. The Salvinia weevil (Cyrtobagous salviniae) was first introduced to Australia in the 1980s as a biological control for S. molesta. Testing has shown that there are no known negative ecological impacts of the Salvinia weevil in Australia. The main concern with the introduction of the Salvinia weevil is that it is less effective when water temperatures are below 20°C.\n\nTable 4 shows the average monthly surface water temperature at a site where there has been a new S. molesta outbreak.\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep} & \\text{Oct} & \\text{Nov} & \\text{Dec} \\\\ \\hline \\text{Avg Temp (°C)} & 25 & 25 & 23 & 21 & 18 & 14 & 13 & 14 & 16 & 18 & 20 & 23 \\\\ \\hline \\end{array}$$\n\nTable 4: Site average monthly surface water temperature.\n\na) Using the data, state one (1) month when the Salvinia weevil would be effective.\n\nThe most effective approach to control S. molesta is an Integrated Weed Management approach. This approach combines biological control together with other methods after considering site specific environmental characteristics and infestation levels.\n\nb) Describe two (2) other methods that could be utilised in removing S. molesta in an Integrated Weed Management approach.\n\nc) For one (1) of your selected methods, discuss any potential negative environmental impacts of its use."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "External exam",
+     "problem": "The Australian Institute of Marine Science has been monitoring mass coral bleaching throughout the Great Barrier Reef since the early 1980s.\n\nExplain how climate change and the associated mass coral bleaching affects the three (3) types of biodiversity (genetic, species and ecosystem) in the Great Barrier Reef.\n\na) Genetic biodiversity\n\nb) Species biodiversity\n\nc) Ecosystem biodiversity"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Ecosystem services are the benefits that humans derive from natural ecosystems and are categorised into provisioning services, regulating services, cultural services and supporting services.\n\na) Intensive farming practices lead to soil degradation and reduced crop yields.\n\ni. State an ecosystem service and its category that is being disrupted due to reduced crop yields.\n\nEcosystem service:\n\nEcosystem category:\n\nii. Discuss one (1) supporting service that is being disrupted and how this could affect long-term agricultural productivity.\n\nb) A local council restored a riverbank for walking trails and birdwatching. Explain how this riverbank restoration enhances cultural services."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Researchers studying mercury contamination among the Yanomami Indigenous people in the Amazon collected hair samples from 300 individuals along the Mucajaí River. The region is heavily impacted by illegal gold mining which releases mercury into the rivers that the Yanomami use. The Yanomami diet relies heavily on fish. The results showed that 84% of those tested had mercury levels at or above the safe limit of 2 µg/g and 10.8% had levels above 6 µg/g, which is considered dangerous. Researchers concluded that the primary pathway of mercury exposure is through eating fish, not drinking water.\n\na) State the term that refers to the increasing mercury levels within an individual over time.\n\nb) Explain why some individuals may have had a much higher mercury level than others.\n\nThe researchers found that larger, carnivorous fish such as catfish had significantly more mercury than smaller, herbivorous fish species.\n\nc) Name and explain the processes leading to this finding.\n\nName:\n\nExplain:"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "External exam",
+     "problem": "A bloom caused by the microalgae Karenia mikimotoi has been spreading along South Australia’s southern coast since March 2025. Discoloured water, white foam and foul odours have been observed. Individuals from over 200 marine species have been recorded dead. Scientists believe that the deaths are due to low oxygen levels in the water as a result of the algal bloom.\n\na) Describe the process that leads to the lowering of dissolved oxygen levels in the water due to the algal bloom.\n\nb) Ocean temperatures have been 2.5 degrees warmer than average this year and the weather has been consistently calm, hot and dry. Explain why these conditions may have led to such an extensive algal bloom.\n\nc) Similar algal blooms have been observed in fresh water polluted by sewage. Explain how increased sewage in water can lead to high biological oxygen demand."
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "External exam",
+     "problem": "The TWWHA is in the southwest and central west of Tasmania. It protects a vast wilderness area and Aboriginal archaeological sites.\n\na) Explain why there must be an Environmental Management Plan for the TWWHA.\n\nb) State two (2) stakeholders who should be consulted in the preparation of the TWWHA Environment Management Plan.\n\nThe orange-bellied parrot (OBP) is critically endangered. In the summer, the OBP breeds within the TWWHA. The OBP migrates for the rest of the year to coastal regions of Victoria and South Australia. These regions incorporate conservation reserves, Ramsar-listed wetlands, Crown land, private properties and unprotected coastal areas.\n\nFigure 10 below shows the migration routes and habitats of the OBP.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2025-1-23-fig1.png\n\nFigure 10: Migration routes and habitats of the orange-bellied parrot.\n\nFigure source: https://853371837556463884.weebly.com/2-location-and-distribution.html\n\nc) State a piece of legislation that protects the OBP.\n\nd) In Victoria, cooperation from landowners and local communities is required as part of the OBP conservation effort. Explain how education can assist in conservation of the OBP.\n\ne) Within the comprehensiveness, adequacy and representativeness (CAR) system framework, discuss the protection of the OBP across its two (2) habitats (Tasmania and the mainland).\n\nThe following table summarises the OBP population and conservation efforts since the 1980s.\n\n$$\\begin{array}{|l|l|l|}\\hline & \\textbf{OPB wild adult population estimate} & \\textbf{Conservation efforts} \\\\ \\hline \\text{1980s} & \\text{150–200} & \\text{Initial population monitoring; awareness of population decline} \\\\ \\hline \\text{1990s} & \\text{100–150} & \\text{Captive breeding and habitat protection programs began} \\\\ \\hline \\text{2000s} & \\text{less than 100} & \\text{Captive breeding expanded; habitat restoration began} \\\\ \\hline \\text{Early 2010s} & \\text{less than 50} & \\text{Emergency captive-bred releases; wild nest supplementation began} \\\\ \\hline \\text{Late 2010s} & \\text{less than 20} & \\text{Intensive captive breeding; increased captive-bred releases} \\\\ \\hline \\text{2020s} & \\text{Steadily increased to nearly 150.} & \\text{Ongoing intensive management including predator control} \\\\ \\hline \\end{array}$$\n\nTable 5: Summary of OBP population and conservation efforts.\n\nf) Evaluate if conservation efforts have been successful."
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "External exam",
+     "problem": "A student wants to investigate how soil pH affects germination of the native Tasmanian grass, kangaroo grass (Themeda triandra). In its natural environment, the soil pH is usually between pH 5.5 and pH 6.5.\n\n• The student prepares six (6) trays, each containing soil adjusted to different pH levels at the beginning of the experiment: pH 4, pH 5, pH 5.5, pH 6, pH 6.5, and pH 7.\n\n• The soil used in each tray comes from different fertilised garden areas around the school.\n\n• The student sows 20 seeds in each tray and places them on different benches in the classroom.\n\n• The student waters the trays when they remember.\n\n• The student records the number of seeds that have germinated in each tray after 10 days and the experiment ends.\n\na) State a valid hypothesis that the student is intending to test.\n\nb) Explain one (1) weakness in this experiment’s design in terms of a controlled experiment.\n\nc) The student measures soil pH using a digital pH probe. Outline one (1) way to verify the reliability of the pH probe.\n\nd) Evaluate the extent to which this experiment examines germination rates in kangaroo grass’ natural environment."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "External exam",
+     "problem": "Two (2) sites on the same creek were sampled monthly for macroinvertebrates.\n\n• Site A remained unfenced.\n\n• Site B had fencing installed to exclude livestock from Month 6.\n\nThe SIGNAL biotic scores are shown below in Figure 1. SIGNAL is widely used to infer water quality from macroinvertebrates. Higher SIGNAL scores typically indicate improving habitat conditions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-3-fig1.png\n\nFigure 1: Graph of macroinvertebrate SIGNAL biotic scores over 12 months.\n\nResearchers proposed the following hypothesis:\n\n“Livestock exclusion increases SIGNAL scores over time.”\n\na) Identify the independent and dependent variables:\n\ni. Independent variable (IV):\n\nii. Dependent variable (DV):\n\nb) State the range of SIGNAL scores over the twelve months for Site A and Site B.\n\ni. Site A:\n\nii. Site B:\n\nc) By discussing the trends shown in Figure 1, evaluate whether the results support the hypothesis.\n\nd) Outline the benefit of including Site A even though baseline data in the first six (6) months for Site B was obtained.\n\ne) Explain two (2) limitations of this study.\n\nLimitation 1:\n\nExplanation:\n\nLimitation 2:\n\nExplanation:"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "External exam",
+     "problem": "Scientists estimate or monitor wildlife population size to assess ecosystem health, detect changes over time, or guide conservation actions.\n\nFor each of the scenarios below, describe one (1) appropriate technique that could be used to estimate the population size in a certain area of the species mentioned, and outline why your selected technique is appropriate. A different technique must be used for each scenario.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-4-fig1.png\n\nFigure 2: Photo of eastern barred bandicoot.\n\nFigure source: Wikimedia Commons contributors. (n.d.). Perameles gunnii [Photograph]. Wikimedia Commons. commons.wikimedia.org/wiki/File:Perameles_gunni.jpg\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-4-fig2.png\n\nFigure 3: Photo of red-capped plover.\n\nFigure source: Wikimedia Commons contributors. (n.d.). Charadrius ruficapillus [Photograph]. Wikimedia Commons. commons.wikimedia.org/wiki/File:Charadrius_ruficapillus.jpg\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-4-fig3.png\n\nFigure 4: Photo of periwinkle snails on intertidal platform.\n\nFigure source: StockCake. (n.d.). Coastal snails gathering [AI-generated image]. StockCake. https://stockcake.com/i/coastal-snails-gathering_3718754_1766468\n\na) Scenario 1 – Nocturnal Mammals in a Forest Corridor\n\nA forest corridor near Devonport is used by eastern barred bandicoots (Perameles gunnii) moving between patches. Scientists need to monitor population presence and trends.\n\nb) Scenario 2 – Shorebirds on a Coastal Mudflat\n\nA coastal mudflat supports a seasonal population of red-capped plovers (Charadrius ruficapillus). Rangers want to track the number of birds using the mudflat during peak feeding times.\n\nc) Scenario 3 – Marine Snails on Intertidal Rock Platforms\n\nAn intertidal platform near Burnie hosts dense populations of periwinkle snails (Austrocochlea spp.). Students want to estimate snail density in different tidal zones."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "External exam",
+     "problem": "Figure 5 shows a simplified Antarctic food web. Use it to answer the following questions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-5-fig1.png\n\nFigure 5: Diagram of a simplified Antarctic food web.\n\nFigure source: Cool Antarctica. (n.d.). Antarctic food web [Diagram]. Cool Antarctica. https://coolantarctica.com/Antarctica%20fact%20file/wildlife/whales/food-web.php\n\na) Identify the following:\n\ni. The producer:\n\nii. The apex predator:\n\nb) Identify the total number of trophic levels in the food web.\n\nc) Explain why apex predators generally require large amounts of land or ocean (territories) to meet their energy needs.\n\nd) Explain the impacts on the food web if the krill population dramatically fell due to expansion of krill fishing in the Southern Ocean."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "External exam",
+     "problem": "Cane toads have spread across northern Australia since their introduction in 1935. In some locations where they have been established for decades, their numbers have stabilised. However, the overall Australian cane toad population continues to grow.\n\nFigure 6 shows a population curve representing cane toad numbers over time in a location where they have been established for many years.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-6-fig1.png\n\nFigure 6: Population curve at a location where cane toads have been established for many years.\n\na) Construct a population curve for the total cane toad population across Australia in Figure 7.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-6-fig2.png\n\nFigure 7: Total cane toad population across Australia.\n\nb) Outline, in terms of the carrying capacity, why the shapes of the two (2) curves are different.\n\nc) Populations often extend their range until they encounter environments where they experience physiological stress. Explain how physiological stress can limit the range of the cane toad species."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "External exam",
+     "problem": "The following questions refer to the movement of carbon through the environment. Use your knowledge of the carbon cycle to respond.\n\na) Outline the role of photosynthesis in the carbon cycle.\n\nb) Outline two (2) ways in which carbon moves from the atmosphere into the ocean.\n\nAustralia’s tropical forest regions have changed from carbon sinks to carbon sources.\n\nc) Outline the difference between a carbon sink and a carbon source.\n\nd) Discuss two (2) possible causes for a forest region to change from a carbon sink to a carbon source."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "External exam",
+     "problem": "In environmental science, feedback systems describe how changes in one (1) part of the Earth’s system influence other components. In a Tasmanian wetland, increased plant growth leads to more organic matter in the soil. This improves soil fertility, which supports even more plant growth.\n\na) State if this scenario represents positive or negative feedback and explain your answer.\n\ni. Type of feedback:\n\nii. Explanation:\n\nb) Explain how legumes, such as blackwood (Acacia melanoxylon), and their associated soil bacteria contribute to improved soil fertility in a wetland."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "External exam",
+     "problem": "A section of dry sclerophyll forest dominated by silver banksia (Banksia marginata) in eastern Tasmania experiences a sudden outbreak of dieback (Phytophthora cinnamomi), which kills many silver banksia.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-9-fig1.png\n\nFigure 8: Photo of silver banksia, eastern Tasmania.\n\nFigure source: iNaturalist. (2025). Observation 267467651 [Photograph]. iNaturalist. https://www.inaturalist.org/observations/267467651\n\nTwo (2) Tasmanian possum species use silver banksia-dominated forest differently:\n\nThe eastern pygmy possum (Cercartetus nanus) relies heavily on the nectar and pollen of silver banksia flowers as a primary food source. It shelters in dense shrubs, tree hollows, and small nests made from bark and leaves close to its food sources.\n\nThe common brushtail possum (Trichosurus vulpecula) feeds on leaves, fruits and bark from a wide variety of plants, fungi, and invertebrates. It prefers to live in large tree hollows in mature eucalypts.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-9-fig2.png\n\nFigure 9: Photo of eastern pygmy possum (Cercartetus nanus).\n\nFigure source: Australian Museum. (n.d.). Eastern pygmy-possum [Photograph]. Australian Museum. https://australian.museum/learn/animals/mammals/eastern-pygmy-possum\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-9-fig3.png\n\nFigure 10: Photo of common brushtail possum (Trichosurus vulpecula).\n\nFigure source: Unknown author. (n.d.). [Photograph]. Retrieved from static1.s123-cdn-static-a.com/uploads/4104716/800_641946b2cc6d5.jpg\n\na) Discuss how the common brushtail possum and the eastern pygmy possum would respond differently to the loss of silver banksia due to dieback. Use the niche concept in your answer.\n\nb) By considering the interactions between all the species, evaluate the extent to which the silver banksia dieback may be considered a density-independent factor or a density-dependent factor."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "External exam",
+     "problem": "A strong La Niña year increases annual rainfall from 120 mm to 480 mm in a semi-arid grassland ecosystem in western NSW. As a result, plant production rises sharply. Biomass surveys show the following results in Table 1.\n\na) i. In Table 1 calculate the post-La Niña biomass for secondary consumers.\n\n$$\\begin{array}{|l|l|c|c|c|}\\hline \\textbf{Trophic Level} & \\textbf{Example Organisms} & \\textbf{Baseline Biomass (kg/ha)} & \\textbf{Post–La Niña Biomass (kg/ha)} & \\textbf{\\% Change in Biomass} \\\\ \\hline \\text{Producers} & \\text{Grasses} & \\text{4,500} & \\text{10,800} & +140\\% \\\\ \\hline \\text{Primary Consumers} & \\text{Small mammals, insects, grazing herbivores} & 450 & 945 & +110\\% \\\\ \\hline \\text{Secondary Consumers} & \\text{Small predators, reptiles, carnivorous mammals} & 45 & & +40\\% \\\\ \\hline \\end{array}$$\n\nTable 1: Biomass in a semi-arid grassland ecosystem in western NSW.\n\nii. Explain how changes in rainfall influenced the carrying capacity of the ecosystem for producers, primary consumers, and secondary consumers.\n\nb) Outline what happens to energy that is not passed on from one (1) trophic level to another."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "External exam",
+     "problem": "a) Outline three (3) processes that may contribute to declining biodiversity on the Great Barrier Reef.\n\nb) For one (1) process outlined in part a), explain how it affects each of the following types of biodiversity:\n\ni. Genetic biodiversity.\n\nii. Species biodiversity.\n\niii. Ecosystem biodiversity."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "External exam",
+     "problem": "Two (2) different areas in which old, dead eucalypts are found are described below.\n\nArea 1\n\nAn area of wet-sclerophyll forest in western Tasmania contains a few tall dead eucalypts above an open understorey of wattles, eucalypt seedlings, ground ferns, and bracken.\n\nArea 2\n\nAn area of cool temperate rainforest in western Tasmania contains a few tall, dead eucalypts towering above a dense rainforest.\n\na) For each area, estimate the time since the last intense bushfire is likely to have occurred.\n\ni. Area 1:\n\nii. Area 2:\n\nb) Explain, in terms of fire severity, why the only eucalypts that remain in Area 1 are dead, old trees and seedlings.\n\nc) Explain, in terms of fire succession, why the only eucalypts that remain in Area 2 are tall and dead."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "External exam",
+     "problem": "Case 1\n\nPaterson’s curse is a fast-spreading pasture weed that competes with more nutritious grazing plants. In north-eastern Victoria, land managers introduced a specialist insect, the crown-boring weevil, which naturally targets Paterson’s curse. The weevil’s larvae feed inside the plant’s crown, weakening it and reducing its growth and seed production over time.\n\nCase 2\n\nThe critically endangered Tasmanian live-bearing sea star is found in just a few small rocky coastal areas. Its habitat is under pressure from invasive porcelain crabs. Marine researchers and volunteers physically collect the invasive crabs using small hand tools and buckets. Thousands can be removed in a single field session.\n\nCase 3\n\nBruny Island, Tasmania, supports threatened species that are predated upon by feral cats. To reduce cat impacts in high-risk areas, land managers trial a device that delivers a targeted toxic spray only when a feral cat activates it.\n\na) State which invasive-species control method(s) is being used to manage the population in each of the cases described above.\n\ni. Case 1:\n\nii. Case 2:\n\niii. Case 3:\n\nb) For one (1) of the cases, evaluate the effectiveness of the control method being used."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "External exam",
+     "problem": "Over a period of heavy rainfall, nitrate levels in a river increase from 0.2 mg/L to 2.1 mg/L. During the following weeks, an algal bloom develops. Several weeks later, dissolved oxygen (DO) levels decline from 8.5 mg/L to 3.6 mg/L, and fish deaths are observed.\n\na) Calculate the change in nitrate concentration over the period of rainfall.\n\nb) Outline two (2) possible sources causing the increase in nitrate levels.\n\nc) Outline how the change in nitrate levels may have contributed to the development of the algal bloom.\n\nd) Explain why dissolved oxygen levels fell several weeks after the algal bloom developed, instead of immediately after the rainfall event."
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "External exam",
+     "problem": "Reliance on sand flathead as a key recreational species has contributed to the severe overfishing of flathead in southern Tasmania.\n\nDiscuss the ecological and social impacts of the government’s decision to ban flathead fishing in the south-eastern zone from 1 March 2026."
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "External exam",
+     "problem": "Many large ships use antifouling paint to stop algae, barnacles, and other sea life from growing on their hulls. These paints often contain organotin chemicals, which are very toxic and long-lasting. They can leak into the water, build up in sediments, and harm marine life. Recent tests in a busy port found high organotin levels in the water and in a nearby oyster population. There were deformed shells and fewer young oysters.\n\na) Outline two (2) characteristics of the organotin compounds demonstrated in this scenario.\n\nb) Outline whether organotin pollution is point or diffuse.\n\nc) Explain why organotin compounds are likely to increase in concentration in higher-level predators.\n\nCopper is an essential trace element present in most marine sediments. Antifouling paint also contains copper and high copper levels were measured in this port.\n\nd) Evaluate if copper is a pollutant or a contaminant in this port."
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "External exam",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasess-2026-1-24-fig1.png\n\nFigure 12: Photo of an Eastern curlew.\n\nFigure source: Australian Conservation Foundation. (n.d.). Eastern curlew [Photograph]. Australian Conservation Foundation. https://www.acf.org.au/our-work/nature/missing-wildlife/eastern-curlew\n\nThe Eastern curlew (Numenius madagascariensis), a critically endangered species, migrates annually between coastal wetlands in South Australia and coastal wetlands in eastern China. These birds breed in Russia before they commence their annual migration, stop in China to feed, and rely on South Australian wetlands to build up energy reserves during the non-breeding season.\n\na) Name a piece of legislation that threatened and/or migratory birds may fall under.\n\nb) Explain two (2) practical challenges this legislation faces in protecting the Eastern curlew along its migratory route."
+    }
+   ]
+  }
+ ]
+}

@@ -19,7 +19,7 @@ licence or that is in the public domain keeps that licence or status and its cre
 to that material itself: the IBO examination papers are published by the International Biology Olympiad under CC BY-NC-SA 4.0
 (https://creativecommons.org/licenses/by-nc-sa/4.0/) and are shown here non-commercially, with credit to the IBO; the U.S.
 National Science Bowl sample questions are public domain (U.S. Department of Energy); the Catalan PAU papers are reused under
-the open information-use licence of the Generalitat de Catalunya; the Tasmanian TASC Biology exams are reused under CC BY 4.0
+the open information-use licence of the Generalitat de Catalunya; the Tasmanian TASC Biology and Environmental Science exams are reused under CC BY 4.0
 (Government of Tasmania, Tasmanian Assessment, Standards and Certification; figures credited to third parties remain theirs); Taiwan's entrance-examination questions are not subject to
 copyright (Copyright Act of Taiwan, Art. 9(1)(5)). Swiss (SBO) and Japanese (JBO) questions are translated with their
 organisers' written permission and remain © their organisers. The Massachusetts MCAS released items remain © the

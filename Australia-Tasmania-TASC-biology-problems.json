@@ -1,5 +1,5 @@
 {
- "competition": "Australia (Tasmania) — TASC Biology BIO315124 external exam",
+ "competition": "Australia (Tasmania) — Tasmanian Assessment, Standards and Certification (TASC) Biology BIO315124 external exam",
  "years": [
   {
    "year": 2024,
@@ -171,6 +171,168 @@
      "number": 28,
      "paper_label": "External exam",
      "problem": "Figure 30 shows the change in a population of beetles due to habitat loss and fragmentation.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-1-28-fig1.png\n\nFigure source: Wikimedia Commons Gohar7 CC-SA 4.0\n\nFigure 30: Diagram showing the change in population of beetles due to habitat loss and fragmentation.\n\na) State the term used to describe this form of evolution.\n\nb) Explain the consequences of these changes for the two (2) daughter populations over time."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Exemplar exam",
+     "problem": "A scientist investigated the rate of photosynthesis in the pondweed, (Potamogeton pusillus). The method and equipment used by the scientist is shown below:\n\nEquipment\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-1-fig1.png\n\nMethod\n\n• Add 200cm³ of distilled water to a 300cm³ glass beaker.\n\n• Dissolve 5g of sodium bicarbonate in the water to provide an excess of $\\mathrm{CO_2}$.\n\n• Place the beaker in a water bath at 10°C and leave for 10 min to equilibrate.\n\n• Insert an oxygen sensor into the water in the beaker and measure the baseline $\\mathrm{O_2}$ concentration.\n\n• Place 100g of the pond weed into the beaker.\n\n• Remove all other light sources from the room and place an LED light source 20cm above the top of the beaker.\n\n• Use a light intensity meter to ensure the light intensity above the beaker is 5000 lux.\n\n• Measure the concentration of oxygen dissolved in the water using a data logger every 10 minutes for 200 minutes. (oxygen is a product of photosynthesis).\n\n• Repeat all the above steps in water baths at 15°C, 20°C, 25°C and 30°C.\n\na) Identify the following variables from the scientist’s method:\n\ni) independent variable\n\nii) dependent variable\n\nb) Identify THREE variables that were controlled/fixed by the scientist and suggest why it was important to do so.\n\nc) Why was it important to leave the beaker of water to equilibrate for 10 minutes?\n\nResults from the experiment are shown in the graph below. Graph shows the oxygen concentration in the water over 200 minutes.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-1-fig2.png\n\nd) Describe what the above results show about photosynthesis in the pond weed.\n\ne) Suggest ONE way that this experiment could be modified to determine the reliability of the results. Explain how your modification would achieve this."
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Exemplar exam",
+     "problem": "A group of four students grew bean seedlings in the classroom and observed that towards the end of each day the leaves of the seedlings folded and pointed downwards. Each morning the leaves unfolded and were raised again. Each student was asked to formulate a hypothesis to explain this observation. The students’ actual statements are written below.\n\nStudent 1: A cooler temperature and lower light intensity cause the bean leaves to fold.\n\nStudent 2: Do the bean leaves have a daily rhythm of folding and unfolding?\n\nStudent 3: A decrease in light intensity causes bean leaves to fold.\n\nStudent 4: A change in the environment results in folding of bean leaves.\n\na) Which student’s statement is a scientific hypothesis?\n\nb) Outline in detail why each of the other statements is not a scientific hypothesis."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Exemplar exam",
+     "problem": "Four students were asked to design a first-hand investigation to determine the effect of pH on the activity of an enzyme. Their designs of the investigation are shown in the tables below.\n\nDesign A\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Tube number} & \\text{Contents} & \\text{pH} & \\text{Temp. (°C)} \\\\ \\hline \\text{1} & \\text{E} & \\text{3} & \\text{20} \\\\ \\hline \\text{2} & \\text{E} & \\text{7} & \\text{20} \\\\ \\hline \\text{3} & \\text{E} & \\text{12} & \\text{20} \\\\ \\hline \\text{4} & \\text{S} & \\text{3} & \\text{20} \\\\ \\hline \\text{5} & \\text{S} & \\text{7} & \\text{20} \\\\ \\hline \\text{6} & \\text{S} & \\text{12} & \\text{20} \\\\ \\hline \\end{array}$$\n\nDesign B\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Tube number} & \\text{Contents} & \\text{pH} & \\text{Temp. (°C)} \\\\ \\hline \\text{1} & \\text{E + S} & \\text{3} & \\text{20} \\\\ \\hline \\text{2} & \\text{E + S} & \\text{7} & \\text{20} \\\\ \\hline \\text{3} & \\text{E + S} & \\text{12} & \\text{20} \\\\ \\hline \\text{4} & \\text{S} & \\text{3} & \\text{20} \\\\ \\hline \\text{5} & \\text{S} & \\text{7} & \\text{20} \\\\ \\hline \\text{6} & \\text{S} & \\text{12} & \\text{20} \\\\ \\hline \\end{array}$$\n\nDesign C\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Tube number} & \\text{Contents} & \\text{pH} & \\text{Temp. (°C)} \\\\ \\hline \\text{1} & \\text{E + S} & \\text{3} & \\text{10} \\\\ \\hline \\text{2} & \\text{E + S} & \\text{7} & \\text{20} \\\\ \\hline \\text{3} & \\text{E + S} & \\text{12} & \\text{30} \\\\ \\hline \\text{4} & \\text{S} & \\text{3} & \\text{10} \\\\ \\hline \\text{5} & \\text{S} & \\text{7} & \\text{20} \\\\ \\hline \\text{6} & \\text{S} & \\text{12} & \\text{30} \\\\ \\hline \\end{array}$$\n\nDesign D\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Tube number} & \\text{Contents} & \\text{pH} & \\text{Temp. (°C)} \\\\ \\hline \\text{1} & \\text{E + S} & \\text{7} & \\text{10} \\\\ \\hline \\text{2} & \\text{E + S} & \\text{7} & \\text{20} \\\\ \\hline \\text{3} & \\text{E + S} & \\text{7} & \\text{30} \\\\ \\hline \\text{4} & \\text{S} & \\text{7} & \\text{10} \\\\ \\hline \\text{5} & \\text{S} & \\text{7} & \\text{20} \\\\ \\hline \\text{6} & \\text{S} & \\text{7} & \\text{30} \\\\ \\hline \\end{array}$$\n\nKey: E = enzyme    S = substrate\n\na) State which of the designs A-D is the most appropriate.\n\nb) For EACH of the other three designs, explain why they are unsuitable."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Exemplar exam",
+     "problem": "Four leaves were placed in test tubes of water. Olive oil was poured onto the surface of the water in each tube.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-4-fig1.png\n\nGrease (shown as dark shading in the diagram) can be used to prevent water loss from the leaf surface.\n\na) Explain why olive oil was poured onto the surface of the water in each tube.\n\nb) If the hypothesis being tested is: “Plants lose most water from the underside of the lea compared to the upperside” clearly explain treatments C and D were included.\n\nTube C\n\nTube D"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Exemplar exam",
+     "problem": "The disease melioidosis is caused by the bacterium Burkholderia pseudomallei, and is endemic in northern Australia. The bacterium is present in soil and surface water and outbreaks of the disease follow episodes of high rainfall and flooding during the ‘wet season’ when people are exposed to mud and surface water.\n\nA scientist investigated the effectiveness of an antibiotic in treating five different strains of the bacterium which causes melioidosis. She prepared an agar plate with a concentration gradient of the antibiotic. She then spread the different strains of the bacterium across the agar plate in five different lines, labelled A to E in the diagram below. The plate was incubated for 12 hours at 37°C.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-5-fig1.png\n\na) Which strain of bacterium is the most resistant to the antibiotic? Explain your answer.\n\nThe scientist then designed an experiment to investigate the effectiveness of the antibiotic in treating the disease melioidosis itself. She decided to use laboratory-bred mice in her experiment.\n\nb) Give a likely hypothesis for this experiment.\n\nc) Outline THREE ethical considerations that would have to be examined before using laboratory bred mice.\n\nd) Explain why it would improve the validity of the experimental design for the scientists to use laboratory bred mice."
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Exemplar exam",
+     "problem": "The enzyme lactate dehydrogenase is found in a wide variety of organisms. It catalyses the conversion of both pyruvate to lactate and lactate to pyruvate. The River Buffalo (Bubalus bubalis) is a domestic animal common in Pakistan. The bacterium (Thermoanaerobacter ethanolicus) lives in geothermal (hot) springs. Scientists studying the enzyme lactate dehydrogenase from these two organisms in varying temperatures and pH, produced the following graphs.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-6-fig1.png\n\na) (i) From the graphs above, suggest the optimum temperature for this enzyme in the River Buffalo and the bacterium.\n\nRiver Buffalo: [ ... ]\n\nBacterium: [ ... ]\n\n(ii) Identify ONE key difference in the relative activity of the enzymes with varying pH conditions for the two species. Explain why this is to be expected.\n\nConsider an enzyme-facilitated reaction in which the concentration of the enzyme is constant.\n\nb) State which of the following graphs shows the effect of increasing substate concentration on the rate of product formation.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-6-fig2.png\n\nCorrect graph: [ ... ]\n\nExplanation: [ ... ]\n\nMany cancer cells obtain their energy needs by taking up glucose and converting it to lactate using lactate dehydrogenase. FX11 is a competitive inhibitor of lactate dehydrogenase.\n\nc) Explain how FX11 could be used as a potential treatment for cancer."
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Exemplar exam",
+     "problem": "Cellular respiration can be either aerobic or anaerobic. Consider the diagram below of cellular respiration in animal cells.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-7-fig1.png\n\na)\n\n$$\\begin{array}{|l|l|}\\hline \\text{Side A} & \\text{Side B} \\\\ \\hline \\text{i} & \\text{i} \\\\ \\hline \\text{ii} & \\text{ii} \\\\ \\hline \\text{iii} & \\text{iii} \\\\ \\hline \\text{iv} & \\text{iv} \\\\ \\hline \\end{array}$$\n\ni) where in the cell the processes take place\n\nii) Whether oxygen is available or not\n\niii) How many ATP molecules are produced by the processes indicated\n\niv) Final products of metabolic pathway.\n\nb) Describe how energy is transferred from one form into another in Side B and explain why this is important for cellular metabolism."
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Exemplar exam",
+     "problem": "Two students noticed bubbles forming on the submerged leaves of an Elodea plant growing in an aquarium, under bright LED light (temperature from light did not increase water temperature). The bubbles seen on the leaves were the result of a gas formed within the cells of the leaves. The photograph below shows the appearance of these bubbles.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-8-fig1.png\n\na) Describe what occurs in the cells of these leaves to result in the formation of these bubbles.\n\nb) The students investigated the rate of photosynthesis in the leaves of the Elodea plant. The graph of these results is shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-8-fig2.png\n\n(i) Name the two stages of photosynthesis.\n\n(ii) Consider the relative rates of photosynthesis at a temperature of 20°C. Explain the difference observed of the relative rates of photosynthesis when the Elodea plant was exposed to low light intensity compared to when it was exposed to higher light intensity. Refer to both stages of photosynthesis in your answer."
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Exemplar exam",
+     "problem": "a) The table below shows the function of the four main enzymes involved with DNA replication.\n\n(i) Complete the table below by adding the correct enzymes so that it matches its function.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Enzyme} & \\text{Function} \\\\ \\hline  & \\text{Joins together fragments of newly synthesized DNA to form a seamless strand.} \\\\ \\hline  & \\text{Synthesizes short RNA sequences called primers} \\\\ \\hline  & \\text{Unwinds the double helix by breaking hydrogen bonds} \\\\ \\hline  & \\text{Adds daughter nucleotides on the parent strands} \\\\ \\hline \\end{array}$$\n\n(ii) DNA is a double stranded molecule which holds the genetic information of the cell and is kept protected in the nucleus. Within the nucleus DNA is replicated semi-conservatively in order to produce new cells.\n\nState ONE structural feature of DNA and explain how this feature is important in the process of semi-conservative replication of a cell’s DNA.\n\nb) A scientist identified a single-stranded molecule with the structure shown below.\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{exon} & \\text{intron} & \\text{exon} & \\text{intron} & \\text{exon} & \\text{intron} \\\\ \\hline \\text{50 bases} & \\text{150 bases} & \\text{70 bases} & \\text{80 bases} & \\text{120 bases} & \\text{40 bases} \\\\ \\hline \\end{array}$$\n\n(i) In which part of a cell would this molecule be found?\n\n(ii) What would be the expected base length of the molecule that is to be translated into a protein?\n\n(iii) Describe the function of mature mRNA."
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Exemplar exam",
+     "problem": "Tryptophan (trp) is the least abundant amino acid in eukaryotic cells. Consider the genetic code below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-10-fig1.png\n\na) Using the genetic code:\n\n(i) The DNA sequence below is missing three nucleotides. What DNA bases would be needed to code for trp? Complete the missing nucleotides below.\n\nDNA strand T A C $\\boxed{\\text{T}}$ T C G G C T C A G T A [ ... ] [ ... ] [ ... ]\n\n(ii) Provide the corresponding mRNA strand.\n\nb) If a deletion mutation occurred to the fourth nucleotide of the DNA sequence above (highlighted), what might be the effect on the polypeptide chain and the function of the final protein produced if the sequence coded for an enzyme?"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Exemplar exam",
+     "problem": "The lac operon is a section of DNA present in the genome of Escherichia coli (E.coli). The structural genes of the lac operon are only fully expressed when the bacteria are exposed to high lactose concentrations.\n\nBelow is a diagram showing the lac operon and a nearby region of the E.coli genome.\n\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\textit{lacI} & & \\textit{Promotor} & \\textit{Operator} & \\textit{lacZ} & \\textit{lacY} & \\textit{lacA} \\\\ \\hline \\end{array}$$\n\na) Name the enzyme that is required to bind to the promotor for transcription to take place.\n\nb) Identify the product of the lacI gene and describe the effect of that product on the functioning of the lac operon\n\nc) If E.coli is put into a nutrient medium containing lactose, lacZ is transcribed and a protein is synthesised.\n\n(i) Identify the protein produced when lacZ is transcribed and explain why it is essential for the survival of E.coli."
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Exemplar exam",
+     "problem": "The axon of a motor neuron was stimulated using an intracellular electrode. The strength of each stimulus was increased by the same amount each time and the potential difference across the cell membrane was monitored using an oscilloscope.\n\nThe results of the experiment are shown in the graph below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-12-fig1.png\n\na) Suggest values for the membrane potential at:\n\nX [ ... ] mV    Z [ ... ] mV\n\nb) Generation of an action potential involves ion channels.\n\nExplain how opening and closing of ion channels results in the repolarisation and repolarisation of the axon membrane shown at point V on the graph\n\nDepolarisation\n\nRepolarisation\n\nc) Explain why an action potential was not generated by stimuli I to IV"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Exemplar exam",
+     "problem": "The diagram below represents a synapse.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-13-fig1.png\n\nWhich one of the following statements, A, B, C or D, describes structures or events occurring at a synapse?\n\na) Enter the correct letter in the box\n\nA Acetylcholine is broken down by enzymes so that it can bind to structure K.\n\nB An action potential causes structure J to close.\n\nC Structure J is a voltage gated Ca2+ channel.\n\nD Structure L contains calcium.\n\nb) Explain why the other three letters are incorrect."
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Exemplar exam",
+     "problem": "a) (i) What is the function of thermoreceptors?\n\n(ii) Identify TWO places you would find thermoreceptors in the human body?\n\n(iii) Why does the human body need to maintain a constant internal body temperature of 37.5℃?\n\nb) Demonstrate your understanding of thermoregulation and negative feedback by referring to the diagram below and answering questions (i) to (iv).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-14-fig1.png\n\n(i) Identify TWO effector organs for thermoregulation and how they would respond to an increase in core body temperature\n\nEffector 1: [ ... ]\n\nEffector 2: [ ... ]\n\n(ii) Explain how the effectors identified above help to maintain a constant internal body temperature in humans (37.5℃?), even when the outside temperature is well above body temperature?"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Exemplar exam",
+     "problem": "a) List TWO differences between the nervous system and the endocrine system.\n\nb) Hormones are transported throughout the body but the hormone affects only certain cells. Explain why only certain cells are affected.\n\nThe diagram below represents an interaction between parts of an organism.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-15-fig1.png\n\nc) What does the term chemical messenger in this diagram represent?\n\nd) In humans, glucose is regulated in a similar way to the type of feedback displayed in the diagram. For this system involved, name the:\n\n(i) Endocrine gland(s)\n\n(ii) Target cell(s) involved\n\n(iii) Chemical messenger(s) released\n\ne) Describe the response in the target cell and the effect of the feedback on the endocrine gland when glucose levels are low."
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Exemplar exam",
+     "problem": "Both plants and animals require structural features and physiological responses to maintain water balance. The following questions relate to water balance in both plants and then animals.\n\na) A potted plant was left in a hot, brightly lit room for ten hours. The plant was not watered during this period. The drawings show how the mean width of stomata changed over the ten-hour period.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-16-fig1.png\n\n(i) Name the cells labelled X on the drawing.\n\n(ii) The width of the stomata changed over the ten-hour period. Explain the advantage to the plant of this change in relation to homeostasis.\n\nb)\n\nDifferent drugs can affect the production of ADH. Alcohol can cause a decrease in the amount of ADH being produced, while Ecstasy can cause an increase in the amount of ADH being produced. Three patients (A, B and C) involved in an outpatient clinic had a urine test conducted. All of their urine was collected and measured daily. The results are indicated in the graph below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-16-fig2.png\n\nPatient B had normal results.\n\nWhich of these patients was likely to be a long-term alcoholic, and which patient was likely to be taking the drug Ecstasy? Explain your answer."
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Exemplar exam",
+     "problem": "Humans have sophisticated immune responses to invading pathogens.\n\na) Describe how one structural and one biological barrier prevents pathogens from entering the internal environment of the human body.\n\nb) Outline how phagocytic cells protect the human body once a pathogen has gained entry to the internal environment by describing 1, 2 & 3 from the diagram\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-17-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Exemplar exam",
+     "problem": "The life cycle below represents how the malaria protist (plasmodium) is transmitted.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-18-fig1.png\n\na) (i) What type of transmission is used by the malaria protist?\n\n(ii) Name the primary and secondary host in the life cycle above\n\n(iii) Describe TWO ways that could be used to reduce transmission of the disease malaria.\n\nb) The malaria protists burrow into the liver cells where they divide to produce more copies of themselves. Most currently used vaccines work by getting the body to produce antibodies against the disease. Antibodies are unable to attack the malaria parasite once it has invaded liver cells and thus the approach of the Jenner Institute's Malaria Vaccines Programme has been to design vaccines that will induce potent T-cell responses against the liver stage of malaria infection.\n\n(i) Explain how vaccines usually work by referring to the following statement from above: ‘most currently used vaccines work by getting the body to produce antibodies against the disease’.\n\n(ii) Explain how a T-cell response would be a more effective vaccine for malaria."
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Exemplar exam",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-19-fig1.png\n\na) Name the immune response shown above.\n\nb) Which line of defence is this process associated with?\n\nc) How does histamine function within this response to promote healing?\n\n(i) Circle on the diagram the cell that produces histamine.\n\n(ii) How does histamine function within this response to promote healing?"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Exemplar exam",
+     "problem": "A daily blood sample was obtained from an individual who received a single vaccination against a particular strain of influenza A virus. The individual had no prior exposure to this strain of influenza. The graph below shows the concentration of antibodies present in the individual’s blood for this strain of influenza A over a period of 28 days.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-20-fig1.png\n\na) On what day was the vaccination administered? Explain.\n\nb) What has occurred on day 22 to cause a dramatic rise in concentration of antibodies? Explain.\n\nc) Influenza A viruses are able to mutate, resulting in a change to the proteins on the surface of the influenza viruses’ coat.\n\nWould the influenza A vaccine, provided in the above example, provide life-long immunity for the individual? Explain.\n\nd) State ONE way in which a high rate of immunisation in a population can restrict the spread of a disease.\n\n(i) Explain the significance of fever in response to influenza A infection."
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Exemplar exam",
+     "problem": "A park ranger was injected with an anti-venom serum to treat a snakebite. The treating doctor explained that the injection would not protect the ranger against future snakebites.\n\na) Name the type of immunity provided by the anti-venom.\n\nb) Explain why anti-venom will not protect against future snake bites.\n\nc) Snake venom contains antigens which should stimulate an immune response in humans. Why, then, is anti-venom necessary?"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Exemplar exam",
+     "problem": "The figure below shows some cells from an onion root tip at different stages of the cell cycle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-22-fig1.png\n\nFigure source: © Ed Reschke/Oxford Scientific/Getty Images\n\na) Place stages A to E in the correct order starting with D.\n\nb) The student concluded that the cell in the image E above was in the anaphase stage of mitosis. Was she correct? Give two reasons for your answer.\n\n1: [ ... ]\n\n2: [ ... ]"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Exemplar exam",
+     "problem": "The figure below shows how the amount of DNA per cell changed during interphase and meiosis in an animal.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-23-fig1.png\n\na) Explain how the behaviour of chromosomes causes these changes in the amount of DNA per cell between F and G.\n\nb) What would happen to the amount of DNA per cell at fertilisation of cell G?\n\nc) During Prophase 1 in meiosis, a significant even occurs. Identify what this even is and explain why this event is important for the long-term survival of a species."
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Exemplar exam",
+     "problem": "a) Alkaptonuria is a disease which causes body tissues and urine to be stained dark. The shaded areas in the diagram below represent an affected individual.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-24-fig1.png\n\n(i) Explain whether alkaptonuria is caused by a dominant or recessive allele.\n\n(ii) Explain using TWO pieces of evidence from the pedigree, why alkaptonuria is not an X linked disease.\n\n(iii) Write the genotypes for the individuals listed below.\n\nGeorge: [ ... ]\n\nArlene: [ ... ]\n\nSam: [ ... ]\n\nSandra: [ ... ]\n\n(iv) If Ann and Michael were to have more children is there any chance the child will not have alkaptonuria? Show your working."
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Exemplar exam",
+     "problem": "In the fruit fly drosophila melanogaster, one gene determines hairiness and another determines body colour. When a pure-breeding (for both characteristics) hairy fly with black body is mated to a pure breeding (for both characteristics) hairless fly with grey body, all the flies produced in the next generation have hairy grey bodies.\n\na) Which characteristic, black body or grey body, is recessive? Explain your answer.\n\nb) An individual from the F1 generation is crossed with a hairless parent. What proportion of hairy flies (regardless of body colour) would you expect? Show all working.\n\nc) If the F1 are allowed to mate among themselves, what proportion of their offspring will have the same phenotype as the F1? Show all working."
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Exemplar exam",
+     "problem": "Malaria is a disease that is spread by insects called mosquitoes. In Africa, DDT is a pesticide used to kill mosquitoes, to try to control the spread of malaria. Mosquitoes have a gene called KDR. Today, some mosquitoes have an allele of this gene, KDR minus, that gives them resistance to DDT. The other allele, KDR plus, does not give resistance.\n\nScientists investigated the frequency of the KDR minus allele in a population of mosquitoes in an African country over a period of 10 years. The figure below shows the scientists’ results.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/tasc-2024-2-26-fig1.png\n\na) Suggest an explanation for the results in the figure above."
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Exemplar exam",
+     "problem": "Northern Elephant Seals, Mirounga angustirostris, were hunted by humans to the point of extinction. By the end of the 1890’s there were only 20 Elephant Seals remaining on an isolated island. Their population today is approximately 100 000. Scientists have studied 24 alleles to find there to be no genetic variation.\n\nIdentify the mechanism(s) of evolution which may have reduced the genetic diversity found in today’s Elephant Seals and explain what the consequences are of such a mechanism(s)."
     }
    ]
   },
