@@ -1,9 +1,87 @@
 {
- "competition": "USA — NAEP Science (The Nation's Report Card), released Life Science questions, grades 8 and 12",
+ "competition": "USA — National Assessment of Educational Progress (NAEP) Science (The Nation's Report Card), released Life Science questions, grades 4, 8 and 12",
  "years": [
   {
    "year": 2000,
    "problems": [
+    {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Grade 4",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-1-c1.png\n\nLook at the picture above, which shows some of the organs that can be found inside the human body. What is the main job of the organ labeled 1?\n\nA. Carrying air\n\nB. Carrying food\n\nC. Carrying blood\n\nD. Carrying messages from the brain"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Grade 4",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-2-c1.png\n\nLook at the different kinds of animals in the pictures above. Which three of these animals have a very large number of young every time they reproduce?\n\nA. 1, 2, and 4\n\nB. 1, 4, and 6\n\nC. 3, 5, and 6\n\nD. 4, 5, and 6"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Grade 4",
+     "problem": "Look at the pictures of deer below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-3-c1.png\n\nThe deer in the pictures are numbered. Put the number next to the name that identifies each deer.\n\nMale deer (buck) ____\n\nFemale deer (doe) ____\n\nYoung deer (fawn) ____\n\nLook at picture 2. Name one feature about the deer's body that helps it to survive.\n\nTell how the feature helps it to survive.\n\nLook at picture 3. Name one different feature about the deer's body that helps it to survive.\n\nTell how the feature helps it to survive."
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Grade 4",
+     "problem": "An adult toad lays 6,000 eggs at a time in a pond. Which graph shows the number of tadpoles and toads that will most likely result in the pond from these eggs?\n\nA.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-4-1.png\n\nB.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-4-2.png\n\nC.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-4-3.png\n\nD.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-4-4.png"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-5-c1.png\n\nWhich of the following living things in the pond system uses the energy from sunlight to make its own food?\n\nA. Insect\n\nB. Frog\n\nC. Water lily\n\nD. Small fish"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-6-c1.png\n\nEach of the animals in the pond needs food. What are two things that the animals get from their food that keep them alive?"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-7-c1.png\n\nIn the pond, small fish eat algae. What two predators might eat the small fish in the pond system?"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-8-c1.png\n\nYou will now finish a diagram of a food web in the pond. The food web shows what eats what in the pond system. Draw arrows in the diagram below from each living thing to the things that eat it. (The first arrow is drawn for you.)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-8-c2.png"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-9-c1.png\n\nWhich living things in the pond system break down dead plants and animals?\n\nA. Green algae\n\nB. Bacteria\n\nC. Rushes\n\nD. Frogs"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-10-c1.png\n\nTell why it is important for dead animals and plants in the pond system to be broken down."
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-11-c1.png\n\nIf all of the small fish in the pond system died one year from a disease that killed only the small fish, what would happen to the algae in the pond?\n\nExplain why you think so.\n\nWhat would happen to the large fish? Explain why you think so."
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-12-c1.png\n\nSuppose that one spring a new type of large fish was put into the pond. So many were put in that there were twice as many fish as before. By the end of the summer, what would happen to the large fish that were already in the pond?\n\nExplain why you think these new large fish would have this effect."
+    },
+    {
+     "day": 4,
+     "number": 13,
+     "paper_label": "Grade 4",
+     "problem": "The picture below shows a pond ecosystem. Use this picture and what you know about the things in it to answer the question.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2000-g4-13-c1.png\n\nIf a rainstorm washed some fertilizer from a nearby field into the pond, what would happen to the algae in the pond system after one month? Why do you think the fertilizer would affect the algae this way?"
+    },
     {
      "day": 8,
      "number": 1,
@@ -184,6 +262,60 @@
    "year": 2005,
    "problems": [
     {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Grade 4",
+     "problem": "Which part of the human skeleton is most like the bones in a bird's wing?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-1-1.png\n\nA. A\n\nB. B\n\nC. C\n\nD. D"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Grade 4",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-2-1.png\n\nWhich two numbers in the picture above of a flower show the male and female parts?\n\nA. 1 and 2\n\nB. 2 and 3\n\nC. 2 and 4\n\nD. 3 and 4"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Grade 4",
+     "problem": "A green tree frog lives in a forest. How does the frog's green color help it to survive?\n\nA. By helping the frog find other frogs\n\nB. By keeping the frog cool\n\nC. By making the frog hard to see when sitting on leaves\n\nD. By allowing the frog to make its own food"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Grade 4",
+     "problem": "Diagram 1 shows a frog's life cycle with two missing stages. Diagram 2 shows the two stages that are missing from the frog's life cycle in diagram 1. They are labeled A and B.\n\nComplete the frog's life cycle in Diagram 1 by writing A in the empty circle where stage A belongs and B in the empty circle where stage B belongs.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-4-1.png\n\nExplain why you placed the letters A and B where you did."
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Grade 4",
+     "problem": "In your body, what two organs work together to make sure that oxygen gets to all the other organs of your body?\n\nA. Lungs and kidneys\n\nB. Heart and lungs\n\nC. Brain and kidneys\n\nD. Heart and liver"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Grade 4",
+     "problem": "Julio wanted to know how his pulse rate changed when he ran very fast. He measured his pulse rate before he started running, while he was running, and two minutes after he stopped running. Which graph best shows how Julio's pulse rate changed?\n\nA.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-6-1.png\n\nB.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-6-2.png\n\nC.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-6-3.png\n\nD.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-6-4.png"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Grade 4",
+     "problem": "How do most fish get the oxygen they need to survive?\n\nA. They take in water and break it down into hydrogen and oxygen.\n\nB. Using their gills, they take in oxygen that is dissolved in water.\n\nC. They get their oxygen from the food they eat.\n\nD. They come to the surface every few minutes to breathe air into their lungs."
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "paper_label": "Grade 4",
+     "problem": "Pat has two kinds of plant food, \"Quickgrow\" and \"Supergrow.\" What would be the best way for Pat to find out which plant food helps a particular type of houseplant grow the most?\n\nA. Put some Quickgrow on a plant in the living room, put some Supergrow on a plant of the same type in the bedroom, and see which one grows the most.\n\nB. Find out how much each kind of plant food costs, because the more expensive kind is probably better for growing plants.\n\nC. Put some Quickgrow on a few plants, put the same amount of Supergrow on a few other plants of the same type, put all the plants in the same place, and see which group of plants grows the most.\n\nD. Look at the advertisements for Quickgrow, look at the advertisements for Supergrow, and see which one says it helps plants grow the most."
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "paper_label": "Grade 4",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2005-g4-9-1.png\n\nLook at the animals pictured above. (Note: pictures not drawn to scale.)\n\nWhich three of the animals pictured above reproduce by laying eggs?\n\nA. Bird, gorilla, grasshopper\n\nB. Gorilla, grasshopper, frog\n\nC. Fox, frog, dolphin\n\nD. Bird, grasshopper, frog"
+    },
+    {
      "day": 8,
      "number": 1,
      "paper_label": "Grade 8",
@@ -339,6 +471,54 @@
    "year": 2009,
    "problems": [
     {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Grade 4",
+     "problem": "Look at the banana plant shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-1-1.png\n\nWhat part of this plant helps it get the most light?\n\nA. Green fruit\n\nB. A peeling, thick stem\n\nC. Wide, long leaves\n\nD. Brightly colored flowers"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Grade 4",
+     "problem": "A bird-watcher wants to see many birds in a one-hour period. She decides to investigate which type of food will attract more birds in her backyard.\n\nShe has a choice of two types of bird food.\n\nSunflower seeds\n\nThistle seeds\n\nDescribe a fair test the bird-watcher could conduct to help her decide which food will attract more birds.\n\nWhat information should the bird-watcher collect from her test to help decide which type of food attracts more birds?"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Grade 4",
+     "problem": "Jaime and Manuel visit the zoo. They see two male tigers who are brothers. Jaime points out that the fur of one of the tigers has stripes that are a darker brown than the other tiger's stripes.\n\nManuel says the tigers cannot be brothers.\n\nHow can Jaime explain to Manuel that tigers with different-colored stripes can be brothers? In your answer, use a specific example of what you have observed about similarities and differences between people who are related."
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Grade 4",
+     "problem": "Which animal lives in water when very young and then lives on land as an adult?\n\nA.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-4-1.png\n\nB.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-4-2.png\n\nC.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-4-3.png\n\nD.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-4-4.png"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Grade 4",
+     "problem": "Question refers to a bird called a warbler shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-5-1.png\n\nScientists study warblers by placing small metal bands on the birds' legs. A number is stamped on the band. This number lets scientists know when and where the birds are banded.\n\nA scientist studying warblers captures six of them in a net. Two of the birds have bands on their legs.\n\nWhat could the scientist learn from the information on the bands?\n\nA. How much food the birds eat\n\nB. Where the birds travel\n\nC. Which birds are related\n\nD. What kinds of nests the birds build"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Grade 4",
+     "problem": "Question refers to a bird called a warbler shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-6-1.png\n\nScientists study warblers by placing small metal bands on the birds' legs. A number is stamped on the band. This number lets scientists know when and where the birds are banded.\n\nThere are many kinds of warblers throughout the world. One kind of warbler with black-and-white feathers is often seen on tree trunks. Another kind with golden-colored feathers is often seen in fields.\n\nWhich statement best explains how the color of these warblers helps them survive?\n\nA. The color of the feathers helps the birds locate nests.\n\nB. The color of the feathers helps to control the amount of body heat the birds lose.\n\nC. The color of the feathers blends into the birds' surroundings and helps the birds avoid predators.\n\nD. The color of the feathers attracts the kinds of insects the birds like to eat."
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Grade 4",
+     "problem": "Two students investigated the growth of pea plants.\n\nEach student had three pots. All of the pots contained the same type and amount of soil. They planted pea seeds in each pot.\n\nThe students set up their investigations as shown in the table below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2009-g4-7-1.png\n\nWhich student had the best setup to find out how the amount of sunlight affects the growth of pea plants?\n\nMichael\n\nCarmen\n\nExplain why you chose this student's setup.\n\nWhat do you think you could learn about plant growth from the setup that you did not choose?"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "paper_label": "Grade 4",
+     "problem": "Which animal develops inside its mother before it is born alive?\n\nA. Butterfly\n\nB. Cat\n\nC. Duck\n\nD. Frog"
+    },
+    {
      "day": 8,
      "number": 1,
      "paper_label": "Grade 8",
@@ -474,6 +654,48 @@
   {
    "year": 2019,
    "problems": [
+    {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Grade 4",
+     "problem": "Why do puppies that are from the same litter often look alike?\n\nA. They play together.\n\nB. They sleep in the same place.\n\nC. They spend the same amount of time outdoors.\n\nD. They have physical characteristics of their parents."
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Grade 4",
+     "problem": "Seeds need water to sprout.\n\nWhich of these setups could be used to find out if seeds also need soil to sprout?\n\nA.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-2-c1.png\n\nB.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-2-c2.png\n\nC.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-2-c3.png\n\nD.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-2-c4.png"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Grade 4",
+     "problem": "Question refers to dandelion plants, which make lots of seeds.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-3-c1.png\n\nWhere does the energy that dandelions use to make seeds come from?\n\nA. Sunlight\n\nB. Soil\n\nC. Rain\n\nD. Wind"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Grade 4",
+     "problem": "Question refers to dandelion plants, which make lots of seeds.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-4-c1.png\n\nDandelions have seeds that are spread by the wind. A full dandelion seed head contains about 100 seeds. The graph shows data about how many seeds remain on a seed head during different wind conditions.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-4-c2.png\n\nWhich conclusion is supported by the data?\n\nA. Wind speeds greater than 8 km/hr carry seeds far from the plant.\n\nB. Wind speeds less than 2 km/hr cause the seeds to fall close to the seed head.\n\nC. For wind speeds greater than 6 km/hr, fewer than half of the seeds remain on the seed head.\n\nD. Seeds fall off the seed head only when the wind speed is 0 km/hr."
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Grade 4",
+     "problem": "A student’s grandfather goes with the class on a school trip to a forest. The grandfather says that when he was a boy there were no trees there, only grass.\n\nWhich statement helps explain how the forest formed?\n\nA. Seeds from nearby trees were carried into the field.\n\nB. There was less and less rain, so more trees grew than grass.\n\nC. The weather got warmer, so trees grew instead of grass.\n\nD. The soil lost the kinds of nutrients the grass needed to grow."
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Grade 4",
+     "problem": "Part of a forest is cut down to create a field for playing sports. Some of the forest is left standing on the edges of the field.\n\nWhat change will most likely occur for the organisms living in the area?\n\nA. There will be more space for larger predators in the field.\n\nB. There will be less water for the plants in the field.\n\nC. There will be less sunlight for the plants in the forest.\n\nD. There will be less shelter for the animals in the forest."
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Grade 4",
+     "problem": "The NAEP Science assessment included scenario-based tasks that were designed to engage students in performing authentic scientific investigations and solving science problems through hands-on activities and computer simulations set in real-world contexts.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/naepsci-2019-g4-7-c1.png\n\nIn the How Seeds Travel task, students investigate how different types of seeds spread to places where people do not plant them."
+    },
     {
      "day": 8,
      "number": 1,
