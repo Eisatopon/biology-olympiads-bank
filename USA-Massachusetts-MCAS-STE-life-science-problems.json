@@ -1,0 +1,135 @@
+{
+ "competition": "USA (Massachusetts) — Massachusetts Comprehensive Assessment System (MCAS) Grade 5 and Grade 8 Science and Technology/Engineering, released Life Science items",
+ "years": [
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 5,
+     "number": 2,
+     "paper_label": "Grade 5",
+     "problem": "A gardener wants to plant a flower garden in an area where a large number of deer live. Deer eat the flowers, leaves, and stems of many types of garden plants.\n\nWhich of the following plants is most likely to survive in this garden?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g5-p006-1.png"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "paper_label": "Grade 5",
+     "problem": "This question has two parts. Write your response in the space provided. Be sure to label each part of your response.\n\nIn an ecosystem, birds prey on snails, and snails eat grass. Mice also eat grass. These organisms are shown in the pictures.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g5-p017-1.png\n\nA. Identify the original source of energy in this ecosystem.\n\nB. In each box in the diagram below, write one organism from the list to represent the flow of energy.\n\n• bird\n\n• grass\n\n• snail\n\n• mouse\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g5-p017-2.png"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "paper_label": "Grade 5",
+     "problem": "A male dog and a female dog are shown in the picture. The dogs are bred and produce puppies.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g5-p030-1.png\n\nSelect two traits or behaviors that the puppies most likely inherit from the parents.\n\nA. color of fur\n\nB. length of tail\n\nC. catching a ball\n\nD. sitting on command"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "paper_label": "Grade 8",
+     "problem": "The following section focuses on the Canada lynx and its habitat.\n\nRead the information below and use it to answer the three selected-response questions and one constructed-response question that follow.\n\nA Canada lynx is a mid-sized cat that lives mostly in the cold, snowy forests of Alaska and Canada. Its hind legs are longer than its front legs, making it a fast runner. The Canada lynx covers large areas to find prey at night and uses its excellent eyesight to spot prey. A picture of a Canada lynx is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-1.png\n\nCanada lynx live and hunt alone, except for mothers raising their young. Mothers care for their young in dens inside hollow logs or under fallen trees and stay with them for about a year.\n\nThe Canada lynx is part of a Canadian forest ecosystem. Part of a food web for the ecosystem is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-2.png\n\nThe food web shows different ecological relationships.\n\nWhich of the following describes the Canada lynx’s relationship with the red fox?\n\nA. competetive\n\nB. mutually beneficial\n\nC. parasitic\n\nD. predatory\n\nWhich of the following describes the red fox’s relationship with the snowshoe hare?\n\nA. competetive\n\nB. mutually beneficial\n\nC. parasitic\n\nD. predatory"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "paper_label": "Grade 8",
+     "problem": "The following section focuses on the Canada lynx and its habitat.\n\nRead the information below and use it to answer the three selected-response questions and one constructed-response question that follow.\n\nA Canada lynx is a mid-sized cat that lives mostly in the cold, snowy forests of Alaska and Canada. Its hind legs are longer than its front legs, making it a fast runner. The Canada lynx covers large areas to find prey at night and uses its excellent eyesight to spot prey. A picture of a Canada lynx is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-1.png\n\nCanada lynx live and hunt alone, except for mothers raising their young. Mothers care for their young in dens inside hollow logs or under fallen trees and stay with them for about a year.\n\nThe Canada lynx is part of a Canadian forest ecosystem. Part of a food web for the ecosystem is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-2.png\n\nBased on the food web, which of the following tables best shows the ecological roles of the Canada lynx, the white spruce, and the snowshoe hare?\n\nA.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{\\text{Organism}} & \\textbf{\\text{Role}} \\\\ \\hline \\text{Canada lynx} & \\text{primary consumer} \\\\ \\hline \\text{white spruce} & \\text{producer} \\\\ \\hline \\text{snowshoe hare} & \\text{secondary consumer} \\\\ \\hline \\end{array}$$\n\nB.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{\\text{Organism}} & \\textbf{\\text{Role}} \\\\ \\hline \\text{Canada lynx} & \\text{secondary consumer} \\\\ \\hline \\text{white spruce} & \\text{producer} \\\\ \\hline \\text{snowshoe hare} & \\text{primary consumer} \\\\ \\hline \\end{array}$$\n\nC.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{\\text{Organism}} & \\textbf{\\text{Role}} \\\\ \\hline \\text{Canada lynx} & \\text{producer} \\\\ \\hline \\text{white spruce} & \\text{secondary consumer} \\\\ \\hline \\text{snowshoe hare} & \\text{primary consumer} \\\\ \\hline \\end{array}$$\n\nD.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{\\text{Organism}} & \\textbf{\\text{Role}} \\\\ \\hline \\text{Canada lynx} & \\text{primary consumer} \\\\ \\hline \\text{white spruce} & \\text{secondary consumer} \\\\ \\hline \\text{snowshoe hare} & \\text{producer} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "paper_label": "Grade 8",
+     "problem": "The following section focuses on the Canada lynx and its habitat.\n\nRead the information below and use it to answer the three selected-response questions and one constructed-response question that follow.\n\nA Canada lynx is a mid-sized cat that lives mostly in the cold, snowy forests of Alaska and Canada. Its hind legs are longer than its front legs, making it a fast runner. The Canada lynx covers large areas to find prey at night and uses its excellent eyesight to spot prey. A picture of a Canada lynx is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-1.png\n\nCanada lynx live and hunt alone, except for mothers raising their young. Mothers care for their young in dens inside hollow logs or under fallen trees and stay with them for about a year.\n\nThe Canada lynx is part of a Canadian forest ecosystem. Part of a food web for the ecosystem is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-2.png\n\nThe graph shows changes in a population of Canada lynx in northwest Canada from 1880 to 1920.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p012-1.png\n\nThe Canada lynx population peaks about every\n\nA. 2 years.\n\nB. 5 years.\n\nC. 10 years.\n\nD. 20 years.\n\nThese peaks are most likely caused by\n\nA. a decrease in grassy fields.\n\nB. an increase in snowshoe hares.\n\nC. an increase in great horned owls.\n\nD. a decrease in Canada lynx births."
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "paper_label": "Grade 8",
+     "problem": "The following section focuses on the Canada lynx and its habitat.\n\nRead the information below and use it to answer the three selected-response questions and one constructed-response question that follow.\n\nA Canada lynx is a mid-sized cat that lives mostly in the cold, snowy forests of Alaska and Canada. Its hind legs are longer than its front legs, making it a fast runner. The Canada lynx covers large areas to find prey at night and uses its excellent eyesight to spot prey. A picture of a Canada lynx is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-1.png\n\nCanada lynx live and hunt alone, except for mothers raising their young. Mothers care for their young in dens inside hollow logs or under fallen trees and stay with them for about a year.\n\nThe Canada lynx is part of a Canadian forest ecosystem. Part of a food web for the ecosystem is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p009-2.png\n\nThis question has two parts. Write your response on the next page. Be sure to label each part of your response.\n\nSnowshoe hares change fur color depending on the season. In winter, their fur is mostly white, while in spring and summer their fur is mostly brown. The pictures show how the snowshoe hare blends into its environment in winter and in summer.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p013-1.png\n\nFigure source: D. Gordon E. Robertson / Wikimedia (winter); National Park Service (summer).\n\nA. Explain how blending into its environment most likely helps the snowshoe hare survive.\n\nB. The timing of a snowshoe hare’s color change is influenced by genetics. Some individual snowshoe hares change their fur color from white to brown earlier in the spring than other snowshoe hares. Because of climate change, the areas where snowshoe hares live are expected to have fewer days with snow on the ground in the spring.\n\nDescribe how the number of snowshoe hares that change fur color earlier in the spring is expected to change. Explain your reasoning using your knowledge of natural selection."
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "paper_label": "Grade 8",
+     "problem": "Night blindness is a condition that makes it difficult for a person to see in very low light. Night blindness is controlled by a gene that has a dominant form (B) and a recessive form (b). People with this condition have only the recessive form of the gene.\n\nA mother carries both the dominant form and the recessive form of the gene. The father has night blindness caused by this gene.\n\nWhich Punnett square can be used to determine the probability that a child of the two parents will have night blindness?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2025-g8-p018-2.png"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 5,
+     "number": 14,
+     "paper_label": "Grade 5",
+     "problem": "The diagram shows two parent gerbils and their offspring.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g5-p023-1.png\n\nWhich of the following scientific questions does the diagram help to answer?\n\nA. Can the size of gerbil offspring change over time?\n\nB. How can gerbil parents produce more than two gerbil offspring?\n\nC. Which fur color can help the gerbil offspring camouflage with their environment?\n\nD. What fur color traits can be passed from the gerbil parents to the gerbil offspring?"
+    },
+    {
+     "day": 5,
+     "number": 15,
+     "paper_label": "Grade 5",
+     "problem": "The diagrams show the life cycle of a tomato plant and the life cycle of a frog.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g5-p024-1.png\n\nWhich of the following best compares these life cycles?\n\nA. The flowering plant and the tadpole are at the same life stage.\n\nB. The plant with tomatoes and the young frog can both reproduce.\n\nC. The tomato plant and the frog both live for a similar amount of time.\n\nD. The tomato seeds and the frog eggs are structures that develop into new organisms."
+    },
+    {
+     "day": 5,
+     "number": 18,
+     "paper_label": "Grade 5",
+     "problem": "This question has two parts.\n\nPart of a food web for an ecosystem is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g5-p026-1.png\n\nPart A\n\nWhich of the following describes one way energy flows through the food web?\n\nA. Energy originally from the Sun is first used by the fox, then passed to the rabbit, and then to the grass.\n\nB. Energy originally from the fox is first used by the grass, then passed to the mouse, and then to the owl.\n\nC. Energy originally from the Sun is first used by the grass, then passed to the mouse, and then to the fox.\n\nD. Energy originally from the owl is first used by the rabbit, then passed to the grass, and then to the mouse.\n\nPart B\n\nWhich of the following best describes how consumers in this ecosystem use energy?\n\nA. to grow and reproduce\n\nB. to grow and produce more water\n\nC. to produce more food and reproduce\n\nD. to produce more food and more water"
+    },
+    {
+     "day": 5,
+     "number": 19,
+     "paper_label": "Grade 5",
+     "problem": "Many birds migrate long distances to warm climates for the winter months and return to their spring and summer habitats to reproduce. In recent years, warm spring weather has started earlier than in past years. Scientists have observed that birds are now returning to their spring and summer habitats earlier.\n\nWhich of the following factors most likely contributes to this change in the birds’ migration?\n\nA. the availability of the birds’ food in the spring\n\nB. the distance that birds can travel in a single day\n\nC. the time that scientists spend observing bird species\n\nD. the amount of precipitation in the birds’ winter habitat"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "paper_label": "Grade 5",
+     "problem": "A student is using a bean plant to investigate how the amount of light changes the rate at which a plant makes sugar. The student will cover a plant structure on the bean plant with black paper and tape.\n\nCovering which plant structure will most slow the rate at which the plant makes sugar?\n\nA. flowers\n\nB. leaves\n\nC. seeds\n\nD. stems"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "paper_label": "Grade 8",
+     "problem": "This question has three parts. Write your response on the next page. Be sure to label each part of your response.\n\nEthanol is a biofuel made from plant crops. Farming biofuel crops can affect the health and the biodiversity of the ecosystem where the crops are grown.\n\nScientists are investigating the best ways to grow biofuel crops. The table compares the environmental impact of four crops on an ecosystem.\n\nEnvironmental Factors of Four Crops\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline \\textbf{\\text{Crop}} & \\textbf{\\text{Fertilizer and Pesticide Usage}} & \\textbf{\\text{Erosion of Soil}} & \\textbf{\\text{Amount of CO}_2\\text{ from Farming Machines}} & \\textbf{\\text{Biodiversity of Fields}} \\\\ \\hline \\text{corn} & \\text{high} & \\text{high} & \\text{high} & \\text{low} \\\\ \\hline \\text{switchgrass} & \\text{low} & \\text{low} & \\text{low} & \\text{medium} \\\\ \\hline \\text{elephant grass} & \\text{low} & \\text{low} & \\text{low} & \\text{low} \\\\ \\hline \\text{mixture of native grasses} & \\text{low} & \\text{low} & \\text{low} & \\text{high} \\\\ \\hline \\end{array}$$\n\nA. Identify the crop that would contribute the most to an increase in global temperatures. Use evidence from the table to support your answer.\n\nB. Identify the crop that would allow for the greatest number of species in the farm ecosystem. Use evidence from the table to support your answer.\n\nC. Describe one way farmers could reduce the environmental impact of a cornfield grown for biofuel."
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "paper_label": "Grade 8",
+     "problem": "Strawberry plants reproduce asexually when a parent plant produces offspring from a runner, as shown in the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g8-p015-1.png\n\nWhat percentage of the parent plant’s genetic material is received by the offspring?\n\nA. 25%\n\nB. 50%\n\nC. 75%\n\nD. 100%"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "paper_label": "Grade 8",
+     "problem": "This question has two parts.\n\nNectar is a sweet liquid found in the flowers of a plant.\n\nPart A\n\nWhich of the following best explains how the nectar benefits the plant?\n\nA. It attracts mates for the plant.\n\nB. It keeps predators from eating the plant.\n\nC. It attracts animals that pollinate the plant.\n\nD. It keeps animals from nesting in the plant.\n\nPart B\n\nWhich of the following traits in a plant provides the same benefit as the nectar?\n\nA. sharp thorns\n\nB. tough, deep roots\n\nC. strong, sturdy stems\n\nD. brightly colored petals"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "paper_label": "Grade 8",
+     "problem": "The graph shows the wolf population in Yellowstone National Park over a 20-year period. Four time periods on the graph are labeled 1, 2, 3, and 4.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g8-p018-1.png\n\nThe amount of resources, including the number of prey, available to the wolves changed over these years. In which time period did the wolf population most likely not have enough resources available?\n\nA. time period 1\n\nB. time period 2\n\nC. time period 3\n\nD. time period 4"
+    },
+    {
+     "day": 8,
+     "number": 16,
+     "paper_label": "Grade 8",
+     "problem": "A plant is wilting because it needs water. A student views the cells of the plant through a microscope and observes that one cell part is smaller than expected.\n\nThe lack of water has the greatest affect on the size of which cell part?\n\nA. chloroplast\n\nB. mitochondrion\n\nC. nucleus\n\nD. vacuole"
+    },
+    {
+     "day": 8,
+     "number": 17,
+     "paper_label": "Grade 8",
+     "problem": "Runoff from chemical pesticides used on a farm enters a nearby lake. Scientists discovered that some male fish exposed to these pesticides are unable to reproduce.\n\nWhich of the following actions would most help these fish?\n\nA. organizing a trip to collect fish in the lake\n\nB. creating regulations that require farmers to limit the use of pesticides\n\nC. building an area to raise fish rather than allowing them to live in the lake\n\nD. designing an informational poster about the benefits of using pesticides on farms"
+    },
+    {
+     "day": 8,
+     "number": 20,
+     "paper_label": "Grade 8",
+     "problem": "All dogs belong to the same species. Dachshunds and Great Danes are two different dog breeds. Dachshunds are much smaller than Great Danes. A picture of each breed of dog is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2026-g8-p025-1.png\n\nWhich of the following claims about individuals of the same species is best supported by this information?\n\nA. Individuals can have genetic differences, which result in different traits.\n\nB. Individuals are genetically identical, even though they have different traits.\n\nC. Individuals always have different traits when living in the same environment.\n\nD. Individuals always have different traits when living in different environments."
+    }
+   ]
+  }
+ ]
+}
