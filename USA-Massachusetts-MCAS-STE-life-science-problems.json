@@ -2,6 +2,77 @@
  "competition": "USA (Massachusetts) — Massachusetts Comprehensive Assessment System (MCAS) Grade 5 and Grade 8 Science and Technology/Engineering, released Life Science items",
  "years": [
   {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 5,
+     "number": 1,
+     "paper_label": "Grade 5",
+     "problem": "A desert food web is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g5-p005-1.png\n\nWhich of the following would most likely happen if the rattlesnakes were removed from the ecosystem?\n\nA. Mice would eat less brittlebush.\n\nB. Barrel cactus would be eaten by hawks.\n\nC. Squirrels would not have a food source.\n\nD. Hawks would eat more squirrels and mice."
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "paper_label": "Grade 5",
+     "problem": "This question has two parts. Write your response on the next page. Be sure to label each part of your response.\n\nA student investigated the growth of bean plants under different conditions. She had ten bean plants, each in an identical pot, with the same amount of soil in each pot. The student measured the height of each plant. Then she separated the plants into two groups of five plants each. The student placed one group in a dark room and the other group in an area that had light. She gave each plant the same amount of water twice a week. After four weeks, the student measured the height of each plant again.\n\nA. Explain why the student measured the height of each plant before she separated the plants into two groups.\n\nB. Identify which group of plants most likely grew more in height over the four weeks. Explain your reasoning. In your explanation, be sure to include the process that plants use to help them grow."
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "paper_label": "Grade 5",
+     "problem": "A scientist is studying a plant species with different-sized flowers. The scientist separates the plants into three groups for breeding. One group has plants with large flowers, one has plants with small flowers, and one has plants with both large and small flowers.\n\nThe scientist breeds plants that have similar-sized flowers with each other. The results from the breedings are shown in the table.\n\n$$\\begin{array}{|l|c|c|}\\hline \\textbf{\\text{Breeding Group}} & \\textbf{\\text{Average Size of Parent Flower (cm)}} & \\textbf{\\text{Average Size of Offspring Flower (cm)}} \\\\ \\hline \\text{large flowers only} & 3.2 & 3.4 \\\\ \\hline \\text{small flowers only} & 2.8 & 2.7 \\\\ \\hline \\text{mix (control)} & 3.0 & 3.0 \\\\ \\hline \\end{array}$$\n\nBased on this information, what can be concluded about flower size in this plant species?\n\nA. Flower size occurs randomly.\n\nB. Flower size is an inherited trait.\n\nC. Flower size always changes as the plants grow.\n\nD. Flower size is determined only by the environment."
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "paper_label": "Grade 5",
+     "problem": "A type of moth is active at night and rests on dark-colored tree trunks during the day. These moths can be black or mostly white. The diagram shows two of the moths on a tree trunk.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g5-p018-1.png\n\nA population of birds moves into the area where the moths live, and the birds begin to eat the moths. Which of the following best describes the moth population many generations after the birds move into the area?\n\nA. The population will have the same number of black moths and white moths because color is an inherited trait.\n\nB. The population will have fewer black moths than white moths because the black moths blend in with the environment.\n\nC. The population will have more black moths than white moths because the white moths are more easily seen by predators.\n\nD. The population will have the same number of black moths and white moths because they are always born in equal numbers."
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "paper_label": "Grade 5",
+     "problem": "Which of the following is an example of an organism responding to the seasonal changes of less sunlight and colder temperatures?\n\nA. plants starting to flower\n\nB. birds starting to build a nest\n\nC. trees starting to lose their leaves\n\nD. squirrels starting to produce offspring"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "paper_label": "Grade 8",
+     "problem": "Every morning a student eats a bowl of cereal with milk for breakfast. The cereal and the milk are broken down and used in the student’s cells during cellular respiration. An incomplete model of cellular respiration is shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g8-p007-1.png\n\nWhich of the following models represents cellular respiration in the student’s cells?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g8-p007-2.png"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "paper_label": "Grade 8",
+     "problem": "This question has two parts.\n\nA certain chromosome in humans contains genes that affect eye color.\n\nPart A\n\nThis chromosome is located in the\n\nA. nucleus of all body cells.\n\nB. membrane of all body cells.\n\nC. cytoplasm of only hair and eye cells.\n\nD. mitochondria of only hair and eye cells.\n\nPart B\n\nTwo children from the same parents have different eye colors. One child has blue eyes, and the other has brown eyes.\n\nEach child has a different eye color because each inherited\n\nA. a different number of genes.\n\nB. a different number of chromosomes.\n\nC. chromosomes that produce different types of fat.\n\nD. genes that cause different proteins to be produced."
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "paper_label": "Grade 8",
+     "problem": "A student is studying mitochondria in plant cells. Which of the following best describes the basic function of mitochondria in a plant cell?\n\nA. to store water in the cell\n\nB. to provide energy for the cell\n\nC. to remove wastes from the cell\n\nD. to provide carbon dioxide to the cell"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "paper_label": "Grade 8",
+     "problem": "Antibiotics are a type of medicine used to treat infections caused by bacteria. Bacteria that are killed by an antibiotic are said to be sensitive to that antibiotic. Sensitivity to antibiotics is an inherited trait in bacteria. The graph shows the change over time in the percentage of a certain species of bacteria that are sensitive to an antibiotic.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g8-p021-1.png\n\nWhich of the following best explains the change in the sensitivity of the bacteria to the antibiotic?\n\nA. The bacteria are becoming more sensitive to the antibiotic because bacteria were killed each time they were exposed to the antibiotic.\n\nB. The bacteria are becoming more sensitive to the antibiotic because the bacteria changed their genes to protect themselves from the antibiotic.\n\nC. The bacteria are becoming less sensitive to the antibiotic because some bacteria were able to survive and pass on traits that protect them from the antibiotic.\n\nD. The bacteria are becoming less sensitive to the antibiotic because some bacteria reproduced very rapidly when they were aware of the antibiotic in their environment."
+    },
+    {
+     "day": 8,
+     "number": 18,
+     "paper_label": "Grade 8",
+     "problem": "The graph shows the number of groups of marine species from 600 million years ago (MYA) to the present.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g8-p026-1.png\n\nWhich of the following claims can be supported by the change in the graph that occurred 250 MYA?\n\nA. New species of marine organisms evolved 250 MYA.\n\nB. Biodiversity of marine organisms decreased 250 MYA.\n\nC. Many marine organisms migrated to live on land 250 MYA.\n\nD. Many species of marine organisms adapted to environmental changes 250 MYA."
+    },
+    {
+     "day": 8,
+     "number": 20,
+     "paper_label": "Grade 8",
+     "problem": "The pictures show the bone structure of the front limbs of three animals.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/mcasste-2023-g8-p027-1.png\n\nWhich of the following best describes how the front limbs support the theory of evolution?\n\nA. The bone structure of the animals has not changed over time.\n\nB. The bone structure of the animals is getting more complex over time.\n\nC. The bone structure of the animals was inherited from a common ancestor.\n\nD. The bone structure of the animals evolved independently from different ancestors."
+    }
+   ]
+  },
+  {
    "year": 2025,
    "problems": [
     {
