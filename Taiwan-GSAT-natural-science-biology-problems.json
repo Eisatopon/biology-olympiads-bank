@@ -2,6 +2,719 @@
  "competition": "Taiwan — General Scholastic Ability Test (學科能力測驗, GSAT), Natural Science, biology questions",
  "years": [
   {
+   "year": 2012,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n1. During human embryonic development, cells divide and grow rapidly and produce cell membranes. Which of the following is not a component of the cell membrane?\n\n(A) Protein\n\n(B) Lipid\n\n(C) Carbohydrate\n\n(D) Deoxyribonucleic acid\n\n(E) Cholesterol",
+     "problem_orig": "[單選題]\n\n1. 人類胚胎發育時，細胞迅速進行分裂與生長，並生成細胞膜，細胞膜的成分不含下列哪一種成分？\n\n(A)蛋白質\n\n(B)脂質\n\n(C)醣類\n\n(D)去氧核糖核酸\n\n(E)膽固醇",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n2. Figure 1 is a diagram of a plant cell in \"anaphase of mitosis\". Of the five structures 甲 to 戊, which one should not appear in the diagram?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig1.png\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n2. 圖1 為植物細胞處於「有絲分裂後期」之示意圖。甲至戊五種構造，哪一個不應出現於圖中？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig1.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 3–4 form a group.\n\nScientists studied the genetic diversity of five different varieties of rice (甲, 乙, 丙, 丁 and 戊). Individuals of each variety were sampled at random and the genotypes of six genes were examined. The results showed that in every variety each gene had on average ten different genotypes. After ten generations of planting, individuals of each variety were again sampled at random and the genotypes of the same six genes were examined; the average number of genotypes per gene obtained is shown in Table 1:\n\nTable 1\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Variety} & \\text{Number of parents (plants)} & \\text{Parental genotypes (kinds)} & \\text{Number of offspring (F10) (plants)} & \\text{Offspring (F10) genotypes (kinds)} \\\\ \\hline \\text{甲} & 100 & 10 & 3000 & 10 \\\\ \\hline \\text{乙} & 50 & 10 & 200 & 20 \\\\ \\hline \\text{丙} & 100 & 10 & 2000 & 40 \\\\ \\hline \\text{丁} & 60 & 10 & 1200 & 30 \\\\ \\hline \\text{戊} & 200 & 10 & 6000 & 15 \\\\ \\hline \\end{array}$$\n\nSuppose a new virus now appears that infects rice and causes disease. Answer Questions 3–4.\n\n3. After the new virus causes disease in rice, which of the above rice varieties is most likely to become extinct because of this disease?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n3~4為題組\n\n科學家針對五種不同品種的水稻（甲、乙、丙、丁及戊）進行基因多樣性之研究，在各品種的個體間隨機取樣，檢測六個基因的基因型種類。結果顯示各品種的每個基因平均都有十種不同的基因型。種植十代後，再於各品種的個體間隨機取樣，檢測同樣六個基因的基因型種類，得出平均每一個基因所具有的基因型種類數如表一所示：\n\n表一\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{品種} & \\text{親代數量（株）} & \\text{親代基因型（種類）} & \\text{子代（F10）數量（株）} & \\text{子代（F10）基因型（種類）} \\\\ \\hline \\text{甲} & 100 & 10 & 3000 & 10 \\\\ \\hline \\text{乙} & 50 & 10 & 200 & 20 \\\\ \\hline \\text{丙} & 100 & 10 & 2000 & 40 \\\\ \\hline \\text{丁} & 60 & 10 & 1200 & 30 \\\\ \\hline \\text{戊} & 200 & 10 & 6000 & 15 \\\\ \\hline \\end{array}$$\n\n如果目前出現一種新的病毒會感染水稻，引起疾病，回答3~4題。\n\n3. 新病毒引發水稻疾病後，上述哪一品種的水稻，因該種疾病而滅絕的可能性最大？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 3–4 form a group.\n\nScientists studied the genetic diversity of five different varieties of rice (甲, 乙, 丙, 丁 and 戊). Individuals of each variety were sampled at random and the genotypes of six genes were examined. The results showed that in every variety each gene had on average ten different genotypes. After ten generations of planting, individuals of each variety were again sampled at random and the genotypes of the same six genes were examined; the average number of genotypes per gene obtained is shown in Table 1:\n\nTable 1\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Variety} & \\text{Number of parents (plants)} & \\text{Parental genotypes (kinds)} & \\text{Number of offspring (F10) (plants)} & \\text{Offspring (F10) genotypes (kinds)} \\\\ \\hline \\text{甲} & 100 & 10 & 3000 & 10 \\\\ \\hline \\text{乙} & 50 & 10 & 200 & 20 \\\\ \\hline \\text{丙} & 100 & 10 & 2000 & 40 \\\\ \\hline \\text{丁} & 60 & 10 & 1200 & 30 \\\\ \\hline \\text{戊} & 200 & 10 & 6000 & 15 \\\\ \\hline \\end{array}$$\n\nSuppose a new virus now appears that infects rice and causes disease. Answer Questions 3–4.\n\n4. Which of the following statements about the pathogen that causes this rice disease is correct?\n\n(A) The pathogen cannot synthesize proteins inside host cells\n\n(B) The pathogen can reproduce sexually\n\n(C) The pathogen must possess DNA\n\n(D) The pathogen possesses both DNA and RNA\n\n(E) When the pathogen exists on its own, it shows no life phenomena",
+     "problem_orig": "[單選題]\n\n3~4為題組\n\n科學家針對五種不同品種的水稻（甲、乙、丙、丁及戊）進行基因多樣性之研究，在各品種的個體間隨機取樣，檢測六個基因的基因型種類。結果顯示各品種的每個基因平均都有十種不同的基因型。種植十代後，再於各品種的個體間隨機取樣，檢測同樣六個基因的基因型種類，得出平均每一個基因所具有的基因型種類數如表一所示：\n\n表一\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{品種} & \\text{親代數量（株）} & \\text{親代基因型（種類）} & \\text{子代（F10）數量（株）} & \\text{子代（F10）基因型（種類）} \\\\ \\hline \\text{甲} & 100 & 10 & 3000 & 10 \\\\ \\hline \\text{乙} & 50 & 10 & 200 & 20 \\\\ \\hline \\text{丙} & 100 & 10 & 2000 & 40 \\\\ \\hline \\text{丁} & 60 & 10 & 1200 & 30 \\\\ \\hline \\text{戊} & 200 & 10 & 6000 & 15 \\\\ \\hline \\end{array}$$\n\n如果目前出現一種新的病毒會感染水稻，引起疾病，回答3~4題。\n\n4. 下列有關會引發該水稻疾病之病原體的敘述，何者正確？\n\n(A)該病原體不能在寄主細胞內合成蛋白質\n\n(B)該病原體可進行有性生殖\n\n(C)該病原體一定具有DNA\n\n(D)該病原體兼具DNA及RNA\n\n(E)該病原體單獨存在時，不具有生命現象",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 5–6 form a group.\n\nFigure 2 is a hypothetical food web. \"甲\" to \"辛\" represent the eight species that make up this food web, and the direction of the arrows indicates the feeding relationship between two species; for example, 己→庚 in the figure means that 己 is the prey and 庚 is the predator.\n\nAnswer Questions 5–6 based on Figure 2:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig2.png\n\n5. In the hypothetical food web of Figure 2, among the species in which of the following options is competition the most intense?\n\n(A) 乙, 丙, 丁\n\n(B) 丙, 戊, 庚\n\n(C) 甲, 庚, 辛\n\n(D) 丁, 戊, 辛\n\n(E) 甲, 乙, 己",
+     "problem_orig": "[單選題]\n\n5~6題為題組\n\n圖2為一個虛擬的食物網，「甲」~「辛」分別代表構成此食物網的八種物種，箭頭方向表示兩者間有食性關係，例如圖中己→庚，表示己為獵物，庚為掠食者。\n\n根據圖2回答5~6題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig2.png\n\n5. 圖2 虛擬的食物網中，下列哪一選項中之各物種間的競爭較激烈？\n\n(A)乙丙丁\n\n(B)丙戊庚\n\n(C)甲庚辛\n\n(D)丁戊辛\n\n(E)甲乙己",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 5–6 form a group.\n\nFigure 2 is a hypothetical food web. \"甲\" to \"辛\" represent the eight species that make up this food web, and the direction of the arrows indicates the feeding relationship between two species; for example, 己→庚 in the figure means that 己 is the prey and 庚 is the predator.\n\nAnswer Questions 5–6 based on Figure 2:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig2.png\n\n6. Suppose a certain prey has several predators, and each predator causes the same mortality rate in that prey (at least 5%). If species \"戊\" in the food web becomes completely extinct, which of the following species will be most directly affected and show rapid population growth?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 己",
+     "problem_orig": "[單選題]\n\n5~6題為題組\n\n圖2為一個虛擬的食物網，「甲」~「辛」分別代表構成此食物網的八種物種，箭頭方向表示兩者間有食性關係，例如圖中己→庚，表示己為獵物，庚為掠食者。\n\n根據圖2回答5~6題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig2.png\n\n6. 假設某種獵物有多個掠食者，且各掠食者對該獵物所造成的死亡率相同（至少5%）。若食物網中的物種「戊」全部滅絕，則下列哪一物種會最直接的受到影響而出現族群快速增長的情形？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)己",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. In Figure 3 the horizontal axis is mean annual rainfall and the vertical axis is mean annual temperature; 甲 to 戊 represent the distribution ranges of five different terrestrial ecosystems. Which one is most likely to be coniferous forest?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig3.png\n\nFigure labels (Chinese → English): 年平均降雨量（mm） → mean annual rainfall (mm); 年平均溫度（℃） → mean annual temperature (°C)\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n7. 圖3 中的橫軸為年平均降雨量，縱軸為年平均溫度；甲~戊代表五種不同的陸域生態系的分布範圍，則何者最可能為針葉林？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig3.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n8. A fisheries research institute wants to restore fish species X and fish species Y. The institute knows the population growth of species X and of species Y in environments of different temperature and salinity, as shown in Figure 4. The institute currently has four breeding ponds 甲 to 丁 with different rearing conditions, as shown in Table 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig4.png\n\nFigure labels (Chinese → English): 族群增長量 → population growth; 溫度(℃) → temperature (°C); 鹽度(千分之一) → salinity (parts per thousand)\n\nTable 2\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Pond} & \\text{Temperature (°C)} & \\text{Salinity (parts per thousand)} \\\\ \\hline \\text{甲} & 20\\sim25 & 28\\sim33 \\\\ \\hline \\text{乙} & 25\\sim30 & 28\\sim33 \\\\ \\hline \\text{丙} & 20\\sim25 & 18\\sim23 \\\\ \\hline \\text{丁} & 25\\sim30 & 18\\sim23 \\\\ \\hline \\end{array}$$\n\nWhich of the following matchings of fish species and breeding ponds is the most suitable?\n\n$$\\begin{array}{|c|c|c|}\\hline  & \\text{Pond(s) for species X} & \\text{Pond(s) for species Y} \\\\ \\hline \\text{(A)} & \\text{丁} & \\text{乙} \\\\ \\hline \\text{(B)} & \\text{丙} & \\text{甲, 丁} \\\\ \\hline \\text{(C)} & \\text{甲, 丙} & \\text{乙} \\\\ \\hline \\text{(D)} & \\text{丙, 丁} & \\text{甲} \\\\ \\hline \\text{(E)} & \\text{甲, 乙} & \\text{丙, 丁} \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[單選題]\n\n8. 某水產試驗所想要復育X 魚種與Y 魚種。該試驗所已知X 魚種與Y 魚種在不同溫度與鹽度的環境下，個別族群增長量的結果如圖4。目前試驗所擁有甲~丁四種不同飼養條件的養殖池，如表二所示。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig4.png\n\n表二\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{養殖池代號} & \\text{溫度(℃)} & \\text{鹽度（千分之一）} \\\\ \\hline \\text{甲} & 20\\sim25 & 28\\sim33 \\\\ \\hline \\text{乙} & 25\\sim30 & 28\\sim33 \\\\ \\hline \\text{丙} & 20\\sim25 & 18\\sim23 \\\\ \\hline \\text{丁} & 25\\sim30 & 18\\sim23 \\\\ \\hline \\end{array}$$\n\n下列有關魚種與養殖池的配對，何者最適合？\n\n$$\\begin{array}{|c|c|c|}\\hline  & \\text{X 魚種養殖池} & \\text{Y 魚種養殖池} \\\\ \\hline \\text{(A)} & \\text{丁} & \\text{乙} \\\\ \\hline \\text{(B)} & \\text{丙} & \\text{甲、丁} \\\\ \\hline \\text{(C)} & \\text{甲、丙} & \\text{乙} \\\\ \\hline \\text{(D)} & \\text{丙、丁} & \\text{甲} \\\\ \\hline \\text{(E)} & \\text{甲、乙} & \\text{丙、丁} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n29. An ordinary compound microscope is often used to observe biological sections. Which of the following statements about the structure and use of the microscope are correct? (Choose 2)\n\n(A) Both the eyepiece and the objective lens are convex lenses\n\n(B) Light from the source passes through the objective lens and then through the biological section, and the image is then magnified by the eyepiece for observation\n\n(C) When observing a biological section, a high-power objective should be used first so that the structure to be observed can be found quickly\n\n(D) When the objective is changed from 4× to 40×, the area of the specimen covered by the field of view becomes 100 times the original\n\n(E) A 5× eyepiece with a 40× objective and a 10× eyepiece with a 20× objective give the same magnification",
+     "problem_orig": "[多選題]\n\n29. 一般複式顯微鏡常用於觀察生物切片，下列有關顯微鏡的構造與使用的敘述，哪些正確？（應選2 項）\n\n(A)接目鏡與接物鏡均為凸透鏡\n\n(B)光源經由接物鏡後穿透生物切片，其影像再經由接目鏡加以放大觀察\n\n(C)進行觀察生物切片時，應先使用高倍率的接物鏡以利快速的找到欲觀察的構造\n\n(D)當接物鏡由4倍換成40倍時，視野中所涵蓋的樣本面積為原來的100倍\n\n(E)以5倍接目鏡配合40倍接物鏡，與以10倍接目鏡配合20倍接物鏡，兩者放大倍率相同",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n30. Xiao-Mei went to the supermarket and bought kelp, maize, bird's-nest fern, shiitake mushrooms, yeast, tomatoes, green beans and Gelidium (agar seaweed). According to the five-kingdom system of classification of organisms learned so far, which of the following statements about the classification of these foods are correct? (Choose 2)\n\n(A) These foods belong to four kingdoms\n\n(B) Shiitake mushrooms and kelp belong to the same kingdom\n\n(C) Yeast and Gelidium belong to the same kingdom\n\n(D) Bird's-nest fern and maize belong to the same kingdom\n\n(E) Tomatoes and green beans belong to the same kingdom",
+     "problem_orig": "[多選題]\n\n30. 小美到超市買了海帶、玉米、鳥巢蕨、香菇、酵母菌、番茄、四季豆及石花菜。就目前習得的生物五界系統分類而言，下列有關這些食物分類的敘述，哪些正確？（應選2 項）\n\n(A)這些食物歸屬於四個界\n\n(B)香菇與海帶屬於同一界\n\n(C)酵母菌與石花菜屬於同一界\n\n(D)鳥巢蕨與玉米屬於同一界\n\n(E)番茄與四季豆屬於同一界",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n36. In our daily diet we come into contact with all kinds of chemical substances. Which of the following statements are correct? (Choose 2)\n\n(A) The caffeine in green tea and coffee has a stimulating effect on most people\n\n(B) Cellulose is a carbohydrate that can be digested by the human body and broken down into glucose\n\n(C) Proteins are polymers of amino acids and are substances needed for human growth\n\n(D) Oligosaccharides are added to food because their molecules are smaller than glucose and are easily absorbed by the body\n\n(E) Starch and sucrose are both polymers, giant molecules made by joining many small molecules",
+     "problem_orig": "[多選題]\n\n36. 日常飲食中，會接觸到各類的化學物質。下列敘述哪些正確？（應選2 項）\n\n(A)綠茶與咖啡中的咖啡因，對多數人具有提神效果\n\n(B)纖維素為醣類，可被人體消化，分解成葡萄糖\n\n(C)蛋白質是由胺基酸聚合而成，是人體生長所需要的物質\n\n(D)食品中添加寡醣，是因其分子較葡萄糖小，容易被人體吸收\n\n(E)澱粉與蔗糖皆屬聚合物，是由很多小分子結合而成的巨大分子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nRead the following passage and answer Questions 44–48.\n\nInnovative scientific research not only opens up new fields of study but also drives technological progress, and new technology in turn often leads to new scientific discoveries. For example, the Curies and Becquerel discovered that certain substances are radioactive, which led Madame Curie to go on to discover two radioactive elements, polonium (Po) and radium (Ra). Not only did this open up new fields in science; today radioactive elements also have wide applications.\n\nThe discovery of X-rays is another example. X-rays were discovered by accident by Röntgen in 1895 during experiments with a cathode-ray tube, and later became an important testing tool in medicine, science and industry; the X-rays of specific wavelengths used for testing are electromagnetic waves emitted when atoms excited to a high-energy state drop to a low-energy state. In 1953 Watson and Crick proposed the double-helix model of DNA structure, opening a new chapter in molecular biology and genetics; this epoch-making discovery owes something to the analysis of DNA structure with X-rays. In the 20th century astronomers found that the Sun, stars and galaxies all emit X-rays, which became a tool for studying the evolution of the universe and of celestial bodies.\n\n44. Figure 14 is a three-dimensional diagram of the double-stranded structure of DNA drawn from X-ray observations; θ in the figure represents the angle of rotation of the DNA structure. How many nitrogenous bases in total are contained in the double-stranded DNA of segment Y?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig14.png\n\n(A) 8\n\n(B) 10\n\n(C) 12\n\n(D) 16\n\n(E) 20\n\n(F) 24",
+     "problem_orig": "[單選題]\n\n請閱讀下列短文後，回答第44-48題\n\n科學的創新研究不但開創新的研究領域，也促使科技進步，而新科技又常導致科學上的新發現。例如居禮夫婦與貝克勒發現某些物質具放射性，導致居禮夫人又發現釙（Po）和鐳（Ra）兩個具放射性的元素。不但在科學上開創新領域，時至今日放射性元素更有廣泛的應用。\n\nX光的發現是另外一個例子。X光是侖琴在1895年進行陰極射線管實驗時意外發現的，後來成為醫學、科學與工業上重要的檢測工具，特定波長檢測用的X光為原子受激發至高能態後躍遷至低能態而發出的電磁波。華生與克里克兩人在1953年提出了DNA構造的雙股螺旋模型，開啟了分子生物學及遺傳學的新篇章，這項劃時代的發現，多少歸功於X光對DNA結構的剖析；天文學家在20世紀發現太陽、恆星與星系都會發出X光，成為研究宇宙與星體演化的工具。\n\n44. 圖14 為利用X 光觀察DNA 所繪出之立體的雙股結構示意圖；圖中的θ 代表DNA 結構旋轉的角度，其中Y 段雙股的DNA 共含有多少個含氮鹼基？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig14.png\n\n(A) 8\n\n(B) 10\n\n(C) 12\n\n(D) 16\n\n(E) 20\n\n(F) 24",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nRead the following passage and answer Questions 44–48.\n\nInnovative scientific research not only opens up new fields of study but also drives technological progress, and new technology in turn often leads to new scientific discoveries. For example, the Curies and Becquerel discovered that certain substances are radioactive, which led Madame Curie to go on to discover two radioactive elements, polonium (Po) and radium (Ra). Not only did this open up new fields in science; today radioactive elements also have wide applications.\n\nThe discovery of X-rays is another example. X-rays were discovered by accident by Röntgen in 1895 during experiments with a cathode-ray tube, and later became an important testing tool in medicine, science and industry; the X-rays of specific wavelengths used for testing are electromagnetic waves emitted when atoms excited to a high-energy state drop to a low-energy state. In 1953 Watson and Crick proposed the double-helix model of DNA structure, opening a new chapter in molecular biology and genetics; this epoch-making discovery owes something to the analysis of DNA structure with X-rays. In the 20th century astronomers found that the Sun, stars and galaxies all emit X-rays, which became a tool for studying the evolution of the universe and of celestial bodies.\n\n45. DNA base pairing: A pairs with T and C with G. If there are 13 hydrogen bonds between the DNA segment 5’-ATCGC-3’ and its complementary strand, and the sequence of one strand of a certain DNA segment is 5’-AACGGTCGCATCGGTCATGC-3’, how many hydrogen bonds are there between its two strands?\n\n(A) 20\n\n(B) 40\n\n(C) 48\n\n(D) 52\n\n(E) 60",
+     "problem_orig": "[單選題]\n\n請閱讀下列短文後，回答第44-48題\n\n科學的創新研究不但開創新的研究領域，也促使科技進步，而新科技又常導致科學上的新發現。例如居禮夫婦與貝克勒發現某些物質具放射性，導致居禮夫人又發現釙（Po）和鐳（Ra）兩個具放射性的元素。不但在科學上開創新領域，時至今日放射性元素更有廣泛的應用。\n\nX光的發現是另外一個例子。X光是侖琴在1895年進行陰極射線管實驗時意外發現的，後來成為醫學、科學與工業上重要的檢測工具，特定波長檢測用的X光為原子受激發至高能態後躍遷至低能態而發出的電磁波。華生與克里克兩人在1953年提出了DNA構造的雙股螺旋模型，開啟了分子生物學及遺傳學的新篇章，這項劃時代的發現，多少歸功於X光對DNA結構的剖析；天文學家在20世紀發現太陽、恆星與星系都會發出X光，成為研究宇宙與星體演化的工具。\n\n45. DNA 雙股配對原則為A 與T 配對，C 與G 配對。假如一段DNA5’-ATCGC-3’與其互補股間共有13 個氫鍵，則某段DNA 其中一股的序列為5’-AACGGTCGCATCGGTCATGC-3’，則該段DNA 兩股間應有多少個氫鍵？\n\n(A) 20\n\n(B) 40\n\n(C) 48\n\n(D) 52\n\n(E) 60",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n49. Figure 15 is a diagram of the changes in a plant cell before being placed in any solution and after being placed in sucrose solutions 甲, 乙 and 丙 of three different concentrations. Which of the following statements are correct? (Choose 2)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig15.png\n\nFigure labels (Chinese → English): 實驗處理 → experimental treatment; 置放前 → before placement; 甲溶液, 乙溶液, 丙溶液 → solutions 甲, 乙, 丙; 細胞變化情形 → changes in the cell\n\n(A) The turgor pressure of the plant cell is greatest in solution 甲\n\n(B) No water molecules move into or out of the plant cell in solution 乙\n\n(C) Solution 丙 has the lowest sucrose concentration\n\n(D) After being placed in solution 甲, the osmotic pressure inside the plant cell decreases\n\n(E) After being placed in solution 丙, the turgor pressure of the plant cell increases",
+     "problem_orig": "[多選題]\n\n49. 圖15 為植物細胞在放入各種溶液前，以及放入甲、乙及丙三種不同濃度的蔗糖溶液後，細胞變化情形的示意圖。下列哪些敘述正確？（應選2 項）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig15.png\n\n(A)植物細胞在甲溶液中膨壓最大\n\n(B)植物細胞在乙溶液中無水分子進出\n\n(C)丙溶液的蔗糖濃度最低\n\n(D)放入甲溶液後，植物細胞內滲透壓會變小\n\n(E)放入丙溶液後，植物細胞膨壓會變大",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n50. A certain plant is a short-day plant (long-night plant) whose critical night length is 8 hours, and it can flower only after at least three days on which the critical night length is reached. Under which of the following experimental conditions, applied for four consecutive days, will this plant flower? Each option shows the daily light regime during the experiment; each small square represents 1 hour, white squares are periods of light and grey squares are periods of darkness. (Choose 3)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig50.png",
+     "problem_orig": "[多選題]\n\n50. 某植物為短日照植物（長夜性植物），其臨界夜長為8 小時，且需最少三天達臨界夜長後方可開花。下列哪些實驗條件經連續施行四天後，此植物會開花？各選項為實驗期間每天的光照調控情形，每1 小格代表1 小時，白色方格為照光時段，灰色方格為黑暗時段。（應選3 項）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n51. Figure 16 is a diagram of the change in cell shape, before and after activation, of a certain cell that takes part in \"specific defence\". Which of the following statements about this kind of cell is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig16.png\n\nFigure labels (Chinese → English): 細胞核 → nucleus; 細胞質 → cytoplasm; 內質網 → endoplasmic reticulum; 活化前 → before activation; 活化後 → after activation\n\n(A) It can release histamine, increasing the permeability of blood vessels\n\n(B) It can release platelets, helping blood to clot in injured tissue\n\n(C) It can release the antibodies involved in allergic reactions\n\n(D) It is the main target of attack of the AIDS virus (HIV)\n\n(E) It can directly engulf pathogens or infected cells",
+     "problem_orig": "[單選題]\n\n51. 圖16 為某種參與「專一性防禦」的細胞，於活化前及活化後，細胞形態變化的示意圖。下列有關該種細胞的敘述，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig16.png\n\n(A)可釋放組織胺，增加血管的通透性\n\n(B)可釋放血小板，幫助受傷的組織凝血\n\n(C)可釋放與過敏反應有關的抗體\n\n(D)為愛滋病病毒（HIV）主要之攻擊對象\n\n(E)可直接吞噬病原體或受感染的細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n52. Figure 17 is a diagram of the results of \"ABO blood group\" and \"Rh blood group\" agglutination tests for four people, 甲 to 丁. The Rh blood group is expressed as \"+/−\": those who express the Rh gene are marked \"+\", and otherwise \"−\". For example, the blood type of \"甲\" in the figure is $\\mathrm{B^+}$, meaning that the person has blood group B and expresses the Rh gene. From this, deduce the blood types of 乙, 丙 and 丁.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig17.png\n\nFigure labels (Chinese → English): 加入的抗體 → antibody added; 抗A, 抗B, 抗Rh → anti-A, anti-B, anti-Rh; 人 → person; 血型 → blood type\n\n(A) 乙 — $\\mathrm{A^-}$, 丙 — $\\mathrm{B^+}$, 丁 — $\\mathrm{AB^-}$\n\n(B) 乙 — $\\mathrm{A^+}$, 丙 — $\\mathrm{O^-}$, 丁 — $\\mathrm{AB^+}$\n\n(C) 乙 — $\\mathrm{AB^+}$, 丙 — $\\mathrm{A^-}$, 丁 — $\\mathrm{O^+}$\n\n(D) 乙 — $\\mathrm{O^+}$, 丙 — $\\mathrm{A^-}$, 丁 — $\\mathrm{AB^-}$\n\n(E) 乙 — $\\mathrm{O^+}$, 丙 — $\\mathrm{AB^-}$, 丁 — $\\mathrm{A^-}$",
+     "problem_orig": "[單選題]\n\n52. 圖17 為甲~丁四人，「ABO 血型」及「Rh 血型」血液凝集測試結果示意圖。Rh 血型以「+/−」表示，會表現Rh 基因者以「+」標示；反之，則以「−」標示。例如圖中「甲」的血型為$\\mathrm{B^+}$，表示其為B 血型並會表現Rh 基因。請據以推論乙、丙及丁三人之血型。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig17.png\n\n(A)乙— $\\mathrm{A^-}$，丙— $\\mathrm{B^+}$，丁— $\\mathrm{AB^-}$\n\n(B)乙— $\\mathrm{A^+}$，丙— $\\mathrm{O^-}$，丁— $\\mathrm{AB^+}$\n\n(C)乙— $\\mathrm{AB^+}$，丙— $\\mathrm{A^-}$，丁— $\\mathrm{O^+}$\n\n(D)乙— $\\mathrm{O^+}$，丙— $\\mathrm{A^-}$，丁— $\\mathrm{AB^-}$\n\n(E)乙— $\\mathrm{O^+}$，丙— $\\mathrm{AB^-}$，丁— $\\mathrm{A^-}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 53,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n53. Figure 18 is a diagram of part of the structure of a nephron; \"甲\" and \"乙\" are two kinds of components in the blood. Which of the following options is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig18.png\n\nFigure labels (Chinese → English): 入球小動脈 → afferent arteriole; 出球小動脈 → efferent arteriole; 鮑氏囊 → Bowman’s capsule; 鮑氏囊腔 → Bowman’s space\n\n$$\\begin{array}{|c|c|c|}\\hline  & \\text{甲} & \\text{乙} \\\\ \\hline \\text{(A)} & \\text{Red blood cells} & \\text{Urea} \\\\ \\hline \\text{(B)} & \\text{Urea} & \\text{Red blood cells} \\\\ \\hline \\text{(C)} & \\text{Glucose} & \\text{Sodium ions} \\\\ \\hline \\text{(D)} & \\text{Sodium ions} & \\text{Glucose} \\\\ \\hline \\text{(E)} & \\text{Red blood cells} & \\text{White blood cells} \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[單選題]\n\n53. 圖18 為局部腎元構造之示意圖，「甲」和「乙」為血液中的兩類成分。下列選項，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2012-1-fig18.png\n\n$$\\begin{array}{|c|c|c|}\\hline  & \\text{甲} & \\text{乙} \\\\ \\hline \\text{(A)} & \\text{紅血球} & \\text{尿素} \\\\ \\hline \\text{(B)} & \\text{尿素} & \\text{紅血球} \\\\ \\hline \\text{(C)} & \\text{葡萄糖} & \\text{鈉離子} \\\\ \\hline \\text{(D)} & \\text{鈉離子} & \\text{葡萄糖} \\\\ \\hline \\text{(E)} & \\text{紅血球} & \\text{白血球} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "problems": [
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n9. In the cycling of matter in ecosystems, which of the following elements is not a component of the nucleic acids in the human body?\n\n(A) Carbon\n\n(B) Nitrogen\n\n(C) Phosphorus\n\n(D) Sulfur\n\n(E) Oxygen",
+     "problem_orig": "[單選題]\n\n9. 在生態系物質循環中，下列何種元素不是構成人體內的核酸構造？\n\n(A)碳\n\n(B)氮\n\n(C)磷\n\n(D)硫\n\n(E)氧",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n10. Cells obtain energy through respiration. Which of the following statements about respiration is correct?\n\n(A) During aerobic respiration, $\\mathrm{O_2}$ enters the mitochondria and takes part in the reactions\n\n(B) During aerobic respiration, glucose enters the mitochondria and is then broken down into pyruvate\n\n(C) When the ADP/ATP ratio in a cell is too low, the cell speeds up respiration\n\n(D) When skeletal muscle cells lack oxygen, pyruvate enters the mitochondria and is then broken down to produce ATP\n\n(E) When yeast is in an oxygen-deficient environment, glucose enters the mitochondria and is then broken down to produce ATP",
+     "problem_orig": "[單選題]\n\n10. 細胞利用呼吸作用以獲得能量，下列有關呼吸作用的敘述，何者正確？\n\n(A)有氧呼吸的過程中，$\\mathrm{O_2}$會進入粒線體參與作用\n\n(B)有氧呼吸的過程中，葡萄糖會進入粒線體，然後被分解為丙酮酸\n\n(C)當細胞內ADP/ATP的比值太低時，細胞會加速進行呼吸作用\n\n(D)當骨骼肌細胞缺氧時，丙酮酸會進入粒線體，然後被分解產生ATP\n\n(E)當酵母菌在缺氧環境下，葡萄糖會進入粒線體，然後被分解產生ATP",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n11. Suppose the DNA of a certain organism contains five kinds of bases, and each of its genetic codons is determined by four bases. What is the maximum number of different genetic codons this organism can have?\n\n(A) $5^4$\n\n(B) $4^5$\n\n(C) $3^4$\n\n(D) $3^5$\n\n(E) $5^3$",
+     "problem_orig": "[單選題]\n\n11. 假設某種生物的DNA 中有五種鹼基，其遺傳密碼子由四個鹼基決定，則該種生物最多能有多少種不同的遺傳密碼子？\n\n(A) $5^4$\n\n(B) $4^5$\n\n(C) $3^4$\n\n(D) $3^5$\n\n(E) $5^3$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n12. Gene transfer is an important biotechnology. Which of the following statements about gene-transfer technology is correct?\n\n(A) It is not yet possible to make food successfully from genetically modified organisms\n\n(B) Transgenic bacteria are made by delivering recombinant DNA into the nucleus of the host bacterium\n\n(C) Current gene-transfer research can already successfully transfer foreign genes into eukaryotic cells\n\n(D) It is already possible to transfer insulin-related foreign genes into diabetic patients to help them produce insulin\n\n(E) Recombinant DNA technology requires first cutting the vector DNA with a specific restriction enzyme, cutting out the gene to be transferred with a different specific restriction enzyme, and then joining them with DNA ligase",
+     "problem_orig": "[單選題]\n\n12. 基因轉殖是一項重要的生物技術，下列有關基因轉殖技術的敘述，何者正確？\n\n(A)目前尚無法成功利用基因轉殖生物做成食品\n\n(B)基因轉殖細菌是將重組的DNA送入宿主細菌的細胞核\n\n(C)目前基因轉殖研究已能成功的將外源基因轉殖入真核細胞中\n\n(D)目前已可將胰島素相關外源基因轉殖入糖尿病患者體內，幫助其產生胰島素\n\n(E)重組DNA技術需先以特定限制酶切開載體DNA，另以其他種特定限制酶切取欲轉殖的基因，再以DNA接合酶(連接酶)重組",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n13. Scientists select a virus with the same antigenic properties as a pathogenic virus, culture it, and then use high temperature or chemical agents to remove the activity of its coat; after formulation this is an \"inactivated virus vaccine\", also called an \"attenuated virus vaccine\". A vaccine that has only the viral coat and contains no genetic material is called a \"virus-like vaccine\", and it can greatly reduce side effects after vaccination. Which of the following statements about viruses and vaccines is incorrect?\n\n(A) Viruses have no cytoplasm or organelles\n\n(B) A virus consists of a nucleic acid core and a protein coat\n\n(C) Viruses lack a complete enzyme system and cannot make proteins on their own\n\n(D) The protein coat of an \"inactivated virus vaccine\" has been denatured but still retains its antigenic properties\n\n(E) A \"virus-like vaccine\" has only the viral coat and therefore has no antigenic properties",
+     "problem_orig": "[單選題]\n\n13. 科學家挑選與致病病毒具有相同抗原特性的病毒，加以培養，再以高溫或藥劑使其外殼去除活性，經調配後即為「失活病毒疫苗」或稱「致弱病毒疫苗」。僅具有病毒外殼，而不包含遺傳物質的疫苗，稱為「類病毒疫苗」，可大幅降低疫苗注射後的副作用。下列有關病毒與疫苗的敘述，何者錯誤？\n\n(A)病毒不具細胞質與胞器\n\n(B)病毒由核酸中心與蛋白質外殼組成\n\n(C)病毒不具完整的酵素系統，無法獨自製造蛋白質\n\n(D)「失活病毒疫苗」的蛋白質外殼已變性，但仍然保有抗原的特性\n\n(E)「類病毒疫苗」僅具病毒外殼，因而不具抗原的特性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. Biodiversity can be studied qualitatively or quantitatively at three levels: genetic, species and ecosystem diversity. Which of the following is an example of \"ecosystem diversity\"?\n\n(A) The producers and the consumers at each level in an ecological pond form a diverse food web\n\n(B) Tomatoes can be divided into 108 varieties (strains) according to differences in fruit colour and shape\n\n(C) A wood contains a total of 180 individuals, including Central Formosa toads, Indian rice frogs, temple tree frogs and white-lipped tree frogs\n\n(D) A certain area contains various habitats such as grassland, shrubland and woodland, each with different species\n\n(E) Five species of salamanders, two of toads, five of narrow-mouthed frogs, ten of tree frogs and thirteen of true frogs have been found in Taiwan",
+     "problem_orig": "[單選題]\n\n14. 探討生物多樣性時，可由遺傳、物種及生態系多樣性等三個層級，加以定性或定量。下列何者為「生態系多樣性」的例子？\n\n(A)生態池內生產者與各級消費者形成多樣的食物網\n\n(B)番茄依果實顏色和形狀的差異，可分為108個品種(品系)\n\n(C)樹林內有盤古蟾蜍、澤蛙、面天樹蛙和白頷樹蛙等共180隻\n\n(D)某地區含有草原、灌叢和樹林等各種棲地，其內各具不同物種\n\n(E)臺灣已發現五種山椒魚、二種蟾蜍、五種小雨蛙、十種樹蛙和十三種赤蛙",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n28. Which of the following phenomena or processes occur only in the first meiotic division? (Choose 2)\n\n(A) Homologous chromosomes pair up to form tetrads\n\n(B) Spindle fibres are produced jointly by two sets of centrosomes\n\n(C) Sister chromatids separate and move towards opposite poles of the cell\n\n(D) The nuclear envelope and nucleolus disappear\n\n(E) Non-homologous chromosomes assort independently",
+     "problem_orig": "[多選題]\n\n28. 下列哪些現象或過程僅發生在第一減數分裂？ (應選2 項)\n\n(A)成對的同源染色體互相配對，形成四分體\n\n(B)紡錘絲由兩組中心體共同產生\n\n(C)姊妹染色分體互相分離，並向細胞的兩極移動\n\n(D)細胞核膜、核仁消失\n\n(E)非同源染色體自由組合",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n29. Figure 5 is a pedigree of red-green colour blindness in a family. Which of the following inferences about the vision of the family members and whether they carry the colour-blindness gene are correct? (Choose 3)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig5.png\n\nFigure labels (Chinese → English): 正常女 → normal female; 正常男 → normal male; 色盲女 → colour-blind female; 色盲男 → colour-blind male; 圖5 → Figure 5\n\n(A) Only male members carry the colour-blindness gene\n\n(B) There are three male members with normal vision who definitely carry the colour-blindness gene\n\n(C) There are three female members with normal vision who definitely carry the colour-blindness gene\n\n(D) There are five family members with normal vision who definitely do not carry the colour-blindness gene\n\n(E) The family members with normal vision who definitely carry the colour-blindness gene are 甲, 丁 and 己\n\n(F) The family members with normal vision who definitely do not carry the colour-blindness gene are 乙, 戊 and 庚",
+     "problem_orig": "[多選題]\n\n29. 圖5 為某一家族的紅綠色盲遺傳譜系圖。下列關於此家庭之成員的視覺以及是否攜帶色盲基因的推論，哪些正確？ (應選3 項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig5.png\n\n(A)僅有男性成員攜帶色盲基因\n\n(B)視覺正常但一定攜帶色盲基因的男性成員有三位\n\n(C)視覺正常但一定攜帶色盲基因的女性成員有三位\n\n(D)視覺正常但一定不攜帶色盲基因的家族成員有五位\n\n(E)視覺正常但一定攜帶色盲基因的家族成員為甲、丁、己\n\n(F)視覺正常但一定不攜帶色盲基因的家族成員為乙、戊、庚",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 36–40 form a group.\n\nMore than 70% of the Earth's surface is covered by water. Among natural waters, apart from rainwater, which is relatively pure, all others contain dissolved salts or other impurities. Water purification and the prevention of water pollution are currently important issues in the development of water resources.\n\nWater is very important for nuclear power generation: it can absorb the energy released by nuclear fission, producing high-temperature steam that drives the generators. A nuclear reactor unit also needs large amounts of cooling water to carry away the residual heat, so that the core temperature does not keep rising and cause a disaster; this is also why most nuclear power plants are built by the sea.\n\nLife, too, cannot do without water: in animal and plant tissues, water is the most abundant substance. Cells can gain or lose water by osmosis. For example, in plant cells, because the cell wall and the cytoplasm differ in permeability, when the concentration outside the cell is higher than that inside, water flows out of the vacuole, so that the cell wall and the cell membrane of the plant cell pull apart (as shown in Figure 7). This is called \"plasmolysis\".\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig7.png\n\nFigure labels (Chinese → English): 液胞 → vacuole; 細胞核 → nucleus; 質離前 → before plasmolysis; 質離後 → after plasmolysis; 圖7 → Figure 7\n\n36. Which of the following statements about osmosis are correct? (Choose 2)\n\n(A) Osmosis is a phenomenon found only in living cells\n\n(B) Water from a low-concentration solution passes by osmosis into a high-concentration solution, so that its volume decreases\n\n(C) The movement of water and solutes in a solution across a semipermeable membrane is called osmosis\n\n(D) Osmosis across the cell membrane can sometimes be made more efficient by transport proteins\n\n(E) Osmosis always requires energy",
+     "problem_orig": "[多選題]\n\n36~40為題組\n\n地球表面有70%以上的面積被水覆蓋著，天然水中除雨水比較純淨外，其他的天然水均溶有鹽類或其他雜質。水的淨化以及水污染的防治為目前開發水資源的重要課題。\n\n水對核能發電很重要，可以吸收核分裂時所釋放出的能量，生成高温的水蒸氣以推動發電機。核反應機組也需要使用大量的冷卻水將餘熱帶走，才不會讓核心溫度持續升高，釀成災變，這也是核能發電廠大多建在海邊的緣故。\n\n生命也離不開水，在動植物組織中，水是最豐富的物質。細胞可藉由滲透作用得到或喪失水分，例如植物細胞中，由於細胞壁和細胞質間滲透性的差異，所以當細胞外濃度高於內部時，因水分從液胞(泡)中流失，使植物細胞出現細胞壁與細胞膜互相剝離的情形(如圖7)，稱為「質離現象」。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig7.png\n\n36. 下列關於滲透的敘述，哪些正確？ (應選2 項)\n\n(A)滲透是活細胞才會有的現象\n\n(B)低濃度溶液的水，因滲透到高濃度溶液中，以致體積減少\n\n(C)溶液中，水與溶質通過半透膜的移動稱為滲透\n\n(D)通過細胞膜的滲透作用，有時可藉由運輸蛋白提高效率\n\n(E)滲透作用均需要消耗能量",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 36–40 form a group.\n\nMore than 70% of the Earth's surface is covered by water. Among natural waters, apart from rainwater, which is relatively pure, all others contain dissolved salts or other impurities. Water purification and the prevention of water pollution are currently important issues in the development of water resources.\n\nWater is very important for nuclear power generation: it can absorb the energy released by nuclear fission, producing high-temperature steam that drives the generators. A nuclear reactor unit also needs large amounts of cooling water to carry away the residual heat, so that the core temperature does not keep rising and cause a disaster; this is also why most nuclear power plants are built by the sea.\n\nLife, too, cannot do without water: in animal and plant tissues, water is the most abundant substance. Cells can gain or lose water by osmosis. For example, in plant cells, because the cell wall and the cytoplasm differ in permeability, when the concentration outside the cell is higher than that inside, water flows out of the vacuole, so that the cell wall and the cell membrane of the plant cell pull apart (as shown in Figure 7). This is called \"plasmolysis\".\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig7.png\n\nFigure labels (Chinese → English): 液胞 → vacuole; 細胞核 → nucleus; 質離前 → before plasmolysis; 質離後 → after plasmolysis; 圖7 → Figure 7\n\n37. Plant cells are kept immersed in a sucrose solution so that \"plasmolysis\" occurs, and equilibrium is reached after about 10 minutes, that is, the volume of the cytoplasm of the plant cells no longer changes. Which of the following statements are correct? (Choose 3)\n\n(A) The sucrose solution is hypertonic to the plant cell\n\n(B) At the start of immersion, the net movement of water molecules is from outside the cell to inside\n\n(C) From the start of immersion until the cell shows plasmolysis, the osmotic pressure inside the cell keeps increasing\n\n(D) When the osmotic pressures inside and outside the cell reach equilibrium, water molecules still move across the cell membrane\n\n(E) When the osmotic pressures inside and outside the cell reach equilibrium, the vacuole is filled with sucrose solution",
+     "problem_orig": "[多選題]\n\n36~40為題組\n\n地球表面有70%以上的面積被水覆蓋著，天然水中除雨水比較純淨外，其他的天然水均溶有鹽類或其他雜質。水的淨化以及水污染的防治為目前開發水資源的重要課題。\n\n水對核能發電很重要，可以吸收核分裂時所釋放出的能量，生成高温的水蒸氣以推動發電機。核反應機組也需要使用大量的冷卻水將餘熱帶走，才不會讓核心溫度持續升高，釀成災變，這也是核能發電廠大多建在海邊的緣故。\n\n生命也離不開水，在動植物組織中，水是最豐富的物質。細胞可藉由滲透作用得到或喪失水分，例如植物細胞中，由於細胞壁和細胞質間滲透性的差異，所以當細胞外濃度高於內部時，因水分從液胞(泡)中流失，使植物細胞出現細胞壁與細胞膜互相剝離的情形(如圖7)，稱為「質離現象」。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig7.png\n\n37. 將植物細胞持續浸泡在蔗糖溶液中，使其出現「質離現象」，約在10 分鐘後達到平衡狀態，即植物細胞的細胞質體積已不再變化。下列相關敘述，哪些正確？ (應選3 項)\n\n(A)蔗糖溶液對該植物細胞而言為高張溶液\n\n(B)浸泡之初，水分子的淨移動方向為由細胞外向細胞內\n\n(C)浸泡之初至細胞出現質離現象的過程中，細胞內滲透壓持續變大\n\n(D)細胞內外的滲透壓達到平衡時，水分子仍然經細胞膜進行移動\n\n(E)細胞內外的滲透壓達到平衡時，液胞內充滿了蔗糖溶液",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 43,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n43. Plant movements may be caused by different growth rates of the cells within an organ, or by different changes in turgor pressure. Which of the following movements has a mechanism different from that of the other four?\n\n(A) The tendrils of cucumber coil around a trellis\n\n(B) The root of a maize plant placed horizontally elongates towards the centre of the Earth\n\n(C) The leaves of soybean close up at night\n\n(D) The shoot tip of mung bean grows towards a light source at its side\n\n(E) The coleoptile of grasses grows upwards from its base",
+     "problem_orig": "[單選題]\n\n43. 植物運動的機制，可能是因器官內的細胞有不同生長速率，或者有不同的膨壓變化所造成。下列哪一項運動的機制與其他四項的機制不同？\n\n(A)胡瓜的卷鬚會纏繞棚架\n\n(B)玉米橫放的根會向地心方向延伸\n\n(C)大豆的葉片在夜間會閉合起來\n\n(D)綠豆的莖頂會朝橫向光源方向生長\n\n(E)禾草的芽鞘由基部向上生長",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n44. On the horizontal axis of Figure 10, 甲 to 戊 are five organisms in a terrestrial ecosystem that make up one complete food chain including a producer and the consumers at each level; the vertical axis is the total energy contained in each population. Which of the following statements is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig10.png\n\nFigure labels (Chinese → English): 族群總能量 → total energy of the population; 高 → high; 低 → low; 圖10 → Figure 10\n\n(A) 甲 is the second trophic level\n\n(B) 乙 certainly has the largest number of individuals\n\n(C) 丙 is a quaternary consumer\n\n(D) 丁 is certainly a carnivore\n\n(E) 戊 is the producer",
+     "problem_orig": "[單選題]\n\n44. 圖10 橫軸中的甲~戊為某陸域生態系中的五種生物，構成包含生產者及各級消費者的一條完整食物鏈；縱軸為各生物族群所含的總能量。下列相關敘述何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig10.png\n\n(A)甲為第二營養階層\n\n(B)乙的個體數一定最多\n\n(C)丙為第四級消費者\n\n(D)丁一定為肉食性動物\n\n(E)戊為生產者",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n45. Among the species living in a certain area, the dominant species of the original community may be replaced by other species during succession. In the succession of a certain community after a forest fire, 甲, 乙 and 丙 are three kinds of plants, and the dominant species changes in the order 甲 $\\rightarrow$ 乙 $\\rightarrow$ 丙. If the vertical axis of each graph in the options is the number of individuals of the species and the horizontal axis is time, which of the following most probably shows how the composition of the community changes?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig50.png",
+     "problem_orig": "[單選題]\n\n45. 生存在某地區的物種，在消長過程中，原有群集內的優勢物種，其地位可能會被其他物種所取代。在某群集經歷森林大火後的消長過程中，甲、乙和丙為三種植物，其優勢物種改變順序為甲$\\rightarrow$乙$\\rightarrow$丙，若選項中各圖的縱軸為物種個體數，橫軸為時間，則群集中生物組成的改變情形，下列何者最為可能？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 58,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n58. Which of the following are \"specific defences\" of the human body? (Choose 2)\n\n(A) The defensive action of the gastric mucosa\n\n(B) The barrier action of the skin\n\n(C) The inflammatory response\n\n(D) Rejection of transplanted organs\n\n(E) The action of antibodies against influenza virus",
+     "problem_orig": "[多選題]\n\n58. 下列哪些屬於人體的「專一性防禦」？ (應選2 項)\n\n(A)胃黏膜的防衛作用\n\n(B)皮膚的阻隔作用\n\n(C)發炎反應\n\n(D)器官移植的排斥\n\n(E)抗流感病毒的抗體作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n59. Which of the following human organs or structures do not speed up the absorption or exchange of substances by having a large surface area? (Choose 2)\n\n(A) Capillaries\n\n(B) Large intestine\n\n(C) Skin\n\n(D) Alveoli\n\n(E) Villi of the small intestine",
+     "problem_orig": "[多選題]\n\n59. 下列人體的器官或構造，哪些不是藉由具有較大的表面積來加速物質的吸收或交換？(應選2 項)\n\n(A)微血管\n\n(B)大腸\n\n(C)皮膚\n\n(D)肺泡\n\n(E)小腸絨毛",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 60,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n60. Which of the options in the table below correctly compare the structure of human arteries, veins and capillaries and the pressure changes in them during the cardiac cycle? (Choose 2)\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Option} & \\text{Feature compared} & \\text{Artery} & \\text{Vein} & \\text{Capillary} \\\\ \\hline \\text{(A)} & \\text{Endothelial cells} & \\text{Present} & \\text{Present} & \\text{Absent} \\\\ \\hline \\text{(B)} & \\text{Smooth muscle} & \\text{Present} & \\text{Absent} & \\text{Present} \\\\ \\hline \\text{(C)} & \\text{Valves} & \\text{Absent} & \\text{Present} & \\text{Absent} \\\\ \\hline \\text{(D)} & \\text{Connective tissue in the wall} & \\text{Present} & \\text{Absent} & \\text{Absent} \\\\ \\hline \\text{(E)} & \\text{Pressure change during the cardiac cycle} & \\text{Largest} & \\text{Smallest} & \\text{Intermediate} \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[多選題]\n\n60. 下表選項中有關人體動脈、靜脈及微血管的構造及心週期之壓力變化的比較，哪些正確？(應選2 項)\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{選項} & \\text{比較內容} & \\text{動脈} & \\text{靜脈} & \\text{微血管} \\\\ \\hline \\text{(A)} & \\text{內皮細胞} & \\text{有} & \\text{有} & \\text{無} \\\\ \\hline \\text{(B)} & \\text{平滑肌} & \\text{有} & \\text{無} & \\text{有} \\\\ \\hline \\text{(C)} & \\text{瓣膜} & \\text{無} & \\text{有} & \\text{無} \\\\ \\hline \\text{(D)} & \\text{管壁含有結締組織} & \\text{有} & \\text{無} & \\text{無} \\\\ \\hline \\text{(E)} & \\text{心週期中的壓力變化} & \\text{最大} & \\text{最小} & \\text{中間} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n61. From 1996 to 2001, scientists surveyed changes in the population size of Swinhoe's frog in the Huisun Forest Station; the Chi-Chi earthquake occurred during the survey period. The scientists first marked randomly captured frogs by implanting a chip, released them, and then captured frogs again on the first day of every month to estimate the population size. The results are recorded in Figure 15.\n\nThe records are divided into 3 categories. \"Recaptured\": individuals that had been captured before and already carried an implanted chip. \"Newly captured\": newly captured individuals without a chip. \"Escaped\": individuals that were only heard or seen but could not be caught, so that it could not be determined whether they carried a chip. Which of the following descriptions of the dynamics of the Swinhoe's frog population before and after the earthquake are correct? (Choose 3)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig15.png\n\nFigure labels (Chinese → English): 被捕獲的蛙(隻) → number of frogs captured (individuals); 再捕捉 → recaptured; 新捕捉 → newly captured; 逃跑 → escaped; 地震 → earthquake; 月 → month; 年 → year; 記錄時間 → recording time; 圖15 → Figure 15\n\n(A) The number of frogs fell markedly after the earthquake\n\n(B) After the earthquake, the proportion of \"recaptured\" individuals fell significantly or even disappeared\n\n(C) The post-earthquake population consists mostly of individuals that survived from before the earthquake\n\n(D) The post-earthquake population consists mostly of new individuals; most of the pre-earthquake individuals have disappeared\n\n(E) After the earthquake, frogs appear mainly in spring and summer, and may even disappear completely in autumn and winter",
+     "problem_orig": "[多選題]\n\n61. 科學家在1996 ~ 2001 年間，調查惠蓀林場中「斯文豪氏赤蛙」的族群數量變化，調查期間歷經集集大地震。這些科學家先在隨機捕獲的赤蛙身上植入晶片做標記後將之野放，再於每月首日重新捕捉，以估算其族群數量，記錄結果如圖15。\n\n記錄分為3 類，分別為「再捕捉」：先前曾被捕捉過的個體，身上已植有晶片；「新捕捉」：新捕捉到的個體，其身上沒有晶片；「逃跑」：只聽到聲音或看到但無法捉到之個體，無法判斷是否植有晶片。地震前後斯文豪氏赤蛙族群動態的描述，哪些正確？ (應選3 項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2013-1-fig15.png\n\n(A)地震後青蛙數量明顯下降\n\n(B)地震後「再捕捉」個體的比例顯著降低甚至消失\n\n(C)地震後的族群，多為地震前存活下來的個體所組成\n\n(D)地震後的族群，多由新個體所組成，地震前的個體多已消失\n\n(E)地震後青蛙的數量，主要集中出現在春夏兩季，秋冬時甚至可能完全消失",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. Mendel used the test cross to identify the genotype of individuals showing a dominant trait. Which of the following statements about test-cross experiments is correct?\n\n(A) It refers to mating among the first filial generation (F1) produced by a cross\n\n(B) It is a mating between an F1 individual and a homozygous dominant (AA) individual\n\n(C) A test cross on an F1 individual can be used to determine the genotypes of its parents (P)\n\n(D) It is a mating between an individual of unknown genotype and a homozygous recessive (aa) individual\n\n(E) It is a mating between a homozygous dominant individual and a homozygous recessive individual",
+     "problem_orig": "[單選題]\n\n7. 孟德爾曾利用試交來鑑定顯性性狀個體的基因型，下列有關試交實驗的敘述，何者正確？\n\n(A)是指雜交後所產生之第一子代(F1)間互相交配\n\n(B)是一個F1個體與一個顯性同型合子(AA)個體的交配\n\n(C)對F1個體進行試交實驗，可用以判定其親代(P)之基因型\n\n(D)是一個不明基因型個體與一個隱性同型合子(aa)個體的交配\n\n(E)是一個顯性同型合子個體與一個隱性同型合子個體的交配",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 8–9 form a group.\n\nScientists at a pharmaceutical company developed a new drug that lowers cholesterol in the body by inhibiting the function of an enzyme in a certain structure of animal cells. To test for possible side effects of the drug, a trial was carried out in humans. One subject had a urine test before and after taking the drug; some of the results are shown in the table below:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Test item} & \\text{Normal range} & \\text{Unit} & \\text{Value before drug} & \\text{Value after drug} \\\\ \\hline \\text{Acidity/alkalinity} & 4.5\\sim8.0 & \\text{pH value} & 5.5 & 5.8 \\\\ \\hline \\text{Glucose} & \\leq220 & \\text{mg/100 mL} & 320 & 330 \\\\ \\hline \\text{Protein} & \\leq10 & \\text{mg/100 mL} & 8 & 12 \\\\ \\hline \\text{Sodium} & 2.7\\sim28.7 & \\text{mEq/100 mL} & 20.7 & 26.7 \\\\ \\hline \\text{Potassium} & 2.6\\sim12.3 & \\text{mEq/100 mL} & 8.3 & 10.6 \\\\ \\hline \\end{array}$$\n\n8. The drug reduces the production of cholesterol by cells. Which of the following is most likely the cell structure on which it acts?\n\n(A) Ribosome\n\n(B) Endoplasmic reticulum\n\n(C) Golgi apparatus\n\n(D) Nucleus\n\n(E) Mitochondrion",
+     "problem_orig": "[單選題]\n\n8-9 為題組\n\n藥廠的科學家研發出一種可藉由抑制動物細胞中某個構造內一種酵素之功能，進而降低體內膽固醇的新藥物。為檢測該藥物可能的副作用而進行人體實驗，其中一位受試者於服藥前後進行尿液檢查，其部分結果如下表所示：\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{檢測項目} & \\text{正常範圍值} & \\text{檢測單位} & \\text{服藥前檢測值} & \\text{服藥後檢測值} \\\\ \\hline \\text{酸鹼值} & 4.5\\sim8.0 & \\text{pH 值} & 5.5 & 5.8 \\\\ \\hline \\text{葡萄糖} & \\leq220 & \\text{mg/100 mL} & 320 & 330 \\\\ \\hline \\text{蛋白質} & \\leq10 & \\text{mg/100 mL} & 8 & 12 \\\\ \\hline \\text{鈉} & 2.7\\sim28.7 & \\text{mEq/100 mL} & 20.7 & 26.7 \\\\ \\hline \\text{鉀} & 2.6\\sim12.3 & \\text{mEq/100 mL} & 8.3 & 10.6 \\\\ \\hline \\end{array}$$\n\n8. 該藥物造成細胞的膽固醇製造減少，則下列何者最可能是其所作用的細胞構造？\n\n(A)核糖體\n\n(B)內質網\n\n(C)高基氏體\n\n(D)細胞核\n\n(E)粒線體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 8–9 form a group.\n\nScientists at a pharmaceutical company developed a new drug that lowers cholesterol in the body by inhibiting the function of an enzyme in a certain structure of animal cells. To test for possible side effects of the drug, a trial was carried out in humans. One subject had a urine test before and after taking the drug; some of the results are shown in the table below:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Test item} & \\text{Normal range} & \\text{Unit} & \\text{Value before drug} & \\text{Value after drug} \\\\ \\hline \\text{Acidity/alkalinity} & 4.5\\sim8.0 & \\text{pH value} & 5.5 & 5.8 \\\\ \\hline \\text{Glucose} & \\leq220 & \\text{mg/100 mL} & 320 & 330 \\\\ \\hline \\text{Protein} & \\leq10 & \\text{mg/100 mL} & 8 & 12 \\\\ \\hline \\text{Sodium} & 2.7\\sim28.7 & \\text{mEq/100 mL} & 20.7 & 26.7 \\\\ \\hline \\text{Potassium} & 2.6\\sim12.3 & \\text{mEq/100 mL} & 8.3 & 10.6 \\\\ \\hline \\end{array}$$\n\n9. From the data in the table above, the researchers inferred that the drug affects kidney function. Which of the following kidney tissues is most likely to be damaged by this drug?\n\n(A) Glomerulus\n\n(B) Afferent arteriole\n\n(C) Renal tubule\n\n(D) Renal artery\n\n(E) Collecting duct",
+     "problem_orig": "[單選題]\n\n8-9 為題組\n\n藥廠的科學家研發出一種可藉由抑制動物細胞中某個構造內一種酵素之功能，進而降低體內膽固醇的新藥物。為檢測該藥物可能的副作用而進行人體實驗，其中一位受試者於服藥前後進行尿液檢查，其部分結果如下表所示：\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{檢測項目} & \\text{正常範圍值} & \\text{檢測單位} & \\text{服藥前檢測值} & \\text{服藥後檢測值} \\\\ \\hline \\text{酸鹼值} & 4.5\\sim8.0 & \\text{pH 值} & 5.5 & 5.8 \\\\ \\hline \\text{葡萄糖} & \\leq220 & \\text{mg/100 mL} & 320 & 330 \\\\ \\hline \\text{蛋白質} & \\leq10 & \\text{mg/100 mL} & 8 & 12 \\\\ \\hline \\text{鈉} & 2.7\\sim28.7 & \\text{mEq/100 mL} & 20.7 & 26.7 \\\\ \\hline \\text{鉀} & 2.6\\sim12.3 & \\text{mEq/100 mL} & 8.3 & 10.6 \\\\ \\hline \\end{array}$$\n\n9. 研究人員根據上表數據，推論該藥物會對腎臟功能造成影響。下列哪一腎臟組織最可能受此藥物的破壞？\n\n(A)絲球體\n\n(B)入球小動脈\n\n(C)腎小管\n\n(D)腎動脈\n\n(E)集尿管",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n10. Which of the following human activities is most likely to increase the biodiversity of the area?\n\n(A) Converting a natural forest into a plantation\n\n(B) Converting a cement-paved area into an ecological pond\n\n(C) Converting a wild pond into a tilapia farm\n\n(D) Reclaiming a wetland coast to increase the area of farmland\n\n(E) Channelising a natural river bank with concrete",
+     "problem_orig": "[單選題]\n\n10. 下列哪一項人類的活動，最可能會增加該地區的生物多樣性？\n\n(A)自然林改為人造林\n\n(B)水泥地改建為生態池\n\n(C)野生池塘改建為吳郭魚飼養場\n\n(D)濕地海岸填海以增加農地面積\n\n(E)原始河岸以混凝土槽化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n11. The process of biological evolution is very long and not easy to observe directly; its course of change is usually inferred from various kinds of evidence. Which of the following statements about evidence for evolution is incorrect?\n\n(A) From fossils and the strata in which they are found, the external form of ancient organisms and the environment they lived in can be inferred\n\n(B) From the skeletal structure of a whale's flipper and a sparrow's wing, it can be inferred that the two structures are homologous organs (homologous structures)\n\n(C) From the embryonic development of insects and reptiles, it can be inferred that the two share a common ancestor at the level of class\n\n(D) From the geographical distribution of fossils, it can be inferred whether the positions of the continental plates at that time were the same as today\n\n(E) From the similarity of the nucleotide sequences of the DNA molecules of species, the closeness of the relationships between species can be inferred",
+     "problem_orig": "[單選題]\n\n11. 生物的演化過程相當漫長，不易直接觀察，常藉由各種證據方能推論其演變的歷程。下列有關各種演化證據的敘述，何者錯誤？\n\n(A)根據化石及其所在地層，可推測古生物外形及其生活的環境\n\n(B)根據鯨的鰭與麻雀翅膀的骨骼構造，可推測兩構造為同源器官(同源構造)\n\n(C)根據昆蟲與爬蟲類的胚胎發育過程，可推測兩者在綱的階層上具有共同祖先\n\n(D)根據化石的地理分布，可推測當時大陸板塊的位置與現今是否相同\n\n(E)根據物種之DNA分子核苷酸序列的相似性，可推測物種間的親緣關係之遠近",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n27. Which of the following achievements of biotechnology currently make use of \"recombinant DNA\" technology? (Choose 2)\n\n(A) Test-tube babies\n\n(B) The cloned sheep Dolly\n\n(C) Production of insulin using yeast\n\n(D) Transgenic maize carrying an insect-resistance gene\n\n(E) Plant seeds with mutations induced by radiation",
+     "problem_orig": "[多選題]\n\n27. 下列哪些生物科技的成果，現階段運用到「重組DNA」的技術？(應選2 項)\n\n(A)試管嬰兒\n\n(B)複製羊桃莉\n\n(C)利用酵母菌生產胰島素\n\n(D)具有抗蟲基因的轉殖玉米\n\n(E)利用放射線誘發突變的植物種子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n28. Which of the following statements about anaerobic respiration in organisms are correct? (Choose 3)\n\n(A) $\\mathrm{CO_2}$ is produced\n\n(B) ATP is produced\n\n(C) Seeds that are flooded for too long switch from aerobic respiration to anaerobic respiration\n\n(D) Grapes can be made into wine through the anaerobic respiration of yeast\n\n(E) After strenuous exercise in humans, alcohol accumulates when the muscles lack oxygen",
+     "problem_orig": "[多選題]\n\n28. 下列有關生物進行無氧呼吸之敘述，哪些正確？(應選3 項)\n\n(A)會產生$\\mathrm{CO_2}$\n\n(B)會產生ATP\n\n(C)種子淹水過久，會由有氧呼吸轉變為無氧呼吸\n\n(D)葡萄經由酵母菌的無氧呼吸作用可釀成葡萄酒\n\n(E)人體劇烈運動後，肌肉缺氧時會產生酒精堆積",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n29. Which of the following statements about the effects of human activities on organisms and the environment are correct? (Choose 3)\n\n(A) Artificial breeding programmes for giant pandas can effectively increase the genetic diversity (gene diversity) of their population\n\n(B) The escape of chlorofluorocarbon refrigerants into the air is one of the causes of the enlargement of the hole in the atmospheric ozone layer\n\n(C) Excessive emission of sulfur compounds into the atmosphere affects the pH of aquatic habitats and water sources\n\n(D) An increase in the concentration of carbon dioxide in the atmosphere causes more ultraviolet light to reach the ground\n\n(E) After the insecticide DDT is released into an ecosystem, its transfer along the food chain results in biomagnification (bioaccumulation)",
+     "problem_orig": "[多選題]\n\n29. 下列有關人類活動對生物及環境影響的敘述，哪些正確？(應選3 項)\n\n(A)透過人為復育貓熊，可有效提高其族群之遺傳多樣性(基因多樣性)\n\n(B)將冷媒氟氯碳化物逸散於空氣中，是引起大氣臭氧層破洞擴大的原因之一\n\n(C)將硫化物過量排放於大氣，會影響水生棲地及水源的酸鹼值\n\n(D)大氣中二氧化碳濃度的增加，會造成紫外線到達地表量增加\n\n(E)殺蟲劑DDT釋入生態系後，會因食物鏈的傳遞而造成生物放大效應(生物累積)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n30. Which of the following statements about the expression of genetic material in eukaryotic cells are correct? (Choose 2)\n\n(A) Transcription takes place on ribosomes\n\n(B) Translation takes place in the cytoplasm\n\n(C) The process of copying the genetic information on DNA into RNA is called translation\n\n(D) DNA polymerase is used to copy the genetic information on DNA into RNA\n\n(E) When a gene is expressed, the two strands of DNA first separate, and the nucleotide sequence of only one of them is used as the template to synthesise one strand of RNA",
+     "problem_orig": "[多選題]\n\n30. 下列有關真核細胞遺傳物質表現的敘述，哪些正確？(應選2 項)\n\n(A)轉錄作用在核糖體上進行\n\n(B)轉譯作用在細胞質內進行\n\n(C)將DNA上的遺傳訊息抄錄至RNA上的過程稱為轉譯作用\n\n(D)利用DNA聚合酶，將DNA上遺傳訊息抄錄至RNA上\n\n(E)當基因表現時，DNA的兩股會先分開，僅以其中一股的核苷酸序列為模版，合成一股RNA",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 37–40 form a group.\n\nA thunderstorm is a phenomenon produced by strong atmospheric convection and is also related to the nitrogen cycle. It is often accompanied by lightning, gales, torrential rain, and even severe weather such as hail and tornadoes. When the cumulonimbus clouds that produce thunderstorms form and develop, the atmospheric environment generally meets the following three conditions: the atmosphere is unstable, there is abundant water vapour, and there is sufficient lifting force.\n\nThat life on Earth can go on endlessly, passed down from generation to generation, must be credited to the existence of the atmosphere. In fact, there are natural cycles in nature that keep the composition of the air unchanged. As the saying goes, \"one thunderstorm, one round of fertiliser\": lightning in the sky can combine nitrogen with oxygen, and the product falls to the ground with the rain and is converted by bacteria into fertiliser for plants. Nitrogen fixation takes nitrogen from the air and converts it into nitrogen compounds, for example in the manufacture of ammonia, and ammonia is an intermediate in making nitric acid, urea and ammonium sulfate fertiliser.\n\nThe nitrogen cycle is the process by which nitrogen and nitrogen-containing compounds are transformed in ecosystems in nature. Within it, nitrogen fixation, which converts nitrogen gas in the air into nitrogen compounds, is closely linked to the growth of organisms. Among organisms, only nitrogen-fixing bacteria can fix nitrogen, because they have nitrogenase, which can turn nitrogen gas into ammonium salts; these are then converted by nitrite bacteria and nitrifying bacteria into nitrates that plant roots can absorb. Some plants can also obtain nitrogen through symbiosis with nitrogen-fixing bacteria such as cyanobacteria and rhizobia.\n\n39. The acquisition of nitrogen is closely linked to the growth of organisms. Which of the following statements are correct? (Choose 3)\n\n(A) All prokaryotes can carry out nitrogen fixation\n\n(B) No eukaryote can fix nitrogen by itself\n\n(C) Plants obtain nitrogen by directly absorbing nitric oxide\n\n(D) If there are symbiotic cyanobacteria in a paddy field, the application of nitrogen fertiliser can be reduced\n\n(E) If a plant lives in symbiosis with rhizobia, it can obtain a source of nitrogen through nitrogen fixation",
+     "problem_orig": "[多選題]\n\n37-40為題組\n\n雷雨是因大氣強烈對流所產生的現象，也與氮的循環有關。發生時往往伴隨著閃電、狂風、暴雨，甚至冰雹、龍捲風等劇烈天氣。產生雷雨的積雨雲形成發展時，大氣環境一般具備下列三個條件：大氣處於不穩定狀態、有充沛的水汽和足夠的舉升力。\n\n地球上的生物能生生不息，世代相傳，這不能不歸功於大氣的存在。事實上，自然界有天然的循環作用，使空氣的成分保持不變。俗話說「一場雷、一場肥」，空中的雷電可使氮與氧化合，遇雨水降落地面經細菌轉化成為植物的肥料。氮的固定係由空氣中取氮，將其轉化為氮化合物，例如製造氨、而氨是製造硝酸、尿素、硫酸銨肥料的中間物。\n\n氮循環為自然界中氮和含氮化合物在生態系統中轉換的過程，其中將空氣中的氮氣轉化為氮化合物的固氮作用，對生物的生長息息相關。生物中僅有固氮細菌可進行固氮，因其具固氮酶可將氮氣形成銨鹽，再經由亞硝化細菌與硝化細菌轉化為硝酸鹽，以利植物根部吸收，而部分植物則可藉由與藍綠菌、根瘤菌等固氮細菌共生而獲取氮。\n\n39. 氮的獲取與生物生長息息相關，下列敘述，哪些正確？(應選3 項)\n\n(A)原核生物均可行固氮作用\n\n(B)真核生物均無法自行固氮作用\n\n(C)植物直接吸收一氧化氮而獲取氮素\n\n(D)若水稻田中有共生的藍綠菌，可減少氮肥的施加\n\n(E)若植物與根瘤菌共生，可藉由固氮作用而獲取氮源",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 48–49 form a group.\n\nThe table below gives data on the average body mass and average brain mass of four vertebrates:\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Animal} & \\text{Average body mass (g)} & \\text{Average brain mass (g)} \\\\ \\hline \\text{Mouse} & 24 & 0.5 \\\\ \\hline \\text{Elephant} & 2{,}550{,}000 & 5{,}000 \\\\ \\hline \\text{Chimpanzee} & 42{,}000 & 400 \\\\ \\hline \\text{Sheep} & 40{,}000 & 100 \\\\ \\hline \\end{array}$$\n\n48. Based on the data in the table above, if the BB value is the \"average brain mass\" as a percentage of the \"average body mass\", which two animals have the largest and the smallest BB values, respectively?\n\n(A) Mouse, elephant\n\n(B) Elephant, chimpanzee\n\n(C) Chimpanzee, sheep\n\n(D) Sheep, mouse\n\n(E) Chimpanzee, mouse",
+     "problem_orig": "[單選題]\n\n48-49 為題組\n\n下表為四種脊椎動物的平均體重及平均腦重量資料：\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{動物名稱} & \\text{平均體重(公克)} & \\text{平均腦重量(公克)} \\\\ \\hline \\text{小鼠} & 24 & 0.5 \\\\ \\hline \\text{大象} & 2{,}550{,}000 & 5{,}000 \\\\ \\hline \\text{黑猩猩} & 42{,}000 & 400 \\\\ \\hline \\text{羊} & 40{,}000 & 100 \\\\ \\hline \\end{array}$$\n\n48. 根據上表的資料，若BB 值代表「平均腦重量」占「平均體重」的百分比，則BB值最大與最小的兩種動物，依序分別為何？\n\n(A)小鼠，大象\n\n(B)大象，黑猩猩\n\n(C)黑猩猩，羊\n\n(D)羊，小鼠\n\n(E)黑猩猩，小鼠",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 48–49 form a group.\n\nThe table below gives data on the average body mass and average brain mass of four vertebrates:\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Animal} & \\text{Average body mass (g)} & \\text{Average brain mass (g)} \\\\ \\hline \\text{Mouse} & 24 & 0.5 \\\\ \\hline \\text{Elephant} & 2{,}550{,}000 & 5{,}000 \\\\ \\hline \\text{Chimpanzee} & 42{,}000 & 400 \\\\ \\hline \\text{Sheep} & 40{,}000 & 100 \\\\ \\hline \\end{array}$$\n\n49. Based on the data in the table above, which of the following is the most reasonable inference?\n\n(A) Primates have the highest BB values\n\n(B) The smaller the individual, the smaller the BB value\n\n(C) The greater the body mass, the greater the BB value\n\n(D) Omnivorous animals have higher BB values than herbivorous ones\n\n(E) Organisms with social behaviour have higher BB values than those without social behaviour",
+     "problem_orig": "[單選題]\n\n48-49 為題組\n\n下表為四種脊椎動物的平均體重及平均腦重量資料：\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{動物名稱} & \\text{平均體重(公克)} & \\text{平均腦重量(公克)} \\\\ \\hline \\text{小鼠} & 24 & 0.5 \\\\ \\hline \\text{大象} & 2{,}550{,}000 & 5{,}000 \\\\ \\hline \\text{黑猩猩} & 42{,}000 & 400 \\\\ \\hline \\text{羊} & 40{,}000 & 100 \\\\ \\hline \\end{array}$$\n\n49. 根據上表資料，下列何者是最合理的推論？\n\n(A)靈長類的BB值最高\n\n(B)個體越小則BB值越小\n\n(C)體重越大則BB值越大\n\n(D)雜食性動物的BB值較草食性的為高\n\n(E)具社會行為的生物其BB值較沒有社會行為的為高",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n50. Student Li wanted to understand the effect of auxin on the growth rate of different parts of the tissue-cultured seedlings of a certain plant. Different concentrations of auxin were added to the culture media. After a period of time, the changes in the growth length of the roots, buds and stems were measured separately and compared with the control group, giving the relative growth rates shown in Figure 8. Based on this figure, which of the following statements are correct? (Choose 2)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2014-1-fig8.png\n\nFigure labels (Chinese → English): 莖 → stem; 芽 → bud; 根 → root; 與對照組相對生長率 (%) → growth rate relative to the control group (%); 添加生長素之濃度 (ppm) → concentration of added auxin (ppm); 促進 → promotion; 抑制 → inhibition\n\n(A) The stem is the most sensitive to low concentrations of auxin\n\n(B) 1 ppm auxin gives the greatest growth effect on the stem\n\n(C) Auxin at $10^{-1}$ ppm can make the buds stop growing\n\n(D) Auxin at $10^{-2}$ ppm can make the length of the roots shorter\n\n(E) Auxin at $10^{-3}$ ppm can promote the growth of roots, buds and stems at the same time",
+     "problem_orig": "[多選題]\n\n50. 李同學想了解生長素對某種植物組織培養苗各部位生長率的影響，於各培養基添加不同濃度的生長素，經過一段時間後，分別測量其根、芽及莖生長的長度變化，再與對照組相互比較後，得出如圖8 的相對生長率。依據此圖，下列敘述哪些正確？(應選2 項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2014-1-fig8.png\n\n(A)莖對低濃度的生長素最為敏感\n\n(B)1ppm 生長素可使莖有最大的生長效果\n\n(C)$10^{-1}$ppm 之生長素可使芽停止生長\n\n(D)$10^{-2}$ppm 之生長素可使根的長度縮短\n\n(E)$10^{-3}$ppm之生長素可同時促進根、芽及莖生長",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 51–52 form a group.\n\nWhen thyroid cells produce thyroid hormone, they use iodine pump proteins to take iodide ions into the cell, a process that consumes ATP; finally, tyrosine in thyroglobulin combines with iodide ions to form thyroid hormone. After thyroid hormone enters a target cell, it binds to its receptor located in the nucleus, thereby activating the expression of genes related to metabolism.\n\nOn 11 March 2011 a great earthquake occurred in Japan, leading to a radiation leak from the Fukushima nuclear power plant. To reduce radiation injury, local residents took an iodine tablet once a day as instructed by doctors. The iodine tablet works by saturating the iodine content of thyroid cells, so that radioactive iodine does not easily become a raw material for thyroid hormone synthesis. In general, an iodine tablet takes effect about 30 minutes after it is taken, whereas radioactive iodine picked up from the environment takes about 10～12 hours to reach the human thyroid gland.\n\n51. Which of the following statements about the \"thyroid gland\" and \"thyroid hormone\" are correct? (Choose 3)\n\n(A) There are 4 thyroid glands, embedded in the tissue of the parathyroid glands\n\n(B) Thyroid cells bring iodine into the cell by active transport\n\n(C) Thyroglobulin is needed for thyroid hormone to be synthesised\n\n(D) The uptake of iodine by thyroid cells shows saturation\n\n(E) Thyroid hormone is an amine hormone, and its receptor is located on the cell membrane",
+     "problem_orig": "[多選題]\n\n51-52 為題組\n\n甲狀腺細胞生成甲狀腺素的過程中，利用碘幫浦蛋白將碘離子吸收至細胞內，過程中會消耗ATP，最後甲狀腺球蛋白中的酪胺酸與碘離子結合，形成甲狀腺素。甲狀腺素進入標的細胞後，會與其位於細胞核中的受體結合，藉此活化與代謝作用相關的基因表現。\n\n日本於2011 年3 月11 日發生大地震，導致福島核電廠輻射外洩，為了降低輻射傷害，當地民眾會依醫生指示每日服用碘片一次。服用碘片的作用是讓甲狀腺細胞內的碘含量飽和，使放射性碘不易成為合成甲狀腺素的原料。一般而言，碘片服用約30 分鐘後即可發揮效用，而自環境中接觸到的放射性碘，則需約10～12 小時才會進到人體的甲狀腺。\n\n51. 下列有關「甲狀腺」與「甲狀腺素」的敘述，哪些正確？(應選3 項)\n\n(A)甲狀腺共有4個，包埋在副甲狀腺的組織內\n\n(B)甲狀腺細胞藉主動運輸將碘輸入細胞\n\n(C)需有甲狀腺球蛋白才能合成甲狀腺素\n\n(D)甲狀腺細胞對碘的吸收具有飽和現象\n\n(E)甲狀腺素為胺類激素，其受體位在細胞膜上",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 52,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 51–52 form a group.\n\nWhen thyroid cells produce thyroid hormone, they use iodine pump proteins to take iodide ions into the cell, a process that consumes ATP; finally, tyrosine in thyroglobulin combines with iodide ions to form thyroid hormone. After thyroid hormone enters a target cell, it binds to its receptor located in the nucleus, thereby activating the expression of genes related to metabolism.\n\nOn 11 March 2011 a great earthquake occurred in Japan, leading to a radiation leak from the Fukushima nuclear power plant. To reduce radiation injury, local residents took an iodine tablet once a day as instructed by doctors. The iodine tablet works by saturating the iodine content of thyroid cells, so that radioactive iodine does not easily become a raw material for thyroid hormone synthesis. In general, an iodine tablet takes effect about 30 minutes after it is taken, whereas radioactive iodine picked up from the environment takes about 10～12 hours to reach the human thyroid gland.\n\n52. If an area is contaminated with radioactive iodine at 8 a.m. on 21 March, at which of the following times would starting to take iodine tablets give the residents of the area the lowest protective effect?\n\n(A) 8 a.m. on 21 March\n\n(B) 9 a.m. on 21 March\n\n(C) 12 noon on 21 March\n\n(D) 6 p.m. on 21 March\n\n(E) 10 p.m. on 21 March",
+     "problem_orig": "[單選題]\n\n51-52 為題組\n\n甲狀腺細胞生成甲狀腺素的過程中，利用碘幫浦蛋白將碘離子吸收至細胞內，過程中會消耗ATP，最後甲狀腺球蛋白中的酪胺酸與碘離子結合，形成甲狀腺素。甲狀腺素進入標的細胞後，會與其位於細胞核中的受體結合，藉此活化與代謝作用相關的基因表現。\n\n日本於2011 年3 月11 日發生大地震，導致福島核電廠輻射外洩，為了降低輻射傷害，當地民眾會依醫生指示每日服用碘片一次。服用碘片的作用是讓甲狀腺細胞內的碘含量飽和，使放射性碘不易成為合成甲狀腺素的原料。一般而言，碘片服用約30 分鐘後即可發揮效用，而自環境中接觸到的放射性碘，則需約10～12 小時才會進到人體的甲狀腺。\n\n52. 若某地區在3 月21 日早上8 點遭受放射性碘污染，則該地區民眾在下列哪一個時間開始服用碘片的預防效用最低？\n\n(A) 3月21日早上8點\n\n(B) 3月21日早上9點\n\n(C) 3月21日中午12點\n\n(D) 3月21日傍晚6點\n\n(E) 3月21日晚上10點",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 53,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 53–54 form a group.\n\nCotton belongs to the genus Gossypium of the mallow family (Malvaceae) and is an important cash crop in Asia and Africa. The fibres formed by the hair cells of its seed coat are a textile raw material, and the kernel of the seed is rich in protein and lipids, but it also contains the polyphenolic compound \"gossypol\", which only ruminants can digest without poisoning; it is quite toxic to humans, so the seeds cannot be used directly as a source of food. The leaves, stems and flowers of cotton also contain gossypol, which can protect the plant from attack by diseases and insect pests. Botanists once used hybridisation to breed varieties without gossypol, but yields fell greatly because these were extremely susceptible to insect damage. American scientists have successfully used transgenic technology (RNA interference technology, also called gene silencing technology) to weaken the expression of the gossypol genes in the seeds only, leaving other organs unaffected, so that the plants keep their ability to resist insect damage. Although the researchers have confirmed that this trait of the transgenic cotton is heritable, they have not yet been able to determine whether its genetic stability is maintained.\n\n53. Which of the following statements about cotton are correct? (Choose 3)\n\n(A) Its scientific name is Malvaceae gossypium\n\n(B) The fibres are formed by the hair cells of the seed coat\n\n(C) The seed kernel is rich in protein and lipids\n\n(D) The seeds can be used as feed for cattle or sheep\n\n(E) Gossypol is not toxic to insects but is toxic to humans",
+     "problem_orig": "[多選題]\n\n53-54 為題組\n\n棉花是錦葵科(Malvaceae) 棉屬(Gossypium)，為亞洲與非洲之重要的經濟作物，其種子之種皮毛細胞形成的纖維是紡織原料，種仁則含有豐富的蛋白質與脂質，但是卻同時具有多酚類化合物「棉酚」，只有反芻動物才能無毒消化，對人類則具有相當毒性而不能直接作為食物的來源。棉花的葉、莖與花也含有棉酚，其可保護植株避免受到病蟲害的侵襲。植物學家曾利用雜交培育出不含棉酚的品種，但卻因極易受到蟲害而大幅減產。美國科學家已成功利用基因轉殖技術(核糖核酸干擾技術或稱基因沉默技術)，僅減弱種子內之棉酚基因的表現，但在其他器官則不受影響，植株仍能保有抵禦蟲害的能力。雖然研究人員已證實這種轉基因棉花的可遺傳性，但尚未能確定其基因穩定性的維持。\n\n53. 下列有關棉花的敘述，哪些正確？(應選3 項)\n\n(A)學名為Malvaceae gossypium\n\n(B)纖維由種皮的毛細胞形成\n\n(C)種仁內含有豐富的蛋白質與脂質\n\n(D)種子可作為牛或羊的飼料\n\n(E)棉酚對昆蟲不具毒性，但對人類則具有毒性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 54,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 53–54 form a group.\n\nCotton belongs to the genus Gossypium of the mallow family (Malvaceae) and is an important cash crop in Asia and Africa. The fibres formed by the hair cells of its seed coat are a textile raw material, and the kernel of the seed is rich in protein and lipids, but it also contains the polyphenolic compound \"gossypol\", which only ruminants can digest without poisoning; it is quite toxic to humans, so the seeds cannot be used directly as a source of food. The leaves, stems and flowers of cotton also contain gossypol, which can protect the plant from attack by diseases and insect pests. Botanists once used hybridisation to breed varieties without gossypol, but yields fell greatly because these were extremely susceptible to insect damage. American scientists have successfully used transgenic technology (RNA interference technology, also called gene silencing technology) to weaken the expression of the gossypol genes in the seeds only, leaving other organs unaffected, so that the plants keep their ability to resist insect damage. Although the researchers have confirmed that this trait of the transgenic cotton is heritable, they have not yet been able to determine whether its genetic stability is maintained.\n\n54. Which of the following statements about gossypol are correct? (Choose 2)\n\n(A) In wild cotton plants, only the reproductive organs have genes related to gossypol\n\n(B) Cotton varieties without gossypol obtained by hybridisation are susceptible to insect damage and their yields fall greatly\n\n(C) None of the cotton plants whose seeds lack gossypol has the ability to resist insect damage\n\n(D) Both the heritability and the genetic stability of the seeds of the genetically modified cotton with gossypol toxicity removed have been confirmed\n\n(E) In the present transgenic cotton, the cells of the leaves, stems, flowers and seeds still contain the genes related to gossypol",
+     "problem_orig": "[多選題]\n\n53-54 為題組\n\n棉花是錦葵科(Malvaceae) 棉屬(Gossypium)，為亞洲與非洲之重要的經濟作物，其種子之種皮毛細胞形成的纖維是紡織原料，種仁則含有豐富的蛋白質與脂質，但是卻同時具有多酚類化合物「棉酚」，只有反芻動物才能無毒消化，對人類則具有相當毒性而不能直接作為食物的來源。棉花的葉、莖與花也含有棉酚，其可保護植株避免受到病蟲害的侵襲。植物學家曾利用雜交培育出不含棉酚的品種，但卻因極易受到蟲害而大幅減產。美國科學家已成功利用基因轉殖技術(核糖核酸干擾技術或稱基因沉默技術)，僅減弱種子內之棉酚基因的表現，但在其他器官則不受影響，植株仍能保有抵禦蟲害的能力。雖然研究人員已證實這種轉基因棉花的可遺傳性，但尚未能確定其基因穩定性的維持。\n\n54. 下列有關棉酚的相關敘述，哪些正確？(應選2 項)\n\n(A)野生種的棉花植株，僅繁殖器官具有棉酚相關基因\n\n(B)雜交後不含棉酚的棉花品種，易受到蟲害而大幅減產\n\n(C)種子不含棉酚的棉花植株，均不具有抵禦蟲害的能力\n\n(D)去除棉酚毒性之基改棉花種子的可遺傳性與基因穩定性均已被確定\n\n(E)現階段基因轉殖後的棉花，其葉、莖、花與種子的細胞仍含有棉酚相關基因",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 56,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n56. Which of the following statements about sugar compounds (saccharides) are correct? (Choose 3)\n\n(A) The main component of both the brown sugar and the white granulated sugar that we usually eat is sucrose\n\n(B) Hydrolysis of cellulose can produce glucose, which can be used to make alcohol\n\n(C) Starch, one of the saccharides, can be detected with tincture of iodine\n\n(D) Sucrose is a disaccharide, and its hydrolysis gives two molecules of glucose\n\n(E) Saccharides are carbohydrates, and their chemical composition can always be written with the general formula $(\\mathrm{CH_2O})_n$",
+     "problem_orig": "[多選題]\n\n56. 下列有關醣類化合物的敘述，哪些正確？(應選3 項)\n\n(A)平常食用的紅糖、白砂糖，其主要成分都是蔗糖\n\n(B)纖維素經水解可產生葡萄糖，可用於製造酒精\n\n(C)醣類化合物中的澱粉，可用碘酒驗出\n\n(D)蔗糖屬於雙醣類化合物，經水解可得兩分子的葡萄糖\n\n(E)醣類物質屬於碳水化合物，其化學成分通式均可寫為$(\\mathrm{CH_2O})_n$",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n13. Which of the following statements about investigative activities observing cell morphology is correct?\n\n(A) Under a low-power microscope, the chloroplasts of onion epidermal cells can be seen moving with the streaming cytoplasm\n\n(B) Red blood cells appear shrunken in a hypertonic solution\n\n(C) A plant cell undergoing mitosis forms an inward furrow at its centre\n\n(D) Many cells undergoing meiosis can be observed at the onion root tip\n\n(E) Human red blood cells placed in 0.4~0.6% NaCl solution do not change shape",
+     "problem_orig": "[單選題]\n\n13. 下列有關觀察細胞形態的探討活動，何者正確？\n\n(A)在低倍顯微鏡下可觀察到洋蔥表皮細胞的葉綠體隨著細胞質流動\n\n(B)紅血球在高張溶液中會呈現萎縮狀態\n\n(C)植物細胞行有絲分裂會在中央形成向內凹陷狀\n\n(D)洋蔥根尖處可觀察到許多正在進行減數分裂的細胞\n\n(E)人類紅血球置於0.4~0.6% NaCl溶液中，其形態不變",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. A pair of mice mated and produced two litters totalling 20 offspring, of which 10 were white and the other 10 were grey. It is known that the allele G, which controls grey coat colour in mice, is dominant. What are the most likely genotypes of this pair of mice?\n\n(A) $GG\\times Gg$\n\n(B) $GG\\times gg$\n\n(C) $Gg\\times Gg$\n\n(D) $Gg\\times gg$\n\n(E) $gg\\times gg$",
+     "problem_orig": "[單選題]\n\n14. 一對小鼠交配生下兩胎共20 隻，其中10 隻是白色，另10 隻是灰色。已知控制小鼠毛色灰色的等位基因G 為顯性。這對小鼠最可能的基因型為何？\n\n(A) $GG\\times Gg$\n\n(B) $GG\\times gg$\n\n(C) $Gg\\times Gg$\n\n(D) $Gg\\times gg$\n\n(E) $gg\\times gg$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n15. Which of the following descriptions of an investigative activity observing chromosomes is correct?\n\n(A) Onion epidermis is a better material than the onion root tip for preparing the slide\n\n(B) Observing chromosomes usually requires a millimetre-scale dissecting microscope\n\n(C) The procedure is to first find the chromosomes with the high-power objective and then count them at low magnification\n\n(D) When the chromosomes are at the centre of a dividing cell, the cell plate that the cell is going to form can be observed\n\n(E) In a cell in which chromosome separation is complete, the cell plate can be seen, and the daughter cells have 2n sets of chromosomes",
+     "problem_orig": "[單選題]\n\n15. 下列有關觀察染色體的探討活動之描述，何者正確？\n\n(A)以洋蔥表皮做為材料製備玻片，較以洋蔥根尖為佳\n\n(B)觀察染色體的顯微鏡，通常需要毫米級的解剖顯微鏡\n\n(C)過程是先以高倍率物鏡找染色體，再以低倍率計算數目\n\n(D)當染色體位於分裂中細胞的中央時，可觀察到該細胞將形成的細胞板\n\n(E)在染色體分離完成的細胞中可看見細胞板，子細胞染色體套數為2n",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n16. When the oxygen production of a plant falls under stress, which part of the cell is most likely to be damaged?\n\n(A) Inner mitochondrial membrane\n\n(B) Outer mitochondrial membrane\n\n(C) Mitochondrial matrix\n\n(D) Thylakoid\n\n(E) Chloroplast stroma",
+     "problem_orig": "[單選題]\n\n16. 某一株植物在逆境下產氧量下降時，最可能是細胞中的哪一部位受損？\n\n(A)粒線體內膜\n\n(B)粒線體外膜\n\n(C)粒線體基質\n\n(D)類囊體（葉綠囊）\n\n(E)葉綠體基質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n17. Darwin's theory of evolution states that every population has heritable variation, which makes the characteristics of individuals differ. Which of the following is the correct cytological basis supporting this population phenomenon?\n\n(A) Chromosome mutation occurs during mitosis\n\n(B) Chromosome recombination occurs during mitosis\n\n(C) Synapsis and exchange between chromosomes occur during meiosis Ⅰ\n\n(D) Chromosome recombination occurs during meiosis Ⅱ\n\n(E) Somatic cell damage occurs during embryonic development",
+     "problem_orig": "[單選題]\n\n17. 達爾文的演化原理中提及：每一族群均有可遺傳的變異，而使個體間的特徵有所不同。下列有關支持此一族群現象的細胞學基礎，何者正確？\n\n(A)有絲分裂時發生染色體突變\n\n(B)有絲分裂時發生染色體重組\n\n(C)減數分裂Ⅰ時發生聯會，染色體互換\n\n(D)減數分裂Ⅱ時發生染色體重組\n\n(E)胚胎發育時發生體細胞傷害",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n33. In the respiration of eukaryotic cells, which of the following are features common to aerobic respiration and anaerobic respiration? (Choose 2)\n\n(A) Both produce ATP\n\n(B) Both include glycolysis\n\n(C) Both include the reduction of pyruvate to lactic acid\n\n(D) Both take place in mitochondria\n\n(E) Both always produce alcohol",
+     "problem_orig": "[多選題]\n\n33. 下列哪些是真核細胞的呼吸作用中，有氧呼吸與無氧呼吸的共同特徵？（應選2 項）\n\n(A)皆會產生ATP\n\n(B)皆有糖解的過程\n\n(C)皆有將丙酮酸還原成乳酸的過程\n\n(D)皆發生在粒線體中\n\n(E)全都會產生酒精",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n34. Which of the following statements about the theories of evolution developed in biology are correct? (Choose 2)\n\n(A) Creationism (natural theology) holds that all species are adapted to their living environments and that the features of their traits do not change over time\n\n(B) Linnaeus held that all species arose by evolution, and in his classification system species of the same family are necessarily more similar than species of the same genus\n\n(C) Lamarck held that if parents and their offspring keep exercising a certain organ, that organ undergoes adaptive change\n\n(D) Weismann showed by experiment that evolution occurs only when the traits of somatic cells undergo adaptive change\n\n(E) Darwin found that the finch species of the Galápagos Islands differ from those of islands at the same latitude, which is related to the environment and unrelated to evolution",
+     "problem_orig": "[多選題]\n\n34. 下列有關生物學上所發展的演化理論之敘述，哪些正確？（應選2 項）\n\n(A)神創說（自然神學論、創造論）認為物種皆適應於其生存環境，不隨時間而改變各性狀之特徵\n\n(B)林奈認為物種皆由演化而來，其分類系統中，同科之物種必較同屬相似\n\n(C)拉馬克認為親代及其後代持續鍛鍊某一器官，此器官會發生適應性的改變\n\n(D)魏斯曼以實驗說明：體細胞之性狀發生適應性改變，才會發生演化現象\n\n(E)達爾文發現鷽鳥物種在加拉巴哥群島與同緯度海島不同，與環境有關而與演化無關",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n35. Which of the following statements about nucleic acids are correct? (Choose 2)\n\n(A) The monomer of nucleic acids is the nucleotide\n\n(B) Ribonucleic acid is the genetic material of eukaryotes\n\n(C) Nucleic acids are composed of elements such as C, H, O, N and S\n\n(D) There are two kinds of nucleic acid, ribonucleic acid and deoxyribonucleic acid\n\n(E) All nucleic acid molecules consist of nucleotide chains forming a double helix",
+     "problem_orig": "[多選題]\n\n35. 下列有關核酸的敘述，哪些正確？（應選2 項）\n\n(A)核酸的單元體是核苷酸\n\n(B)核醣核酸是真核生物的遺傳物質\n\n(C)核酸由C、H、O、N及S等元素組成\n\n(D)核酸有核醣核酸及去氧核醣核酸二種\n\n(E)核酸分子皆由核苷酸鏈構成雙股螺旋結構",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n36. Which of the following phenomena can be observed when a plant cell undergoes meiosis Ⅱ? (Choose 3)\n\n(A) Duplication of the centrosome\n\n(B) Synapsis of chromosomes\n\n(C) Dyads lining up at the centre of the cell\n\n(D) Division of the centromeres\n\n(E) Formation of the cell plate",
+     "problem_orig": "[多選題]\n\n36. 下列哪些現象可在植物細胞行減數分裂Ⅱ時觀察到？（應選3 項）\n\n(A)中心體複製\n\n(B)染色體聯會\n\n(C)二分體排列於細胞中央\n\n(D)中節分裂\n\n(E)細胞板形成",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 37–40 form a group.\n\nThe ocean covers about 71% of the Earth's surface and is the cradle of life. The amount of seawater is about $1.3\\times10^{10}$ hundred million tonnes, 97% of all the water on Earth; it is not only a precious water resource but also holds abundant living, mineral and energy resources. It is known that seawater contains uranium and deuterium; if they can be used properly and the related problems that follow can be solved, this will be of considerable help in solving energy problems. Scientists use sonar to survey the topography of the ocean and the positions of fish shoals, and use conductivity-temperature recorders to measure the temperature and salinity of seawater. Some countries are also actively pursuing the use of deep seawater, seawater desalination, tidal power generation, mariculture and so on.\n\nIn the beginning, after life on Earth had formed, it developed gradually in the ocean. The marine environment is extremely diverse, serving as a place or habitat that preserves the results of the development of life and promotes its continued evolution. The earliest diversity consisted of single-celled bacteria and archaea. Then came the formation of the cell nucleus, giving rise to eukaryotic organisms, which began the great evolution of the domain Eukarya. In the animal kingdom, for example, the simplest tissues made up the multicellular sponges, and complex organisms with organs and organ systems then formed step by step. Organisms gathered into populations and, further, depending on their habitats, became integrated into ecosystems.\n\n40. Which of the following statements about the order of the evolution of life on Earth are correct? (Choose 2)\n\n(A) It first occurred in the ocean and then moved to land\n\n(B) Domains arose first, then kingdoms, and species formed last\n\n(C) The prokaryotic bacteria and archaea came first, and only then eukaryotic organisms\n\n(D) Organisms first had organ systems to accommodate the various organs and tissues\n\n(E) After primitive cells formed a nucleus, they then evolved into organisms such as bacteria and archaea",
+     "problem_orig": "[多選題]\n\n37-40為題組\n\n海洋占地球表面積約71%，是生命的搖籃。海水儲量約為$1.3\\times10^{10}$億噸，占地球總水量97%，不僅是寶貴的水資源，也蘊藏著豐富的生物、礦物與能源。已知海水中含有鈾與氘，倘能妥善利用並解決其後續的相關問題，對解決能源問題會有相當大的助益。科學家用聲納探測海洋地形與魚群位置、用溫鹽儀探測海水的溫度與鹽度等。有些國家也正積極進行深層海水利用、海水淡化、潮汐發電、海洋養殖……。\n\n一開始，地球的生物形成後，就在海洋中逐漸發展。海洋環境萬分多樣，扮演保留生物發展的成果，及促其持續演化的場所或棲地的角色。最原始的多樣性形成是由單細胞的細菌和古菌所組成。接著是細胞核的生成，形成真核生物體，於是開啟了真核生物域的大演化。以動物界為例，由最簡單的組織構成多細胞海綿，再逐步形成具有器官及器官系統的複雜生物體。生物體集結成族群，更進而與棲地相依，整合成為生態系。\n\n40. 下列有關地球生物演化的次序，哪些正確？（應選2 項）\n\n(A)先發生在海洋，然後到陸地\n\n(B)先生成域，再生成界，最後形成物種\n\n(C)先有原核的細菌及古菌，然後才有真核生物體\n\n(D)生物體先有器官系統以容納各器官及組織\n\n(E)原始細胞生成細胞核後，再演化為細菌及古菌等生物體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n55. Which of the following pairings of structure and function are correct? (Choose 3)\n\n(A) Seminal vesicle – storage of sperm\n\n(B) Prostate gland – secretion of part of the fluid in semen\n\n(C) Epididymis – maturation and storage of sperm\n\n(D) Ovary – secretion of the hormones FSH and LH\n\n(E) Oviduct – site of fertilisation of the egg by the sperm",
+     "problem_orig": "[多選題]\n\n55. 下列有關構造和功能的配對，哪些正確？（應選3 項）\n\n(A)儲精囊－儲存精子\n\n(B)攝護腺－分泌精液中的部分液體\n\n(C)副睪－精子的成熟和儲存\n\n(D)卵巢－分泌激素FSH和LH\n\n(E)輸卵管－精子和卵受精之處",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 56,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n56. Which of the following statements about the human immune system are correct? (Choose 3)\n\n(A) When faced with a pathogen, the body activates non-specific defences earlier than specific defences\n\n(B) T cells recognise and engulf virus-infected cells\n\n(C) During inflammation, injured cells release histamine, which increases the permeability of the capillaries at the injured site\n\n(D) If an antigenic protein molecule of the Ebola virus can be found, it may be possible to use genetic recombination technology to synthesise that protein as a vaccine\n\n(E) Pathogens can activate B cells so that B cells secrete antibodies, and antibodies binding to antigens can directly break down the pathogens",
+     "problem_orig": "[多選題]\n\n56. 下列有關人體免疫系統的敘述，哪些正確？（應選3 項）\n\n(A)面對病原體時，身體啟動非專一性防禦的時間較專一性防禦早\n\n(B) T細胞會辨識並吞噬被病毒感染的細胞\n\n(C)發炎時，受傷細胞會釋出組織胺，使受傷部位微血管通透性增大\n\n(D)若能找到伊波拉病毒具有抗原性的蛋白質分子，則有可能利用遺傳重組的技術來合成該蛋白質當疫苗\n\n(E)病原體可活化B細胞使B細胞分泌抗體，抗體與抗原結合可直接分解病原體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 57,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n57. Figure 7 shows the age structure by sex of country 甲 and country 乙; assume that the ratio of male to female births is 1:1 in both countries. Which of the following statements are correct? (Choose 3)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2015-1-fig7.png\n\nFigure labels (Chinese → English): 甲國 → country 甲; 乙國 → country 乙; 男性 → male; 女性 → female; 年齡 → age (years); 人口數 → number of people; 圖7 → Figure 7\n\n(A) The population of country 甲 is declining\n\n(B) The population of country 乙 is growing\n\n(C) The death rate of males in country 乙 is higher than that of females\n\n(D) The age composition of country 乙 is trending towards ageing\n\n(E) The present age structure of our country (Taiwan) is more similar to that of country 乙",
+     "problem_orig": "[多選題]\n\n57. 圖7 為甲國及乙國的兩性年齡結構圖，且假設兩國男女出生比例皆為1:1。下列敘述哪些正確？（應選3 項）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2015-1-fig7.png\n\n(A)甲國的人口數衰退中\n\n(B)乙國的人口數增長中\n\n(C)乙國男性死亡率高於女性\n\n(D)乙國的年齡組成趨向老年化\n\n(E)目前我國的年齡結構與乙國較相似",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 58,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n58. Some people experience difficulty in breathing when they reach the summit of Yushan (Jade Mountain). Which of the following is a possible reason?\n\n(A) The proportion of oxygen in the atmosphere is higher at the summit of Yushan than on flat land\n\n(B) The proportion of nitrogen in the atmosphere is higher at the summit of Yushan than on flat land\n\n(C) The partial pressure of oxygen in the atmosphere is lower at the summit of Yushan than on flat land\n\n(D) The partial pressure of oxygen in the atmosphere is higher at the summit of Yushan than on flat land\n\n(E) The partial pressure of nitrogen in the atmosphere is lower at the summit of Yushan than on flat land\n\n(F) The partial pressure of nitrogen in the atmosphere is higher at the summit of Yushan than on flat land",
+     "problem_orig": "[單選題]\n\n58. 有些人登上玉山頂時，會出現呼吸困難的現象，下列何者是可能的原因？\n\n(A)大氣中氧的比例，玉山頂高於平地\n\n(B)大氣中氮的比例，玉山頂高於平地\n\n(C)大氣中的氧分壓，玉山頂低於平地\n\n(D)大氣中的氧分壓，玉山頂高於平地\n\n(E)大氣中的氮分壓，玉山頂低於平地\n\n(F)大氣中的氮分壓，玉山頂高於平地",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n59. Which of the following events are related to the cycling of matter in ecosystems? (Choose 3)\n\n(A) Photosynthesis by plants\n\n(B) The process by which a nuclear power plant produces energy\n\n(C) The process by which a thermal power plant produces energy\n\n(D) Water power driving a turbine generator\n\n(E) Nitrate in the soil being metabolised to nitrogen by bacteria",
+     "problem_orig": "[多選題]\n\n59. 下列哪些事件與生態系的物質循環有關？（應選3 項）\n\n(A)植物的光合作用\n\n(B)核能電廠產生能量的過程\n\n(C)火力電廠產生能量的過程\n\n(D)水力推動渦輪發電機\n\n(E)土壤中硝酸鹽被細菌代謝為氮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 60,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n60. Students tested the effect of photoperiod on the flowering of a certain plant by growing the test plants under different photoperiods. With day lengths of 8 and 11 hours the plants flowered, whereas with day lengths of 13 and 16 hours the plants did not flower. Suppose this plant is an annual that germinates in spring, and where it grows the day length is 14 hours at the summer solstice (June 21), 10 hours at the winter solstice, and 12 hours at the spring and autumn equinoxes. In which month is this plant most likely to begin flowering?\n\n(A) 3\n\n(B) 6\n\n(C) 8\n\n(D) 11\n\n(E) 12",
+     "problem_orig": "[單選題]\n\n60. 學生試驗光週期對某種植物開花的影響，將試驗植物種植於不同光週期環境中，給予8 與11 小時的日照長度時，植物開花；而給予13 與16 小時的日照長度時，植物不開花。若此植物為一年生，且在春天發芽，其生長地的夏至（6 月21 日）日照長度14 小時，冬至日照長度10 小時，及春分、秋分日照長度12小時。請問此種植物最有可能開始開花的月份為何？\n\n(A) 3\n\n(B) 6\n\n(C) 8\n\n(D) 11\n\n(E) 12",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n16. When the following organisms or structures are measured or observed with suitable instruments, which pairing is the least appropriate?\n\n(A) A large adult whale: a weighbridge used at a highway weigh station\n\n(B) A one-year-old baby: a platform scale used in a vegetable market\n\n(C) The diameter of a frog's egg: a stationery ruler from a pencil case\n\n(D) A mesophyll cell: a compound microscope used in a junior high school laboratory\n\n(E) A chloroplast: a dissecting microscope used in a senior high school laboratory",
+     "problem_orig": "[單選題]\n\n16. 下列生物個體或構造，以適當的器具測量或觀測，何者的對應關係最不恰當？\n\n(A)大型的成體鯨：高速公路地磅站用的地磅\n\n(B)一歲的嬰兒：菜市場用的磅秤\n\n(C)蛙卵的卵徑：鉛筆盒裡的文具直尺\n\n(D)葉肉細胞：國中實驗室用的複式顯微鏡\n\n(E)葉綠體：高中實驗室用的解剖顯微鏡",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n17. Which of the following intracellular structures has a double membrane?\n\n(A) Golgi apparatus\n\n(B) Lysosome\n\n(C) Endoplasmic reticulum\n\n(D) Nucleus\n\n(E) Vacuole",
+     "problem_orig": "[單選題]\n\n17. 下列細胞內的結構，何者具有雙層膜？\n\n(A)高基氏體\n\n(B)溶體\n\n(C)內質網\n\n(D)細胞核\n\n(E)液胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n18. The discovery of which of the following phenomena is least related to the establishment of the chromosome theory of inheritance?\n\n(A) Chromosomes are composed of DNA and protein\n\n(B) Homologous chromosomes separate during meiosis\n\n(C) Non-homologous chromosomes assort independently during meiosis\n\n(D) Synapsis of chromosomes occurs during meiosis\n\n(E) The chromosomes of a fertilised egg come from the egg and the sperm respectively",
+     "problem_orig": "[單選題]\n\n18. 下列現象的發現，何者與遺傳的染色體學說之建立最不相關？\n\n(A)染色體由DNA與蛋白質組成\n\n(B)減數分裂時，同源染色體分離\n\n(C)減數分裂時，非同源染色體自由組合\n\n(D)減數分裂時，發生染色體聯會\n\n(E)受精卵的染色體分別來自卵子與精子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n19. Regarding gene transfer technology, which of the following is the correct order of steps for preparing recombinant DNA?\n\nⅠ. Obtain bacteria containing the recombinant DNA molecule\n\nⅡ. Cut the plasmid DNA with a restriction enzyme\n\nⅢ. Extract the plasmid from bacteria\n\nⅣ. Mix the foreign gene with the vector\n\nⅤ. Join the DNA with DNA ligase\n\n(A) Ⅲ, Ⅱ, Ⅰ, Ⅳ, Ⅴ\n\n(B) Ⅳ, Ⅱ, Ⅰ, Ⅲ, Ⅴ\n\n(C) Ⅲ, Ⅱ, Ⅳ, Ⅴ, Ⅰ\n\n(D) Ⅳ, Ⅴ, Ⅰ, Ⅱ, Ⅲ\n\n(E) Ⅴ, Ⅳ, Ⅲ, Ⅱ, Ⅰ",
+     "problem_orig": "[單選題]\n\n19. 下列有關基因轉殖技術，製備重組DNA 的步驟次序，何者正確？\n\nⅠ.取得含重組DNA分子之細菌\n\nⅡ.用限制酶切開質體DNA\n\nⅢ.由細菌萃取質體\n\nⅣ.混合外源基因和載體\n\nⅤ.以DNA連接酶連接DNA\n\n(A)Ⅲ，Ⅱ，Ⅰ，Ⅳ，Ⅴ\n\n(B)Ⅳ，Ⅱ，Ⅰ，Ⅲ，Ⅴ\n\n(C)Ⅲ，Ⅱ，Ⅳ，Ⅴ，Ⅰ\n\n(D)Ⅳ，Ⅴ，Ⅰ，Ⅱ，Ⅲ\n\n(E)Ⅴ，Ⅳ，Ⅲ，Ⅱ，Ⅰ",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n20. Figure 6 is the pedigree of a genetic disease in a family; squares are males, circles are females, open symbols are unaffected and filled symbols are affected. If this disease is inherited as a sex-linked recessive trait, the allele X’ is recessive to X, and the male chromosome is represented by Y, which of the following genotype notations for the individuals is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig6.png\n\n(A) 1: XY\n\n(B) 2: X’X\n\n(C) 5: X’Y\n\n(D) 7: X’X’\n\n(E) 11: XX",
+     "problem_orig": "[單選題]\n\n20. 圖6 為某一家族之遺傳疾病譜系圖，方型為男性，圓形為女性，空白為正常，實心為患者。若此疾病為隱性性聯遺傳，等位基因X’相對於X 為隱性，雄性染色體以Y 表示，則下列個體之基因型表示法何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig6.png\n\n(A) 1：XY\n\n(B) 2：X’X\n\n(C) 5：X’Y\n\n(D) 7：X’X’\n\n(E) 11：XX",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n32. Which of the following substances produce nitrogenous wastes when broken down by animals? (Choose 2)\n\n(A) DNA\n\n(B) Haemoglobin\n\n(C) Fat\n\n(D) Glycogen\n\n(E) Cellulose",
+     "problem_orig": "[多選題]\n\n32. 下列哪些物質被動物分解後會產生含氮廢物？（應選2 項）\n\n(A)DNA\n\n(B)血紅素\n\n(C)脂肪\n\n(D)肝醣\n\n(E)纖維素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n33. Which of the following are important conclusions that Mendel obtained from his pea hybridisation experiments? (Choose 2)\n\n(A) A single trait of the pea has many variations, and these variations are passed on to the next generation\n\n(B) The inheritance of a trait is transmitted to the next generation by a pair of factors\n\n(C) The hereditary factors for two traits do not interfere with each other, and their inheritance events are independent of each other\n\n(D) In the F1, the frequency of the recessive trait is greater than that of the dominant trait\n\n(E) Peas show hybridisation and so are not suitable material for genetic research",
+     "problem_orig": "[多選題]\n\n33. 下列哪些是孟德爾從豌豆雜交實驗中所獲得的重要結論？（應選2 項）\n\n(A)豌豆的單一性狀有很多差異，這些差異會遺傳給下一代\n\n(B)一種性狀的遺傳，是由一對因子傳遞到下一代\n\n(C)兩種性狀的遺傳因子互不干擾，其遺傳事件彼此獨立\n\n(D)在F1中，隱性性狀出現的頻率大於顯性性狀出現的頻率\n\n(E)豌豆有雜交現象，並不適合作為遺傳研究的材料",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n34. The wing colour of a certain moth is determined by two alleles, T and t, of a single gene. Genotypes TT and Tt are brown, and genotype tt is yellow. The results of a ten-year survey of this moth population by biologists are shown in Figure 11. Which of the following judgements are correct? (Choose 2)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig11.png\n\nFigure labels (Chinese → English): 褐色 → brown; 黃色 → yellow; 族群中的百分比（%） → percentage in the population (%); 時間（年） → time (years); 圖11 → Figure 11\n\n(A) Of the alleles T and t, t is dominant\n\n(B) The proportion of genotype TT in the population increases year by year\n\n(C) The alleles T and t coexist in the population\n\n(D) The proportion of brown moths in the population decreases year by year\n\n(E) The size of this moth population becomes larger because of the increase in the proportion of yellow moths",
+     "problem_orig": "[多選題]\n\n34. 某種蛾其翅膀的顏色是由單基因的兩個等位基因T 與t 所決定。基因型TT 與Tt 的顏色為褐色，基因型tt 的顏色為黃色。生物學家對此蛾族群進行十年調查的結果如圖11 所示。下列判斷哪些正確？（應選2 項）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig11.png\n\n(A)等位基因T與t中，t為顯性\n\n(B)基因型TT在族群中的比例逐年升高\n\n(C)等位基因T與t並存於族群中\n\n(D)褐色蛾在族群中的比例逐年降低\n\n(E)此蛾族群大小因黃色蛾比率的增加而變大",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n35. Which of the following are cells of prokaryotes? (Choose 2)\n\n(A) Cells of methanogens\n\n(B) Cells of yeast\n\n(C) Cells of cyanobacteria\n\n(D) Vessel cells of pine\n\n(E) Human red blood cells",
+     "problem_orig": "[多選題]\n\n35. 下列哪些是原核生物的細胞？（應選2 項）\n\n(A)甲烷菌的細胞\n\n(B)酵母菌的細胞\n\n(C)藍綠菌的細胞\n\n(D)松的導管細胞\n\n(E)人的紅血球細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nThe United Nations General Assembly proclaimed 2015 the \"International Year of Light\", and countries around the world launched promotional activities in the hope that the public would understand the importance of \"light technology\". To understand the properties of light, one must first know the electromagnetic spectrum. Electromagnetic waves can be classified by the size of their frequency or the length of their wavelength. Arranged from longest to shortest wavelength, they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays, and the longer the wavelength, the lower the energy. The human eye can see only visible light, whose wavelength lies between about 380~750 nm.\n\nThe invention of high-efficiency blue light-emitting diodes (LEDs) made it possible to realise bright, energy-saving sources of visible light, and was therefore awarded the 2014 Nobel Prize in Physics. In addition, because laser light is a light source of a single wavelength that can easily be focused into an extremely fine and intense beam, the invention of the laser has contributed greatly to the applications of modern technology.\n\nEvolution has given organisms diverse relationships with light. Animals sense light through vision to detect their surroundings, and plants extract energy from light through biochemical reactions, but only a few species actively emit light. Light-emitting organisms usually emit cold light, which differs from incandescent light. The firefly is an organism that emits yellow light on land, while dinoflagellates emit blue-green light at night, making the seawater flash blue-green.\n\nAstronomical observation relies mainly on receiving the light emitted by celestial bodies in the universe; by observing the light emitted by stars and galaxies, scientists are able to study questions such as stellar evolution and the origin of the universe. Although the speed of light is fast, in the vast universe the light emitted by many celestial bodies still has to travel for a long time before it reaches the Earth.\n\n39. Which of the following statements about the relationship between organisms and light is correct?\n\n(A) The cold light emitted by light-emitting organisms all has wavelengths in the blue-green band of the spectrum\n\n(B) Fireflies emit flashes of thermal radiation at night\n\n(C) The ability of organisms to emit light is a result of adaptation\n\n(D) Dinoflagellates were renamed because they can emit light\n\n(E) Most plants extract energy from light and actively emit light",
+     "problem_orig": "[單選題]\n\n聯合國大會宣布2015年為「國際光之年」，世界各國紛紛展開推廣活動，希望大眾了解「光科技」的重要性。想要了解光的特性，首先要認識電磁波光譜。電磁波可依其頻率的高低或波長的長短來劃分。將波長由長到短排列，則分別為無線電波、微波、紅外線、可見光、紫外線、X射線及伽瑪射線，而波長愈長的能量愈低。人眼可看到的只有可見光，其波長約介於380~750 nm。\n\n高效率藍光發光二極體（LED）的發明，促使明亮省電的可見光光源得以實現，因而獲頒2014年物理諾貝爾獎。此外，由於雷射光是單一波長的光源，易聚光為極細且強的光束，因此雷射的發明對現代科技應用貢獻甚多。\n\n演化使生物與光呈現多樣化的關係。動物以視覺感應光，偵測週遭環境，植物以生化反應從光中提取能量，但只有少數物種主動發光。會發光的生物體通常發冷光，此冷光不同於白熱光。螢火蟲是在陸地上發黃光的生物，雙鞭毛蟲（又稱甲藻）則在夜間發藍綠光，使海水閃放藍綠光。\n\n天文觀測是以接收宇宙中天體所發出的光為主，科學家透過觀測恆星、星系所發出的光，得以研究恆星演化、宇宙起源等問題。光速雖然快，但在浩瀚的宇宙中，許多天體發出的光仍須傳遞很久才會抵達地球。\n\n39. 下列有關生物體與光的關係，何者正確？\n\n(A)發光生物所發出的冷光，其波長都位於波譜的藍綠帶\n\n(B)螢火蟲於夜間發出一閃一閃熱輻射\n\n(C)生物具有發光能力是適應的結果\n\n(D)甲藻因為會發光而改稱為雙鞭毛蟲\n\n(E)多數植物會從光中提取能量主動發光",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 55,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n55. Which of the following are related to sexual reproduction in plants? (Choose 2)\n\n(A) Pollination\n\n(B) Seedlings from cuttings\n\n(C) Viviparous seedlings\n\n(D) Propagation of ferns by spores\n\n(E) Tissue-cultured seedlings",
+     "problem_orig": "[多選題]\n\n55. 下列哪些與植物的有性生殖方式有關？（應選2 項）\n\n(A)授粉\n\n(B)扦插苗\n\n(C)胎生苗\n\n(D)蕨類孢子繁殖\n\n(E)組織培養苗",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 56,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n56. A plant fossil is found in a certain stratum. Which of the following would allow one to judge that the fossil is an early angiosperm?\n\n(A) It has seeds\n\n(B) It has pollen\n\n(C) It has an ovary\n\n(D) It has vascular bundles\n\n(E) It has spores",
+     "problem_orig": "[單選題]\n\n56. 某地層中發現一種植物化石，下列何者可據以研判該化石是早期的被子植物？\n\n(A)有種子\n\n(B)有花粉\n\n(C)有子房\n\n(D)有維管束\n\n(E)有孢子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 57,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n57. Which of the following takes place by diffusion?\n\n(A) Exchange of oxygen and carbon dioxide in the alveoli\n\n(B) Secretion of gastric juice\n\n(C) Reabsorption in the kidney\n\n(D) Absorption of nutrients from the soil by plant root cells\n\n(E) Absorption in the small intestine",
+     "problem_orig": "[單選題]\n\n57. 下列何者是利用擴散作用的方式進行？\n\n(A)肺泡中，氧與二氧化碳的交換\n\n(B)胃液的分泌\n\n(C)腎的再吸收作用\n\n(D)植物根細胞自土壤吸收養分\n\n(E)小腸的吸收作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 58,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n58. Which of the following substances is produced by a certain tissue of the human body, secreted into the blood, and carried by the circulatory system to other tissues or organs to serve a regulatory purpose?\n\n(A) ATP\n\n(B) Antibodies\n\n(C) Hormones\n\n(D) Enzymes\n\n(E) Digestive juices",
+     "problem_orig": "[單選題]\n\n58. 下列何種物質由人體某一組織產生後，分泌至血液中，經循環系統運送至其他組織或器官，以發揮調節的目的？\n\n(A)ATP\n\n(B)抗體\n\n(C)激素\n\n(D)酵素\n\n(E)消化液",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n59. Which of the following statements about antibodies and antigens are correct? (Choose 2)\n\n(A) Vaccination of newborns consists of injecting antibodies against pathogens\n\n(B) Antibodies are macromolecules made of nucleic acids\n\n(C) The human body's own antigens cannot possibly induce the production of antibodies against itself\n\n(D) Patients bitten by venomous snakes can be treated with antibodies against the corresponding snake venom\n\n(E) Antibodies can act against specific pathogens that invade the human body",
+     "problem_orig": "[多選題]\n\n59. 下列有關抗體與抗原之敘述，哪些正確？（應選2 項）\n\n(A)新生兒預防注射是注射病原體之抗體\n\n(B)抗體是由核酸組成之巨大分子\n\n(C)人體本身的抗原不可能誘發自身抗體之產生\n\n(D)毒蛇咬傷之患者可用對應蛇毒之抗體治療\n\n(E)抗體可對抗入侵人體的特定病原體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 60,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n60. The following describe relationships between two organisms. Which of them are mutualism? (Choose 3)\n\n(A) A fish and the shark to which it attaches with its sucker\n\n(B) The alga and the fungus in a lichen\n\n(C) Dodder and the morning glory on which it climbs\n\n(D) Ants and the aphids they protect\n\n(E) Legumes and the root nodule bacteria in their roots",
+     "problem_orig": "[多選題]\n\n60. 下列敘述表達兩種生物間的關係，哪些屬於互利共生？（應選3 項）\n\n(A)魚與其以吸盤吸附的鯊魚\n\n(B)地衣中的藻類和真菌\n\n(C)菟絲子與其所攀附的牽牛花\n\n(D)螞蟻與受其保護的蚜蟲\n\n(E)豆科植物與其根部的根瘤菌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n61. The relationship of the mean birth rate (solid line) and mean death rate (dashed line) of a population to the amount of the resource on which the population depends is shown in Figure 19. Which of the following are correct? (Choose 2)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig19.png\n\nFigure labels (Chinese → English): 平均出生率或平均死亡率 → mean birth rate or mean death rate; 高 → high; 低 → low; 資源量 → amount of resource; 少 → little; 多 → much; 出生 → birth; 死亡 → death; 圖19 → Figure 19\n\n(A) The amount of resource does not affect the size of the population\n\n(B) If the amount of resource stays below R for a long time, this population may become extinct\n\n(C) When the amount of resource is R, the size of this population is stable\n\n(D) The amount of resource does not affect the mean birth rate of the population\n\n(E) As the amount of resource increases, the population can grow without limit",
+     "problem_orig": "[多選題]\n\n61. 某族群的平均出生率（實線）及平均死亡率（虛線），與此族群所依賴的資源量關係如圖19。下列哪些正確？（應選2 項）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2016-1-fig19.png\n\n(A)資源量的多少，不會影響族群的大小\n\n(B)資源量長期小於R可能導致此族群滅絕\n\n(C)資源量為R時，此族群之大小呈穩定狀態\n\n(D)資源量的多少，不影響族群的平均出生率\n\n(E)隨著資源量的增加，族群可以無限成長",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
    "year": 2017,
    "problems": [
     {
