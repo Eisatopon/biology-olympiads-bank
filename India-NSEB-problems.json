@@ -3307,7 +3307,7 @@
      "day": 2,
      "number": 13,
      "paper_label": "Exam (22 December 2024)",
-     "problem": "Suppose that plant scientists grow one group of plant cells in isotonic water containing a radioactively labelled oxygen atom (H$_2$$^{18}$O) and grow a second group of plant cells in carbon dioxide containing two radioactively labelled oxygen atoms (C$^{18}$O$_2$). They shine light on the cells and capture and measure the oxygen released from each. Which statement holds true as a result?\n\n(a) Both the groups will release radioactive oxygen.\n\n(b) Group 2 will release radioactive oxygen.\n\n(c) Group 1 will release radioactive oxygen.\n\n(d) None of the groups will release radioactive oxygen."
+     "problem": "Suppose that plant scientists grow one group of plant cells in isotonic water containing a radioactively labelled oxygen atom ($\\mathrm{H_2{}^{18}O}$) and grow a second group of plant cells in carbon dioxide containing two radioactively labelled oxygen atoms ($\\mathrm{C^{18}O_2}$). They shine light on the cells and capture and measure the oxygen released from each. Which statement holds true as a result?\n\n(a) Both the groups will release radioactive oxygen.\n\n(b) Group 2 will release radioactive oxygen.\n\n(c) Group 1 will release radioactive oxygen.\n\n(d) None of the groups will release radioactive oxygen."
     },
     {
      "day": 2,
