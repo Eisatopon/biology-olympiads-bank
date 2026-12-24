@@ -5,6 +5,132 @@
    "year": 2022,
    "problems": [
     {
+     "day": 11,
+     "number": 1,
+     "paper_label": "Set 57/1/1",
+     "problem": "Mention the parts of human body that get affected by Pneumonia and common cold infections. Write the causative agents of the two diseases."
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "paper_label": "Set 57/1/1",
+     "problem": "State the impact of constant mechanical agitation and pumping of air in the aeration tank on the sewage during the biological treatment.\n\nOR\n\n(a) Cattle excreta is important source for producing a domestic fuel. Name the fuel and write its main components.\n\n(b) Write the biological process that is responsible for the production of this fuel."
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "paper_label": "Set 57/1/1",
+     "problem": "(a) Give an example of viral biocontrol agent.\n\n(b) Why are they considered to be desirable when an ecologically sensitive area is being treated ?"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "paper_label": "Set 57/1/1",
+     "problem": "What is the importance of female Anopheles mosquitoes in the life of a malarial Parasite Plasmodium ?"
+    },
+    {
+     "day": 11,
+     "number": 5,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study the graph given below, showing the population growth curves ‘A’ and ‘B’ respectively. Answer the following questions :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-11-5-fig1.png\n\n(a) What is ‘Carrying Capacity’ in respect of Curve ‘B’ indicative of ?\n\n(b) Mention the action of possible natural forces that could have lead to curve ‘B’."
+    },
+    {
+     "day": 11,
+     "number": 6,
+     "paper_label": "Set 57/1/1",
+     "problem": "The histogram given below representing the data for annual shark harvest in the great barrier reef / coral reef located on the east coast of Queensland, Australia. Study the histogram and answer the questions that follow.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-11-6-fig1.png\n\n(a) Write your interpretation of the data given.\n\n(b) Write the impact on the biodiversity of the area that you can interpret on the basis of given data.\n\nOR\n\n“Stability of community depends upon its species richness.” How did David Tilman show this experimentally ?"
+    },
+    {
+     "day": 11,
+     "number": 7,
+     "paper_label": "Set 57/1/1",
+     "problem": "The data collected based on the survey conducted for species richness of group of mammals, in three different climatic regions of the world is shown in the bar graph given below.\n\nPanama has nearly 560 species of mammals, Canada has nearly 301 species of mammals and Denmark has 67 species of mammals.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-11-7-fig1.png\n\n(i) Based on the species, richness, identify the location of these countries in the respective climatic regions given.\n\n(ii) Plants and animals do not have a uniform diversity in the world. Write the term given to this pattern of diversity and why ?"
+    },
+    {
+     "day": 11,
+     "number": 8,
+     "paper_label": "Set 57/1/1",
+     "problem": "Bio-diversification of life started to occur almost 3 billion years ago. Since then new species have been evolving and then disappearing en masse from earth.\n\n(a) How many episodes of mass extinctions of species have already taken place and which one is in progress in the current era ?\n\n(b) How is current episode in progress different from the previous episodes and why ? Explain."
+    },
+    {
+     "day": 11,
+     "number": 9,
+     "paper_label": "Set 57/1/1",
+     "problem": "Name two naturally occurring sources, one that transfers pathogenic genes into a plant cells and the other into an animal cell respectively, for their benefit. Write how have these naturally occurring sources been used for the benefit of human race by the biotechnologists."
+    },
+    {
+     "day": 11,
+     "number": 10,
+     "paper_label": "Set 57/1/1",
+     "problem": "Enumerate the main sources of bio-fertilisers giving one example of each."
+    },
+    {
+     "day": 11,
+     "number": 11,
+     "paper_label": "Set 57/1/1",
+     "problem": "Explain giving reason the action plan followed by organic farmers that support their key belief “biodiversity furthers health of crop lands”."
+    },
+    {
+     "day": 11,
+     "number": 12,
+     "paper_label": "Set 57/1/1",
+     "problem": "(i) State the role of a selectable marker in r-DNA technology.\n\n(ii) Name one such selectable marker which is considered to be useful for E.coli.\n\n(iii) Give one reason why is it considered to be a useful marker.\n\nOR\n\nWhat are plasmids ? How are they different from cloning vectors ? Give one example each for a viral and a bacterial cloning vector."
+    },
+    {
+     "day": 11,
+     "number": 13,
+     "paper_label": "Set 57/1/1",
+     "problem": "To save the crop plant from the attack of various insect pests the biotechnologists have developed many pest resistant plants. One such example is Bt corn plant. In this plant ‘cry’ genes were introduced which produces cry-proteins in the plant that has toxic effect on the pest (corn borer). Thus saves the corn plant from the attack of the corn borer. An experimental field study was conducted by the scientists to see the efficacy of the Bt corn plant against the attack of corn borers. Three different species of corn borers namely ‘A’, ‘B’, ‘C’ were collected and were independently fed on non Bt corn plants and Bt corn plants separately for the same period. The extent of the damage caused to the leaf area of the plant was observed and noted down. With the help of the observations and data collected the following bar graph was plotted. Study the graph and answer the questions that follow.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-11-13-fig1.png\n\n(i) Identify the species of the corn borer that was most successfully controlled by Bt corn plant. Give appropriate reason for your inference.\n\n(ii) Identify the species of the corn borers which shows least impact of toxin produced by Bt genes.\n\n(iii) What would be your advise as a Scientist, to the farmers for growing this particular Bt corn variety in the area which is infested by species–‘B’ of corn borers ?\n\n(iv) Name one Bt gene that encodes protein in corn plants to control corn borers.\n\nOR\n\nA gene was identified in a fungus by a research worker in a lab which was considered to be of a great importance in the field of agriculture. As a student of biotechnology, write the steps you would suggest to (i) Isolate this gene of interest from the fungus and (ii) amplify this gene for further experimentation and research."
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "paper_label": "Set 57/1/2",
+     "problem": "Mention the two types of acquired immune responses present in our body. Give one major role of each."
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "paper_label": "Set 57/1/2",
+     "problem": "Name the source organism (scientific name) that produces statins. Mention its use in medical field and how does it act."
+    },
+    {
+     "day": 12,
+     "number": 7,
+     "paper_label": "Set 57/1/2",
+     "problem": "(a) What does the equation dN/dt = rN express in terms of population growth ?\n\n(b) Write the significance of ‘r’ in a population survey."
+    },
+    {
+     "day": 12,
+     "number": 11,
+     "paper_label": "Set 57/1/2",
+     "problem": "(i) Name three molecular diagnostic techniques for diagnosis of a disease.\n\n(ii) List three advantages of molecular diagnostic techniques over conventional method of diagnosis."
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "paper_label": "Set 57/1/3",
+     "problem": "Give your interpretation of the message given by ecologist Paul Ehrlich through his analogy “rivet popper hypothesis” to human race."
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "paper_label": "Set 57/1/3",
+     "problem": "What are proto oncogenes and why are they called so ?"
+    },
+    {
+     "day": 13,
+     "number": 7,
+     "paper_label": "Set 57/1/3",
+     "problem": "Read the account of a natural large forest area that underwent many changes from the year 2002 to 2014 and answer the question that follow :\n\nIn 2002 there was a large area of natural forest habitat in a country. In 2007 a canal was built midway through this natural area. This was required to meet the irrigation demand of the nearby areas. In 2014, Ecologists suggested to create green corridors connecting two fragmented parts of the initial large natural forest habitat. Explain the reason behind such suggestion by ecologists."
+    },
+    {
+     "day": 13,
+     "number": 11,
+     "paper_label": "Set 57/1/3",
+     "problem": "Name any three techniques used for introducing an alien DNA into a host cell and mention how ?"
+    },
+    {
      "day": 21,
      "number": 1,
      "paper_label": "Set 57/2/1",
@@ -129,6 +255,132 @@
      "number": 12,
      "paper_label": "Set 57/2/3",
      "problem": "An application of biotechnology in agriculture involves production of pest resistant plants using ‘cry’ genes from a bacterium, Bacillus thuringiensis.\n\n(a) Proteins coded by which specific Bt toxin genes control corn borer ?\n\n(b) How does Bt toxin produced by the bacteria kill the insect ? Explain."
+    },
+    {
+     "day": 31,
+     "number": 1,
+     "paper_label": "Set 57/3/1",
+     "problem": "A boy developed some allergic reactions when he straight entered into his air conditioned room after a game of football outside his house. Write any two symptoms that could be noticed in such condition. How does our body combat such conditions ?"
+    },
+    {
+     "day": 31,
+     "number": 2,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) (i) Write the Scientific name of the plant from where natural cannabinoids are obtained.\n\n(ii) Mention the parts of the plant that are used for extracting the drug.\n\n(iii) How does the drug affect human body ?\n\nOR\n\n(b) Epithelial lining of our intestine is considered as secondary lymphoid organ. Justify the statement."
+    },
+    {
+     "day": 31,
+     "number": 3,
+     "paper_label": "Set 57/3/1",
+     "problem": "Farmers are often suggested to use the following organisms in their crop land so as to improve the soil fertility.\n\n(i) Rhizobium (ii) Anabaena\n\nExplain."
+    },
+    {
+     "day": 31,
+     "number": 4,
+     "paper_label": "Set 57/3/1",
+     "problem": "Organic farmer use Trichoderma and Baculovirus as biological control agents. Explain."
+    },
+    {
+     "day": 31,
+     "number": 5,
+     "paper_label": "Set 57/3/1",
+     "problem": "Mammals are capable of maintaining homeostasis. But, very few smaller animals can survive in polar regions. Give reasons."
+    },
+    {
+     "day": 31,
+     "number": 6,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-31-6-fig1.png\n\nObserve the schematic representation given above and answer the following questions :\n\n(i) Identify A and B.\n\n(ii) Calculate the growth rate of bacteria in a curd sample, where 1 million bacteria increased to two million, within a period of one hour.\n\nOR\n\n(b)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-31-6-fig2.png\n\nIdentify the type of pyramid given above. Write the identifying feature on the basis of which you identified it."
+    },
+    {
+     "day": 31,
+     "number": 7,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) Write the complete name of the diagnostic test for AIDS. Explain the principle it works on.\n\n(b) Name the type of genetic material present in AIDS causing pathogen."
+    },
+    {
+     "day": 31,
+     "number": 8,
+     "paper_label": "Set 57/3/1",
+     "problem": "A patient complains of suffering from constipation, stomach ache, stool with blood clots and excess mucous. The physician diagnosed it as amoebiasis, after stool test.\n\n(a) Write the scientific name of the microbe identified in the stool sample.\n\n(b) How do you think, the patient must have contracted it ?\n\n(c) Write your suggestions to the patient to avoid infection in future."
+    },
+    {
+     "day": 31,
+     "number": 9,
+     "paper_label": "Set 57/3/1",
+     "problem": "What are cry-proteins ? With the help of a suitable example, explain how it acts as a biological pesticide."
+    },
+    {
+     "day": 31,
+     "number": 10,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) Write the inference drawn by Alexander von Humboldt after his extensive explorations of South Americal jungle.\n\n(b) Study the graph given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-31-10-fig1.png\n\nAs per Alexander von Humboldt, what do the symbols S, A, Z and C in the graph stand for, in respect of a species and area relationship ?"
+    },
+    {
+     "day": 31,
+     "number": 11,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) Explain the concept of “co-extinction” by taking two examples.\n\nOR\n\n(b) “Forests provide intangible benefits to us.” Explain by taking three different areas, how."
+    },
+    {
+     "day": 31,
+     "number": 12,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) Given below is the stepwise schematic representation of the process of electrophoresis. Identify the ‘alphabets’ representing (i) Anode end (ii) smallest/lightest DNA strand in the matrix (iii) Agarose gel\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-31-12-fig1.png\n\n(b) What is elution ? State the importance of elution in this process."
+    },
+    {
+     "day": 31,
+     "number": 13,
+     "paper_label": "Set 57/3/1",
+     "problem": "(a) Read the paragraph given below and answer the questions that follow :\n\nEnzyme Taq polymerase, is extracted from a eubacterial microorganism Thermus aquaticus from Yellowstone National Park in Montana, USA and isolated by Chien et al. (1976). Taq polymerase successfully replaced the DNA polymerase from E.coli that was being used in PCR earlier and this shift revolutionised the PCR technique.\n\n(i) Taq polymerase after its discovery replaced E.coli DNA polymerase in PCR technique. Explain giving reasons why was the need felt for the change ?\n\n(ii) What is a primer and its importance in PCR ?\n\n(iii) Write the importance of PCR as a diagnostic tool.\n\nOR\n\n(b) Read the following paragraph and answer the questions that follow :\n\nBiotechnology revolves around the “gene of interest”, with an objective to open various avenues for human welfare in health, medicine, pharma, agriculture etc. using different techniques, tools and processes. One of the breakthroughs of biotechnology in medicine is the gene therapy.\n\n(i) Name the human disease for which the gene therapy was used for the first time.\n\n(ii) Explain the steps of gene therapy carried to cure the disease using the lymphocytes of the patient. Why is this therapy not a permanent cure of the disease ?\n\n(iii) Write the possible permanent cure of the disease by the gene therapy that is in progress."
+    },
+    {
+     "day": 32,
+     "number": 4,
+     "paper_label": "Set 57/3/2",
+     "problem": "What are flocs ? State their role in biological treatment of sewage."
+    },
+    {
+     "day": 32,
+     "number": 5,
+     "paper_label": "Set 57/3/2",
+     "problem": "How are ‘in-situ’ and ‘ex-situ’ approaches of biodiversity conservations different from each other ?"
+    },
+    {
+     "day": 32,
+     "number": 7,
+     "paper_label": "Set 57/3/2",
+     "problem": "Restriction endonucleases are used in genetic engineering to form recombinant DNA. Explain only with the help of a flow chart the steps carried in the formation of a recombinant DNA."
+    },
+    {
+     "day": 32,
+     "number": 10,
+     "paper_label": "Set 57/3/2",
+     "problem": "(a) Explain the property of contact inhibition and its effect on normal human cells and cancerous cells.\n\n(b) Why are biological modifiers like $\\alpha$-interferon required for cancer treatment ? How do they act to treat the disease ?"
+    },
+    {
+     "day": 33,
+     "number": 1,
+     "paper_label": "Set 57/3/3",
+     "problem": "Name the diseases and their mode of transmission in human by (i) common round worm and (ii) filarial worm."
+    },
+    {
+     "day": 33,
+     "number": 6,
+     "paper_label": "Set 57/3/3",
+     "problem": "Explain the role of ‘B’ and ‘T’ lymphocytes in providing immunity to humans."
+    },
+    {
+     "day": 33,
+     "number": 7,
+     "paper_label": "Set 57/3/3",
+     "problem": "Plasmodium enters the human body through the bite of infected female Anopheles. Trace its life cycle till the onset of malaria in human."
+    },
+    {
+     "day": 33,
+     "number": 12,
+     "paper_label": "Set 57/3/3",
+     "problem": "(a) “For ethical reasons, biodiversity must be conserved.” Do you agree ? Write your views in support of your answer.\n\n(b) Write the characteristic features of a specific area on the basis of which it is designated as a “hot spot”. Write any one major threat to these areas."
     },
     {
      "day": 41,
@@ -1226,6 +1478,312 @@
      "number": 33,
      "paper_label": "Set 57/3/3",
      "problem": "(a)\n\n(i) Describe the arrangement of nuclei and cells in a mature embryo sac of a typical angiosperm.\n\n(ii) Explain the devices the flowering plants have developed to prevent the following types of pollination :\n\n(1) Prevents both autogamy and geitonogamy\n\n(2) Prevents autogamy, but not geitonogamy\n\nOR\n\n(b)\n\n(i) Write the specific location of the following in the testis in humans :\n\n(1) Sertoli cells\n\n(2) Leydig cells\n\n(ii) Explain the coordination between Gonadotropins, Leydig cells and Sertoli cells and their role in spermatogenesis."
+    },
+    {
+     "day": 51,
+     "number": 1,
+     "paper_label": "Set 57/5/1",
+     "problem": "At which stage during evolution did human use hides to protect their bodies and buried their dead ?\n\n(a) Homo habilis\n\n(b) Neanderthal man\n\n(c) Java man\n\n(d) Homo erectus"
+    },
+    {
+     "day": 51,
+     "number": 2,
+     "paper_label": "Set 57/5/1",
+     "problem": "Given below are Column A with a list of certain Assisted Reproductive Technologies (ART) and in Column B the procedures followed during ART :\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Column A} &  & \\text{Column B} &  \\\\ \\hline \\text{S. No.} & \\text{Names of ART} & \\text{S. No.} & \\text{Procedures} \\\\ \\hline \\text{(A)} & \\text{GIFT} & \\text{(i)} & \\text{Transfer of ovum from a donor into the fallopian tube of another female.} \\\\ \\hline \\text{(B)} & \\text{ICSI} & \\text{(ii)} & \\text{Transfer of semen from the donor into the vagina of the female.} \\\\ \\hline \\text{(C)} & \\text{ZIFT} & \\text{(iii)} & \\text{Injecting sperms directly into the ovum.} \\\\ \\hline \\text{(D)} & \\text{IUI} & \\text{(iv)} & \\text{Transfer of early embryos into the fallopian tube.} \\\\ \\hline \\end{array}$$\n\nChoose the option where ART correctly matches with the procedure.\n\n(a) (A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)\n\n(b) (A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)\n\n(c) (A)-(iv), (B)-(iii), (C)-(i), (D)-(ii)\n\n(d) (A)-(i), (B)-(iii), (C)-(iv), (D)-(ii)"
+    },
+    {
+     "day": 51,
+     "number": 4,
+     "paper_label": "Set 57/5/1",
+     "problem": "Given below is a sequence of bases in mRNA of a bacterial cell. Identify the amino acid that would be incorporated at codon position 3 and codon position 5 during the process of its translation.\n\n3' AUCAGGUUUGUGAUGGUACGA 5'\n\n(a) Phenylalanine, Methionine\n\n(b) Cysteine, Glycine\n\n(c) Alanine, Proline\n\n(d) Serine, Valine"
+    },
+    {
+     "day": 51,
+     "number": 5,
+     "paper_label": "Set 57/5/1",
+     "problem": "A Tight one-to-one relationship between many species of fig tree and certain wasps is an example of -\n\n(a) Commensalism\n\n(b) Parasitism\n\n(c) Amensalism\n\n(d) Mutualism"
+    },
+    {
+     "day": 51,
+     "number": 6,
+     "paper_label": "Set 57/5/1",
+     "problem": "Select the pathogen mismatched with the symptoms of disease caused by it from the list given below :\n\n(a) Entamoeba histolytica : Constipation, abdominal pain.\n\n(b) Epidermophyton : Dry scaly lesions on nail.\n\n(c) Wuchereria bancrofti : Chronic inflammation of lymphatic vessels of lower limb.\n\n(d) Haemophilus influenzae : Blockage of the intestinal passage."
+    },
+    {
+     "day": 51,
+     "number": 7,
+     "paper_label": "Set 57/5/1",
+     "problem": "The primary productivity in an ecosystem is expressed as :\n\n(a) $\\mathrm{gm^{-2}\\,yr^{-1}}$\n\n(b) $\\mathrm{gm^{-2}\\,yr}$\n\n(c) $\\mathrm{K\\,cal\\,m^{-2}\\,yr^{-1}}$\n\n(d) $\\mathrm{K\\,cal\\,m^{-2}}$"
+    },
+    {
+     "day": 51,
+     "number": 8,
+     "paper_label": "Set 57/5/1",
+     "problem": "Given below is the restriction site of a restriction endonuclease Pst-I and the cleavage sites on a DNA molecule.\n\n$$\\begin{array}{l} 5'\\ \\mathrm{C - T - G - C - A} \\overset{\\downarrow}{-} \\mathrm{G}\\ 3' \\\\ 3'\\ \\mathrm{G} \\underset{\\uparrow}{-} \\mathrm{A - C - G - T - C}\\ 5' \\end{array}$$\n\nChoose the option that gives the correct resultant fragments by the action of the enzyme Pst-I.\n\n$$\\begin{array}{llr} \\text{(a)} & 5'\\ \\mathrm{C - T - G} & \\mathrm{C - A - G}\\ 3' \\\\ & 3'\\ \\mathrm{G - A - C - G - T} & \\mathrm{C}\\ 5' \\\\ \\text{(b)} & 5'\\ \\mathrm{C - T} & \\mathrm{G - C - A - G}\\ 3' \\\\ & 3'\\ \\mathrm{G - A - G - C} & \\mathrm{T - C}\\ 5' \\\\ \\text{(c)} & 5'\\ \\mathrm{C - T - G - C} & \\mathrm{A - G}\\ 3' \\\\ & 3'\\ \\mathrm{G - A - C - G} & \\mathrm{T - C}\\ 5' \\\\ \\text{(d)} & 5'\\ \\mathrm{C - T - G - C - A} & \\mathrm{G}\\ 3' \\\\ & 3'\\ \\mathrm{G} & \\mathrm{A - C - G - T - C}\\ 5' \\end{array}$$"
+    },
+    {
+     "day": 51,
+     "number": 9,
+     "paper_label": "Set 57/5/1",
+     "problem": "The IUCN Red Data List (2004) in the last 500 years documents the extinction of nearly 784 species including :\n\n(a) 330 invertebrates\n\n(b) 338 invertebrates\n\n(c) 359 invertebrates\n\n(d) 362 invertebrates"
+    },
+    {
+     "day": 51,
+     "number": 10,
+     "paper_label": "Set 57/5/1",
+     "problem": "Given below are the list of the commercially important products and their source organisms. Select the option that gives the correct matches.\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{List A} &  & \\text{List B} &  \\\\ \\hline \\text{S. No.} & \\text{Bioactive Products} & \\text{S. No.} & \\text{Microbes (Source Organism)} \\\\ \\hline \\text{(A)} & \\text{Cyclosporin A} & \\text{(i)} & \\text{Streptococcus} \\\\ \\hline \\text{(B)} & \\text{Statins} & \\text{(ii)} & \\text{Tricoderma polysporum} \\\\ \\hline \\text{(C)} & \\text{Streptokinase} & \\text{(iii)} & \\text{Penicillium notatum} \\\\ \\hline \\text{(D)} & \\text{Penicillin} & \\text{(iv)} & \\text{Monascus purpureus} \\\\ \\hline \\end{array}$$\n\nOptions :\n\n(a) (A)-(i), (B)-(ii), (C)-(iii), (D)-(iv)\n\n(b) (A)-(iii), (B)-(iv), (C)-(ii), (D)-(i)\n\n(c) (A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)\n\n(d) (A)-(ii), (B)-(iv), (C)-(i), (D)-(iii)"
+    },
+    {
+     "day": 51,
+     "number": 11,
+     "paper_label": "Set 57/5/1",
+     "problem": "Important attributes belonging to a population but not to an individual are :\n\n(i) Birth rate and death rate\n\n(ii) Male and female\n\n(iii) Birth and death\n\n(iv) Sex-ratio\n\nSelect the correct option from the given options :\n\n(a) (i) only\n\n(b) (ii) only\n\n(c) (ii) and (iii)\n\n(d) (i) and (iv)"
+    },
+    {
+     "day": 51,
+     "number": 12,
+     "paper_label": "Set 57/5/1",
+     "problem": "Select the option that shows the correctly identified ‘U’, ‘X’, ‘Y’ and ‘Z’ in a developing dicot embryo.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-51-12-fig1.png\n\n(a) X – Plumule (2n), Y – Suspensor (n), Z – Cotyledon (2n), U – Radicle (2n).\n\n(b) X – Plumule (2n), Y – Suspensor (2n), Z – Radicle (2n), U – Cotyledon (2n).\n\n(c) X – Suspensor (2n), Y – Cotyledon (2n), Z – Radicle (2n), U – Plumule (2n).\n\n(d) X – Cotyledon (2n), Y – Radicle (n), Z – Plumule (n), U – Suspensor (n)."
+    },
+    {
+     "day": 51,
+     "number": 13,
+     "paper_label": "Set 57/5/1",
+     "problem": "Question Nos. 13 to 16 consists of two statements, Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(a) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(c) (A) is true, but (R) is false.\n\n(d) (A) is false, but (R) is true.\n\nAssertion (A) : Determining the sex of an unborn child followed by MTP is an illegal practice.\n\nReason (R) : Amniocentesis is a practice to test the presence of genetic disorders also."
+    },
+    {
+     "day": 51,
+     "number": 14,
+     "paper_label": "Set 57/5/1",
+     "problem": "Question Nos. 13 to 16 consists of two statements, Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(a) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(c) (A) is true, but (R) is false.\n\n(d) (A) is false, but (R) is true.\n\nAssertion (A) : Synthetic oligonucleotide polymers are used during Annealing in a PCR.\n\nReason (R) : The primers bind to the double stranded DNA at their complementary regions."
+    },
+    {
+     "day": 51,
+     "number": 15,
+     "paper_label": "Set 57/5/1",
+     "problem": "Question Nos. 13 to 16 consists of two statements, Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(a) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(c) (A) is true, but (R) is false.\n\n(d) (A) is false, but (R) is true.\n\nAssertion (A) : Decomposition process is slower if detritus is rich in lignin and cutin.\n\nReason (R) : Decomposition is largely an oxygen requiring process."
+    },
+    {
+     "day": 51,
+     "number": 16,
+     "paper_label": "Set 57/5/1",
+     "problem": "Question Nos. 13 to 16 consists of two statements, Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(a) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(b) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(c) (A) is true, but (R) is false.\n\n(d) (A) is false, but (R) is true.\n\nAssertion (A) : In Thalassemia an abnormal myoglobin chain is synthesized due to a gene defect.\n\nReason (R) : $\\alpha$-Thalassemia is controlled by genes HBA1 and HBA2 on chromosome 16."
+    },
+    {
+     "day": 51,
+     "number": 17,
+     "paper_label": "Set 57/5/1",
+     "problem": "The graph given below shows the number of primordial follicles per ovary in women at different ages. Study the graph and answer the questions that follow.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-51-17-fig1.png\n\n(a) What is the average age of the women at the onset of menopause ?\n\n(b) At what age are maximum primordial follicles present in the ovary, according to the given graph ?"
+    },
+    {
+     "day": 51,
+     "number": 18,
+     "paper_label": "Set 57/5/1",
+     "problem": "“Cattle and goats do not browse the Calotropis plant.” Justify the statement giving reasons."
+    },
+    {
+     "day": 51,
+     "number": 19,
+     "paper_label": "Set 57/5/1",
+     "problem": "By using Punnett square depict the genotypes and phenotypes of test crosses (where green pod colour (G) is dominant over yellow pod colour (g)) in Garden pea with unknown genotype."
+    },
+    {
+     "day": 51,
+     "number": 20,
+     "paper_label": "Set 57/5/1",
+     "problem": "(a) (i) Give an example of a genus of virus used as narrow spectrum insecticidal biocontrol agent.\n\n(ii) How does its use serve as an aid in overall integrated pest management programme ?\n\nOR\n\n(b) Why a malignant tumour considered to be more damaging than a benign tumour ? Explain."
+    },
+    {
+     "day": 51,
+     "number": 22,
+     "paper_label": "Set 57/5/1",
+     "problem": "Name and explain a surgical contraceptive method that can be adopted by the male partner of a couple."
+    },
+    {
+     "day": 51,
+     "number": 23,
+     "paper_label": "Set 57/5/1",
+     "problem": "Human Genome Project (HGP) was a mega project launched in the year 1990 with some important goals.\n\n(a) Enlist any four prime goals of HGP.\n\n(b) Name any one common non-human animal model organism which has also been sequenced thereafter."
+    },
+    {
+     "day": 51,
+     "number": 24,
+     "paper_label": "Set 57/5/1",
+     "problem": "Industrial melanism in England after 1850 is an excellent example of Natural selection. Explain how ?"
+    },
+    {
+     "day": 51,
+     "number": 25,
+     "paper_label": "Set 57/5/1",
+     "problem": "One of the major approaches of crop improvement programme is Artificial Hybridisation. Explain the steps involved in making sure that only the desired pollen grain pollinate the stigma of a bisexual flower by a plant breeder."
+    },
+    {
+     "day": 51,
+     "number": 26,
+     "paper_label": "Set 57/5/1",
+     "problem": "(a) “Plasmodium protozoan needs both a mosquito and a human host for its continuity.” Explain.\n\nOR\n\n(b) We all must work towards maintaining good health because ‘health is wealth’. Enlist any six ways of achieving good health."
+    },
+    {
+     "day": 51,
+     "number": 27,
+     "paper_label": "Set 57/5/1",
+     "problem": "On spraying Bacillus thuringiensis on an infected cotton crop field the pests are killed by the toxin, however the toxin although produced by the bacteria does not affect it. Explain giving reason."
+    },
+    {
+     "day": 51,
+     "number": 28,
+     "paper_label": "Set 57/5/1",
+     "problem": "“Biodiversity plays a major role in many ecosystem services that nature provides.”\n\n(a) Describe any two broadly utilatarian arguments to justify the given statement.\n\n(b) State one ethical reason of conserving biodiversity."
+    },
+    {
+     "day": 51,
+     "number": 29,
+     "paper_label": "Set 57/5/1",
+     "problem": "When a microorganism invades a host, a definite sequence of events usually occur leading to infection and disease, causing suffering to the host. This process is called pathogenesis. Once a microorganism overcomes the defense system of the host, development of the disease follows a certain sequence of events as shown in the graph. Study the graph given below for the sequence of events leading to appearance of a disease and answer the questions that follow :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-51-29-fig1.png\n\n(a) In which period, according to the graph there are maximum chances of a person transmitting a disease / infection and why ?\n\n(b) Study the graph and write what is an incubation period. Name a sexually transmitted disease that can be easily transmitted during this period. Name the specific type of lymphocytes that are attacked by the pathogen of this disease.\n\nOR\n\n(b) Draw a schematic labelled diagram of an antibody.\n\n(c) In which period, the number of immune cells forming antibodies will be the highest in a person suffering from pneumonia ?\n\nName the immune cells that produce antibodies."
+    },
+    {
+     "day": 51,
+     "number": 30,
+     "paper_label": "Set 57/5/1",
+     "problem": "The chromosome number is fixed for all normal organisms leading to species specification whereas any abnormality in the chromosome number of an organism results into abnormal individuals. For example, in humans 46 is the fixed number of chromosomes both in male and female. In male it is ‘44 + XY’ and in female it is ‘44 + XX’. Thus the human male is heterogametic, in other words produces two different types of gametes one with ‘22 + X’ chromosomes and the other with ‘22 + Y’ chromosomes respectively. Human female, on the other hand is homogametic i.e. produces only one type of gamete with ‘22 + X’ chromosomes only.\n\nSometimes an error may occur during meiosis of cell cycle, where the sister chromatids fail to segregate called nondisjunction, leading to the production of abnormal gametes with altered chromosome number. On fertilisation such gametes develop into abnormal individuals.\n\n(a) State what is aneuploidy.\n\n(b) If during spermatogenesis, the chromatids of sex chromosomes fail to segregate during meiosis, write only the different types of gametes with altered chromosome number that could possibly be produced.\n\n(c) A normal human sperm (22 + Y) fertilises an ovum with karyotype ‘22 + XX’. Name the disorder the offspring thus produced would suffer from and write any two symptoms of the disorder.\n\nOR\n\n(c) Name a best known and most common autosomal aneuploid abnormality in human and write any two symptoms."
+    },
+    {
+     "day": 51,
+     "number": 31,
+     "paper_label": "Set 57/5/1",
+     "problem": "(a) (i) Explain the monosporic development of embryo sac in the ovule of an angiosperm.\n\n(ii) Draw a diagram of the mature embryo sac of an angiospermic ovule and label any four parts in it.\n\nOR\n\n(b) (i) Explain the formation of placenta after the implantation in a human female.\n\n(ii) Draw a diagram showing human foetus within the uterus and label any four parts in it."
+    },
+    {
+     "day": 51,
+     "number": 32,
+     "paper_label": "Set 57/5/1",
+     "problem": "(a) Name and describe the steps involved in the technique widely used in forensics that serves as the basis of paternity testing in case of disputes.\n\nOR\n\n(b) It is sometimes observed that the $\\mathrm{F_1}$ progeny has a phenotype that does not resemble either of the two parents and has intermediate phenotype. Explain by taking a suitable example and working out the cross upto $\\mathrm{F_2}$ progeny."
+    },
+    {
+     "day": 51,
+     "number": 33,
+     "paper_label": "Set 57/5/1",
+     "problem": "(a) Bioreactors are the containment vehicles of any biotechnology-based production process. For large scale production and for economic reasons the final success of biotechnological process depends on the efficiency of the bioreactor.\n\nAnswer the following questions w.r.t. the given paragraph :\n\n(i) List the operational guidelines that must be adhered to so as to achieve optimisation of the bioreactor system. Enlist any four.\n\n(ii) Mention the phase of the growth we refer to in the statement “Optimisation of growth and metabolic activity of the cells”.\n\n(iii) Is the biological product formed in the bioreactor suitable for the intended use immediate ? Give reason in support of your answer.\n\nOR\n\n(b) (i) ‘EcoRI’ has played very significant role in r-DNA technology.\n\n(I) Explain the convention for naming EcoRI.\n\n(II) Write the recognition site and the cleavage sites of this restriction endonuclease.\n\n(ii) What are the protruding and hanging stretches of DNA produced by these restriction enzymes called ? Describe their role in formation of r-DNA."
+    },
+    {
+     "day": 52,
+     "number": 1,
+     "paper_label": "Set 57/5/2",
+     "problem": "Interferons are proteins. In humans they are secreted by :\n\n(a) Thymus gland\n\n(b) B-lymphocytes\n\n(c) Viral infected cells\n\n(d) Tonsils"
+    },
+    {
+     "day": 52,
+     "number": 5,
+     "paper_label": "Set 57/5/2",
+     "problem": "Given below are four aspects of Reproductive Health in Column A and their related information in Column B :\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Column A} &  & \\text{Column B} &  \\\\ \\hline \\text{S. No.} & \\text{Terms used in Reproductive Health} & \\text{S. No.} & \\text{Significant information} \\\\ \\hline \\text{(A)} & \\text{MTP} & \\text{(i)} & \\text{Analysing fetal cells from amniotic fluid of the foetus} \\\\ \\hline \\text{(B)} & \\text{Amniocentesis} & \\text{(ii)} & \\text{Legalised in 1971} \\\\ \\hline \\text{(C)} & \\text{Saheli} & \\text{(iii)} & \\text{Programme initiated in 1951} \\\\ \\hline \\text{(D)} & \\text{Family Planning} & \\text{(iv)} & \\text{Non-steroidal oral contraceptive} \\\\ \\hline \\end{array}$$\n\nSelect the correct match from the following options :\n\n(a) (A)-(iv), (B)-(ii), (C)-(iii), (D)-(i)\n\n(b) (A)-(ii), (B)-(i), (C)-(iv), (D)-(iii)\n\n(c) (A)-(i), (B)-(iii), (C)-(ii), (D)-(iv)\n\n(d) (A)-(ii), (B)-(i), (C)-(iii), (D)-(iv)"
+    },
+    {
+     "day": 52,
+     "number": 8,
+     "paper_label": "Set 57/5/2",
+     "problem": "Interaction between clown fish living among the stinging tentacles of sea anemone is an example of –\n\n(a) Amensalism\n\n(b) Parasitism\n\n(c) Mutualism\n\n(d) Commensalism"
+    },
+    {
+     "day": 52,
+     "number": 10,
+     "paper_label": "Set 57/5/2",
+     "problem": "Which one of the following groups faces maximum threat of extinction ?\n\n(a) Gymnosperms\n\n(b) Birds\n\n(c) Amphibian\n\n(d) Mammals"
+    },
+    {
+     "day": 52,
+     "number": 17,
+     "paper_label": "Set 57/5/2",
+     "problem": "(a) State the principle involved in separation of DNA fragments using gel electrophoresis.\n\n(b) How are DNA fragments visualised once they are separated by gel electrophoresis ?"
+    },
+    {
+     "day": 52,
+     "number": 18,
+     "paper_label": "Set 57/5/2",
+     "problem": "(a) (i) Give an example of a genus of fungi that forms mycorrhizial association with plants.\n\n(ii) How does the plant derive benefits from this association ?\n\nOR\n\n(b) Name any two techniques used to detect the cancer of internal organs and write about any one of them."
+    },
+    {
+     "day": 52,
+     "number": 20,
+     "paper_label": "Set 57/5/2",
+     "problem": "“Abingdon tortoise in Galapagos islands became extinct within a decade on introduction of goats in the island.” Explain giving reason."
+    },
+    {
+     "day": 52,
+     "number": 22,
+     "paper_label": "Set 57/5/2",
+     "problem": "Explain how did the experiment conducted by S.L. Miller substantiate that life evolved from pre-existing non-living organic molecules."
+    },
+    {
+     "day": 52,
+     "number": 27,
+     "paper_label": "Set 57/5/2",
+     "problem": "Eli Lilly’s contribution for diabetic patients through r-DNA technology has been overwhelmingly accepted. Explain how ?"
+    },
+    {
+     "day": 52,
+     "number": 32,
+     "paper_label": "Set 57/5/2",
+     "problem": "(a) “It is sometimes observed that the $\\mathrm{F_1}$ progeny shows a phenotype that resembles both the parents.” Explain this type of inheritance using the example of A, B, O blood groups in human.\n\nOR\n\n(b) (i) Explain the process of aminoacylation of tRNA and its role in the process of translation.\n\n(ii) How does initiation of the translation process occur in prokaryotes ? Explain.\n\n(iii) Where are the untranslated regions located on mRNA and why ?"
+    },
+    {
+     "day": 53,
+     "number": 3,
+     "paper_label": "Set 57/5/3",
+     "problem": "Many copepods live on the body surface of marine fish. This relationship is an example of :\n\n(a) Commensalism\n\n(b) Parasitism\n\n(c) Amensalism\n\n(d) Mutualism"
+    },
+    {
+     "day": 53,
+     "number": 6,
+     "paper_label": "Set 57/5/3",
+     "problem": "Given below are structural details of a human mammary gland :\n\n(i) The glandular tissue in the breast has 15-20 clusters of cells called alveoli.\n\n(ii) The milk is stored in the lumen of alveoli.\n\n(iii) The alveoli join to form the mammary ducts.\n\n(iv) Mammary ampulla is connected to lactiferous ducts.\n\nChoose the option that gives the correct detail of human mammary gland.\n\n(a) (i) and (ii)\n\n(b) (ii) and (iii)\n\n(c) (ii) and (iv)\n\n(d) (i) and (iii)"
+    },
+    {
+     "day": 53,
+     "number": 8,
+     "paper_label": "Set 57/5/3",
+     "problem": "Tetanus antitoxin (Tetanus toxoid) when injected into the human body it immediately provides :\n\n(a) Innate immunity\n\n(b) Passive immunity\n\n(c) Auto immunity\n\n(d) Active immunity"
+    },
+    {
+     "day": 53,
+     "number": 11,
+     "paper_label": "Set 57/5/3",
+     "problem": "The sixth extinction in progress currently is different from all previous extinctions on earth as it is :\n\n(a) 10-100 times faster\n\n(b) 100-1000 times faster\n\n(c) 100-10000 times faster\n\n(d) 1000-10000 times faster"
+    },
+    {
+     "day": 53,
+     "number": 17,
+     "paper_label": "Set 57/5/3",
+     "problem": "(a) Name (i) a GM cereal crop having enhanced nutritional value, (ii) the nutrient it is rich in.\n\n(b) State any two benefits of Genetically modified crops."
+    },
+    {
+     "day": 53,
+     "number": 19,
+     "paper_label": "Set 57/5/3",
+     "problem": "(a) Certain specific bacterial spores are mixed in water and sprayed over Brassica crop to control butterfly catterpillars.\n\nName this bacterium and its mode of action on the butterfly catterpillars.\n\nOR\n\n(b) Immunotherapy these days is one of the most efficient way of treatment of cancer. The therapy involved activates the immune system and destroys the tumour.\n\n(i) Write an example of one such biological response modifier used in immunotherapy.\n\n(ii) Why do patients need such substances if immune system is already working in body ?\n\n(iii) State what is ‘Contact inhibition’."
+    },
+    {
+     "day": 53,
+     "number": 21,
+     "paper_label": "Set 57/5/3",
+     "problem": "“Some species of insects and frogs have evolved with various specific features that help them from being detected.”\n\n(a) Justify the statement giving reasons.\n\n(b) Mention any two such features."
+    },
+    {
+     "day": 53,
+     "number": 27,
+     "paper_label": "Set 57/5/3",
+     "problem": "Mention Darwin’s observations made on finches during his visit to Galapagos Islands. Write the explanation given by Darwin on his observations."
+    },
+    {
+     "day": 53,
+     "number": 28,
+     "paper_label": "Set 57/5/3",
+     "problem": "“RNA interference has been used to produce transgenic tobacco plants to protect them from the infestation by specific nematodes.” Explain the novel strategy exploited by the biotechnologists."
+    },
+    {
+     "day": 53,
+     "number": 31,
+     "paper_label": "Set 57/5/3",
+     "problem": "(a) (i) How and why is charging of tRNA essential in the process of translation ?\n\n(ii) State the function of ribosome as a catalyst in bacteria during the process of translation.\n\n(iii) Explain the process of binding of ribosomal units to mRNA during protein synthesis.\n\nOR\n\n(b) Describe the dihybrid cross upto $\\mathrm{F_2}$ generation as conducted by Gregor Mendel using pure lines of Garden Pea for characters seed shape and seed colour."
     }
    ]
   },
@@ -3067,6 +3625,660 @@
   {
    "year": 2025,
    "problems": [
+    {
+     "day": 11,
+     "number": 1,
+     "paper_label": "Set 57/1/1",
+     "problem": "A man whose father was colour-blind marries a woman who had a colour-blind mother and normal father. What percentage of male children of this couple will be colour-blind ?\n\n(A) 25%\n\n(B) 0%\n\n(C) 50%\n\n(D) 75%"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "paper_label": "Set 57/1/1",
+     "problem": "GEAC stands for\n\n(A) Genome Engineering Action Committee\n\n(B) Ground Environment Action Committee\n\n(C) Genetic and Environment Approval Committee\n\n(D) Genetic Engineering Approval Committee"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "paper_label": "Set 57/1/1",
+     "problem": "Match the items in Column-A with that of Column-B :\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{Column-A} &  & \\text{Column-B} \\\\ \\hline \\text{(i)} & \\text{Lady bird beetle} & \\text{(a)} & \\text{Methanobacterium} \\\\ \\hline \\text{(ii)} & \\text{Mycorrhiza} & \\text{(b)} & \\text{Trichoderma} \\\\ \\hline \\text{(iii)} & \\text{Biological control} & \\text{(c)} & \\text{Aphids} \\\\ \\hline \\text{(iv)} & \\text{Biogas} & \\text{(d)} & \\text{Glomus} \\\\ \\hline \\end{array}$$\n\nChoose the option that matches the items of Column A with that of B correctly :\n\nOptions :\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline  & \\text{(i)} & \\text{(ii)} & \\text{(iii)} & \\text{(iv)} \\\\ \\hline \\text{(A)} & \\text{(b)} & \\text{(d)} & \\text{(c)} & \\text{(a)} \\\\ \\hline \\text{(B)} & \\text{(c)} & \\text{(d)} & \\text{(b)} & \\text{(a)} \\\\ \\hline \\text{(C)} & \\text{(d)} & \\text{(a)} & \\text{(b)} & \\text{(c)} \\\\ \\hline \\text{(D)} & \\text{(c)} & \\text{(b)} & \\text{(a)} & \\text{(d)} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "paper_label": "Set 57/1/1",
+     "problem": "The process of mineralization by microorganisms help in the release of :\n\n(A) inorganic nutrients from humus.\n\n(B) both organic and inorganic nutrients from detritus.\n\n(C) organic nutrients from humus.\n\n(D) inorganic nutrients from detritus and formation of humus."
+    },
+    {
+     "day": 11,
+     "number": 5,
+     "paper_label": "Set 57/1/1",
+     "problem": "Transplantation of tissues/organs to some patients often fails due to rejection of such tissues/organs by the body of the patient. Which type of immune response is responsible for such rejections ?\n\n(A) Autoimmune response\n\n(B) Humoral immune response\n\n(C) Physiological immune response\n\n(D) Cell mediated immune response"
+    },
+    {
+     "day": 11,
+     "number": 6,
+     "paper_label": "Set 57/1/1",
+     "problem": "Match the following items of Column-I with that of Column-II :\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{Column-I} &  & \\text{Column-II} \\\\ \\hline \\text{(a)} & \\text{Trophoblast} & \\text{(i)} & \\text{Embedding of blastocyst in the endometrium} \\\\ \\hline \\text{(b)} & \\text{Implantation} & \\text{(ii)} & \\text{Group of cells that would differentiate as embryo} \\\\ \\hline \\text{(c)} & \\text{Inner cell mass} & \\text{(iii)} & \\text{Embryo with 8-16 blastomeres} \\\\ \\hline \\text{(d)} & \\text{Morula} & \\text{(iv)} & \\text{Outer layer of blastocyst} \\\\ \\hline \\end{array}$$\n\nChoose the option that matches Column-I with Column-II correctly.\n\nOptions :\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline  & \\text{(a)} & \\text{(b)} & \\text{(c)} & \\text{(d)} \\\\ \\hline \\text{(A)} & \\text{(iv)} & \\text{(i)} & \\text{(ii)} & \\text{(iii)} \\\\ \\hline \\text{(B)} & \\text{(i)} & \\text{(ii)} & \\text{(iii)} & \\text{(iv)} \\\\ \\hline \\text{(C)} & \\text{(ii)} & \\text{(i)} & \\text{(iv)} & \\text{(iii)} \\\\ \\hline \\text{(D)} & \\text{(ii)} & \\text{(iv)} & \\text{(iii)} & \\text{(i)} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 11,
+     "number": 7,
+     "paper_label": "Set 57/1/1",
+     "problem": "The diagram given below shows labelling of four parts of a dicot embryo during its development as P, Q, R and S.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-7-fig1.png\n\nChoose the option that indicates correct labelling of ‘P’, ‘Q’, ‘R’ and ‘S’ of embryo in different stages of its development :\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline  & \\text{P} & \\text{Q} & \\text{R} & \\text{S} \\\\ \\hline \\text{(A)} & \\text{Egg} & \\text{Suspensor} & \\text{Radicle} & \\text{Cotyledon} \\\\ \\hline \\text{(B)} & \\text{Zygote} & \\text{Suspensor} & \\text{Cotyledon} & \\text{Plumule} \\\\ \\hline \\text{(C)} & \\text{Egg} & \\text{Radicle} & \\text{Suspensor} & \\text{Cotyledon} \\\\ \\hline \\text{(D)} & \\text{Zygote} & \\text{Suspensor} & \\text{Cotyledon} & \\text{Radicle} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 11,
+     "number": 8,
+     "paper_label": "Set 57/1/1",
+     "problem": "Amplification of gene of interest by using DNA polymerase may go upto\n\n(A) 0.1 million times\n\n(B) 1 million times\n\n(C) 1 billion times\n\n(D) 1 trillion times"
+    },
+    {
+     "day": 11,
+     "number": 9,
+     "paper_label": "Set 57/1/1",
+     "problem": "The sequence of nitrogenous bases in a segment of a coding strand of DNA is 5' – AATGCTAGGCAC – 3'. Choose the option that shows the correct sequence of nitrogenous bases in the mRNA transcribed by the DNA.\n\n(A) 5' – UUACGAACCGAG – 3'\n\n(B) 5' – AAUGCUAGGCAC – 3'\n\n(C) 5' – UUACGUACCGUG – 3'\n\n(D) 5' – AACGUAGGCAGC – 3'"
+    },
+    {
+     "day": 11,
+     "number": 10,
+     "paper_label": "Set 57/1/1",
+     "problem": "How many pollen grains and ovules are likely to be formed in the anther and the ovary of an angiosperm bearing 50 microspore mother cells and 50 megaspore mother cells respectively ?\n\n(A) 100, 25\n\n(B) 200, 50\n\n(C) 50, 50\n\n(D) 200, 100"
+    },
+    {
+     "day": 11,
+     "number": 11,
+     "paper_label": "Set 57/1/1",
+     "problem": "Evolution of modern man involves the following man-like primates. Choose the correct series of human evolution.\n\n(A) Dryopithecus → Homo erectus → Australopithecines → Homo sapiens\n\n(B) Australopithecines → Homo erectus → Neanderthal → Homo sapiens\n\n(C) Australopithecines → Ramapithecus → Dryopithecus → Homo sapiens\n\n(D) Homo erectus → Australopithecines → Homo sapiens → Neanderthal"
+    },
+    {
+     "day": 11,
+     "number": 12,
+     "paper_label": "Set 57/1/1",
+     "problem": "RNA interference (RNAi) helps in making tobacco-plant resistant to a nematode (Meloidegyne incognitia)\n\nChoose the correct option that shows how RNAi is achieved :\n\n(A) Preventing the process of translation of mRNA of the nematode.\n\n(B) Preventing the process of replication of DNA of the nematode.\n\n(C) Preventing the process of transcription of DNA of the plant.\n\n(D) Preventing the process of replication of DNA of the plant."
+    },
+    {
+     "day": 11,
+     "number": 13,
+     "paper_label": "Set 57/1/1",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Saheli is the World’s first non-steroidal oral contraceptive pill.\n\nReason (R) : It has been developed by National Institute of Immunology, New Delhi."
+    },
+    {
+     "day": 11,
+     "number": 14,
+     "paper_label": "Set 57/1/1",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : One of the property of genetic code is degeneracy.\n\nReason (R) : Some amino acids can be coded by more than one codon."
+    },
+    {
+     "day": 11,
+     "number": 15,
+     "paper_label": "Set 57/1/1",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : A bioreactor provides the optimal conditions for achieving the desired product by providing optimum growth conditions.\n\nReason (R) : The most commonly used bioreactors are of stirring type."
+    },
+    {
+     "day": 11,
+     "number": 16,
+     "paper_label": "Set 57/1/1",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : When the two genes in a dihybrid cross are situated on the same chromosome, the proportion of parental gene combinations is much higher than non-parental type.\n\nReason (R) : Higher parental gene combinations can be attributed to crossing over between two genes."
+    },
+    {
+     "day": 11,
+     "number": 17,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) How are morphine and heroin related ? Mention their effect on the human body.\n\nOR\n\n(B) (i) Name an alcoholic drink which is produced by the help of microbes :\n\n(1) With distillation\n\n(2) Without distillation\n\n(ii) Explain how cyanobacteria can be used as bio-fertilizer."
+    },
+    {
+     "day": 11,
+     "number": 18,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) Analyse the following ecosystems and discuss, which will be more productive in terms of primary productivity :\n\nA young forest, a natural old forest, a shallow polluted lake.\n\nOR\n\n(B) Differentiate between Net primary productivity and Gross primary productivity in an ecosystem."
+    },
+    {
+     "day": 11,
+     "number": 19,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study the cross given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-19-fig1.png\n\nIdentify the abnormalities ‘1’ and ‘2’ in the offsprings of a cross done between a couple and distinguish between them."
+    },
+    {
+     "day": 11,
+     "number": 20,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study the pedigree chart given below, showing the inheritance pattern of blood group in a family :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-20-fig1.png\n\nAnswer the following questions :\n\n(a) Give the possible genotypes of individual 1 and 2.\n\n(b) Which antigen or antigens will be present on the plasma membranes of the R.B.Cs of individuals ‘5’ and ‘8’ ?"
+    },
+    {
+     "day": 11,
+     "number": 21,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) A patient with ADA deficiency requires periodic infusion of genetically engineered lymphocytes. Explain why such periodic infusion is required and also suggest a permanent cure for such ADA deficiency.\n\nOR\n\n(B) Describe in brief any two techniques that can be utilised to transfer recombinant DNA into the host cell directly without using any vector."
+    },
+    {
+     "day": 11,
+     "number": 22,
+     "paper_label": "Set 57/1/1",
+     "problem": "(a) Write the palindromic nucleotide sequence for following sequence of DNA segment :\n\n5' – GAATTC – 3'\n\n(b) Name the restriction endonuclease that recognizes this sequence.\n\n(c) How are sticky ends produced ? Mention their role."
+    },
+    {
+     "day": 11,
+     "number": 23,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study a part of life cycle of Plasmodium given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-23-fig1.png\n\nAnswer the following questions :\n\n(a) Name the infective stage of Plasmodium that is stored in the female Anopheles mosquito.\n\n(b) Where does fertilization and development of parasite take place ?\n\n(c) Identify labels P and Q in the given diagram.\n\n(d) Asexual and sexual phase of the life cycle of the Plasmodium takes place in two different hosts. Write their names."
+    },
+    {
+     "day": 11,
+     "number": 24,
+     "paper_label": "Set 57/1/1",
+     "problem": "(a) Indiscriminate human activities such as alien species invasion, fragmentation and habitat loss have accelerated the loss of biodiversity. Justify by taking one example for each.\n\n(b) State the importance of the following :\n\n(i) IUCN Red data list\n\n(ii) Hot spots in conservation of biodiversity"
+    },
+    {
+     "day": 11,
+     "number": 25,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study the diagram given below and answer the questions that follows :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-25-fig1.png\n\n(a) Identify the structure shown in the above figure.\n\n(b) Identify the labels P and Q.\n\n(c) Write the nature of histone proteins.\n\n(d) Distinguish between Euchromatin and Heterochromatin."
+    },
+    {
+     "day": 11,
+     "number": 26,
+     "paper_label": "Set 57/1/1",
+     "problem": "Shyam and Radha are expecting their first child with Radha being in her second month of pregnancy with no complications. Shyam’s family has a history of cystic fibrosis while Radha’s family has a history of Down’s syndrome, leading to a concern that the baby may have one of these conditions.\n\n(a) Suggest and explain a way of testing if their baby is at risk for any genetic disorders.\n\n(b) In case of presence of one or both of the abnormalities and posing a risk to the mother’s health, mention one possible option for them to consider. Is that option safe for Radha at the current gestational age ? Justify.\n\n(c) Under what conditions is the process mentioned in (b) illegal ?"
+    },
+    {
+     "day": 11,
+     "number": 27,
+     "paper_label": "Set 57/1/1",
+     "problem": "Explain the basis on which gel electrophoresis technique works. Write any two ways the products obtained through this technique can be utilised."
+    },
+    {
+     "day": 11,
+     "number": 28,
+     "paper_label": "Set 57/1/1",
+     "problem": "Compare and contrast convergent and divergent evolution."
+    },
+    {
+     "day": 11,
+     "number": 29,
+     "paper_label": "Set 57/1/1",
+     "problem": "Study the graphs given below for Case 1 and Case 2 showing different levels of certain hormones and answer the question that follows :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-29-fig1.png\n\n(a) Which hormone is responsible for the peak observed in Case 1 and Case 2 ? Write one function of that hormone.\n\n(b) Write changes that take place in the ovary and uterus during follicular phase.\n\nStudent to attempt either sub-part (c) or (d) :\n\n(c) Name the hormone Q of Case 2. Write one function of hormone Q.\n\nOR\n\n(d) Which structure in the ovary will remain functional in Case 2 ? How is it formed ?"
+    },
+    {
+     "day": 11,
+     "number": 30,
+     "paper_label": "Set 57/1/1",
+     "problem": "Read the following passage and answer the questions that follow :\n\nIn nature, we rarely find isolated, single individuals of any species; majority of them live in groups in a well-defined geographical area, share or compete for similar resources, potentially interbreed and thus constitute a population. The population has certain attributes whereas, an individual organism does not. A population at a given time is composed of individuals of different ages. The size of the population tells us a lot about its status in the habitat. Whatever ecological processes we wish to investigate in a population, be it the outcome of competition with another species, the impact of the predator or the effect of pesticide application, we always evaluate in terms of any change in the population size. The size, in nature, could be low or go into millions. Population size, technically called population density (N) need not necessarily be measured in numbers only. The size of a population for any species is not a static parameter. It keeps on changing with time depending on various factors including food availability, predation pressure and adverse weather.\n\n(a) The Monarch butterfly is highly distasteful to its predator because of a special chemical present in its body. How does the butterfly acquire this chemical ?\n\n(b) If population density at a time t + 1 is 800, Emigration = 100, Immigration = 200, Natality = 200 and Mortality = 150, calculate the population density at time t and comment upon the type of age pyramid that will be formed in this case.\n\nStudent to attempt either sub-part (c) or (d) :\n\n(c) What is the difference in a method of measuring population density in an area if there are 200 carrot grass plants to only single huge banyan tree ?\n\nOR\n\n(d) Name two methods to measure the population density of tigers."
+    },
+    {
+     "day": 11,
+     "number": 31,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) Answer the following questions :\n\n(i) State what do you understand by “MALT” ? Where it is located inside our body ?\n\n(ii) Explain cytokine barriers.\n\n(iii) Name the diagnostic test for AIDS. On what principle does it work ?\n\n(iv) Bone marrow and thymus play an important role in human immune system. Explain how are they able to achieve this.\n\nOR\n\n(B) (i) Study the following table & fill ‘H’, ‘I’, ‘J’, ‘K’, ‘L’ and ‘M’ in following table with suitable words :\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline  & \\text{Chemical / Bioactive Molecule} & \\text{Micro-organism} & \\text{Category} & \\text{Use} \\\\ \\hline \\text{(a)} & \\text{Butyric acid} & \\text{H} & \\text{I} & \\text{Important applications in food, chemical }\\& \\text{ pharma industry} \\\\ \\hline \\text{(b)} & \\text{J} & \\text{Monoscus purpureus} & \\text{K} & \\text{Inhibit cholesterol biosynthesis pathway} \\\\ \\hline \\text{(c)} & \\text{Cyclosporin A} & \\text{L} & \\text{Fungus} & \\text{M} \\\\ \\hline \\end{array}$$\n\n(ii) Why are baculoviruses used as biological control agents ?"
+    },
+    {
+     "day": 11,
+     "number": 32,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) (a) Distinguish between the two cells enclosed in a mature male gametophyte of an angiosperm.\n\n(b) Study the diagram given below showing the modes of pollination. Answer the questions that follow.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-32-fig1.png\n\n(i) The given diagram shows three methods of pollen transfer in plants. Examine them carefully and write the technical terms used for pollen transfer methods ‘1’, ‘2’ and ‘3’.\n\n(ii) How do the following plants achieve pollination successfully ?\n\n(a) Water lily\n\n(b) Vallisneria\n\n(iii) Write advantages of pollen transfer in method ‘3’.\n\nOR\n\n(B) Given below is the diagram of human ovum surrounded by a few sperms. Observe the diagram and answer the questions that follows :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-11-32-fig2.png\n\n(i) Compare the fate of sperms ‘P’, ‘Q’ and ‘R’ shown in the diagram.\n\n(ii) Write the role of Zona pellucida in this process.\n\n(iii) Analyse the changes occurring in the ovum after the entry of sperm.\n\n(iv) How acrosome and middle piece of a human sperm are able to play an important role in human fertilization ?"
+    },
+    {
+     "day": 11,
+     "number": 33,
+     "paper_label": "Set 57/1/1",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) (i) Perform a cross between two sickle cell carriers. What ratio is obtained between carrier, disease free and diseased individuals in $\\mathrm{F_1}$ progeny ? Name the nitrogenous base substituted, in the haemoglobin molecule in this disease.\n\n(ii) Explain the difference in inheritance pattern of flower colour in garden pea plant and snap-dragon plant with the help of monohybrid crosses.\n\nOR\n\n(B) Explain with the help of well-labelled diagrams how lac operon operates in E. coli :\n\n(i) In presence of an inducer.\n\n(ii) In absence of an inducer."
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "paper_label": "Set 57/1/2",
+     "problem": "Mohit performed an analysis of two different soil samples from two areas A and B. He recorded these results :\n\nSoil Sample A : Lignin 40%, Sugar 10%, Chitin 45%, Nitrogen 5%\n\nSoil Sample B : Lignin 5%, Sugar 35%, Chitin 15%, Nitrogen 45%\n\nWhich of these is true about their rate of decomposition in both the soil ?\n\n(A) Soil A has a slower rate of decomposition than Soil B.\n\n(B) Soil A has a faster rate of decomposition than Soil B.\n\n(C) Both have the same rate of decomposition.\n\n(D) No decomposition occurs in A and B."
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "paper_label": "Set 57/1/2",
+     "problem": "Diameter of the pollen grain generally is\n\n(A) 5 to 10 micrometer\n\n(B) 10 to 15 micrometer\n\n(C) 25 to 50 micrometer\n\n(D) 50 to 100 micrometer"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "paper_label": "Set 57/1/2",
+     "problem": "Menstrual cycle in human females consists of various events.\n\nSelect the option that indicates the correct sequence of these events of menstrual cycle.\n\n(A) Menstrual phase, Follicular phase, Luteal phase, Ovulatory phase\n\n(B) Luteal phase, Follicular phase, Ovulatory phase, Menstrual phase\n\n(C) Menstrual phase, Follicular phase, Ovulatory phase, Luteal phase\n\n(D) Follicular phase, Luteal phase, Menstrual phase, Ovulatory phase"
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "paper_label": "Set 57/1/2",
+     "problem": "A Dihybrid cross is done between two parent pea plants (pure line) who differ in two pairs of contrasting traits : Seed colour and seed shape.\n\nIn the $\\mathrm{F_2}$ generation the number of phenotypes and genotypes will be :\n\n(A) phenotypes = 4; genotypes = 16\n\n(B) phenotypes = 9; genotypes = 14\n\n(C) phenotypes = 4; genotypes = 8\n\n(D) phenotypes = 4; genotypes = 9"
+    },
+    {
+     "day": 12,
+     "number": 13,
+     "paper_label": "Set 57/1/2",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Perisperm is a diploid tissue.\n\nReason (R) : Perisperm is the remains of nucellus which surrounds the embryo in certain seeds."
+    },
+    {
+     "day": 12,
+     "number": 14,
+     "paper_label": "Set 57/1/2",
+     "problem": "For Question numbers 13 to 16, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : While working on Staphylococci, Alexander Fleming observed that Penicillium notatum inhibits the growth of bacteria.\n\nReason (R) : The inhibiting chemical was commercially extracted and its full potential was established by Alexander Fleming."
+    },
+    {
+     "day": 12,
+     "number": 17,
+     "paper_label": "Set 57/1/2",
+     "problem": "Study the two different crosses given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-12-17-fig1.png\n\nIdentify the abnormalities 1 and 2 in the offsprings of given crosses and distinguish between them."
+    },
+    {
+     "day": 12,
+     "number": 18,
+     "paper_label": "Set 57/1/2",
+     "problem": "Study the pedigree analysis of Myotonic dystrophy given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-12-18-fig1.png\n\nAnswer the following questions :\n\n(a) Write genotype of A, B, C and D\n\n(b) Identify whether the trait is\n\n(i) Sex linked or autosomal\n\n(ii) Dominant or recessive"
+    },
+    {
+     "day": 12,
+     "number": 22,
+     "paper_label": "Set 57/1/2",
+     "problem": "(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-12-22-fig1.png\n\nExplain the importance of ‘ori’ and ‘rop’ in the E. coli cloning vector shown in the above given diagram.\n\n(b) Differentiate between exonucleases and endonucleases."
+    },
+    {
+     "day": 12,
+     "number": 23,
+     "paper_label": "Set 57/1/2",
+     "problem": "The great German naturalist and geographer Alexander Von Humboldt observed that within a region species richness increased with increasing explored area, but only upto a limit.\n\n(a) For the above situation, construct a graph and write an equation.\n\n(b) Also write various values of Z (regression coefficient)."
+    },
+    {
+     "day": 12,
+     "number": 33,
+     "paper_label": "Set 57/1/2",
+     "problem": "Student to attempt either option-(A) or (B) :\n\n(A) (i) Haemophilia and red green colourblindness is usually observed in men. Why ?\n\n(ii) Perform a cross(es) where haemophilic daughter(s) and haemophilic son(s) are produced in same ratio.\n\nOR\n\n(B) (i) Where do transcription and translation occur in bacteria and eukaryotes respectively ?\n\n(ii) Draw a labelled schematic sketch of replication fork of DNA.\n\n(iii) A DNA segment has a total of 1000 nucleotides, out of which 240 of them are Adenine containing nucleotides. How many pyrimidine bases this segment possesses ?"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "paper_label": "Set 57/1/3",
+     "problem": "What type of ecological pyramid would be obtained with the following data ?\n\nPrimary producer = 10 g\n\nSecondary consumer = 120 g\n\nPrimary consumer = 60 g\n\n(A) Upright pyramid of biomass\n\n(B) Upright pyramid of number\n\n(C) Inverted pyramid of biomass\n\n(D) Upright pyramid of energy"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "paper_label": "Set 57/1/3",
+     "problem": "Flowers which have single ovule in the ovary and are packed into inflorescence are usually pollinated by\n\n(A) Water\n\n(B) Bat\n\n(C) Bee\n\n(D) Wind"
+    },
+    {
+     "day": 13,
+     "number": 6,
+     "paper_label": "Set 57/1/3",
+     "problem": "Endosperm is completely consumed by the developing embryo in which of the following ?\n\n(A) Maize and Castor\n\n(B) Castor and Groundnut\n\n(C) Maize and Pea\n\n(D) Pea and Groundnut"
+    },
+    {
+     "day": 13,
+     "number": 12,
+     "paper_label": "Set 57/1/3",
+     "problem": "Which of the following is correct for the condition when plant YyRr is back crossed with the double recessive parent ?\n\n(A) 9 : 3 : 3 : 1 ratio of phenotypes only\n\n(B) 9 : 3 : 3 : 1 ratio of genotypes only\n\n(C) 1 : 1 : 1 : 1 ratio of phenotypes only\n\n(D) 1 : 1 : 1 : 1 ratio of phenotypes and genotypes"
+    },
+    {
+     "day": 13,
+     "number": 13,
+     "paper_label": "Set 57/1/3",
+     "problem": "For Questions number 13 to 16 two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : The mammary glands secrete milk for the nourishment of the young ones.\n\nReason (R) : These are modified sweat glands."
+    },
+    {
+     "day": 13,
+     "number": 14,
+     "paper_label": "Set 57/1/3",
+     "problem": "For Questions number 13 to 16 two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Answer these questions by selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Scaffold proteins are non-histone chromosomal proteins.\n\nReason (R) : They are rich in lysine and arginine."
+    },
+    {
+     "day": 13,
+     "number": 17,
+     "paper_label": "Set 57/1/3",
+     "problem": "Study the pedigree analysis given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-13-17-fig1.png\n\nAnswer the following questions :\n\n(A) Write genotypes of c and d.\n\n(B) Identify whether the trait is\n\n(i) Sex-linked or autosomal\n\n(ii) Dominant or recessive"
+    },
+    {
+     "day": 13,
+     "number": 18,
+     "paper_label": "Set 57/1/3",
+     "problem": "Study the two different crosses given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-13-18-fig1.png\n\nIdentify the abnormalities ‘1’ and ‘2’ in the offsprings of given crosses and distinguish between them."
+    },
+    {
+     "day": 13,
+     "number": 27,
+     "paper_label": "Set 57/1/3",
+     "problem": "(A) Who is having more species diversity – Columbia or Greenland and why ?\n\n(B) Explain the concept proposed by Paul Ehlrich."
+    },
+    {
+     "day": 13,
+     "number": 28,
+     "paper_label": "Set 57/1/3",
+     "problem": "(A) Differentiate between Recombinant DNA and cDNA.\n\n(B) Explain the method to increase the competency of the bacterial cell membrane to take up recombinant DNA."
+    },
+    {
+     "day": 13,
+     "number": 31,
+     "paper_label": "Set 57/1/3",
+     "problem": "Student to attempt either option-(A) or (B).\n\n(A) (i) You are given axial pea flowers with violet colour whose genotypes are unknown. How would you find the genotype of these plants ? Explain with the help of cross.\n\n(ii) Explain Haplodiploidy in honey-bees.\n\nOR\n\n(B) Explain the steps of DNA fingerprinting that will help in processing of the two blood samples R and S picked up from the crime scene."
+    },
+    {
+     "day": 21,
+     "number": 1,
+     "paper_label": "Set 57/2/1",
+     "problem": "Given below is a diagram of T.S. of a monocot seed with parts I, II & III labelled :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-1-fig1.png\n\nChoose the option where parts I, II and III are identified correctly.\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{I} & \\text{II} & \\text{III} \\\\ \\hline \\text{(A)} & \\text{Pericarp,} & \\text{Endosperm,} & \\text{Scutellum} \\\\ \\hline \\text{(B)} & \\text{Pericarp,} & \\text{Endosperm,} & \\text{Coleorhiza} \\\\ \\hline \\text{(C)} & \\text{Scutellum,} & \\text{Pericarp,} & \\text{Coleorhiza} \\\\ \\hline \\text{(D)} & \\text{Coleorhiza,} & \\text{Scutellum,} & \\text{Pericarp} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 21,
+     "number": 2,
+     "paper_label": "Set 57/2/1",
+     "problem": "The number of autosomes present in a human secondary spermatocyte\n\n(A) 44\n\n(B) 22\n\n(C) 23\n\n(D) 46"
+    },
+    {
+     "day": 21,
+     "number": 3,
+     "paper_label": "Set 57/2/1",
+     "problem": "A child with blood group A has father with blood group B and the mother with blood group AB. Choose the option that gives the correct genotypes of father, mother and the child :\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{Father} & \\text{Mother} & \\text{Child} \\\\ \\hline \\text{(A)} & I^A\\, i & I^B\\, i & I^A\\, i \\\\ \\hline \\text{(B)} & I^A\\, I^B & I^A\\, i & I^A\\, I^A \\\\ \\hline \\text{(C)} & I^B\\, i & I^A\\, I^B & I^A\\, i \\\\ \\hline \\text{(D)} & I^B\\, I^B & I^A\\, I^B & I^A\\, I^A \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 21,
+     "number": 4,
+     "paper_label": "Set 57/2/1",
+     "problem": "In a pedigree chart the symbol shown below represents :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-4-fig1.png\n\n(A) unrelated mating\n\n(B) affected individuals\n\n(C) mating between relatives (consanguineous mating)\n\n(D) Non-identical twins"
+    },
+    {
+     "day": 21,
+     "number": 5,
+     "paper_label": "Set 57/2/1",
+     "problem": "Which one of the following options shows the correct evolutionary order of the plants mentioned below ?\n\n(i) Ferns\n\n(ii) Ginkgo\n\n(iii) Zosterophyllum\n\n(iv) Gnetales\n\nChoose the correct option.\n\n(A) (i), (iii), (ii), (iv)\n\n(B) (iii), (i), (ii), (iv)\n\n(C) (i), (ii), (iii), (iv)\n\n(D) (iv), (ii), (i), (iii)"
+    },
+    {
+     "day": 21,
+     "number": 6,
+     "paper_label": "Set 57/2/1",
+     "problem": "The phosphoester linkage in the nucleotides is between\n\n(A) phosphate group and OH of 3'C of a nucleoside.\n\n(B) phosphate group and OH of 5'C of a nucleoside.\n\n(C) phosphate group and H of 3'C of a nucleoside.\n\n(D) phosphate group and H of 5'C of a nucleoside."
+    },
+    {
+     "day": 21,
+     "number": 7,
+     "paper_label": "Set 57/2/1",
+     "problem": "Given below is a heterogeneous RNA formed during Eukaryotic transcription :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-7-fig1.png\n\nHow many introns and exons respectively are present in the hnRNA ?\n\n(A) 7, 7\n\n(B) 8, 7\n\n(C) 8, 8\n\n(D) 7, 8"
+    },
+    {
+     "day": 21,
+     "number": 8,
+     "paper_label": "Set 57/2/1",
+     "problem": "Study the items of Column-I and those of Column-II :\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{Column-I} &  & \\text{Column-II} \\\\ \\hline \\text{(a)} & \\text{RNA polymerase I} & \\text{(i)} & \\text{18s rRNA} \\\\ \\hline \\text{(b)} & \\text{RNA polymerase II} & \\text{(ii)} & \\text{SnRNAs} \\\\ \\hline \\text{(c)} & \\text{RNA polymerase III} & \\text{(iii)} & \\text{hnRNA} \\\\ \\hline \\end{array}$$\n\nChoose the option that correctly matches the items of Column-I with those of Column-II :\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{(a)} & \\text{(b)} & \\text{(c)} \\\\ \\hline \\text{(A)} & \\text{(i)} & \\text{(ii)} & \\text{(iii)} \\\\ \\hline \\text{(B)} & \\text{(iii)} & \\text{(ii)} & \\text{(i)} \\\\ \\hline \\text{(C)} & \\text{(ii)} & \\text{(iii)} & \\text{(i)} \\\\ \\hline \\text{(D)} & \\text{(i)} & \\text{(iii)} & \\text{(ii)} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 21,
+     "number": 9,
+     "paper_label": "Set 57/2/1",
+     "problem": "For commercial and industrial production of citric acid, which one of the following microbes is used ?\n\n(A) Aspergillus niger\n\n(B) Lactobacillus sp.\n\n(C) Clostridium butylicum\n\n(D) Saccharomyces cerevisiae"
+    },
+    {
+     "day": 21,
+     "number": 10,
+     "paper_label": "Set 57/2/1",
+     "problem": "If Meselson and Stahl’s experiment is continued for 80 minutes (till III generation) then what would be the ratio of DNA containing $\\mathrm{N^{15}/N^{15} : N^{15}/N^{14} : N^{14}/N^{14}}$ in the medium ?\n\n(A) 1 : 1 : 0\n\n(B) 0 : 1 : 3\n\n(C) 0 : 1 : 8\n\n(D) 1 : 4 : 0"
+    },
+    {
+     "day": 21,
+     "number": 11,
+     "paper_label": "Set 57/2/1",
+     "problem": "Select the correct statement from the following biotechnological procedures :\n\n(A) The polymerase enzyme joins the gene of interest and the vector DNA.\n\n(B) Gel electrophoresis is used for amplification of a DNA segment.\n\n(C) PCR is used for isolation and separation of gene of interest.\n\n(D) Plasmid DNA acts as vector to transfer the piece of DNA attached to it."
+    },
+    {
+     "day": 21,
+     "number": 12,
+     "paper_label": "Set 57/2/1",
+     "problem": "The decrease in the T-Lymphocytes count in human blood will finally result in\n\n(A) decrease in antigens\n\n(B) decrease in antibodies\n\n(C) increase in antibodies\n\n(D) increase in antigens"
+    },
+    {
+     "day": 21,
+     "number": 13,
+     "paper_label": "Set 57/2/1",
+     "problem": "Question numbers 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Corpus luteum secretes the hormone, progesterone.\n\nReason (R) : Hormone Progesterone is essential for maintenance of the endometrium."
+    },
+    {
+     "day": 21,
+     "number": 14,
+     "paper_label": "Set 57/2/1",
+     "problem": "Question numbers 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : The number of white winged moths decreased after industrialisation in England.\n\nReason (R) : Effects of industrialisation were more marked in rural areas of England."
+    },
+    {
+     "day": 21,
+     "number": 15,
+     "paper_label": "Set 57/2/1",
+     "problem": "Question numbers 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Streptococcus pneumoniae and Haemophilus influenzae are responsible for causing infectious disease in human beings.\n\nReason (R) : A healthy person acquires the infection by inhaling the aerosols released by an infected person."
+    },
+    {
+     "day": 21,
+     "number": 16,
+     "paper_label": "Set 57/2/1",
+     "problem": "Question numbers 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Restriction endonuclease recognises palindromic sequence in DNA and cuts them.\n\nReason (R) : Palindromic sequence has two unique recognition sites PstI and PvuI recognised by restriction endonuclease."
+    },
+    {
+     "day": 21,
+     "number": 17,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B) :\n\n(A) (i) Write two crucial changes, the seed undergoes while reaching maturity that enable them to be in a viable state until the onset of favourable conditions.\n\n(ii) Name the oldest viable seed excavated from Arctic Tundra as per the records.\n\nOR\n\n(B) (i) Pea flower produce assured seed sets. Give reason.\n\n(ii) In case of Polyembryony, an embryo ‘P’ develops from a synergid and the embryo ‘Q’ develops from the nucellus. State the ploidy of embryo ‘P’ and ‘Q’."
+    },
+    {
+     "day": 21,
+     "number": 18,
+     "paper_label": "Set 57/2/1",
+     "problem": "Study the given pedigree chart in which neither of the parents shows the trait but the trait is present in both male and female children.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-18-fig1.png\n\nAnswer the following questions :\n\n(a) Write about the trait, also explain the inheritance of such trait in the progeny on the basis of given pedigree chart.\n\n(b) Give one example of such trait in human beings."
+    },
+    {
+     "day": 21,
+     "number": 19,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) Describe any two situations where a medical doctor would recommend injection of a pre-formed antibodies (antitoxins) into the body of a patient.\n\nOR\n\n(B) The symptoms of malaria do not appear immediately after the entry of sporozoites into the human body when bitten by female Anopheles mosquito. Explain why it happens."
+    },
+    {
+     "day": 21,
+     "number": 20,
+     "paper_label": "Set 57/2/1",
+     "problem": "Observe the given sequence of nitrogenous bases on a DNA fragment and answer the following questions :\n\n$$\\begin{array}{r|c|c|c|c|c|c|c|c|c|c|c|l}\\hline \\text{5'} & \\text{C} & \\text{A} & \\text{G} & \\text{A} & \\text{A} & \\text{T} & \\text{T} & \\text{C} & \\text{T} & \\text{T} & \\text{A} & \\text{3'} \\\\ \\hline \\text{3'} & \\text{G} & \\text{T} & \\text{C} & \\text{T} & \\text{T} & \\text{A} & \\text{A} & \\text{G} & \\text{A} & \\text{A} & \\text{T} & \\text{5'} \\\\ \\hline \\end{array}$$\n\n(a) Name the restriction enzyme which can recognise the DNA sequence.\n\n(b) Write the sequence after restriction enzyme cut the palindrome.\n\n(c) Why are the ends generated after digestion called as ‘Sticky Ends’ ?"
+    },
+    {
+     "day": 21,
+     "number": 21,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) Identify the type of pyramid given below and write two identifying features of such a pyramid :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-21-fig1.png\n\nOR\n\n(B) (i) Construct an ideal pyramid of energy when 10,00,000 Joules of sunlight is available.\n\n(ii) Mention the energy obtained by the fourth level of this pyramid."
+    },
+    {
+     "day": 21,
+     "number": 22,
+     "paper_label": "Set 57/2/1",
+     "problem": "(a) A bilobed dithecous anther has 200 microspore mother cells per microsporangium. How many male gametophytes can be produced by this anther ?\n\n(b) Write the composition of intine and exine layers of a pollen grains."
+    },
+    {
+     "day": 21,
+     "number": 23,
+     "paper_label": "Set 57/2/1",
+     "problem": "(a) List two reasons that make copper releasing IUDs as effective contraceptives.\n\n(b) Explain how the intake of oral contraceptive pills prevent pregnancy in humans."
+    },
+    {
+     "day": 21,
+     "number": 24,
+     "paper_label": "Set 57/2/1",
+     "problem": "Using a Punnett square workout the distribution of an autosomal phenotypic feature in the first filial generation after a cross between a homozygous female and a heterozygous male for a single locus."
+    },
+    {
+     "day": 21,
+     "number": 25,
+     "paper_label": "Set 57/2/1",
+     "problem": "How does the process of Natural Selection affect Hardy-Weinberg equilibrium ? Explain with the help of graphs."
+    },
+    {
+     "day": 21,
+     "number": 26,
+     "paper_label": "Set 57/2/1",
+     "problem": "Samples of blood and urine of a sportsperson are collected before any sports event for drug tests.\n\n(a) Why there is a need to conduct such tests ?\n\n(b) Name the drugs the authorities usually look for.\n\n(c) Write the generic names of two plants from which these drugs are obtained."
+    },
+    {
+     "day": 21,
+     "number": 27,
+     "paper_label": "Set 57/2/1",
+     "problem": "(a) The insulin synthesised in our body is different from that synthesised by Eli Lilly company using recombinant DNA technology. Differentiate between them.\n\n(b) Why the insulin extracted from an animal source is not in use these days ?"
+    },
+    {
+     "day": 21,
+     "number": 28,
+     "paper_label": "Set 57/2/1",
+     "problem": "(a) Draw a graph for a population whose population density has reached the carrying capacity.\n\n(b) Out of the two population growth curves, which one is considered a more realistic for most populations ? Why ?\n\n(c) Draw a growth curve where resources are not limiting for the growth of a population and give its equation."
+    },
+    {
+     "day": 21,
+     "number": 29,
+     "paper_label": "Set 57/2/1",
+     "problem": "Immunity in our body is of two types : (i) Innate immunity and (ii) acquired immunity. Innate immunity is a non-specific defence mechanism, whereas acquired immunity is pathogen-specific; it is called specific immunity too. Acquired immunity is characterised by memory. Antibodies are specific to antigens and there are different types of antibodies produced in our body : they are IgA, IgE, IgG and IgM. It shows primary response when it encounters the pathogen for the first time and secondary response during the subsequent encounters with the same Antigen/Pathogen.\n\n(a) Name the two types of specialised cells which carry out the primary and secondary immune response.\n\n(b) Why is the antibody-mediated immunity also called as humoral immune response ?\n\nAttempt either sub-part (c) or (d) :\n\n(c) The organ transplants are often rejected if not taken from suitable compatible persons.\n\n(i) Mention the characteristic of our immune system that is responsible for the graft rejection.\n\n(ii) Name the type of immune response and the cell involved in it.\n\nOR\n\n(d) How is active immunity different from passive immunity ?"
+    },
+    {
+     "day": 21,
+     "number": 30,
+     "paper_label": "Set 57/2/1",
+     "problem": "The process of copying the genetic information from one strand of DNA into RNA is termed as transcription. The principle of complementarity of bases governs the process of transcription, also except that uracil comes in place of thymine.\n\nStudy the complete transcription unit given below and answer the following questions :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-21-30-fig1.png\n\n(a) Name the main enzyme involved in the process of transcription.\n\n(b) Identify coding strand and template strand of DNA in the transcription unit.\n\nAttempt either sub-part (c) or (d) :\n\n(c) Identify (C) and (D) in the diagram, mention their significance in the process of transcription.\n\nOR\n\n(d) Describe the location of (C) and (D) in the transcription unit."
+    },
+    {
+     "day": 21,
+     "number": 31,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) (i) Describe the process of megasporogenesis in an angiosperm.\n\n(ii) Draw a diagram of a mature embryo sac of an angiosperm. Label its any four parts.\n\nOR\n\n(B) The reproductive cycle in the female primates is called menstrual cycle. The first menstruation begins at puberty.\n\nAnswer the following questions :\n\n(i) Name the four phases of menstrual cycle in a proper sequence.\n\n(ii) How long does the menstrual phase last in a menstrual cycle ?\n\n(iii) When and why hormones estrogen and progesterone reach their peak levels respectively, in the menstrual cycle ?\n\n(iv) Give the significance of LH surge."
+    },
+    {
+     "day": 21,
+     "number": 32,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) (i) Explain how is a bacterial cell made ‘competent’ to take up recombinant DNA from the medium.\n\n(ii) Explain the steps of amplification of gene of interest using PCR technique.\n\nOR\n\n(B) (i) What are transgenic animals ?\n\n(ii) Why are these animals being produced ? Explain any four reasons."
+    },
+    {
+     "day": 21,
+     "number": 33,
+     "paper_label": "Set 57/2/1",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) (i) Explain giving three reasons why tropics show greatest levels of species diversity.\n\n(ii) Draw a graph showing species-area relationship. Name the naturalist who studied such relationship. Write the observation made by him.\n\nOR\n\n(B) (i) The world is facing the accelerated rate of species extinctions due to human activities. Explain any three major causes of biodiversity losses.\n\n(ii) Describe ‘Ex situ’ approach for conserving biodiversity. Give any two examples."
+    },
+    {
+     "day": 22,
+     "number": 9,
+     "paper_label": "Set 57/2/2",
+     "problem": "The foetus receives some antibodies from their mother through the placenta during pregnancy. Choose the correct option that shows the type of immunity developed in the foetus.\n\n(A) Naturally acquired active immunity\n\n(B) Artificially acquired passive immunity\n\n(C) Naturally acquired passive immunity\n\n(D) Artificially acquired active immunity"
+    },
+    {
+     "day": 22,
+     "number": 10,
+     "paper_label": "Set 57/2/2",
+     "problem": "A diploid organism is heterozygous for three loci, how many types of gametes can be produced by that organism ?\n\n(A) 4\n\n(B) 8\n\n(C) 16\n\n(D) 32"
+    },
+    {
+     "day": 22,
+     "number": 11,
+     "paper_label": "Set 57/2/2",
+     "problem": "During gel electrophoresis migration of DNA fragments leading to their separation takes place on the agarose gel.\n\nChoose the correct option :\n\n(A) The smaller the fragment size, the farther it moves.\n\n(B) Positively charged fragments moves to farther end.\n\n(C) The larger the fragment size, the farther it moves.\n\n(D) The negatively charged fragments do not move."
+    },
+    {
+     "day": 22,
+     "number": 12,
+     "paper_label": "Set 57/2/2",
+     "problem": "Identify the organism whose product has been commercialised as blood cholesterol lowering agent.\n\n(A) Trichoderma polysporum\n\n(B) Monascus purpureus\n\n(C) Saccharomyces cerevisiae\n\n(D) Aspergillus niger"
+    },
+    {
+     "day": 22,
+     "number": 13,
+     "paper_label": "Set 57/2/2",
+     "problem": "Question number 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : ‘XX – XY’ type of sex-determination mechanism is an example of male heterogamety.\n\nReason (R) : In birds male heterogamety is observed as males produce two different types of gametes."
+    },
+    {
+     "day": 22,
+     "number": 15,
+     "paper_label": "Set 57/2/2",
+     "problem": "Question number 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : Secondary immune response is quicker and stronger than the primary immune response.\n\nReason (R) : Our body appears to have the memory of the first encounter therefore response to the subsequent encounter with the same pathogen is quick."
+    },
+    {
+     "day": 22,
+     "number": 16,
+     "paper_label": "Set 57/2/2",
+     "problem": "Question number 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A).\n\n(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).\n\n(C) (A) is true, but (R) is false.\n\n(D) (A) is false, but (R) is true.\n\nAssertion (A) : A patient of ADA-deficiency requires periodic or repeated infusion of genetically-engineered lymphocytes.\n\nReason (R) : Lymphocytes are not immortal, but have life span."
+    },
+    {
+     "day": 22,
+     "number": 17,
+     "paper_label": "Set 57/2/2",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-22-17-fig1.png\n\n(i) Identify ‘P’ and ‘Q’ labelled in the diagram.\n\n(ii) Specify the source of the hormone ‘P’ and ‘Q’ marked in the diagram.\n\nOR\n\n(B)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-22-17-fig2.png\n\n(i) Identify ‘P’ and ‘Q’ labelled in the above diagram.\n\n(ii) Write down the role of hormone ‘P’ in both males and females."
+    },
+    {
+     "day": 22,
+     "number": 18,
+     "paper_label": "Set 57/2/2",
+     "problem": "(a) Write two closely linked genes that control $\\alpha$-thalassemia.\n\n(b) Differentiate between thalassemia and sickle cell anaemia on the basis of their effect on globin molecule of Haemoglobin."
+    },
+    {
+     "day": 22,
+     "number": 21,
+     "paper_label": "Set 57/2/2",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) Construct a pyramid of biomass starting with phytoplankton, label its three trophic levels. Is the pyramid upright or inverted ? Justify your answer.\n\nOR\n\n(B) Draw a pyramid of number where a large population of insects feed upon a very big tree. The insects in turn, are eaten by small birds which in turn are fed upon by big birds."
+    },
+    {
+     "day": 22,
+     "number": 23,
+     "paper_label": "Set 57/2/2",
+     "problem": "(a) Abbreviations used for the different modes of assisted reproductive technology are given below. Expand the abbreviations :\n\n(i) ZIFT\n\n(ii) ICSI\n\n(iii) IUT\n\n(iv) GIFT\n\n(b) Why is there a statutory ban on Amniocentesis ? Give at least two reasons."
+    },
+    {
+     "day": 22,
+     "number": 31,
+     "paper_label": "Set 57/2/2",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) (i) Draw a diagrammatic sectional view of human seminiferous tubule (enlarged) and label the following :\n\n(a) cell that undergoes spermiogenesis\n\n(b) cell that nourish male gametes\n\n(c) cell which undergoes meiosis I and meiosis II.\n\n(ii) State what is seminal plasma. Mention two constituents of seminal plasma. How is it different from semen ?\n\nOR\n\n(B) (i) Mention the event that induces the completion of the meiotic division of the secondary oocyte in humans.\n\n(ii) Trace the journey of the zygote until its implantation inside the uterus."
+    },
+    {
+     "day": 23,
+     "number": 1,
+     "paper_label": "Set 57/2/3",
+     "problem": "Some flowers are unisexual, this property of unisexuality of flowers prevents which kind of pollination ?\n\n(A) Both Autogamy and Geitonogamy\n\n(B) Both Geitonogamy and Xenogamy\n\n(C) Geitonogamy but not Xenogamy\n\n(D) Autogamy but not Geitonogamy"
+    },
+    {
+     "day": 23,
+     "number": 2,
+     "paper_label": "Set 57/2/3",
+     "problem": "Given below is the schematic representation of spermatogenesis in human males :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-23-2-fig1.png\n\nChoose the option that shows the correct labelling of ‘I’, ‘II’, ‘III’ and ‘IV’ in the given diagram.\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline  & \\text{I} & \\text{II} & \\text{III} & \\text{IV} \\\\ \\hline \\text{(A)} & \\text{spermatozoa} & \\text{spermatid} & \\text{sec. spermatocyte} & \\text{spermatogonia} \\\\ \\hline \\text{(B)} & \\text{spermatid} & \\text{spermatogonia} & \\text{sec. spermatocyte} & \\text{spermatozoa} \\\\ \\hline \\text{(C)} & \\text{spermatogonia} & \\text{sec. spermatocyte} & \\text{spermatozoa} & \\text{spermatid} \\\\ \\hline \\text{(D)} & \\text{spermatogonia} & \\text{sec. spermatocyte} & \\text{spermatid} & \\text{spermatozoa} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 23,
+     "number": 4,
+     "paper_label": "Set 57/2/3",
+     "problem": "In molecular biology, who proposed that genetic information flows in one direction ?\n\n(A) Hargobind Khorana\n\n(B) Francis Crick\n\n(C) Watson and Crick\n\n(D) Marshall Nirenberg"
+    },
+    {
+     "day": 23,
+     "number": 6,
+     "paper_label": "Set 57/2/3",
+     "problem": "Which of the following features correctly show the mechanism of sex-determination in honey-bees ?\n\n(i) A zygote formed from the union of a sperm and an egg develops into a male.\n\n(ii) Males have half the number of chromosomes as that of females.\n\n(iii) The females are diploid having 32 chromosomes.\n\n(iv) Males have a father and can produce sons.\n\nChoose the correct option :\n\n(A) (i) and (ii)\n\n(B) (ii) and (iii)\n\n(C) (i) and (iv)\n\n(D) (ii) and (iv)"
+    },
+    {
+     "day": 23,
+     "number": 17,
+     "paper_label": "Set 57/2/3",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) Comment upon the mode of pollination in Vallisneria and Zostera.\n\nOR\n\n(B) Mention any four strategies adopted by flowering plants to prevent self-pollination."
+    },
+    {
+     "day": 23,
+     "number": 20,
+     "paper_label": "Set 57/2/3",
+     "problem": "(a) Write the scientific name of the source organism of the thermostable DNA polymerase used in PCR.\n\n(b) State the advantage of using thermostable DNA polymerase."
+    },
+    {
+     "day": 23,
+     "number": 21,
+     "paper_label": "Set 57/2/3",
+     "problem": "State the conclusions derived by David Tilman’s long term ecosystem experiments using outdoor plots."
+    },
+    {
+     "day": 23,
+     "number": 28,
+     "paper_label": "Set 57/2/3",
+     "problem": "Study the pie chart given below, representing the global biodiversity and proportionate number of species of major taxa.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2025-23-28-fig1.png\n\nAnswer the following questions :\n\n(a) Identify ‘X’ and ‘Y’ in the given pie chart.\n\n(b) Which one of the two ‘X’ or ‘Y’, is the most species-rich taxonomic group and by what percentage ?\n\n(c) Name the level of Biodiversity represented by the following :\n\n(i) Estuaries and alpine meadows in India\n\n(ii) The medicinal plant Rauwolfia vomitoria."
+    },
+    {
+     "day": 23,
+     "number": 31,
+     "paper_label": "Set 57/2/3",
+     "problem": "Student to attempt either option (A) or (B).\n\n(A) (i) Give a schematic representation of oogenesis in human females.\n\n(ii) Mention the number of chromosomes at each stage. Correlate the life phases of the individual with the stages of the process.\n\nOR\n\n(B) (i) Describe the three types of pollination that can occur in a chasmogamous bisexual flower.\n\n(ii) Draw the diagram of a mature pollen grain released at the two celled stage and label four parts in it."
+    },
     {
      "day": 41,
      "number": 1,
