@@ -1276,6 +1276,468 @@
      "problem": "Some restriction enzymes break a phosphodiester bond on both the DNA strands, such that only one end of each molecule is cut and these ends have regions of single stranded DNA. BamH1is one such restriction enzyme which binds at the recognition sequence, 5’-GGATCC- 3’and cleaves these sequences just after the 5’- guanine on each strand.\n\na. What is the objective of this action?\n\nb. Explain how the gene of interest is introduced into a vector.\n\nc. You are given the DNA shown below.\n\n5’ ATTTTGAGGATCCGTAATGTCCT 3’\n\n3’ TAAAACTCCTAGGCATTACAGGA 5’\n\nIf this DNA was cut with BamHI, how many DNA fragments would you expect? Write the sequence of these double-stranded DNA fragments with their respective polarity.\n\nd. A gene M was introduced into \\textit{E.coli} cloning vector PBR322 at BamH1 site. What will be its impact on the recombinant plamids? Give a possible way by which you could differentiate non recombinant to recombinant plasmids.\n\nOR\n\nGM crops especially Bt crops are known to have higher resistance to pest attacks. To substantiate this an experimental study was conducted in 4 different farmlands growing Bt and non Bt-Cotton crops. The farm lands had the same dimensions, fertility and were under similar climatic conditions. The histogram below shows the usage of pesticides on Bt crops and non-Bt crops in these farm lands.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-91-13-fig1.png\n\na. Which of the above 4 farm lands has successfully applied the concepts of Biotechnology to show better management practices and use of agrochemicals? If you had to cultivate, which crop would you prefer (Bt or Non- Bt) and why?\n\nb. Cotton Bollworms were introduced in another experimental study on the above farm lands wherein no pesticide was used. Explain what effect would a Bt and Non Bt crop have on the pest."
     },
     {
+     "day": 92,
+     "number": 1,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of the following represent the male gametophyte in flowering plants?\n\nA. stamen\n\nB. anther\n\nC. pollen sac\n\nD. pollen grain"
+    },
+    {
+     "day": 92,
+     "number": 2,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Viola plants represent the largest genus of cleistogamous flowers.\n\nWhich of the following is NOT a requirement for Viola plants to assure propagation?\n\nA. flowering\n\nB. fertilisation\n\nC. bisexual flowers\n\nD. external pollinators"
+    },
+    {
+     "day": 92,
+     "number": 3,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "In some species of flowering plants, fruits develop without the process of fertilisation.\n\nWhich of these can be an identifying factor of such fruits?\n\nA. They are not developed from the ovary.\n\nB. They are always composite.\n\nC. They are always seedless.\n\nD. They are not juicy."
+    },
+    {
+     "day": 92,
+     "number": 4,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of these statements about food storage in seeds is/ are TRUE\n\n1: It is stored in the endosperm in albuminous seeds.\n\n2: It is stored in the cotyledons in albuminous seeds.\n\n3: It is stored in the cotyledons in ex-albuminous seeds.\n\n4: It is stored in the endosperm in the ex-albuminous seeds.\n\nA. only 1\n\nB. only 2\n\nC. only 1 and 3\n\nD. only 2 and 4"
+    },
+    {
+     "day": 92,
+     "number": 5,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Look at the labelled diagram of the male reproductive system.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-5-fig1.png\n\nIdentify the correct route of passage of sperm in the male reproductive tract.\n\nA. P-Q-R-S\n\nB. S-Q-R-P\n\nC. P-S-R-Q\n\nD. Q-R-S-P"
+    },
+    {
+     "day": 92,
+     "number": 6,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Pick the correct combination of sperm cell and egg cell that can lead to the formation of a male offspring.\n\nA. sperm cell having X chromosome + egg cell having Y chromosome\n\nB. sperm cell having X chromosome + egg cell having X chromosome\n\nC. sperm cell having Y chromosome + egg cell having X chromosome\n\nD. sperm cell having Y chromosome + egg cell having Y chromosome"
+    },
+    {
+     "day": 92,
+     "number": 7,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Shown here is how the levels of hormones Estrogen and Progesterone change during the menstrual cycle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-7-fig1.png\n\nWhich of these correctly shows how the levels of Luteinizing hormone (LH) and Follicle-stimulating hormone (FSH) change during the same cycle?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-7-fig2.png"
+    },
+    {
+     "day": 92,
+     "number": 8,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Genetic disorders are sometimes classified into two broad types - Mendelian disorders and chromosomal disorders.\n\nWhich among the following is a chromosomal disorder?\n\nA. sickle cell anemia\n\nB. Down's syndrome\n\nC. color blindness\n\nD. thalassemia"
+    },
+    {
+     "day": 92,
+     "number": 9,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Cystic fibrosis is an autosomal recessive disorder. Consider a cross between two carrier parents, each with genotype Ff.\n\nWhat will be the genotype of the AFFECTED offspring in the F1 generation?\n\nA. ff\n\nB. FF\n\nC. ffff\n\nD. FfFf"
+    },
+    {
+     "day": 92,
+     "number": 10,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Sutton and Boveri conducted experiments to understand the pattern of inheritance of traits in organisms.\n\nWhich among the following statements was /were understood as result of experiments by Sutton and Boveri?\n\n1: Genes are located on homologous chromosomes.\n\n2: All genes on the same chromosome are linked.\n\n3: Genes on homologous chromosomes get separated during anaphase of meiotic division.\n\n4: Frequency of gene pairs on the same chromosome is a measure of the distance between the genes.\n\nA. only 1\n\nB. only 1 and 3\n\nC. only 2,3 and 4\n\nD. only 1,3 and 4"
+    },
+    {
+     "day": 92,
+     "number": 11,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "If a wrong type of pollen or pollen from a different species lands on the stigma, which of these in NOT formed?\n\nA. egg cell\n\nB. embryo\n\nC. embryo sac\n\nD. (all of the above will be formed)"
+    },
+    {
+     "day": 92,
+     "number": 12,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "An anther is made up of the following major parts: lobes, theca and sporangia. The theca are cavities in which the sporangia develop.\n\nWhich of the following types of anther structure can develop into a tetrasporangiate anther?\n\nA. filamentous\n\nB. monothecous\n\nC. dithecous\n\nD. unlobed"
+    },
+    {
+     "day": 92,
+     "number": 13,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of the following statements about genes responsible for X-linked disease inheritance is/are TRUE?\n\n1: They are located on the X chromosome.\n\n2: They are passed on from mother to female child only.\n\n3: They are passed to all male offsprings from male parent.\n\n4: They are passed to all male offsprings from affected mother.\n\nA. only 1\n\nB. only 1 and 4\n\nC. only 2, 3 and 4\n\nD. only 1, 2 and 3"
+    },
+    {
+     "day": 92,
+     "number": 14,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "A single gene is usually seen to exhibit a single phenotypic expression. Pleiotropic genes, however, can impact multiple phenotypic expressions.\n\nWhich of these genetic disorders have multiple phenotypic expressions being impacted by a change in a single gene?\n\nA. thalassemia\n\nB. haemophilia\n\nC. phenylketonuria\n\nD. Down’s syndrome"
+    },
+    {
+     "day": 92,
+     "number": 15,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Consider the pedigree chart given below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-15-fig1.png\n\nSince only males and offsprings from the affected males are getting affected, the gene responsible for the genetic disease is likely to be located on which of the following?\n\nA. Y chromosome\n\nB. X chromosome\n\nC. autosomal chromosomes\n\nD. (both sex chromosomes and autosomes)"
+    },
+    {
+     "day": 92,
+     "number": 16,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of these is/are function(s) of placenta?\n\ni. production of hormones\n\nii. exchange of respiratory gases\n\niii. production of antibodies\n\niv. removal of nitrogenous waste from foetus to mother\n\nA. only ii and iii\n\nB. only i, ii and iii\n\nC. only i, ii and iv\n\nD. all – i, ii, iii and iv"
+    },
+    {
+     "day": 92,
+     "number": 17,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Consider a test cross between a homozygous recessive yellow seeded plant with a plant having an unknown seed. 50% of the offsprings in F1 generation have yellow seeds and 50% have green seeds.\n\nWhich of the following statements is/are TRUE about the cross?\n\n1: The unknown seed is homozygous recessive for green.\n\n2: The unknown seed is heterozygous for green.\n\n3: All the offsprings in F2 generation will have green seeds.\n\n4: All the offsprings in F2 generation will have yellow seeds.\n\nA. only 1\n\nB. only 2\n\nC. only 1 and 4\n\nD. only 2 and 3"
+    },
+    {
+     "day": 92,
+     "number": 18,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Given below are some statements about chromosomal disorders.\n\n1: They can be caused due to failure in process completion during chromatid separation.\n\n2: They can be caused due to failure in process completion during cytokinesis.\n\n3: They arise only in sex chromosomes.\n\n4: They can be inherited.\n\nWhich of the above-mentioned statements/s is/are TRUE?\n\nA. only 1\n\nB. only 2\n\nC. only 3 and 4\n\nD. only 1, 2 and 4"
+    },
+    {
+     "day": 92,
+     "number": 19,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "In the image depicting a level of the packaging of the DNA helix, identify P and Q.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-19-fig1.png\n\nA. P: Base pairs; Q: DNA\n\nB. P: nucleosome; Q: DNA\n\nC. P: nucleosome; Q: chromatin\n\nD. P: histone; Q: chromosome"
+    },
+    {
+     "day": 92,
+     "number": 20,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of these statements about seed dormancy are TRUE?\n\n1: Seeds do not respire during dormancy.\n\n2: Seeds lose a lot of water before dormancy.\n\n3: Seeds have low metabolic rate during dormancy.\n\n4: Seeds have no metabolic activity during dormancy.\n\nA. only 1 and 3\n\nB. only 2 and 3\n\nC. only 1 and 4\n\nD. only 1, 2 and 3"
+    },
+    {
+     "day": 92,
+     "number": 21,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Consider the following genetic code:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-21-fig1.png\n\nWhich among the following would cause a frameshift mutation?\n\nA. substitution of A by C in codon 2\n\nB. insertion of G after C in codon 4\n\nC. insertion of GCU after C in codon 6\n\nD. deletion of codon 3, GAG"
+    },
+    {
+     "day": 92,
+     "number": 22,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Codons UCA, UCG, UCU, UCC, AGC, and AGU code for the amino acid serine.\n\nWhat do these codons indicate?\n\nA. that the genetic code is universal\n\nB. that the genetic code is degenerate\n\nC. that UCA is the initiator codon\n\nD. that all amino acids are coded by six codons"
+    },
+    {
+     "day": 92,
+     "number": 23,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "The average Guanine content in yeast is found to be 18%.\n\nWhich of the following represents the nitrogenous base content percentages correctly from the above data?\n\nA. A: 18%; T: 18%; C: 36%\n\nB. A: 36%; T: 32%; C: 32%\n\nC. A: 32%; T: 32%; C: 18%\n\nD. A:18%; T: 18%; C:18%"
+    },
+    {
+     "day": 92,
+     "number": 24,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "If dark skin colour is controlled by dominant genes MNO and its recessive allele is mno, what can be DEFINITELY said about the offsprings that are dark-skinned?\n\nA. They all have two copies of the dominant alleles.\n\nB. They have at least one copy of the dominant allele.\n\nC. They all have very high exposure to sunlight.\n\nD. They do not have any exposure to sunlight."
+    },
+    {
+     "day": 92,
+     "number": 25,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Two statements are given - one labelled Assertion (A) and the other labelled Reason (R). Read the statements carefully and choose the option that correctly describes statements A and R.\n\nAssertion (A): All genetic disorders, Mendelian or chromosomal, are transmitted from one generation to the other.\n\nReason (R): Genes are located on chromosomes.\n\nA. Both A and R are true and R is the correct explanation for A.\n\nB. Both A and R are true but R is not the correct explanation for A.\n\nC. A is true but R is false.\n\nD. A is false but R is true."
+    },
+    {
+     "day": 92,
+     "number": 26,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Two statements are given - one labeled Assertion (A) and the other labeled Reason (R).\n\nAssertion: RNA polymerases are able to catalyse all three steps of translation.\n\nReason: RNA polymerases contain an initiation factor and a termination factor in them.\n\nWhich of the following is correct?\n\nA. Both A and R are true, and R is the correct explanation of the assertion.\n\nB. Both A and R are true, but R is not the correct explanation of the assertion.\n\nC. A is true, but R is false.\n\nD. A is false, but R is true."
+    },
+    {
+     "day": 92,
+     "number": 27,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Two statements are given - one labeled Assertion (A) and the other labeled Reason (R).\n\nAssertion: INVO cell is a new cost-effective technology for in vitro fertilisation (IVF) in which the sperm and the egg are mixed in a lab, put in a small capsule which is inserted into the vagina for a five days incubation period, post which the capsule is removed, and the embryos are implanted inside the uterus as usual.\n\nReason: Instead of growing the embryo in an incubator, allowing it to develop in the natural environment in woman’s vagina reduces the cost in case of INVO cell as compared to regular IVF technology.\n\nWhich of the following is correct?\n\nA. Both A and R are true, and R is the correct explanation of the assertion.\n\nB. Both A and R are true, but R is not the correct explanation of the assertion.\n\nC. A is true, but R is false.\n\nD. A is false, but R is true."
+    },
+    {
+     "day": 92,
+     "number": 28,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Two statements are given - one labeled Assertion (A) and the other labeled Reason (R).\n\nAssertion: Apomictic fruits are seedless.\n\nReason: Apomictic fruits are formed without fertilisation.\n\nWhich of the following is correct?\n\nA. Both A and R are true, and R is the correct explanation of the assertion.\n\nB. Both A and R are true, but R is not the correct explanation of the assertion.\n\nC. A is true, but R is false.\n\nD. A is false, but R is true."
+    },
+    {
+     "day": 92,
+     "number": 29,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Globozoospermia is a rare condition that affects only males. It is characterized by sperm cells having a round head and no acrosome. What would this condition lead to?\n\nA. inability of the sperms to fertilise the egg\n\nB. inability of the male to produce enough sperms\n\nC. formation of zygote that is haploid instead of diploid\n\nD. formation of zygotes with a missing sex chromosome"
+    },
+    {
+     "day": 92,
+     "number": 30,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Identify the correct sequence of processes that happen in an adult female leading to child birth.\n\nA. fertilisation $\\rightarrow$ implantation $\\rightarrow$ development of foetus $\\rightarrow$ ovulation $\\rightarrow$ birth\n\nB. ovulation $\\rightarrow$ fertilisation $\\rightarrow$ implantation $\\rightarrow$ development of foetus $\\rightarrow$ birth\n\nC. implantation $\\rightarrow$ ovulation $\\rightarrow$ development of foetus $\\rightarrow$ fertilisation $\\rightarrow$ birth\n\nD. menstruation $\\rightarrow$ fertilisation $\\rightarrow$ ovulation $\\rightarrow$ development of foetus$\\rightarrow$ birth"
+    },
+    {
+     "day": 92,
+     "number": 31,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Study the human karyotype given below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-31-fig1.png\n\nWhich among the following does the karyotype represent?\n\nA. a normal human female.\n\nB. a normal human male.\n\nC. a sterile human female.\n\nD. a sterile human male."
+    },
+    {
+     "day": 92,
+     "number": 32,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "The following statements were noted by a student of grade 12 after studying about Morgan's dihybrid cross experiments with Drosophila.\n\n1. Two genes chosen in a dihybrid cross are always located on the same chromosome.\n\n2. Genes on the same chromosome are often linked.\n\n3. Linked genes segregate independently during gamete formation.\n\n4. Linked genes do not always obey the law of independent assortment.\n\nWhich of these statement(s) is/are TRUE?\n\nA. only 1\n\nB. only 1 and 2\n\nC. only 2 and 4\n\nD. all- 1, 2, 3 and 4"
+    },
+    {
+     "day": 92,
+     "number": 33,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "In an experiment involving three types of crosses, the following results were observed in F1 progeny:\n\nCross 1: Only one parental character is expressed.\n\nCross 2: Both the parental characters are partially expressed.\n\nCross 3: Both the parental characters are expressed.\n\nWhich of the following conclusions is most likely to be correct?\n\nA. Cross 1 represents codominance; cross 2 represents incomplete dominance and cross 3 represents complete dominance.\n\nB. Cross 1 represents codominance; cross 2 represents complete dominance and cross 3 represents incomplete dominance.\n\nC. Cross 1 represents complete dominance; cross 2 represents incomplete dominance and cross 3 represents codominance.\n\nD. Cross 1 represents incomplete dominance; cross 2 represents codominance and cross 3 represents complete dominance."
+    },
+    {
+     "day": 92,
+     "number": 34,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "In a cross between full green pods (FFGG) and constricted yellow pods (ffgg), the percentage of heterozygous dominant offsprings in F1 is:\n\nA. 25%\n\nB. 50%\n\nC. 75%\n\nD. 100%"
+    },
+    {
+     "day": 92,
+     "number": 35,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Enlisted are some events during fruit formation.\n\n1: The egg cell is fertilised by a male gamete.\n\n2. The thalamus withers away.\n\n3. The ovules form seeds.\n\n4. The ovary develops into the fleshy fruit.\n\nWhich of these events is/are NOT TRUE for an apple fruit?\n\nA. only 1\n\nB. only 2\n\nC. only 2 and 4\n\nD. only 2,3 and 4"
+    },
+    {
+     "day": 92,
+     "number": 36,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Why is the endosperm in flowering plants 3n?\n\nA. because it is formed from 3 antipodal cells\n\nB. because it is formed from 2 male gametes and an egg cell\n\nC. because it is formed from 2 male gametes and a polar nucleus\n\nD. because it is formed from 1 male gamete and 2 polar nuclei"
+    },
+    {
+     "day": 92,
+     "number": 37,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "When McLeod, Avery and McCarty experimented to establish the chemical nature of the 'Transforming Principle', which of the following statement/s helped them reach their conclusion?\n\n1: Proteases did not affect transformation\n\n2: DNases did not affect transformation.\n\n3: RNases did not affect transformation.\n\n4: The R strain could synthesise the polysaccharide coat.\n\nA. only 1 and 2\n\nB. only 1 and 3\n\nC. only 1, 3 and 4\n\nD. only 2,3 and 4"
+    },
+    {
+     "day": 92,
+     "number": 38,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Consider the following statements about the genetic code and identify which of them is/ are INCORRECT.\n\n1: AUG is an initiator codon.\n\n2: Codons in bacteria and animals usually are different.\n\n3: All codons are triplets of amino acids and code for base pairs.\n\n4: All codons are triplets of base pairs and code for amino acids.\n\nA. only 3\n\nB. only 2 and 3\n\nC. only 1 and 4\n\nD. only 1, 2 and 3"
+    },
+    {
+     "day": 92,
+     "number": 39,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Given below are statements on the structure of the DNA double helix.\n\n1: The helix generally is wound clockwise.\n\n2: Purines and pyrimidines are paired by different number of hydrogen bonds.\n\n3: The two strands run in parallel polarity.\n\n4: The sugar in DNA backbone is a pentose sugar.\n\nWhich of the above statement/s is/are NOT TRUE?\n\nA. only 1\n\nB. only 2\n\nC. only 3\n\nD. only 2 and 4"
+    },
+    {
+     "day": 92,
+     "number": 40,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "The diagram below represents Meselson and Stahl's experiment on DNA replication.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-40-fig1.png\n\nFor several generations, E. coli was grown in a medium containing an isotope of nitrogen, $\\mathrm{N^{15}}$. DNA was extracted periodically, at successive generations, and it was subjected to ultracentrifugation to check the percentage of the isotope that was transmitted across generations.\n\nHow did the centrifugation process help in providing evidence of the nature of DNA replication?\n\nA. It mixed the medium well.\n\nB. It destroyed the heavy isotope.\n\nC. It allowed the DNA with $\\mathrm{N^{14}}$ to settle down.\n\nD. It separated the DNA with nitrogen isotopes based on densities."
+    },
+    {
+     "day": 92,
+     "number": 41,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of the following correctly represents the path taken by the sperm (indicated by the arrows) inside the female reproductive system till the point it may meet an egg cell (indicated by the point)?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-41-fig1.png"
+    },
+    {
+     "day": 92,
+     "number": 42,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Recent studies have indicated that one of the possible reasons behind male infertility is certain mutations in the mitochondrial DNA of the sperms that affect the way mitochondria in the sperms function. What could be a possible effect of such a mutation on the sperm?\n\nA. It lowers the sperm count.\n\nB. It lowers the sperm motility.\n\nC. It lowers the ability to penetrate the egg.\n\nD. It lowers the ability to produce hormones."
+    },
+    {
+     "day": 92,
+     "number": 43,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which of the following is paired correctly with respect to their functions?\n\nA. mRNA: catalyses translation\n\nB. rRNA: initiates transcription\n\nC. tRNA: reads genetic code\n\nD. rRNA: provides template"
+    },
+    {
+     "day": 92,
+     "number": 44,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "When glucose is substituted by lactose in the growth medium of the E. coli bacteria, lactose enters the cells and acts as an inducer of the lac operon. It then leads to transcription of enzymes that enable effective digestion of lactose.\n\nInstead of lactose an unknown sugar medium is used and there is no glucose in the medium. How would the unknown sugar affect the lac operon?\n\nA. It will induce the lac operon.\n\nB. It will have no effect on the lac operon.\n\nC. It will enable its conversion to lactose which will then induce the lac operon.\n\nD. It may or may not induce the lac operon depending on whether the repressor is being produced or not."
+    },
+    {
+     "day": 92,
+     "number": 45,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "The image below shows the DNA fingerprinting evidence obtained from a crime scene by the forensic department.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-45-fig1.png\n\nWho is most likely guilty of the crime?\n\nA. Suspect 1\n\nB. Suspect 2\n\nC. Suspect 3\n\nD. (The DNA fingerprint of the criminal is not there.)"
+    },
+    {
+     "day": 92,
+     "number": 46,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "How does an anticodon on a tRNA molecule help?\n\nA. It signals the stop of translation.\n\nB. It helps to initiate a 5' -> 3' translation.\n\nC. It ensures accurate reading of the code on the mRNA.\n\nD. It enables translation in the opposite polarity to the mRNA."
+    },
+    {
+     "day": 92,
+     "number": 47,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which one of the images of the replicating fork given below represent the process correctly?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-47-fig1.png"
+    },
+    {
+     "day": 92,
+     "number": 48,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "In the representation of the Central Dogma of Molecular Biology given below, identify P, Q and R.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-48-fig1.png\n\nA. P: ligase; Q: histone; R: polymerase\n\nB. P: translation; Q: mRNA; R: transcription\n\nC. P: splicing; Q: mRNA; R: capping\n\nD. P: transcription; Q: mRNA; R: translation"
+    },
+    {
+     "day": 92,
+     "number": 49,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 49 to 52 based on the information given below.\n\nA new birth control method for men known as RISUG for Reversible Inhibition of Sperm Under Guidance is under testing. The procedure involves injection of a nontoxic polymer inside of the vas deferens. The polymer forms a coating on the inner lining of vas deferens. As sperms pass through, they are chemically disabled by the polymer. Hence, there is ejaculation but the sperms are incapable of fertilising the egg. At any stage if needed, the polymer film can be dissolved and removed using specific injections.\n\nAt which of these points would the polymer be injected?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-49-fig1.png\n\nA. P\n\nB. Q\n\nC. R\n\nD. S"
+    },
+    {
+     "day": 92,
+     "number": 50,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 49 to 52 based on the information given below.\n\nA new birth control method for men known as RISUG for Reversible Inhibition of Sperm Under Guidance is under testing. The procedure involves injection of a nontoxic polymer inside of the vas deferens. The polymer forms a coating on the inner lining of vas deferens. As sperms pass through, they are chemically disabled by the polymer. Hence, there is ejaculation but the sperms are incapable of fertilising the egg. At any stage if needed, the polymer film can be dissolved and removed using specific injections.\n\nWhat effect would the polymer have on the sperms?\n\nA. It may be preventing the sperms from moving ahead.\n\nB. It may be damaging the membrane or the tail of the sperms.\n\nC. It may be reversing the direction of movement of the sperms.\n\nD. It may be controlling the frequency at which sperms are released."
+    },
+    {
+     "day": 92,
+     "number": 51,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 49 to 52 based on the information given below.\n\nA new birth control method for men known as RISUG for Reversible Inhibition of Sperm Under Guidance is under testing. The procedure involves injection of a nontoxic polymer inside of the vas deferens. The polymer forms a coating on the inner lining of vas deferens. As sperms pass through, they are chemically disabled by the polymer. Hence, there is ejaculation but the sperms are incapable of fertilising the egg. At any stage if needed, the polymer film can be dissolved and removed using specific injections.\n\nIn another birth control method vasectomy, a small part of the vas deferens is removed or tied up. What advantage does RISUG give over vasectomy?\n\nA. It can be performed on males of any age.\n\nB. It does not involve the female partner of the male.\n\nC. It is being tested currently and hence more reliable.\n\nD. It allows the male to go back to the fertile state whenever needed."
+    },
+    {
+     "day": 92,
+     "number": 52,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 49 to 52 based on the information given below.\n\nA new birth control method for men known as RISUG for Reversible Inhibition of Sperm Under Guidance is under testing. The procedure involves injection of a nontoxic polymer inside of the vas deferens. The polymer forms a coating on the inner lining of vas deferens. As sperms pass through, they are chemically disabled by the polymer. Hence, there is ejaculation but the sperms are incapable of fertilising the egg. At any stage if needed, the polymer film can be dissolved and removed using specific injections.\n\nIn one of the trials that was being conducted to check the effectiveness of the method, one of the conditions was for males to have had two children in the past. What could be the reason for having such a condition?\n\nA. to ensure that they could not produce more children in future\n\nB. to ensure that the procedure didn’t have any side effects on their children\n\nC. to ensure that the males were fertile and their partners had conceived in the past\n\nD. to ensure that they were educated enough to understand how the method worked"
+    },
+    {
+     "day": 92,
+     "number": 53,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 53 to 55 based on the information given below.\n\nA student researching on an artificial crop improvement project in wheat growing in a certain field saw that wheat plants were covered with bags made up of butter paper.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-53-fig1.png\n\nWhat is the purpose of covering these plants with butter paper bags?\n\nA. to reduce transpiration\n\nB. to reduce photosynthesis\n\nC. to hide the identity of the plants\n\nD. to prevent unwanted pollination"
+    },
+    {
+     "day": 92,
+     "number": 54,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 53 to 55 based on the information given below.\n\nA student researching on an artificial crop improvement project in wheat growing in a certain field saw that wheat plants were covered with bags made up of butter paper.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-54-fig1.png\n\nA process called emasculation is carried out before bagging. In which of these cases can the process of emasculation be avoided?\n\nA. when the flowers are very large\n\nB. when the flowers are very small\n\nC. when the flowers are pistillate\n\nD. when the flowers are staminate"
+    },
+    {
+     "day": 92,
+     "number": 55,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Case: Answer questions 53 to 55 based on the information given below.\n\nA student researching on an artificial crop improvement project in wheat growing in a certain field saw that wheat plants were covered with bags made up of butter paper.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-55-fig1.png\n\nWhich of the following is NOT a desired outcome of such crop improvement techniques?\n\nA. to create disease-free varieties\n\nB. to create high-yielding varieties\n\nC. to conserve desired characters\n\nD. to increase female flowers"
+    },
+    {
+     "day": 92,
+     "number": 56,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Which among the following statements about the exons is TRUE?\n\nA. They are stop codons.\n\nB. They are start codons.\n\nC. They are coding sequences.\n\nD. They are intervening sequences."
+    },
+    {
+     "day": 92,
+     "number": 57,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "It is found that 99.9 percent of the base sequences in humans are identical.\n\nGiven below are number of base pairs that match with a sample from a human male individual. Which of them is definitely from a different individual?'\n\nA. $3 * 10^9$\n\nB. $3 * 10^6$\n\nC. $3 * 10^3$\n\nD. $3 * 10^8$"
+    },
+    {
+     "day": 92,
+     "number": 58,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "hnRNA is converted to mRNA after which of the following in transcription?\n\nA. initiation\n\nB. capping\n\nC. splicing\n\nD. tailing"
+    },
+    {
+     "day": 92,
+     "number": 59,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Consider a cross where some offsprings in a generation have genotype ppqqrr.\n\nWhich of these CAN be a genotype of either parent?\n\nA. PPQQRR\n\nB. PPQqRr\n\nC. PpQqRr\n\nD. PpQQRr"
+    },
+    {
+     "day": 92,
+     "number": 60,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 1)",
+     "problem": "Shown here is a representation of the male reproductive system.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-92-60-fig1.png\n\nOne of its important parts is missing. Which one?\n\nA. urinary bladder\n\nB. seminal vesicles\n\nC. prostrate gland\n\nD. vas deferens"
+    },
+    {
+     "day": 93,
+     "number": 1,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Malaria, caused by Plasmodium is often characterised by high fever recurring every three to four days. Explain why this happens."
+    },
+    {
+     "day": 93,
+     "number": 2,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Rural energy shortage has been largely mitigated by biogas plants.\n\n(a) What is the primary flammable gas present in biogas?\n\n(b) Why is cattle dung used to produce biogas?\n\nOR\n\nNicotine stimulates the adrenal gland and increases blood pressure and heart rate.\n\n(a) Despite higher heart rate leading to faster pumping of the blood, why would a smoker show oxygen deficiency in the body?\n\n(b) Why does a chronic smoker experience withdrawal symptoms if he abruptly discontinues smoking?"
+    },
+    {
+     "day": 93,
+     "number": 3,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "The population growth can be exponential (unimpeded) or logistic (competitive). These growth curves can be represented by the graphs as shown below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-3-fig1.png\n\n(a) Define carrying capacity.\n\n(b) What limits the growth of organisms as seen in the graphs above?"
+    },
+    {
+     "day": 93,
+     "number": 4,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "While studying the human population data of a particular geographical area it was noticed that the area has an age pyramid as shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-4-fig1.png\n\n(a) What kind of natality and mortality rate of the pre-reproductive population contributes the kind of shorter base of the age pyramid as shown above?\n\n(b) Why do we usually have an age pyramid with a broader base?"
+    },
+    {
+     "day": 93,
+     "number": 5,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "For an individual 'X' with a history of lung cancer in the parents, doctors advised certain genetic testing processes that help in detecting the inheritance of mutations.\n\n(a) Malignant tumours spread rapidly and avoid detection. α-interferon is a biological response modifier and can target specific disease causing mechanisms.\n\nHow does α-interferon help in the treatment of malignant tumours?\n\n(b) For a cancer caused by inheritance of genetic mutations, how will the malignancy spread internally?"
+    },
+    {
+     "day": 93,
+     "number": 6,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Eicchornia crassipes (commonly known as water hyacinth) is an aquatic plant, native to the Amazon basin. It was introduced to the water bodies of India and other South-East Asian countries for industrial use of its fibres in making bags and footwear, as a substrate for biogas production and for its ability of uptake of heavy metals from the water bodies.\n\nHowever, Eicchornia has been named as the 'terror of bengal' due to its prolific, invasive growth.\n\n(a) How does the growth of water hyacinth affect the growth of other native species?\n\n(b) There are a host of algae and fungi that form lichens in freshwater lakes. What would be the fate of freshwater snails that feed on such lichens if the algae and fungi are destroyed by growth of water hyacinth? Mention the scientific term used to denote such threats to biodiversity.\n\nOR\n\nConservation of biodiversity is vital to maintain the balance in ecosystem.\n\n(a) Mention ONE condition when ex-situ conservation is a more viable process to conserve a species.\n\n(b) What are the TWO most important parameters that help in naming an area as a biodiversity hotspot?"
+    },
+    {
+     "day": 93,
+     "number": 7,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "A pest control program needed to be developed for the Sunderbans mangrove ecosystem and biocontrol methods were being explored.\n\n(a) Why would biocontrol methods be the best method for a pest control program in a biome like Sunderbans?\n\n(b) What is the difference in the action of a biocontrol agents as against the action of chemical pesticides?\n\n(c) Mention any two points of vital information about the pests that the designers of the pest control program need to be aware of?\n\nOR\n\nLymphocytes are an integral part of our immune system and help in the humoral and cell-mediated immune response process.\n\n(a) Specify the type of lymphocytes that mediate humoral immune response and the ones that mediate cell-mediated immunity.\n\n(b) What is the chemical nature of antibodies?\n\n(c) How is an organ rejected by the body due to 'unmatched' transplant?"
+    },
+    {
+     "day": 93,
+     "number": 8,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "The image below represents the replication of a retrovirus.\n\nIn the image, steps 1- 5 depict different stages in the invasion of the retrovirus into the host cell and steps 6 - 9 show the invasion of the host DNA and the processes resulting out of it.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-8-fig1.png\n\n(a) Why does the retrovirus need to use reverse transcriptase to infect the host genome?\n\n(b) What is the significance of step 7 and 8 (after the viral genome enters the host nucleus) as shown in the diagram?"
+    },
+    {
+     "day": 93,
+     "number": 9,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Diversity is seen in the living world at various levels. The distribution of biodiversity shows specific patterns that account for the species richness or paucity across the globe.\n\n(a) Explain, with reasons, how species diversity changes with changing latitudes.\n\n(b) The graph below represents species-area relationship. What does such a graph signify?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-9-fig1.png"
+    },
+    {
+     "day": 93,
+     "number": 10,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "In recombinant DNA technology, the endonuclease cuts the DNA into fragments.\n\n(a) Where does a restriction endonuclease cut the DNA strand?\n\n(b) How is the restriction endonuclease able to cut the DNA strand as mentioned in (a)?\n\n(c) DNA fragments formed by the action of endonuclease can be separated by gel electrophoresis. What is the principle on which gel electrophoresis works?"
+    },
+    {
+     "day": 93,
+     "number": 11,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Polymerase Chain Reaction (PCR) is often used to detect the presence of pathogens like bacteria and viruses, even though they may be in low concentration.\n\n(a) What is the technique that allows PCR to detect low concentrations of pathogens?\n\n(b) The image below shows steps involved in a PCR. Step 1 is denaturation, step 2 annealing and step 3 extension. During a PCR, if step 2 is bypassed, what would be the implication on the process?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-11-fig1.png"
+    },
+    {
+     "day": 93,
+     "number": 12,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Populations of organisms respond differently to the abiotic factors of the environment. Organisms that are able to maintain physiological homeostasis ensuring constant body temperature are called regulators while others that cannot, are termed as conformers.\n\nCrocodiles are often seen basking in the sun more during certain periods of the year.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-12-fig1.png\n\n(a) Identify, with a reason, if the species described above is an environmental conformer or regulator.\n\n(b) Crocodiles are usually sluggish and show minimum movement. How does such behaviour aid in conservation of body heat in a crocodile?\n\n(c) If the geographical location of a population of crocodiles was to receive harsh winter conditions, what could be TWO most viable survival methods for the animals?"
+    },
+    {
+     "day": 93,
+     "number": 13,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Consider the information given below to answer the questions that follow:\n\nWhen scientists look at improving food production and crop value, they have looked at the possibility of using arid conditions for increasing available farmlands.\n\nPlants growing in low water content areas can have three modes of adaptation:\n\n- drought escape: where the plants complete the life cycle before the dry season comes in\n\n- drought avoidance: where the plants naturally have adaptations like reduced leaves, lower stomatal presence to reduce water loss\n\n- drought tolerance: where the plants inherently have low water requirement and can grow in dry conditions\n\nWhen any of these is genetically incorporated in a plant that otherwise grows in moderate water availability, it may impact physiological processes like mobilisation and storage of minerals, maturation of flowers and fruits etc.\n\nThe National Academies Press published a report titled Transgenic Plants and World Agriculture (2000). In the chapter named Examples of GM crops that can benefit World Agriculture, the report speaks about techniques for developing pest resistance in GM crops and its advantages.\n\n\"There is clearly a benefit to farmers if transgenic plants are developed that are resistant to a specific pest. For example, papaya-ringspot-virus-resistant papaya has been commercialised and grown in Hawaii since 1996. (Gonsalves 1998).\n\nDevelopments resulting in commercially produced varieties in countries such as the United States and Canada have centered on increasing shelf life of fruits and vegetables, conferring resistance to insect pests or viruses, and producing tolerance to specific herbicides.While these traits have had benefits for farmers, it has been difficult for the consumers to see any benefit other than, in limited cases, a decreased price owing to reduced cost and increased ease of production (Nelson et al. 1999; Falck-Zepeda et al. 1999).\n\nA possible exception is the development of GM technology that delays ripening of fruit and vegetables, thus allowing an increased length of storage.\"\n\nRef: https://www.nap.edu/read/9889/chapter/5\n\nBt cotton is known to be a pest resistant GM crop. How does Bt cotton get its insect resistance?"
+    },
+    {
+     "day": 93,
+     "number": 14,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Consider the information given below to answer the questions that follow:\n\nWhen scientists look at improving food production and crop value, they have looked at the possibility of using arid conditions for increasing available farmlands.\n\nPlants growing in low water content areas can have three modes of adaptation:\n\n- drought escape: where the plants complete the life cycle before the dry season comes in\n\n- drought avoidance: where the plants naturally have adaptations like reduced leaves, lower stomatal presence to reduce water loss\n\n- drought tolerance: where the plants inherently have low water requirement and can grow in dry conditions\n\nWhen any of these is genetically incorporated in a plant that otherwise grows in moderate water availability, it may impact physiological processes like mobilisation and storage of minerals, maturation of flowers and fruits etc.\n\nThe National Academies Press published a report titled Transgenic Plants and World Agriculture (2000). In the chapter named Examples of GM crops that can benefit World Agriculture, the report speaks about techniques for developing pest resistance in GM crops and its advantages.\n\n\"There is clearly a benefit to farmers if transgenic plants are developed that are resistant to a specific pest. For example, papaya-ringspot-virus-resistant papaya has been commercialised and grown in Hawaii since 1996. (Gonsalves 1998).\n\nDevelopments resulting in commercially produced varieties in countries such as the United States and Canada have centered on increasing shelf life of fruits and vegetables, conferring resistance to insect pests or viruses, and producing tolerance to specific herbicides.While these traits have had benefits for farmers, it has been difficult for the consumers to see any benefit other than, in limited cases, a decreased price owing to reduced cost and increased ease of production (Nelson et al. 1999; Falck-Zepeda et al. 1999).\n\nA possible exception is the development of GM technology that delays ripening of fruit and vegetables, thus allowing an increased length of storage.\"\n\nRef: https://www.nap.edu/read/9889/chapter/5\n\nOne advantage of incorporating pest resistance in GM crops is, obviously, that it helps in pest control. Traditionally, chemical pesticides have been used as pest control methods in agricultural farmlands.\n\n(a) What is the environmental advantage of developing GM crops with pest resistance?\n\n(b) Name and explain the cellular defense mechanism that has been used to develop such pest resistance against specific nematodes."
+    },
+    {
+     "day": 93,
+     "number": 15,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Consider the information given below to answer the questions that follow:\n\nWhen scientists look at improving food production and crop value, they have looked at the possibility of using arid conditions for increasing available farmlands.\n\nPlants growing in low water content areas can have three modes of adaptation:\n\n- drought escape: where the plants complete the life cycle before the dry season comes in\n\n- drought avoidance: where the plants naturally have adaptations like reduced leaves, lower stomatal presence to reduce water loss\n\n- drought tolerance: where the plants inherently have low water requirement and can grow in dry conditions\n\nWhen any of these is genetically incorporated in a plant that otherwise grows in moderate water availability, it may impact physiological processes like mobilisation and storage of minerals, maturation of flowers and fruits etc.\n\nThe National Academies Press published a report titled Transgenic Plants and World Agriculture (2000). In the chapter named Examples of GM crops that can benefit World Agriculture, the report speaks about techniques for developing pest resistance in GM crops and its advantages.\n\n\"There is clearly a benefit to farmers if transgenic plants are developed that are resistant to a specific pest. For example, papaya-ringspot-virus-resistant papaya has been commercialised and grown in Hawaii since 1996. (Gonsalves 1998).\n\nDevelopments resulting in commercially produced varieties in countries such as the United States and Canada have centered on increasing shelf life of fruits and vegetables, conferring resistance to insect pests or viruses, and producing tolerance to specific herbicides.While these traits have had benefits for farmers, it has been difficult for the consumers to see any benefit other than, in limited cases, a decreased price owing to reduced cost and increased ease of production (Nelson et al. 1999; Falck-Zepeda et al. 1999).\n\nA possible exception is the development of GM technology that delays ripening of fruit and vegetables, thus allowing an increased length of storage.\"\n\nRef: https://www.nap.edu/read/9889/chapter/5\n\nFor a fruit plant naturally growing in moderate water availability, GM techniques can help in incorporating drought escape characteristics. This will reduce their life cycle duration and can have adverse impacts. State ONE such possible impact on the commercial value of the fruit."
+    },
+    {
+     "day": 93,
+     "number": 16,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Answer the following questions in relation to the diagram and information on the pBR322 plasmid:\n\nThe ability of plasmids and bacteriophages to replicate inside a bacterial cell, independent of the chromosomal DNA control is used in the technique of cloning vectors.\n\nE.coli cloning vector pBR322 has restriction sites, site of origin and antibiotic resistant genes that make it perfect as a cloning vehicle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-16-fig1.png\n\nThe sequences amp marker and tet marker are the selectable markers in the plasmid and help in transformation and can help in differentiating the non-recombinants from the transformants. This is done using 'chromogenic substrates'.\n\n(a) What is the chemical basis on which the chromogenic substance act?\n\n(b) Explain how the substrates help in the differentiation process.\n\n(c) Why are such chromogenic substrates advantageous in the separation of non-recombinants and transformants?"
+    },
+    {
+     "day": 93,
+     "number": 17,
+     "paper_label": "Additional Practice Questions 2021-22 (Term 2)",
+     "problem": "Answer the following questions in relation to the diagram and information on the pBR322 plasmid:\n\nThe ability of plasmids and bacteriophages to replicate inside a bacterial cell, independent of the chromosomal DNA control is used in the technique of cloning vectors.\n\nE.coli cloning vector pBR322 has restriction sites, site of origin and antibiotic resistant genes that make it perfect as a cloning vehicle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2022-93-17-fig1.png\n\nMention any TWO characteristics that are important for a cloning vector."
+    },
+    {
      "day": 161,
      "number": 1,
      "paper_label": "Compartment, Set 57/6/1",
@@ -2623,6 +3085,204 @@
      "number": 33,
      "paper_label": "Sample Question Paper 2022-23",
      "problem": "Oil spill is a major environmental issue. It has been found that different strains of \\textit{Pseudomonas} bacteria have genes to break down the four major groups of hydrocarbons in oil. Trials are underway to use different biotechnological tools to incorporate these genes and create a genetically engineered strain of \\textit{Pseudomonas} - a ‘super-bug’, to break down the four major groups of hydrocarbons in oil. Such bacteria might be sprayed onto surfaces polluted with oil to clean thin films of oil.\n\n(a) List two advantages of using bacteria for such biotechnological studies?\n\n(b) For amplification of the gene of interest PCR was carried out. The PCR was run with the help of polymerase which was functional only at a very low temperature. How will this impact the efficiency of the PCR? Justify.\n\n(c) If such bacteria are sprayed on water bodies with oil spills, how will this have a positive or negative effect on the environment? Discuss.\n\nOR\n\nInsects in the Lepidopteran group lay eggs on maize crops. The larvae on hatching feed on maize leaf and tender cob. In order to arrest the spread of three such Lepidopteran pests, Bt maize crops were introduced in an experimental field.\n\nA study was carried out to see which of the three species of lepidopteran pests was most susceptible to Bt genes and its product.\n\nThe lepidopteran pests were allowed to feed on the same Bt-maize crops grown on 5 fields (A-E).\n\nThe graph below shows the leaf area damaged by these three pests after feeding on maize leaves for five days.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-90-33-fig1.png\n\nInsect gut pH was recorded as 10, 8 and 6 respectively for Species I, II and III respectively.\n\n(a) Evaluate the efficacy of the Bt crop on the feeding habits of the three species of stem borer and suggest which species is least susceptible to Bt toxin.\n\n(b) Which species is most susceptible to Bt-maize, explain why?\n\n(c) Using the given information, suggest why similar effect was not seen in the three insect species?"
+    },
+    {
+     "day": 92,
+     "number": 1,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Birth control tablets in females, popularly referred to as pills, prevent pregnancy by [ ... ].\n\nA. delaying menstruation\n\nB. inhibiting ovulation and implantation\n\nC. suppressing sperm motility and fertility\n\nD. blocking the entry of sperms during coitus"
+    },
+    {
+     "day": 92,
+     "number": 2,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Which of the following statements is/are correct about ZIFT and GIFT as methods of helping conception in cases of infertility?\n\nP) ZIFT can help where the female is unable to form a viable ovum.\n\nQ) ZIFT uses methods of in vitro fertilisation.\n\nR) GIFT involves the injection of one's own ovum into the body.\n\nS) GIFT uses in vivo fertilisation method.\n\nA. only P\n\nB. only P and R\n\nC. only Q, R and S\n\nD. all - P, Q, R and S"
+    },
+    {
+     "day": 92,
+     "number": 3,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "A DNA sequence consisted of 20% adenine nucleotides.\n\nWhat would be the percentage of cytosine nucleotides in the same DNA sequence?\n\nA. 20%\n\nB. 30%\n\nC. 60%\n\nD. 80%"
+    },
+    {
+     "day": 92,
+     "number": 4,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Comparative anatomy and morphology studies deepened the understanding of evolution. The presence of analogous and homologous structures provides important evidence in the favour of evolution.\n\nWhich of the following is/are examples of HOMOLOGOUS structures found in plants?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-4-fig1.png\n\nA. only Q\n\nB. only R\n\nC. only P and Q\n\nD. only Q and R"
+    },
+    {
+     "day": 92,
+     "number": 5,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In certain diseased conditions such as pneumonia, the fingernails of an individual turn blue.\n\nWhat could be the reason for this?\n\nA. blood does not reach fingernails due to an increase in fat content around the fingernails\n\nB. nails become cold due to a decrease in fat content around the fingernails\n\nC. reduced levels of oxygen in the blood\n\nD. increase in oxygen levels in the blood"
+    },
+    {
+     "day": 92,
+     "number": 6,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In which of the following diseases is/are the parasites transmitted to a healthy individual through the bite of a female mosquito?\n\nP) malaria\n\nQ) ascariasis\n\nR) filariasis\n\nA. only P\n\nB. only P and Q\n\nC. only P and R\n\nD. all - P, Q and R"
+    },
+    {
+     "day": 92,
+     "number": 7,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "A substrate is the surface on which an organism lives or survives on.\n\nWhich of the following acts as the substrate that provides energy in a detritus food chain?\n\nA. sunlight\n\nB. green plants\n\nC. decomposers\n\nD. dead organic matter"
+    },
+    {
+     "day": 92,
+     "number": 8,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Given below are two statements about polymerase chain reactions.\n\nP) It mimics DNA replication that happens in a cell.\n\nQ) It cannot be used to amplify RNA molecules.\n\nWhich of these is/are TRUE?\n\nA. only P\n\nB. only Q\n\nC. both P and Q\n\nD. neither P nor Q"
+    },
+    {
+     "day": 92,
+     "number": 9,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Given below is a food web representative of the Arctic region.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-9-fig1.png\n\nIncreasing temperatures have been causing changes in the ocean ecosystem. These changes have caused the population of Arctic cod to decline rapidly.\n\nWhich of the following statement/s is/are most likely to be TRUE based on this information?\n\nP) The population of arctic birds will increase.\n\nQ) The ringed seal will slowly become extinct.\n\nR) The harbour seal will be dependent on capelins alone.\n\nA. only P\n\nB. only R\n\nC. only Q and R\n\nD. all - P, Q and R"
+    },
+    {
+     "day": 92,
+     "number": 10,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In which of the following is competition MOST LIKELY to occur?\n\nP) related species in the same environment\n\nQ) related species in different environments\n\nR) unrelated species in the same environment\n\nS) unrelated species in different environments\n\nA. only P and Q\n\nB. only P and R\n\nC. only Q and S\n\nD. only P, Q and R"
+    },
+    {
+     "day": 92,
+     "number": 11,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Which of the following is most likely to be true about the percentage of energy received by a horse and a crow from the producers in different food chains?\n\n$$\\begin{array}{|l|l|l|}\\hline & \\text{Horse} & \\text{Crow} \\\\ \\hline \\text{P} & \\text{always the same} & \\text{always the same} \\\\ \\hline \\text{Q} & \\text{always the same} & \\text{can be different} \\\\ \\hline \\text{R} & \\text{can be different} & \\text{always the same} \\\\ \\hline \\text{S} & \\text{can be different} & \\text{can be different} \\\\ \\hline \\end{array}$$\n\nA. P\n\nB. Q\n\nC. R\n\nD. S"
+    },
+    {
+     "day": 92,
+     "number": 12,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "A stable community is usually resistant to invasion by alien species.\n\nWhich of the following would NOT be affected in a stable community due to this resistance?\n\nA. species richness\n\nB. productivity\n\nC. co-extinction\n\nD. total biomass"
+    },
+    {
+     "day": 92,
+     "number": 13,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\nA. Both A and R are true and R is the correct explanation of A.\n\nB. Both A and R are true and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is False but R is true.\n\nAssertion (A): Apomixis and parthenocarpy are both asexual modes of reproduction.\n\nReason (R): Seeds are not produced in both apomixis and parthenocarpy."
+    },
+    {
+     "day": 92,
+     "number": 14,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\nA. Both A and R are true and R is the correct explanation of A.\n\nB. Both A and R are true and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is False but R is true.\n\nAssertion (A): A colour-blind father will always have a colour-blind son.\n\nReason (R): Genes causing colour blindness are passed through a sex chromosome."
+    },
+    {
+     "day": 92,
+     "number": 15,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\nA. Both A and R are true and R is the correct explanation of A.\n\nB. Both A and R are true and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is False but R is true.\n\nAssertion (A): Gene therapy is a method of treating a disorder but cannot cure it.\n\nReason (R): Cells are drawn from a patient and the functional gene is introduced into these cells and transferred back to the patient."
+    },
+    {
+     "day": 92,
+     "number": 16,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\nA. Both A and R are true and R is the correct explanation of A.\n\nB. Both A and R are true and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is False but R is true.\n\nAssertion (A): In the absence of a predator, the prey population growth will always be exponential.\n\nReason (R): Exponential growth is when the resources and the environment allow an organism to realise fully its innate potential to grow in numbers."
+    },
+    {
+     "day": 92,
+     "number": 17,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Given below is the karyotype of an individual.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-17-fig1.png\n\n(a) What are the characteristic reproductive and physical features of such an individual?\n\n(b) What is the category of such disorders called? How is it caused?"
+    },
+    {
+     "day": 92,
+     "number": 18,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Nidhi performed gel electrophoresis after treating one vector with restriction enzymes. She added one mixture in well Q and another mixture in well R. Given below is an image of the results.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-18-fig1.png\n\n(a) What can be concluded about the mixtures loaded in wells P and Q?\n\n(b) What is the likely reason that the fragments in wells Q and R are different?"
+    },
+    {
+     "day": 92,
+     "number": 19,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In a patient, a mass of cells removed from the liver was found to be producing large amounts of the enzyme pepsin. In the same patient, a tumor was found in the stomach.\n\n(a) What property of a tumor can be identified based on the statements above? Give a reason to support your answer.\n\n(b) What are tumors exhibiting the property identified in (a) called?\n\n(c) How will the tumors identified in (b) affect liver cells?"
+    },
+    {
+     "day": 92,
+     "number": 20,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "As reported by numerous medical sources, Reema Sandhu, is an account manager, lives in Bracknell, Berkshire, with husband and young son. She was diagnosed with multiple sclerosis in November 2015 after burning her face on a lamp. Multiple sclerosis is the most common demyelinating disease in which the insulating covers of nerve cells in the brain and spinal cord are damaged. This damage disrupts the ability of parts of the nervous system to transmit signals. As per reports, she regained much of her brain function including her vision through stem cell therapy.\n\n(a) Which part of Reema's body could these stem cells have been sourced from?\n\n(b) Why would stem cell therapy have helped Reema?"
+    },
+    {
+     "day": 92,
+     "number": 21,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Biomass is expressed in terms of dry weight and / or fresh weight.\n\nWhich of the weights is more accurate as a unit of standing crop? Justify your answer with a reason.\n\nOR\n\nMarshy areas often consist of hard outer coverings as detritus that are remains of organisms such as crabs.\n\nState TWO reasons why decomposition would be limited in such areas."
+    },
+    {
+     "day": 92,
+     "number": 22,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "(a) Explain why non-occurrence of menstrual cycle could be indicative of pregnancy.\n\n(b) The menstrual cycle can be divided into 4 phases: menstrual phase, follicular phase, ovulation phase, luteal phase. During the follicular phase, hormones like FSH and LH are released in good amounts. State TWO events that are triggered by LH."
+    },
+    {
+     "day": 92,
+     "number": 23,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Outbreeding helps in the maintenance of an organism's ability to survive and perpetuate its genetic material. This is termed as biological fitness.\n\n(a) What is the term used to signify reduction of such biological fitness?\n\n(b) Explain one method of outbreeding devised by plants that requires a chemical intervention by the reproductive apparatus of a plant."
+    },
+    {
+     "day": 92,
+     "number": 24,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Hershey and Chase performed several experiments to find the chemical nature of the genetic material that is present in all organisms. The graph below shows the results of one such experiment. It tracks the amount of $^{32}\\mathrm{P}$ and $^{35}\\mathrm{S}$ found in the supernatant after the bacterial cell suspension was agitated in a blender.\n\nThe Y-axis represents the percentage of radioactivity from $^{32}\\mathrm{P}$ and $^{35}\\mathrm{S}$ each as compared to all radioactivity detected in the supernatant.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-24-fig1.png\n\n[Source: Hershey A.D., Chase M. Independent functions of viral protein and nucleic acid in growth of bacteriophage. J Gen Physiol. 1952 May;36(1):39-56.]\n\n(a) What did Hershey and Chase want to verify using this experiment?\n\n(b) What do curves X and Y represent? Give a reason to support your answer."
+    },
+    {
+     "day": 92,
+     "number": 25,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In a population of 1000 individuals, 25% of individuals show the phenotype for sickle cell anaemia (genotype - ss).\n\n(a) Assuming the population meets Hardy-Weinberg equilibrium, how many individuals would be carriers of the sickle cell allele but will not show the sickle cell phenotype?\n\n(b) Can the Hardy-Weinberg principle be used to predict the frequency of the presence of the sickle cell allele in a sperm cell? Why or why not?"
+    },
+    {
+     "day": 92,
+     "number": 26,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "AIDS is a disease caused by the Human Immunodeficiency Virus (HIV) and, over time, this causes an individual to become immuno-deficient. The virus attaches itself to an animal cell where the viral genome replicates and produces more virus particles.\n\n(a) Drugs that exist to treat AIDS are only partially effective. What process, after a virus has infected an animal cell, are these drugs most likely to target? Give a reason to support your answer.\n\n(b) Why is the integration of the viral genome with the host genome important for the virus to form new virus particles?\n\n(c) ELISA is a test commonly used in the detection of an HIV infection. State one situation in which a false negative result can be obtained.\n\nOR\n\nThe primary effluent in the treatment of sewage is sent to tanks for secondary treatment in the presence of aerobic bacteria.\n\n(a) How would the BOD of the effluent be affected if anaerobic bacteria are used for secondary treatment?\n\n(b) Name one condition that should be maintained in a sludge digester where biogas is produced.\n\n(c) The slurry formed after biogas production is recommended as manure for plants. Which nutrients will the slurry be rich in and why?"
+    },
+    {
+     "day": 92,
+     "number": 27,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Given below is the step-by-step process in the formation of yoghurt (curd) in a bioreactor.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-27-fig1.png\n\n(a) Why does the pH start decreasing a while after the mixture is incubated at 37-44 °C?\n\n(b) From the flowchart, identify two systems that the bioreactor would have. Give a reason to support your answer."
+    },
+    {
+     "day": 92,
+     "number": 28,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Latitudinal gradients have an impact on species diversity. While species diversity is highest at the tropics and lowest at the poles, loss of biodiversity also is highest in the tropics and lowest at the poles.\n\n(a) Mention ONE possible reason for the low species diversity at the poles.\n\n(b) Mention ONE possible reason for loss of biodiversity being higher in the tropics.\n\n(c) How have humans used temperature conditions to conserve biodiversity in ex situ conditions?"
+    },
+    {
+     "day": 92,
+     "number": 29,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In maize, the trait for the purple kernel (P) is dominant over the yellow kernel (p). A plant with purple kernels is crossed with another plant with yellow kernels and produces 2 offspring with purple kernels and 2 offspring with yellow kernels.\n\n(a) What is the genotype of the parental maize plants?\n\n(b) Draw a Punnett square to depict the cross between the two offspring with purple kernels.\n\n(c) Identify the genotypic and phenotypic ratios obtained from the cross in (b).\n\nOR\n\n(c) Describe a method that can definitely help with the identification of an unknown genotype of a plant with purple kernels."
+    },
+    {
+     "day": 92,
+     "number": 30,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "In the late 18th century, smallpox was a widely spreading disease causing the death of several affected individuals in Britain. Edward Jenner, who pioneered the concept of vaccination, inoculated matter from the cowpox lesions of a dairymaid into an 8-year-old boy. Post-inoculation, the boy developed a mild fever, loss of appetite and discomfort but was better after a few days. Next, he was inoculated with matter from a smallpox lesion and he did not develop any disease.\n\n(a) What form of immunity, now known, did Edward Jenner provide the boy with? Give a reason to support your answer.\n\n(b) Describe the form/s of immunity that is provided when an individual is vaccinated/immunised? Use an appropriate example/s to justify your answer.\n\nOR\n\n(b) Which form of immunization does not generate a memory response? Give a reason to support your answer."
+    },
+    {
+     "day": 92,
+     "number": 31,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Papaya is a widely cultivated crop in several regions. However, its production was limited by papaya ringspot disease which is caused by the Papaya ringspot virus (PRSV). Papaya plants infected by PRSV show symptoms of yellowing, discolouration of leaves and 'ringspots' on the fruit. PRSV belongs to the genus Potyvirus which has a single-stranded RNA as its genetic material.\n\n(a) Explain the step-by-step process to inhibit the viral RNA from surviving in the papaya plants thus creating disease-resistance varieties of papaya.\n\n(b) Name the biotechnological process described in (a) and give a reason why it is the appropriate process to be used in this case.\n\nOR\n\nGrowth hormone injection treatment is prescribed for children who have been diagnosed with growth hormone (GH) deficiency and other conditions causing short stature and insufficient growth. This hormone is produced by the pituitary gland in humans so the gene for this hormone was isolated from the pituitary gland and introduced into phGH407 vectors for production. However, a problem with this was that the protein so produced was 26 amino acids longer than the active growth hormone (24 amino acids long) and so this method could not be used.\n\n(a) Given that the amino acid sequence of the active growth hormone was known, use a diagram to explain how human growth hormone could be produced outside the body.\n\n(b) The vector consists of a lac gene which codes for the enzyme $\\beta$-galactosidase. Describe how this gene can help with the selection of colonies containing the transgene."
+    },
+    {
+     "day": 92,
+     "number": 32,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Given below is a DNA sequence and the genetic code. Answer the questions based on these, assuming no post-transcriptional or post-translations modifications will take place.\n\n- TACATGCCGTACTGTACC -\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-32-fig1.png\n\n(a) Write the nucleotide sequence that will be obtained on transcription of this DNA sequence.\n\n(b) Will translation of this sequence take place? Give a reason to support your answer.\n\n(c) What is the amino acid sequence that will be formed? Identify the sequence of the first tRNA.\n\n(d) If the first guanine base in the DNA sequence gets replaced by thymine, how will the amino acid sequence change?\n\n(e) Name and describe the mutation that occurred in (d).\n\nOR\n\nThe image below shows the DNA profile of four men, a mother and her child.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2023-92-32-fig2.png\n\n(a) Which man is most probably the father of the child? Give a reason to support your answer.\n\n(b) Which technique, commonly used in forensic studies such as paternal testing, is depicted in the image?\n\n(c) What is the basic principle that the technique identified in (b) is based on?\n\n(d) What is the most likely relationship, if any, between men Q and S? Justify your answer."
+    },
+    {
+     "day": 92,
+     "number": 33,
+     "paper_label": "Additional Practice Questions 2022-23",
+     "problem": "Angiosperms such as pea plants undergo double fertilisation. The male gametophyte has a simple structure while the female gametophyte has a much more complex structure with multiple supporting cells in it.\n\n(a) What is/are the product/s of double fertilisation?\n\n(b) If you are given a pea pod, how can you identify the product/s of double fertilisation in it?\n\n(c) How does a structural difference help each gametophyte perform its functions better?\n\nOR\n\nGametogenesis is the process of production of gametes. In males, it is spermatogenesis and in females it is oogenesis. The cells in the germline that undergo meiosis, primary spermatocytes or primary oocytes, are derived from the zygote by a long series of mitosis before the onset of the two meiotic cycles to form the mature gametes. Testosterone is an androgen that plays an important role in the formation and release of sperm from the seminiferous tubules.\n\n(a) What is the count of chromosomes after the first and second meiotic divisions in the formation of sperms? Give a reason to support your answer.\n\n(b) In an individual with low testosterone levels -\n\n(i) which process in spermatogenesis is likely to not happen?\n\n(ii) if the semen sample of such an individual is collected, what is likely to be observed?\n\n(c) What is likely to happen to the polar bodies formed after each meiotic cycle in oogenesis? Give a reason to support your answer."
     }
    ]
   },
@@ -4470,6 +5130,402 @@
      "number": 33,
      "paper_label": "Sample Question Paper 2023-24",
      "problem": "Explain the role of Primary and Secondary Lymphoid organs with the help of suitable examples.\n\nOR\n\nWith the help of a flow chart illustrate how an infected animal cell can survive while viruses are being replicated or released."
+    },
+    {
+     "day": 92,
+     "number": 1,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "During the pollen grain formation, the generative cell divides to give rise to the two male gametes.\n\nWhat is the ploidy of the generative cell?\n\n(a) n\n\n(b) 2n\n\n(c) 3n\n\n(d) 4n"
+    },
+    {
+     "day": 92,
+     "number": 2,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Kiwi is a dioecious species. Which of the following methods can be definitely RULED OUT as a possible mode of pollination in its case?\n\nP) cleistogamous autogamy\n\nQ) chasmogamous autogamy\n\nR) geitonogamy\n\nS) xenogamy\n\n(a) only P and R\n\n(b) only P and Q\n\n(c) only Q and S\n\n(d) only P, Q and R"
+    },
+    {
+     "day": 92,
+     "number": 3,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Arun thinks that identifying the exact mRNA sequence from the protein sequence is difficult.\n\nIs he correct and why?\n\n(a) No, as the genetic code is universal.\n\n(b) Yes, as the genetic code is degenerate.\n\n(c) No, as the mRNA is translated into a protein sequence.\n\n(d) Yes, as the mRNA contains introns which are non-coding sequences."
+    },
+    {
+     "day": 92,
+     "number": 4,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Crickets are insects that follow the XO type of sex determination. Which of the following statements is ALWAYS TRUE about this type of sex determination?\n\n(a) Eggs that have an O chromosome will give rise to a male cricket.\n\n(b) Eggs that have an X chromosome will give rise to a female cricket.\n\n(c) Sperms that have an X chromosome will give rise to a male cricket.\n\n(d) Sperms that have an O chromosome will give rise to a male cricket."
+    },
+    {
+     "day": 92,
+     "number": 5,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Oysters are generally either dark or light in colour. Dark oysters excel in dark environments, while light oysters thrive in bright environments. Intermediate-coloured oysters are disadvantaged, lacking effective camouflage in either setting.\n\nWhich type of natural selection does this phenomenon exemplify?\n\n(a) directional\n\n(b) stabilising\n\n(c) disruptive\n\n(d) (The phenomenon described does not exemplify natural selection.)"
+    },
+    {
+     "day": 92,
+     "number": 6,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "A team of archaeologists found a fossilized skeleton of a human-like creature with a brain capacity of more than 700cc. The structure and its associated findings also show evidence that this creature could use tools for hunting.\n\nWhich stage of human evolution is this creature NOT from?\n\n(a) Homo erectus\n\n(b) Homo habilis\n\n(c) Neanderthal Man\n\n(d) Australopithecines"
+    },
+    {
+     "day": 92,
+     "number": 7,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Which of the following is CORRECT about the movement of DNA on an agarose gel and the reason for it?\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Option} & \\text{Movement across terminals} & \\text{Reason} \\\\ \\hline \\text{P} & \\text{positive to negative} & \\text{charge on histones} \\\\ \\hline \\text{Q} & \\text{negative to positive} & \\text{charge on histones} \\\\ \\hline \\text{R} & \\text{positive to negative} & \\text{charge on DNA} \\\\ \\hline \\text{S} & \\text{negative to positive} & \\text{charge on DNA} \\\\ \\hline \\end{array}$$\n\n(a) P\n\n(b) Q\n\n(c) R\n\n(d) S"
+    },
+    {
+     "day": 92,
+     "number": 8,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "What is the MINIMUM possibility of a dominant trait being expressed in the offspring after a test cross?\n\n(a) 25%\n\n(b) 50%\n\n(c) 75%\n\n(d) 100%"
+    },
+    {
+     "day": 92,
+     "number": 9,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Which process is responsible for increasing the percentage of alcohol in whisky after fermentation?\n\n(a) malting\n\n(b) dilution\n\n(c) distillation\n\n(d) maturation"
+    },
+    {
+     "day": 92,
+     "number": 10,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "What does I in the restriction enzyme named 'Hin S2 I' indicate?\n\n(a) It cuts after the first nucleotide in the restriction site.\n\n(b) It is the first enzyme isolated from strain S2 of the bacterium.\n\n(c) There is definitely more than one enzyme isolated from the same bacterium.\n\n(d) There is only one enzyme that can be used to digest a plasmid from strain S2 for the bacterium."
+    },
+    {
+     "day": 92,
+     "number": 11,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Sumi and Nisha said the following about somatic hybridization in plants.\n\nSumi: Gametes are not required for hybridization.\n\nNisha: The resultant plant that grows after the fusion of the cells is genetically identical to the parent plants.\n\nWho among them is/are CORRECT?\n\n(a) only Sumi\n\n(b) only Nisha\n\n(c) both Sumi and Nisha\n\n(d) neither Sumi nor Nisha"
+    },
+    {
+     "day": 92,
+     "number": 12,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Rupal says that in marine food chains where the pyramid of biomass is inverted, the 10% rule of energy transfer is not applicable.\n\nIs she CORRECT and why?\n\n(a) No, because every level still gets 10% of the energy from the lower level.\n\n(b) Yes, because there are more consumers and so more energy is transferred.\n\n(c) No, because the pyramid of biomass can never be inverted for any food chain.\n\n(d) Yes, because there is lower biomass of producers in these food chains so less energy is transferred."
+    },
+    {
+     "day": 92,
+     "number": 13,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion (A): The coconut endosperm is multinucleate throughout its development.\n\nReason (R): Some endosperms undergo free nuclear division without the formation of distinct cell boundaries."
+    },
+    {
+     "day": 92,
+     "number": 14,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion (A): DNA ligase is not used in PCR.\n\nReason (R): Discontinuous fragments are not formed in the amplification of DNA by PCR."
+    },
+    {
+     "day": 92,
+     "number": 15,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion (A): To promote sustainability while minimizing waste, it is recommended to reuse needles up to two times for the same person.\n\nReason (R): Sterilisation of needles eliminates all pathogens and ensures safety."
+    },
+    {
+     "day": 92,
+     "number": 16,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion (A): Nuclear DNA extracted from a cell is visible to the naked eye but unstained plasmid DNA running in an agarose gel is not.\n\nReason (R): Plasmid DNA is transparent but nuclear DNA is not."
+    },
+    {
+     "day": 92,
+     "number": 17,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Kavya says that the placenta produces relaxin which plays a crucial role during pregnancy.\n\n(a) Is she correct? Justify.\n\n(b) Name TWO other hormones secreted by the placenta during pregnancy"
+    },
+    {
+     "day": 92,
+     "number": 18,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Thalassemia is an autosomal recessive disorder that causes anaemic conditions in an individual. A blood smear from a heterozygous individual shows blood cells that are small, pale and irregularly shaped along with normal RBCs.\n\n(a) State the genotypic and phenotypic ratios of offspring born to a carrier mother and a thalassemic father.\n\n(b) Does the allele for thalassemia exhibit codominance? Justify."
+    },
+    {
+     "day": 92,
+     "number": 19,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Explain any TWO reasons why the treatment of AIDS is only partially effective."
+    },
+    {
+     "day": 92,
+     "number": 20,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Rati wants to grow a variant of the lactobacillus spps. in a bioreactor. Lactobacillus is an anaerobic bacterium commonly used as a starter culture for diary products. Shown below is a bioreactor she had in her laboratory.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-20-fig1.png\n\n(a) Identify ONE component that should definitely NOT be present in the reactor to grow the lactobacillus spps. Justify.\n\n(b) Explain TWO quantities that the sensors in the bioreactor should monitor."
+    },
+    {
+     "day": 92,
+     "number": 21,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Shown below is a food chain.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-21-fig1.png\n\n(a) Millipedes have a hard exoskeleton whose composition is different from that of the leaves. Considering all other conditions to remain the same, which step is likely to be slower between A to B and B to C and why?\n\n(b) What would be the direction of the flow of energy in this food chain?\n\nOR\n\n(a) A coral reef can be regarded as an ecosystem. Mention any TWO reasons why.\n\n(b) The net primary productivity (NPP) of a coral reef is approximately $2000\\ \\mathrm{g\\ C/m^2/year}$ and the gross primary productivity (GPP) is $4000\\ \\mathrm{g\\ C/m^2/year}$.\n\nCalculate the respiration losses (R) of this ecosystem."
+    },
+    {
+     "day": 92,
+     "number": 22,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "A biologist sees the following cells in a cross-section of the seminiferous tubule and its surrounding tissues and counts the number of various kinds of cells.\n\nSpermatozoa, Spermatid, Primary spermatocyte, Secondary spermatocyte, Leydig cells, Sertoli cells, Spermatogonium.\n\nFrom these cells, identify the cells:\n\n(a) that are diploid.\n\n(b) that can produce hormones and their names."
+    },
+    {
+     "day": 92,
+     "number": 23,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "A couple is trying to conceive and start a family.\n\n(a) If the woman's period, which is regular, is scheduled to start on July 19, what was the estimated date of ovulation for the previous cycle?\n\n(b) Name the four important reproductive hormones and state whether their levels will be high or low on the date identified in (a)."
+    },
+    {
+     "day": 92,
+     "number": 24,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "As part of assisted reproductive technologies (ART),\n\n(a) What is the destination for blastomeres with a count of less than 8 cells and more than 8 cells?\n\n(b) What could be the reason behind transferring to the destinations identified in (a)?\n\n(c) What techniques are used to transfer the blastomeres to the destinations identified in (a)?"
+    },
+    {
+     "day": 92,
+     "number": 25,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "(a) State any FOUR phenomena in which the Hardy-Weinberg theorem may not hold true.\n\n(b) A population of 100 individuals has a frequency of allele A of 0.3 and a frequency of allele a of 0.7. The frequency of the heterozygous genotype (Aa) is 0.49. Is this population in Hardy-Weinberg equilibrium? Justify."
+    },
+    {
+     "day": 92,
+     "number": 26,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "State whether each of these statements given below is/are true or false. Justify your answer.\n\n(a) Flocs reduce the pollution in water by increasing its BOD.\n\n(b) Mycorrhiza is a type of parasitic relationship in which only the plants benefit from fungi."
+    },
+    {
+     "day": 92,
+     "number": 27,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Erythropoietin is a glycoprotein hormone that is otherwise naturally produced in the kidney when the body becomes anaemic. However, this does not happen in the case of chronic renal diseases where kidney function is lost. Epoetin alfa is a human erythropoietin produced in cell culture using recombinant DNA technology. The cell culture used is called Namalwa cells, a human cell culture. There are eight exons and seven introns in a single gene that encodes the hormone, whose sequence is known.\n\nExplain the step-by-step process that should be followed for producing human erythropoietin in culture.\n\nOR\n\nToday, many genetic disorders can be detected using a single cell from an embryo. This helps in planning the child's health care in advance, and in some cases even treating the disorder while the baby is still in the womb.\n\n(a) Identify a biotechnological technique that can be used for this purpose. Give a reason to support your answer.\n\n(b) Can the technique identified in (a) be used to detect the presence of RNA viruses? Justify."
+    },
+    {
+     "day": 92,
+     "number": 28,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "In a study comparing two continents - Antarctica and Asia, the species-area relationship was investigated using the following data:\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Parameter} & \\text{Antarctica} & \\text{Asia} \\\\ \\hline \\text{Area} & 14 \\times 10^6\\ \\mathrm{km^2} & 44 \\times 10^6\\ \\mathrm{km^2} \\\\ \\hline \\text{Regression coefficient} & \\text{1} & \\text{1} \\\\ \\hline \\text{Y-intercept} & \\text{5} & \\text{10} \\\\ \\hline \\end{array}$$\n\n(a) Calculate the species richness value for each region.\n\n(b) Based on (a), which continent will have greater biodiversity and why?"
+    },
+    {
+     "day": 92,
+     "number": 29,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Shown below is a cloning vector 'Z' that Kamla wants to use to create a recombinant vector with her gene of interest.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-29-fig1.png\n\nThe vector consists of sites for three restriction enzymes - ScaI, HindIII and EcoRI. Restriction sites for the same enzymes are also present in the gene of interest. There are two 'ori' sequences - one allows it to replicate in Escherichia coli and another allows replication in Zymomonas mobilis. Apart from this, the vector consists of two antibiotic resistance genes - one against tetracycline (tet) and another against chloramphenicol (cml).\n\n(a) What is the advantage of having two 'ori' sequences in the same vector? Give a situation in which this would be particularly useful.\n\nOR\n\nIf the vector was cut using HindIII, what would colonies growing on a medium containing tetracycline DEFINITELY contain?\n\n(b) Suggest which of the three restriction enzymes would be suitable for insertion of the gene of interest. Give TWO advantages of using the enzyme chosen by you.\n\n(c) State ONE disadvantage of using the other two restriction enzymes not chosen in (b)."
+    },
+    {
+     "day": 92,
+     "number": 30,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Predator Y shown in the image below is a type of wild cat that inhabits the forests and preys primarily on prey X which are herbivores. Shown below is data on their respective populations over time.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-30-fig1.png\n\n(a) What is the likely cause for the pattern seen in the prey and predator populations through the years?\n\n(b) Hypothetically, if all the predators of the forests become extinct, what will happen to the vegetation of the forest?\n\n(c) Consider a situation where another similar species of predator immigrates to the forest. What is likely to happen over time and why?\n\nOR\n\nJuglone is a chemical produced naturally in most parts of the black walnut plant. This chemical leaches into the soil when the plant falls. This leads to the death of many plants that grow around the black walnut plant.\n\nIdentify the type of ecological interaction between the black walnut and other plants growing around it. Justify."
+    },
+    {
+     "day": 92,
+     "number": 31,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "A Non-Government Organisation (NGO) aims to increase awareness against STDs.\n\n(a) What could be the ideal target age group for the NGO?\n\n(b) Mention any TWO potential long-term health-related complications of untreated STDs that the NGO should educate the target age group about.\n\n(c) Mention ONE contraceptive method that provides protection against the STD. Justify.\n\n(d) State TWO contraceptive methods that do not protect against STDs that they can educate the group about.\n\nOR\n\nAmey and Lalita are expecting their first child, with Lalita being in her second month of pregnancy with no known complications. Amey's family has a history of cystic fibrosis while Lalita's family has a history of Down's syndrome, leading to a concern that the baby may have one of these conditions.\n\n(a) Suggest and explain a way of testing if their baby is at risk for any genetic disorders.\n\n(b) In case of the presence of one or both of the abnormalities and posing a risk to the mother's health, mention one possible option for them to consider.\n\n(c) Is the process mentioned in (b) safe for Lalita at the current gestational age? Justify.\n\n(d) Under what conditions is the process mentioned in (b) illegal?"
+    },
+    {
+     "day": 92,
+     "number": 32,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "Shown below is a pedigree of an individual X who is suffering from ocular albinism which results in permanent vision loss. Use the pedigree to answer the questions that follow:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-32-fig1.png\n\n(a) Complete the following statement about this disease:\n\nThe trait for the disease is linked to [ ... ] (X-chromosome/Y-chromosome/autosome) and is [ ... ] (dominant/recessive).\n\n(b) Give a reason to support your answer to (a).\n\n(c) Identify the genotypes of individuals P, Q, R and S marked in the pedigree.\n\nOR\n\nShown below is a nucleotide sequence and the genetic code.\n\n5' - ATGCGTAGACTCGTA - 3'\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-92-32-fig2.png\n\n(a) Identify the protein sequence formed by this sequence.\n\n(b) Draw the tRNA molecule for the third codon with its polarity labelled. Give a reason to support the polarity identified.\n\n(b) The first guanine base in the nucleotide sequence changes to cytosine. Identify the type of mutation caused by this change.\n\n(c) Will the mutated sequence form an mRNA and protein? Justify."
+    },
+    {
+     "day": 92,
+     "number": 33,
+     "paper_label": "Additional Practice Questions 2023-24",
+     "problem": "(a) Classify the following scenarios as active/passive immunity and justify your answer.\n\n(i) A fetus receives antibodies from its mother through the placenta.\n\n(ii) A person accidentally gets cut by a blade and later receives a tetanus shot.\n\n(iii) A person receives a blood transfusion from a donor who has been vaccinated against a disease.\n\n(b) Zoya is bitten by an infected Anopheles mosquito in the morning. In the evening, another non-infected Anopheles mosquito bites Zoya and then bites Zaheer immediately. How likely is Zaheer to get malaria? Justify your answer.\n\nOR\n\nA patient is suffering from fatigue, high fever, and weight loss, and has been observing an increasing number and size of lumps in various regions of her body over a very short time.\n\n(a) What could she be suffering from?\n\n(b) Mention FOUR ways in which the disease identified in (a) is caused and FOUR techniques that can be used to diagnose it."
+    },
+    {
+     "day": 93,
+     "number": 1,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The fimbriae help in:\n\na) Collection of ovum\n\nb) Collection of sperm\n\nc) Fertilization of sperm and ovum\n\nd) Maturation of sperm"
+    },
+    {
+     "day": 93,
+     "number": 2,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Study the given diagram and choose the correct option against ‘A’ and‘B’\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-2-fig1.png\n\na) A-Egg apparatus; B-Polar body\n\nb) A-Antipodals; B-Egg apparatus\n\nc) A-Synergids; B- Egg apparatus\n\nd) A-Central cell; B-Antipodals"
+    },
+    {
+     "day": 93,
+     "number": 3,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Which of the following statements about Untranslated regions is/are true?\n\nI. present on rRNA\n\nII. present on mRNA at 3’ position only\n\nIII. present on mRNA at 5’ position only\n\nIV. present on mRNA at both 3’ and 5’position\n\nV. not required in translation process.\n\nVI. required for efficient translation process.\n\na) I only\n\nb) II and V\n\nc) III and VI\n\nd) IV and VI"
+    },
+    {
+     "day": 93,
+     "number": 4,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Which of the following statements regarding sex determination are true?\n\nIn addition to autosomes –\n\nI. Male grass hoppers have one less sex chromosome than females.\n\nII. Male birds have one more sex chromosome than female.\n\nIII. Number of sex chromosomes is equal in male and female birds.\n\nIV. Male grass hoppers have one additional sex chromosome than females.\n\nV. Male and female grass hoppers have the same number of sex chromosomes.\n\na) I and II\n\nb) I and III\n\nc) II and IV\n\nd) III and V"
+    },
+    {
+     "day": 93,
+     "number": 5,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Fossil records show that the size of the black bears in Europe increased during each glacial period. Which of the following graphs represents this case?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-5-fig1.png\n\na) Graph A\n\nb) Graph B\n\nc) Graph C\n\nd) None of the above"
+    },
+    {
+     "day": 93,
+     "number": 6,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The process of evolution of different species in a geographical area starting from a point and radiating to other areas of geography is called –\n\na) Founder effect\n\nb) Adaptive radiation\n\nc) Convergent evolution\n\nd) Saltation"
+    },
+    {
+     "day": 93,
+     "number": 7,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The family tree below shows the inheritance of Duchenne Muscular Dystrophy (DMD) in a family. The pattern of inheritance in DMD is\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-7-fig1.png\n\na) Autosomal Dominant\n\nb) Autosomal Recessive\n\nc) X linked Dominant\n\nd) X linked Recessive"
+    },
+    {
+     "day": 93,
+     "number": 8,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Identify A, B and C in the given diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-8-fig1.png\n\na) A. DNA, B. H1 histone, C. Histone octamer\n\nb) A. Histone octamer, B. DNA, C.H1 histone\n\nc) A. DNA, B. Histone octamer, C. H1 histone\n\nd) A. Histone octamer, B. H1 histone, C. DNA"
+    },
+    {
+     "day": 93,
+     "number": 9,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Introduction of Gambusia fish in a pond checks the growth of:\n\na) water hyacinth\n\nb) anopheles\n\nc) dragonfly\n\nd) house-fly"
+    },
+    {
+     "day": 93,
+     "number": 10,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Restriction enzymes cut the strand of DNA –\n\nI. a little away from the centre of palindrome sites\n\nII. closer to the centre of palindrome sites\n\nIII. between the same two bases on the opposite strands\n\nIV. between the different bases on the same strands\n\nV. and leave single stranded portions at the ends\n\nVI. and do not leave the single stranded portions at the ends\n\na) I, III and VI\n\nb) I, III and V\n\nc) I, IV and VI\n\nd) II, IV and V"
+    },
+    {
+     "day": 93,
+     "number": 11,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Which of the following techniques serves the purpose of early diagnosis of a disease?\n\na) Recombinant DNA Technology, Serum Analysis, ELISA\n\nb) Urine analysis, Serum Analysis, ELISA\n\nc) Recombinant DNA Technology, PCR, ELISA\n\nd) PCR, Serum Analysis, Urine analysis"
+    },
+    {
+     "day": 93,
+     "number": 12,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Which of the following is possible in an aquatic ecosystem?\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{} & \\text{Pyramid of numbers} & \\text{Pyramid of biomass} & \\text{Pyramid of energy} \\\\ \\hline \\text{a)} & \\text{Inverted} & \\text{Upright} & \\text{Inverted} \\\\ \\hline \\text{b)} & \\text{Upright} & \\text{Upright} & \\text{Upright} \\\\ \\hline \\text{c)} & \\text{Inverted} & \\text{Inverted} & \\text{Inverted} \\\\ \\hline \\text{d)} & \\text{Upright} & \\text{Inverted} & \\text{Upright} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 93,
+     "number": 13,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is False but R is true.\n\nAssertion: Perisperm is the protective covering of seed which helps in its dispersal.\n\nReason: A ripened ovary wall forms a pericarp which functions as a fruit wall."
+    },
+    {
+     "day": 93,
+     "number": 14,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is False but R is true.\n\nAssertion: In the process of transcription, template strand with polarity $3' \\rightarrow 5'$ plays a major role.\n\nReason: DNA dependent RNA polymerase catalyses the polymerization in only one direction, that is $5' \\rightarrow 3'$."
+    },
+    {
+     "day": 93,
+     "number": 15,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is False but R is true.\n\nAssertion: Sickle cell anemia is an autosomal recessive trait.\n\nReason: It is transmitted from parents to the offsprings even when one partner is the carrier for the disease."
+    },
+    {
+     "day": 93,
+     "number": 16,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true and R is the correct explanation of A.\n\nb) Both A and R are true and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is False but R is true.\n\nAssertion: Plasmids and bacteriophages are used as cloning vectors in rDNA technology.\n\nReason: They have low copy number of their genome within the bacterial cell."
+    },
+    {
+     "day": 93,
+     "number": 17,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Consuming mother’s milk for the first few days is important for the baby not just for energy, but also for other reasons. Elaborate."
+    },
+    {
+     "day": 93,
+     "number": 18,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "In bacteria, how are all three steps of transcription catalyzed by a single RNA polymerase?"
+    },
+    {
+     "day": 93,
+     "number": 19,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "A patient was complaining of fever, chills, cough and headache. His lips and fingernails turned grey. What diagnosis would you make? Name the two causal organisms and state the category to which these pathogens belong."
+    },
+    {
+     "day": 93,
+     "number": 20,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "In an effort to mass produce a useful protein, scientists extracted a precise section of mRNA from the cytoplasm of cells which naturally produced the protein. The mRNA strand was then used as a template to enzymatically synthesise a strand of complementary DNA (cDNA).\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-20-fig1.png\n\na) Identify the enzymes A, B and C.\n\nb) Plasmid was used as a vector in this investigation. Name another vector that can be used here."
+    },
+    {
+     "day": 93,
+     "number": 21,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Explain how the ecosystem follows the first and the second law of thermodynamics.\n\nOR\n\na) Study the ecological pyramid of numbers given below and suggest some situations in which it is applicable.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-21-fig1.png\n\nb) Give two reasons why the percentage of energy transferred to consumers generally gets lowered as we move in a food chain from one trophic level to the other."
+    },
+    {
+     "day": 93,
+     "number": 22,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "a) Explain how pituitary hormones influence the activity of Leydig cells and Sertoli cells present in human testes.\n\nb) The Spermatogonia has 46 chromosomes in a human male. Give the number of chromosomes in a (i) Primary spermatocyte and (ii) Spermatid."
+    },
+    {
+     "day": 93,
+     "number": 23,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The figure below shows the sequence of changes within the ovary that occur during the menstrual cycle.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-23-fig1.png\n\na) Name the process A. Name the hormone that plays an important role during this event.\n\nb) Identify B and name the hormone that regulates the maturation of B.\n\nc) Identify and write the function of C."
+    },
+    {
+     "day": 93,
+     "number": 24,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "https://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-24-fig1.png\n\nAbove figure indicates the percentage of recombination between 2 pairs of genes – y and w; w and m. On the basis of this data what conclusion can you draw -\n\na) Which two of these genes are tightly linked? Justify your answer.\n\nb) Which scientist used such data of the frequency of recombination between gene pairs on the same chromosome to prepare genetic maps and how?\n\nc) How are genetic maps useful?"
+    },
+    {
+     "day": 93,
+     "number": 25,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The figure given below shows white winged and dark winged moth present on a tree trunk with variable lichen growth (a) in unpolluted area and (b) in polluted area. Which variety of moth is likely to survive in these two conditions? Justify your answer.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-25-fig1.png"
+    },
+    {
+     "day": 93,
+     "number": 26,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "a) Why is it important to measure biochemical oxygen demand (BOD) of the effluent? At what stage of sewage treatment is this testing done?\n\nb) BOD level of three samples of water labelled as A, B and C are 60 mg/L, 20 mg/L and 500 mg/L respectively. Which sample of water is most polluted?"
+    },
+    {
+     "day": 93,
+     "number": 27,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "When two different varieties– a conventional variety and a GM crop of corn crop were grown in a field, it was noticed that corn borers attacked only the conventional variety.\n\na) Suggest a suitable treatment using genetic engineering approach for damage control in the conventional variety. Justify your approach.\n\nb) Name the gene associated for development of GM crop for the control of this pest. Explain its impact on the insect pest?\n\nc) How does it not harm the source from which it is taken?\n\nOR\n\nFactor VIII protein is a very useful protein for blood clotting in the human body. If deficient, it can either be plasma derived or can be made as a genetically engineered recombinant protein.\n\na) Name a genetic disease that may be treated using recombinant human factor VIII.\n\nb) Before recombinant human factor VIII was available, this disease was treated with factor VIII received from donated blood. Give two possible advantages of using recombinant human factor VIII instead of it being obtained from donated blood, to treat this disease.\n\nc) What is unique feature in inheritance pattern of the disease as mentioned in part (a) above."
+    },
+    {
+     "day": 93,
+     "number": 28,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Which bio conservation strategy is used when the endangered species are removed from the unsafe or threatened habitat and placed under human care? How is this strategy different from the other strategy of bio-conservation?"
+    },
+    {
+     "day": 93,
+     "number": 29,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "Given below is an image showing a special situation in which a dsRNA from a source has been introduced into a host cell.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbse-2024-93-29-fig1.png\n\na) How can dsRNA of nematode specific gene be introduced into the host cell as shown in the figure given above?\n\nb) What can be the source of dsRNA for this process?\n\nc) What will be the impact of this interaction between dsRNA and mRNA on the mRNA and entire cellular machinery of host plant?\n\nOR\n\nc) What is the economic importance of the technique shown in the above figure? Justify your statement."
+    },
+    {
+     "day": 93,
+     "number": 30,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "In a huge culture flask with unlimited supply of nutrient medium, bacteria were grown. Their population kept on increasing as they were dividing by binary fission.\n\na) What type of growth pattern will be seen in this population?\n\nb) Write the equation which can be used to calculate the population size after time t, when the initial population size of the bacteria is represented by N and population size after time t is represented by $N_t$.\n\nc) Draw a growth curve to depict the growth in the population size when growth in the population size is plotted over time. What will be the shape of this growth curve?\n\nOR\n\nc) If instead of providing the unlimited supply of culture medium in a huge flask, it is provided only in a very small test tube, then what will be the pattern of growth and the shape of the growth curve? Depict diagrammatically also."
+    },
+    {
+     "day": 93,
+     "number": 31,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "A couple had unprotected intercourse.\n\ni) Which are the two possible emergency contraceptives that can be used to avoid pregnancy in such a case?\n\nii) What is the basic principle of each of these?\n\niii) Will these contraceptive devices provide protection to the couple from STDs as well? Justify your answer.\n\niv) Removal of gonads cannot be considered as a contraceptive option. Justify.\n\nOR\n\nConsider the following three possible diagnoses for infertility and answer the trailing questions.\n\n(i) Inability to produce a normal egg.\n\n(ii) Low Count of Sperm.\n\n(iii) Blocked Fallopian tube\n\na) Suggest and explain different methods of ART based on clinical examination for the above cases.\n\nb) What are the legally acceptable reasons that allow MTPs to be carried out?"
+    },
+    {
+     "day": 93,
+     "number": 32,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "The table below shows some of the 64 available codons and their associated amino acids.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Codon} & \\text{Amino acid} \\\\ \\hline \\text{AGG} & \\text{arginine} \\\\ \\hline \\text{CAG} & \\text{glutamine} \\\\ \\hline \\text{GGG} & \\text{glycine} \\\\ \\hline \\text{GGU} & \\text{glycine} \\\\ \\hline \\text{GUU} & \\text{valine} \\\\ \\hline \\text{UUA} & \\text{leucine} \\\\ \\hline \\text{UCA} & \\text{serine} \\\\ \\hline \\text{UUU} & \\text{phenylalanine} \\\\ \\hline \\end{array}$$\n\nThe diagram below shows the coding strand of a length of DNA with its bases indicated.\n\nT A C A A T C C C A A A A TC\n\na) Write down the base sequence of a length of the mature RNA that would be transcribed from this DNA.\n\nb) In a eukaryotic cell, the base sequence of the mRNA might be different from the sequence of the HnRNA. Explain why.\n\nc) ‘Genetic code is nearly universal’. Explain this statement.\n\nd) Explain why glycine has two codons in the above table.\n\ne) Give reasons why RNA is less stable than DNA.\n\nOR\n\na) ABO blood group in humans is an example of multiple allelism and Co-dominance. Justify.\n\nb) A couple who has blood groups A and B have four children. Each child has a different blood group. Explain with the help of crosses to show how this is possible."
+    },
+    {
+     "day": 93,
+     "number": 33,
+     "paper_label": "Additional Practice Questions 2023-24 (set 2)",
+     "problem": "a) Innate immunity is a non-specific type of defense and consists of four types of barriers. Categorize these barriers and give one example for each.\n\nb) Differentiate between benign and malignant tumors? Which one is lethal and why?\n\nOR\n\na) State three characteristics of acquired immunity.\n\nb) List the different ways by which it can be attained by humans."
     },
     {
      "day": 191,
