@@ -2,6 +2,1134 @@
  "competition": "Taiwan — General Scholastic Ability Test (學科能力測驗, GSAT), Natural Science, biology questions",
  "years": [
   {
+   "year": 1994,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n1. Xiao Ming uses a microscope to observe the structure of plant epidermal cells. Which one of the following statements is correct?\n\n(A) When observing cells, methylene blue solution is added mainly to make the ribosomes clearer\n\n(B) Plant epidermal cells have chloroplasts, so leaves appear green\n\n(C) Adding iodine solution makes the chloroplasts of epidermal cells easier to observe\n\n(D) More cells are seen under the low-power objective than under the high-power objective",
+     "problem_orig": "[單選題]\n\n1. 小明用顯微鏡觀察植物表皮細胞的構造，試問下列敘述中，哪一項是正確的？\n\n(A)觀察細胞時，加亞甲藍液，主要在使核糖體更清楚\n\n(B)植物的表皮細胞具有葉綠體，因此葉子呈綠色\n\n(C)加碘液可使表皮細胞之葉綠體更易於觀察\n\n(D)在低倍鏡下所看到的細胞數目比在高倍鏡下多",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n2. A couple has three biological children, whose blood types are A, B and O respectively. In terms of the blood-group genes, which of the following should be the couple's genotypes?\n\n(A) $I^AI^A \\times I^BI^B$\n\n(B) $I^AI^A \\times I^Bi$\n\n(C) $I^Ai \\times I^AI^A$\n\n(D) $I^Ai \\times I^Bi$",
+     "problem_orig": "[單選題]\n\n2. 一對夫婦有三個親生子女，血型分別為A 型、B 型、O 型。就血型的基因而言，這一對夫婦的基因型應為下列何者？\n\n(A)$I^AI^A \\times I^BI^B$\n\n(B)$I^AI^A \\times I^Bi$\n\n(C)$I^Ai \\times I^AI^A$\n\n(D)$I^Ai \\times I^Bi$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n3. Flower colour in the four o'clock plant (Mirabilis jalapa) shows intermediate inheritance: RR gives red flowers, rr gives white flowers and Rr gives pink flowers. If a white-flowered plant is crossed with a pink-flowered plant, what should the genotypes of the offspring be?\n\n(A) All of the genotypes are Rr\n\n(B) All of the genotypes are rr\n\n(C) The genotypes are Rr and rr\n\n(D) The genotypes are RR, Rr and rr",
+     "problem_orig": "[單選題]\n\n3. 紫茉莉的花色是中間型遺傳，RR 為紅花，rr 為白花，而Rr 為粉紅花。若一白花紫茉莉與一粉紅花紫茉莉雜交，則其子代的基因型應為何？\n\n(A)基因型全部為Rr\n\n(B)基因型全部為rr\n\n(C)基因型為Rr，rr\n\n(D)基因型為RR，Rr，rr",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n4. Which of the following processes requires meiosis?\n\n(A) A fertilized egg divides and develops into an embryo\n\n(B) The stamens of a flower produce pollen grains\n\n(C) A mung bean seed germinates and grows a radicle\n\n(D) Epidermal cells divide to produce new cells",
+     "problem_orig": "[單選題]\n\n4. 在下列過程中，何者需要經過減數分裂？\n\n(A)受精卵進行分裂發育成胚\n\n(B)花的雄蕊產生花粉粒\n\n(C)綠豆種子萌發長出胚根\n\n(D)表皮細胞進行分裂產生新細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n5. Figure 1 is a cross-section of the stem of a dicotyledonous plant. Through which part is the water needed for photosynthesis in the leaves transported to the leaves?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig1.png\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n5. 圖1 為某一種雙子葉植物莖的橫切面圖，請問葉部行光合作用所需的水，由何處運送至葉？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig1.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n6. What are the most important features of a stable community?\n\n甲. Obvious succession is taking place\n\n乙. Succession has stopped\n\n丙. There are few species and the food web is simple\n\n丁. There are many species and the food web is complex\n\n(A) 甲 and 丙\n\n(B) 甲 and 丁\n\n(C) 乙 and 丙\n\n(D) 乙 and 丁",
+     "problem_orig": "[單選題]\n\n6. 一個穩定的群落，其最大的特徵為何？\n\n甲、有明顯的消長現象\n\n乙、消長已停止\n\n丙、生物種類少，食物網簡單\n\n丁、生物種類多，食物網複雜\n\n(A)甲、丙\n\n(B)甲、丁\n\n(C)乙、丙\n\n(D)乙、丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. The spinal cord can be divided into two parts, grey matter and white matter. The grey matter contains more nerve cell bodies, and the white matter contains more nerve fibres. A synapse is the place where two neurons meet. Which part has more synapses?\n\n(A) Grey matter\n\n(B) White matter\n\n(C) Grey matter and white matter have equally many synapses\n\n(D) It is not fixed; it differs from region to region",
+     "problem_orig": "[單選題]\n\n7. 脊髓可分為灰質和白質兩部分，灰質內有較多的神經細胞體，白質內有較多的神經纖維，突觸是指兩個神經元相會之處。試問哪一部分的突觸比較多？\n\n(A)灰質\n\n(B)白質\n\n(C)灰質和白質的突觸一樣多\n\n(D)不一定，因部位不同而異",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n8. Figure 2 shows the food web of an ecosystem. If the water is polluted with heavy metals, which of the following four kinds of organisms is likely to contain the most heavy metal in its body?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig2.png\n\nFigure labels (Chinese → English): 白鷺鷥 → egret; 蛙 → frog; 魚 → fish; 昆蟲 → insects; 蟹 → crab; 水草 → aquatic plants; 圖 → Figure\n\n(A) Aquatic plants\n\n(B) Insects\n\n(C) Fish\n\n(D) Crabs",
+     "problem_orig": "[單選題]\n\n8. 圖2 為一生態系的食物網，若水受到重金屬污染，則下列四類生物的體內，何者所含的重金屬可能最多？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig2.png\n\n(A)水草\n\n(B)昆蟲\n\n(C)魚\n\n(D)蟹",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n9. Figure 3 is a diagram of a white rat's heart. When any of the probes (甲, 乙, 丙, 丁) in the figure meets a drug in the blood, the needle of the instrument deflects. Xiao Ming injects several millilitres of the drug into the rat's abdomen, watches the needles respond, and records the responses in the order in which they occur. Which of the following is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig3.png\n\n(A) 甲→乙→丙→丁\n\n(B) 甲→丁→乙→丙\n\n(C) 乙→丙→甲→丁\n\n(D) 丁→乙→丙→甲",
+     "problem_orig": "[單選題]\n\n9. 圖3 為白鼠心臟示意圖，圖中的探針（甲、乙、丙、丁）遇到血中的藥物時，儀器的指針均會偏移。小明在白鼠腹部注射藥物若干毫升後，觀察指針的反應，並依反應的先後順序紀錄，下列何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig3.png\n\n(A)甲→乙→丙→丁\n\n(B)甲→丁→乙→丙\n\n(C)乙→丙→甲→丁\n\n(D)丁→乙→丙→甲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n10. Xiao Hua stores milk at different temperatures for 12 hours to study the relationship between the number of bacteria in the milk and temperature. The results are shown in Table 1. Which of the following graphs can represent the relationship between the two?\n\nTable 1\n\n$$\\begin{array}{|c|r|}\\hline \\text{Temperature}\\ (^\\circ\\mathrm{C}) & \\text{Bacterial content after 12 hours (cells / mL)} \\\\ \\hline 4 & 4{,}000 \\\\ 7 & 9{,}000 \\\\ 10 & 18{,}000 \\\\ 13 & 38{,}000 \\\\ 16 & 453{,}000 \\\\ 22 & 8{,}800{,}000 \\\\ 28 & 55{,}300{,}000 \\\\ \\hline \\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig50.png\n\nFigure labels (Chinese → English): 細菌數 → number of bacteria; 溫度 → temperature",
+     "problem_orig": "[單選題]\n\n10. 小華將牛奶貯存於不同溫度中12 小時，以研究牛奶中細菌的數量與溫度的關係，結果如表一。試問可用下列何圖表示二者的關係？\n\n表一\n\n$$\\begin{array}{|c|r|}\\hline \\text{溫度}\\ (^\\circ\\mathrm{C}) & \\text{12 小時後細菌含量（個 / 毫升）} \\\\ \\hline 4 & 4{,}000 \\\\ 7 & 9{,}000 \\\\ 10 & 18{,}000 \\\\ 13 & 38{,}000 \\\\ 16 & 453{,}000 \\\\ 22 & 8{,}800{,}000 \\\\ 28 & 55{,}300{,}000 \\\\ \\hline \\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 44–45 form a group.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig11.png\n\nFigure labels (Chinese → English): 二頭肌 → biceps; 三頭肌 → triceps; 橈骨 → radius; 圖 → Figure\n\n44. Figure 11 is a diagram showing how the skeletal muscles of the human arm act. Under normal conditions, which of the following descriptions of the biceps and the triceps is correct?\n\n(A) When the biceps contracts, the triceps must contract\n\n(B) When the biceps relaxes, the triceps must relax\n\n(C) When the biceps contracts, the triceps must relax\n\n(D) Contraction of the biceps is unrelated to the triceps",
+     "problem_orig": "[單選題]\n\n44-45 題為題組\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig11.png\n\n44. 圖11 為人體手臂骨骼肌的作用方式示意圖。在正常的情況下，有關二頭肌和三頭肌的描述，何者正確？\n\n(A)二頭肌收縮時，三頭肌一定會收縮\n\n(B)二頭肌放鬆時，三頭肌一定會放鬆\n\n(C)二頭肌收縮時，三頭肌一定會放鬆\n\n(D)二頭肌之收縮與三頭肌無關",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 44–45 form a group.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig11.png\n\nFigure labels (Chinese → English): 二頭肌 → biceps; 三頭肌 → triceps; 橈骨 → radius; 圖 → Figure\n\n45. To which class of lever action does the action of the biceps on the radius belong?\n\n(A) The load (resistance point) is in the middle\n\n(B) The effort (point of applied force) is in the middle\n\n(C) The fulcrum is in the middle",
+     "problem_orig": "[單選題]\n\n44-45 題為題組\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig11.png\n\n45. 二頭肌對橈骨的作用，屬於槓桿作用中的哪一類？\n\n(A)抗力點在中間\n\n(B)施力點在中間\n\n(C)支點在中間",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 46,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n46. Figure 12 is a diagram of the fine structure of striated muscle. After the muscle contracts, which of the following regions becomes neither wider nor narrower?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig12.png\n\nFigure labels (Chinese → English): 肌凝蛋白 → myosin; 肌動蛋白 → actin; Z線 → Z line; 圖 → Figure\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n46. 圖12 是橫紋肌微細構造示意圖。當肌肉收縮後，下列哪個區域既不變寬，也不變窄？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig12.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n47. Figure 13 shows the relationship of the rate of photosynthesis to temperature and $\\mathrm{CO_2}$ concentration. Judging from the data in the figure, which of the following statements is a conclusion that can be drawn from those data?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig13.png\n\nFigure labels (Chinese → English): 光合作用速率 → rate of photosynthesis; $\\mathrm{CO_2}$ 濃度 → $\\mathrm{CO_2}$ concentration; 圖 → Figure\n\n(A) The higher the temperature, the faster the rate of photosynthesis, so the rate of photosynthesis is directly proportional to temperature\n\n(B) The higher the $\\mathrm{CO_2}$ concentration, the faster the rate of photosynthesis, so the rate of photosynthesis is directly proportional to the concentration\n\n(C) When the $\\mathrm{CO_2}$ concentration is below 0.4%, the rate of photosynthesis rises as the $\\mathrm{CO_2}$ concentration increases\n\n(D) At a temperature of 40℃ and a $\\mathrm{CO_2}$ concentration of 0.6%, the rate of photosynthesis is about 50",
+     "problem_orig": "[單選題]\n\n47. 圖13 為光合作用速率與溫度、$\\mathrm{CO_2}$ 濃度的關係圖，根據圖中資料來判斷，下列敘述何者是由圖中資料可獲得之結論？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig13.png\n\n(A)溫度愈高，光合作用速率愈快，故光合作用速率與溫度成正比\n\n(B)$\\mathrm{CO_2}$ 濃度愈高，光合作用速率愈快，故光合作用速率與濃度成正比\n\n(C)$\\mathrm{CO_2}$ 濃度在0.4%以下時，光合作用速率隨$\\mathrm{CO_2}$ 濃度的增加而升高\n\n(D)溫度40℃，$\\mathrm{CO_2}$ 濃度為0.6%時，光合作用速率約為50",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n48. Figure 14 shows the results after Xiao Ming's red blood cells were soaked for half an hour in sucrose solutions of different concentrations. Judging the concentrations of the sucrose solutions from the changes in the shape of the blood cells, which of the following correctly arranges them from highest to lowest?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig14.png\n\n(A) 甲＞乙＞丙＞丁\n\n(B) 丙＞乙＞丁＞甲\n\n(C) 丙＞丁＞甲＞乙\n\n(D) 丁＞甲＞乙＞丙",
+     "problem_orig": "[單選題]\n\n48. 小明的紅血球在不同濃度的蔗糖液中，浸泡半小時之後的結果如圖14 。依照血球外形的變化判斷蔗糖液的濃度，由高而低排列，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig14.png\n\n(A)甲＞乙＞丙＞丁\n\n(B)丙＞乙＞丁＞甲\n\n(C)丙＞丁＞甲＞乙\n\n(D)丁＞甲＞乙＞丙",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n49. A few drops of bromothymol blue (BTB) solution are added to pond water, air is blown into it until it turns pale yellow, and it is then poured into four large test tubes 甲, 乙, 丙 and 丁, which are set up as shown in Figure 15. After several hours of illumination, what colours do the solutions in test tubes 甲, 乙, 丙 and 丁 show, respectively? (BTB solution is an acid–base indicator; it is yellow in acid and blue in alkali.)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig15.png\n\nFigure labels (Chinese → English): 水蘊草 → Egeria (waterweed); 淡水螺 → freshwater snail; 圖 → Figure\n\n(A) yellow, yellow, blue-green, pale yellow\n\n(B) blue-green, yellow, yellow, pale yellow\n\n(C) blue-green, blue-green, blue-green, pale yellow\n\n(D) blue, blue-green, yellow, pale yellow",
+     "problem_orig": "[單選題]\n\n49. 取池水，滴加溴化麝香草酚藍(BTB)溶液少許，吹氣使變成淡黃色後，倒入甲、乙、丙、丁四支大試管中，分別裝置如圖15。照光數小時之後，則甲、乙、丙、丁四支試管內的溶液依序各呈什麼顏色？（BTB溶液是一種酸鹼指示劑，在酸性呈黃色，在鹼性呈藍色）\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig15.png\n\n(A)黃 黃 藍綠 淡黃\n\n(B)藍綠 黃 黃 淡黃\n\n(C)藍綠 藍綠 藍綠 淡黃\n\n(D)藍 藍綠 黃 淡黃",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 53,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 53–57 form an integrated group.\n\nThe area around a certain river mouth is shown in Figure 18. Because of the tides, once river water mixes with sea water, its salinity differs according to the proportions in which the two are mixed. The zone between the high-tide and low-tide lines is the habitat of many organisms, such as algae, crabs and mangroves.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig18.png\n\nFigure labels (Chinese → English): 海洋 → ocean; 沼澤地 → swamp; 河川 → river; 圖 → Figure\n\n53. When President Lee visited three Southeast Asian countries in the middle of this month, he highly praised Indonesia for using the salt-absorbing property of mangroves, planting mangroves to reduce the salinity of groundwater. Mangroves generally grow in high-salinity estuarine swamps such as that in Figure 18. By which of the following ways is it most reasonable that Kandelia, a mangrove tree of these forests, copes with salt?\n\n(A) It mainly concentrates salt in its viviparous seedlings, and then removes the salt when the seedlings drop off\n\n(B) It uses salt exclusion to block salt in the stem, preventing salt from entering the leaves\n\n(C) It excretes salt through salt glands in the roots\n\n(D) Its thick, fleshy leaves store more water to dilute the accumulated salt",
+     "problem_orig": "[單選題]\n\n53-57 題為綜合型題組\n\n某河口附近如圖18 所示。由於受潮水影響，河水一旦混入海水，則依二者混合比例之不同，其鹽度就會不同。在高低潮線之間為藻類、蟹類、紅樹林等多種生物的棲息地。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1994-1-fig18.png\n\n53. 李總統本月中旬訪問東南亞三國時，相當推崇印尼利用紅樹林吸收鹽分的特性，培植紅樹林以減輕地下水的鹽分。紅樹林一般生長在如圖18 之高鹽分河口沼澤地。試問紅樹林中的水筆仔以下列何種方式克服鹽分最合理？\n\n(A)主要將鹽分集中在胎生幼苗，再利用幼苗脫落排走鹽分\n\n(B)利用拒鹽法將鹽分阻擋在莖部，以防止鹽分進入葉部\n\n(C)藉根部之鹽腺排出鹽分\n\n(D)藉肥厚葉片貯存較多水分，以稀釋聚集的鹽分",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 1995,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 1–2 form a group.\n\nFigure 1 is a schematic diagram of a \"pond ecosystem\". Answer questions 1–2 on the basis of the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig1.png\n\nFigure labels (Chinese → English): 肉食性小動物 → small carnivorous animals; 太陽能 → solar energy; 浮游生物 → plankton; 食小魚的魚類 → fish that eat small fish; 細菌和黴菌 → bacteria and moulds; 圖1 → Figure 1\n\n1. In this pond ecosystem, at which level do the organisms have the largest \"total mass of all individuals\"?\n\n(A) Plankton\n\n(B) Small carnivorous animals\n\n(C) Fish that eat small fish\n\n(D) Bacteria and moulds",
+     "problem_orig": "[單選題]\n\n1-2題為題組\n\n圖1為一「池塘生態系」的示意圖，試依據圖示回答第1-2題。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig1.png\n\n1. 在這個池塘生態系中，那一個階層生物的「所有個體總質量」最大？\n\n(A)浮游生物\n\n(B)肉食性小動物\n\n(C)食小魚的魚類\n\n(D)細菌和黴菌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 1–2 form a group.\n\nFigure 1 is a schematic diagram of a \"pond ecosystem\". Answer questions 1–2 on the basis of the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig1.png\n\nFigure labels (Chinese → English): 肉食性小動物 → small carnivorous animals; 太陽能 → solar energy; 浮游生物 → plankton; 食小魚的魚類 → fish that eat small fish; 細菌和黴菌 → bacteria and moulds; 圖1 → Figure 1\n\n2. If the pond water is contaminated with an insecticide, the organisms at which level accumulate the highest concentration of the insecticide in their bodies?\n\n(A) Plankton\n\n(B) Small carnivorous animals\n\n(C) Fish that eat small fish\n\n(D) Bacteria and moulds",
+     "problem_orig": "[單選題]\n\n1-2題為題組\n\n圖1為一「池塘生態系」的示意圖，試依據圖示回答第1-2題。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig1.png\n\n2. 若池水受殺蟲劑污染，則那一個階層的生物，體內所累積殺蟲劑的濃度最高？\n\n(A)浮游生物\n\n(B)肉食性小動物\n\n(C)食小魚的魚類\n\n(D)細菌和黴菌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n3. Which of the following consequences will result from humans felling trees on a large scale and destroying the tropical rainforests of the Earth?\n\n甲: Destruction of the ozone layer in the atmosphere, causing gene mutations in organisms\n\n乙: A slowing of the global cycling rate of elements such as oxygen and carbon\n\n丙: The extinction of many organisms and a decrease in the number of kinds of organisms\n\n丁: Acidification of lakes and destruction of aquatic ecosystems\n\n(A) 乙 and 丁\n\n(B) 甲, 丙 and 丁\n\n(C) 乙 and 丙\n\n(D) 甲, 乙, 丙 and 丁",
+     "problem_orig": "[單選題]\n\n3. 人類大量砍伐林木，破壞地球上的熱帶雨林，將導致下列那些後果？\n\n甲：破壞大氣層中的臭氧層，引起生物基因突變\n\n乙：使全球氧、碳等元素的循環速率減緩\n\n丙：許多生物絕種，生物的種類減少\n\n丁：湖泊酸化，水生生態系破壞\n\n(A)乙、丁\n\n(B)甲、丙、丁\n\n(C)乙、丙\n\n(D)甲、乙、丙、丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n4. Mr. Chen has blood type A and Mrs. Chen has blood type B. Which of the following blood types may appear among their children?\n\n(A) A and B\n\n(B) A, B and AB\n\n(C) A, B and O\n\n(D) A, B, AB and O\n\n(E) Sons are type A or type O; daughters are type B or type O",
+     "problem_orig": "[單選題]\n\n4. 陳先生的血型是A型，陳太太的血型是B型，他們的子女有可能會出現下列那些血型？\n\n(A)A、B\n\n(B)A、B、AB\n\n(C)A、B、O\n\n(D)A、B、AB、O\n\n(E)兒子為A型或O型，女兒為B型或O型",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n5. Which of the following statements about the chemical digestion of food is correct?\n\n(A) Starch is first digested in the stomach\n\n(B) Fat is first digested in the small intestine\n\n(C) Protein is first digested in the mouth\n\n(D) Starch is first digested in the small intestine",
+     "problem_orig": "[單選題]\n\n5. 下列有關食物化學消化過程的敘述，何者正確？\n\n(A)澱粉最先在胃中消化\n\n(B)脂肪最先在小腸中消化\n\n(C)蛋白質最先在口腔中消化\n\n(D)澱粉最先在小腸中消化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n6. Which of the following four diagrams shows the positions of the human digestive organs correctly?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig50.png",
+     "problem_orig": "[單選題]\n\n6. 下列四圖中，人體消化器官的位置，正確者為何？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. Figure 2 is a schematic diagram of the routes of blood circulation in the human body; the connecting lines represent blood vessels and the arrows show the direction of blood flow. Which section of blood vessel in the figure has the highest blood pressure?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig2.png\n\nFigure labels (Chinese → English): 右心 → right heart; 肺 → lungs; 左心 → left heart; 肝 → liver; 肝門靜脈 → hepatic portal vein; 消化道 → digestive tract; 圖2 → Figure 2\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n7. 圖2是人體血液循環路線示意圖，連線表示血管，箭頭表示血流方向。圖中那一段血管的血壓最高？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig2.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 8–9 form a group.\n\nFigure 3 is a pedigree of the inheritance of colour blindness in a family: □ represents a normal male, ■ a colour-blind male and ○ a normal female.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig3.png\n\n8. If B denotes a normal gene carried on the X chromosome and b denotes a colour-blindness gene carried on the X chromosome, what is the genotype of 甲?\n\n(A) BB\n\n(B) Bb\n\n(C) bb\n\n(D) Either BB or Bb is possible",
+     "problem_orig": "[單選題]\n\n8-9題為題組\n\n圖3是某一家族色盲遺傳的譜系圖：□表示正常男性，■表示色盲男性，○表示正常女性。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig3.png\n\n8. 若以B表示X染色體上帶有正常基因，b表示X染色體上帶有色盲基因，則甲的基因型為何？\n\n(A)BB\n\n(B)Bb\n\n(C)bb\n\n(D)BB或Bb均可能",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 8–9 form a group.\n\nFigure 3 is a pedigree of the inheritance of colour blindness in a family: □ represents a normal male, ■ a colour-blind male and ○ a normal female.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig3.png\n\n9. Among the children of 丙 and 丁, how will colour blindness occur?\n\n(A) The probability of colour blindness is one half for both boys and girls\n\n(B) All boys are colour-blind, and the probability of colour blindness in girls is one half\n\n(C) The probability of colour blindness in boys is one half, and girls have normal vision\n\n(D) All boys are colour-blind, and girls have normal vision",
+     "problem_orig": "[單選題]\n\n8-9題為題組\n\n圖3是某一家族色盲遺傳的譜系圖：□表示正常男性，■表示色盲男性，○表示正常女性。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig3.png\n\n9. 丙和丁的孩子中，出現色盲的情形為何？\n\n(A)男女孩出現色盲的機率均是二分之一\n\n(B)男孩皆色盲，女孩出現色盲的機率是二分之一\n\n(C)男孩出現色盲的機率是二分之一，女孩視覺正常\n\n(D)男孩皆為色盲，女孩視覺正常",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n11. Six potatoes of the same size were peeled and each was placed in sugar water of a different concentration. After several hours they were taken out and weighed; the relationship between the gain or loss in weight and the concentration of the sucrose solution is shown in Figure 4. Judging from the figure, which of the following is closest to the percentage concentration of the solutes inside the potato cells?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig4.png\n\nFigure labels (Chinese → English): 重量變化（克） → change in weight (g); 蔗糖百分濃度 → percentage concentration of sucrose; 圖4 → Figure 4\n\n(A) 0\n\n(B) 0.8\n\n(C) 1.0\n\n(D) 1.2\n\n(E) 2.0",
+     "problem_orig": "[單選題]\n\n11. 六個大小相同的馬鈴薯去皮之後，分別置入不同濃度的糖水中，數小時候取出秤其重量，增減的重量與蔗糖溶液濃度的關係如圖4。根據圖判斷，馬鈴薯細胞內溶質的百分濃度與下列何者最為接近？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig4.png\n\n(A)0\n\n(B)0.8\n\n(C)1.0\n\n(D)1.2\n\n(E)2.0",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n12. In the following diagrams the arrows show the direction of conduction of the nerve impulse. Which one is a correct schematic diagram of a reflex arc?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig51.png\n\nFigure labels (Chinese → English): 骨骼肌 → skeletal muscle; 脊髓 → spinal cord; 皮膚 → skin",
+     "problem_orig": "[單選題]\n\n12. 下列各圖中，箭頭表示神經衝動的傳導方向，那一個是正確的反射弧示意圖？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig51.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n13. Figure 5 shows the positions of the main endocrine glands of the human body. Xiaoming's uncle has been diagnosed by a doctor as having diabetes. Abnormal secretion by which gland in the figure is related to this disease?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig5.png\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n13. 圖5為人體主要內分泌腺的位置圖，小明的叔叔經醫生診斷，患有糖尿病，此病與圖中那一個腺體的分泌異常有關？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig5.png\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. Figure 6 is a cross-section of the leaf of a certain plant. Which of the following statements about photosynthesis is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig6.png\n\n(A) The cells at 乙 and 丙 in the figure carry out the light reactions during the day and the dark reactions at night\n\n(B) The cells at 乙 and 丙 in the figure carry out photosynthesis during the day and respiration at night\n\n(C) The $\\mathrm{O_2}$ released by the plant in photosynthesis comes from the $\\mathrm{CO_2}$ absorbed through 丁\n\n(D) Most of the pigments involved in photosynthesis in the leaf are contained in the two cell layers 乙 and 丙",
+     "problem_orig": "[單選題]\n\n14. 圖6是某種植物葉的橫切面圖。下列有關光合作用的敘述何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig6.png\n\n(A)圖中乙和丙處的細胞，白天行光反應，晚上行暗反應\n\n(B)圖中乙和丙處的細胞，白天行光合作用，晚上行呼吸作用\n\n(C)植物行光合作用放出的$\\mathrm{O_2}$是來自經由丁處吸收的$\\mathrm{CO_2}$\n\n(D)植物葉內與光合作用有關的色素，大多含在乙丙兩層細胞中",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n15. Figure 7 is a schematic diagram of the structure of a nephron. Suppose scientists use three fine glass tubes to withdraw the contents at three places, 甲, 乙 and 丙, of a nephron of an anaesthetised white rat for analysis. Which of the following comparisons of the concentrations of chemical components in the nephron is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig7.png\n\n(A) Concentration of urea: 甲 > 丙\n\n(B) Concentration of amino acids: 乙 > 丙\n\n(C) Concentration of glucose: 甲 < 丙\n\n(D) Concentration of fatty acids: 乙 < 丙",
+     "problem_orig": "[單選題]\n\n15. 圖7是一個腎元的構造示意圖，假設科學家用三支微細玻璃管，分別從被麻醉的白鼠腎元甲、乙、丙三處，抽取其內容物分析，則下列有關腎元中化學成分濃度的比較，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig7.png\n\n(A)尿素的濃度：甲＞丙\n\n(B)胺基酸的濃度：乙＞丙\n\n(C)葡萄糖的濃度：甲＜丙\n\n(D)脂肪酸的濃度：乙＜丙",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n16. Figures 8 and 9 show the relationship between the position of the diaphragm and breathing movements. Judging from the information in the figures, which of the following statements is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig8.png\n\nFigure labels (Chinese → English): 胸壁 → chest wall; 肺 → lung; 心臟 → heart; 橫膈的位置 → position of the diaphragm; 圖8 → Figure 8; 圖9 → Figure 9\n\n(A) In Figure 8 the diaphragm rises and the pressure in the thoracic cavity decreases, causing inhalation\n\n(B) In Figure 9 the diaphragm falls and the pressure in the thoracic cavity increases, causing inhalation\n\n(C) In Figure 8 the diaphragm rises and the pressure in the thoracic cavity increases, causing exhalation\n\n(D) In Figure 9 the diaphragm falls and the pressure in the thoracic cavity decreases, causing exhalation",
+     "problem_orig": "[單選題]\n\n16. 圖8和圖9表示橫膈的位置與呼吸運動的關係。根據圖中資料判斷，下列敘述何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig8.png\n\n(A)圖8橫膈上升，胸腔內的壓力降低，引起吸氣\n\n(B)圖9橫膈下降，胸腔內的壓力升高，引起吸氣\n\n(C)圖8橫膈上升，胸腔內的壓力升高，引起呼氣\n\n(D)圖9橫膈下降，胸腔內的壓力降低，引起呼氣",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 81,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n81. To which class of substances does the gene controlling the human tongue-rolling trait belong? Inside which structure in the schematic diagram of a cell on the right (Figure 19) is it found?\n\n(Choose one from A–D and one from E–J)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig19.png\n\n(A) Carbohydrates\n\n(B) Nucleic acids\n\n(C) Fatty acids\n\n(D) Proteins\n\n(E) 甲\n\n(F) 乙\n\n(G) 丙\n\n(H) 丁\n\n(I) 戊\n\n(J) 己",
+     "problem_orig": "[多選題]\n\n81. 控制人類捲舌性狀的基因是那一類物質？它是存在於右側細胞示意圖(圖19)中的那一構造內？\n\n(由A-D與E-J中各選一個)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1995-1-fig19.png\n\n(A)醣類\n\n(B)核酸\n\n(C)脂肪酸\n\n(D)蛋白質\n\n(E)甲\n\n(F)乙\n\n(G)丙\n\n(H)丁\n\n(I)戊\n\n(J)己",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 1996,
+   "problems": [
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n17. Which of the following statements about enzymes is correct?\n\n(A) Proteins are enzymes\n\n(B) Enzymes have catalytic activity only inside cells\n\n(C) Similar enzymes in animal and plant cells catalyse similar biochemical reactions\n\n(D) Amylase can also break down cellulose",
+     "problem_orig": "[單選題]\n\n17. 下列有關酵素的敘述，何者正確？\n\n(A)蛋白質就是酵素\n\n(B)酵素須在細胞內才有催化活性\n\n(C)動植物細胞內相類似的酵素催化相類似的生化反應\n\n(D)澱粉醣也可分解纖維素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n18. Which of the following statements about the natural environment and organisms is correct?\n\n(A) In terms of importance for the survival of organisms, the physical and chemical factors of the natural environment are more important than the biological factors\n\n(B) Microorganisms can decompose the dead bodies or remains of animals and plants\n\n(C) Algae can carry out photosynthesis only in water\n\n(D) Apart from supplying plants for photosynthesis, sunlight has no effect on their growth, development, flowering and so on",
+     "problem_orig": "[單選題]\n\n18. 下列有關自然環境與生物的敘述，何者正確？\n\n(A)就生物生存的重要程度而言，自然環境中的理化因素此生物因素重要\n\n(B)微生物可將動植物的遺體或殘留物分解\n\n(C)藻類在水中才能進行光合作用\n\n(D)太陽光除了供給植物光合作用外，對植物的生長、發育及開花等均沒有影響",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n19. Of the following four microscope section drawings of biological tissues, which is most likely to support the statement \"The basic structural unit of an organism is the cell\"?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1996-1-fig50.png\n\nFigure labels (Chinese → English): (A)肌肉組織 → (A) muscle tissue; (B)神經組織 → (B) nervous tissue; (C)葉表皮組織 → (C) leaf epidermal tissue; (D)腦組織 → (D) brain tissue",
+     "problem_orig": "[單選題]\n\n19. 在下列四種生物組織的顯微切片圖中，何者最有可能支持︰「生物體的基本構造單位是細胞。」？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1996-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n20. Figure 5 shows the structure of a myofibril of skeletal muscle. Referring to the figure, which of the following statements about the contraction of skeletal muscle fibres is incorrect?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1996-1-fig5.png\n\nFigure labels (Chinese → English): 明帶 → light band; 暗帶 → dark band; Z線 → Z line; 肌凝蛋白 → myosin; 肌動蛋白 → actin; 圖5 → Figure 5\n\n(A) The length of the myosin becomes shorter\n\n(B) The distance between the two opposing actin filaments becomes shorter\n\n(C) The distance between the two Z lines becomes shorter\n\n(D) The length of the light band becomes shorter",
+     "problem_orig": "[單選題]\n\n20. 圖5為骨骼肌的肌原纖維構造圖，參考圖示，下列有關骨骼肌之肌纖維收縮動作的敘述，何者錯誤？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1996-1-fig5.png\n\n(A)肌凝蛋白的長度變短\n\n(B)兩個相對的肌動蛋白問的距離變短\n\n(C)兩條Z線間的距離變短\n\n(D)明帶的長度變短",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n21. \"Rabbits have the hereditary trait of yellow fat or white fat, but yellow-fat rabbits form yellow fat in their bodies only when they eat feed rich in yellow pigment (such as carrots); otherwise they do not form yellow fat and are no different from white-fat rabbits.\" Based on the statement above, which of the following inferences is correct?\n\n(A) Yellow-fat rabbits have an enzyme that can synthesise the yellow fat pigment\n\n(B) White-fat rabbits have an enzyme that can synthesise a white fat pigment\n\n(C) Yellow-fat rabbits have an enzyme that can break down the yellow fat pigment\n\n(D) White-fat rabbits have an enzyme that can break down the yellow fat pigment",
+     "problem_orig": "[單選題]\n\n21. 「兔有黃脂或白指的遺傳性狀，但黃脂兔只有在吃到富含黃色素（如胡蘿蔔）的飼料時，始在體內形成黃脂，否則就不形成黃脂，而與白脂兔無異」。依據上面的敘述，下列推論何者正確？\n\n(A)黃脂兔具有可合成黃脂色素的酵素\n\n(B)白脂兔具有可合成白脂色素的酵素\n\n(C)黃脂兔具有可分解黃脂色素的酵素\n\n(D)白脂兔具有可分解黃脂色素的酵素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n22. \"The sambar deer in a certain area slowly reproduced and became more and more numerous, while food became scarcer and scarcer, so some of the sambar left. Those that stayed became weak for lack of food and were easily preyed on by secondary consumers, so the sambar population slowly became smaller. As the sambar population shrank, the green grass grew back, so sambar from neighbouring places came to this area again, and the original sambar reproduced in large numbers because of the increase in grass.\" Based on the statement above, which of the following statements about the sambar population is incorrect?\n\n(A) A particular area (a certain area) is a necessary condition for defining a population\n\n(B) Population size is affected by immigration, emigration, death and reproduction\n\n(C) Shortage of food is the main reason the population becomes smaller\n\n(D) Predation is the main factor controlling population size",
+     "problem_orig": "[單選題]\n\n22. 「某地區的水鹿慢慢的繁殖，愈來愈多，食物愈來愈少，於是有些水鹿離去。留下來的水鹿也因食物不夠變得虛弱易受次級消費者所捕食，水鹿的族群就慢慢地變小。隨著水鹿族群的變小，綠草恢復生長，於是鄰近的水鹿又來到此地，原有的水鹿因綠草的增加而大量繁殖。」依據上面的敘述，下列有關水鹿族群的敘述，何者錯誤？\n\n(A)特定地區(某地區)是定義族群的必要條件\n\n(B)族群的大小是受到移入、移出、死亡及繁殖的影響\n\n(C)食物的不足是使族群變小的主要原因\n\n(D)捕食因素是控制族群大小的主要因素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 22–25 form a group.\n\nWhen answering questions 22–25, choose from the descriptions in Table 1 the code (A, B, C, D, E) of the situation that gives the correct answer.\n\nTable 1\n\n$$\\begin{array}{|c|l|}\\hline \\text{Code} & \\text{Situation} \\\\ \\hline \\text{(A)} & \\text{The first sentence is correct, the second sentence is correct, and the second correctly explains the phenomenon described in the first} \\\\ \\text{(B)} & \\text{The first sentence is correct, the second sentence is correct, but the second does not correctly explain the phenomenon described in the first} \\\\ \\text{(C)} & \\text{The first sentence is correct, the second sentence is wrong} \\\\ \\text{(D)} & \\text{The first sentence is wrong, the second sentence is correct} \\\\ \\text{(E)} & \\text{The first sentence is wrong, the second sentence is wrong} \\\\ \\hline \\end{array}$$\n\n23. First sentence: When arterial blood flows through the glomerulus of a nephron, the water, sodium ions, potassium ions, fatty acids and glucose in the blood enter the renal tubule.\n\nSecond sentence: The fluid pressure inside the arteriole in Bowman's capsule is greater than the pressure in the space around the blood vessels inside Bowman's capsule.",
+     "problem_orig": "[單選題]\n\n22-25題為題組\n\n回答第22-25題時，從表一的說明中，選出正確答案的情況代碼(A,B,C,D,E)。\n\n表一\n\n$$\\begin{array}{|c|l|}\\hline \\text{代碼} & \\text{情況} \\\\ \\hline \\text{(A)} & \\text{第一句正確，第二句正確，且第二句能正確解釋第一句所述的現象} \\\\ \\text{(B)} & \\text{第一句正確，第二句正確，惟第二句不能正確解釋第一句所述的現象} \\\\ \\text{(C)} & \\text{第一句正確，第二句錯誤} \\\\ \\text{(D)} & \\text{第一句錯誤，第二句正確} \\\\ \\text{(E)} & \\text{第一句錯誤，第二句錯誤} \\\\ \\hline \\end{array}$$\n\n23. 第一句：當動脈血液流經腎元的腎小球時，血液中的水分及鈉離子、鉀離子，脂肪酸、葡萄糖會進入腎小管\n\n第二句：鮑氏囊中小動脈內的液體壓力大於鮑氏囊內血管間隙的壓力",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 22–25 form a group.\n\nWhen answering questions 22–25, choose from the descriptions in Table 1 the code (A, B, C, D, E) of the situation that gives the correct answer.\n\nTable 1\n\n$$\\begin{array}{|c|l|}\\hline \\text{Code} & \\text{Situation} \\\\ \\hline \\text{(A)} & \\text{The first sentence is correct, the second sentence is correct, and the second correctly explains the phenomenon described in the first} \\\\ \\text{(B)} & \\text{The first sentence is correct, the second sentence is correct, but the second does not correctly explain the phenomenon described in the first} \\\\ \\text{(C)} & \\text{The first sentence is correct, the second sentence is wrong} \\\\ \\text{(D)} & \\text{The first sentence is wrong, the second sentence is correct} \\\\ \\text{(E)} & \\text{The first sentence is wrong, the second sentence is wrong} \\\\ \\hline \\end{array}$$\n\n24. First sentence: Haemoglobin cannot combine with carbon dioxide and so achieve its transport.\n\nSecond sentence: Carbon dioxide is carried from the tissues to the lungs in the form of a gas.",
+     "problem_orig": "[單選題]\n\n22-25題為題組\n\n回答第22-25題時，從表一的說明中，選出正確答案的情況代碼(A,B,C,D,E)。\n\n表一\n\n$$\\begin{array}{|c|l|}\\hline \\text{代碼} & \\text{情況} \\\\ \\hline \\text{(A)} & \\text{第一句正確，第二句正確，且第二句能正確解釋第一句所述的現象} \\\\ \\text{(B)} & \\text{第一句正確，第二句正確，惟第二句不能正確解釋第一句所述的現象} \\\\ \\text{(C)} & \\text{第一句正確，第二句錯誤} \\\\ \\text{(D)} & \\text{第一句錯誤，第二句正確} \\\\ \\text{(E)} & \\text{第一句錯誤，第二句錯誤} \\\\ \\hline \\end{array}$$\n\n24. 第一句：血紅素不能夠與二氧化碳結合，而達成運輸的目的\n\n第二句：二氧化碳由各組織輸送至肺的過程，係以氣體的方式來進行",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 22–25 form a group.\n\nWhen answering questions 22–25, choose from the descriptions in Table 1 the code (A, B, C, D, E) of the situation that gives the correct answer.\n\nTable 1\n\n$$\\begin{array}{|c|l|}\\hline \\text{Code} & \\text{Situation} \\\\ \\hline \\text{(A)} & \\text{The first sentence is correct, the second sentence is correct, and the second correctly explains the phenomenon described in the first} \\\\ \\text{(B)} & \\text{The first sentence is correct, the second sentence is correct, but the second does not correctly explain the phenomenon described in the first} \\\\ \\text{(C)} & \\text{The first sentence is correct, the second sentence is wrong} \\\\ \\text{(D)} & \\text{The first sentence is wrong, the second sentence is correct} \\\\ \\text{(E)} & \\text{The first sentence is wrong, the second sentence is wrong} \\\\ \\hline \\end{array}$$\n\n25. First sentence: Compared with the situation on Earth, astronauts who have just entered space find that their faces swell while their legs become slightly thinner.\n\nSecond sentence: On Earth, because of gravity, when a person stands upright, blood in the lower limbs returns to the heart less easily than blood in the head.",
+     "problem_orig": "[單選題]\n\n22-25題為題組\n\n回答第22-25題時，從表一的說明中，選出正確答案的情況代碼(A,B,C,D,E)。\n\n表一\n\n$$\\begin{array}{|c|l|}\\hline \\text{代碼} & \\text{情況} \\\\ \\hline \\text{(A)} & \\text{第一句正確，第二句正確，且第二句能正確解釋第一句所述的現象} \\\\ \\text{(B)} & \\text{第一句正確，第二句正確，惟第二句不能正確解釋第一句所述的現象} \\\\ \\text{(C)} & \\text{第一句正確，第二句錯誤} \\\\ \\text{(D)} & \\text{第一句錯誤，第二句正確} \\\\ \\text{(E)} & \\text{第一句錯誤，第二句錯誤} \\\\ \\hline \\end{array}$$\n\n25. 第一句：與在地球時的情形相比較，太空人初進入太空中，發現其臉部膨脹，而腿則稍微變細\n\n第二句：在地球上，因地球引力的關係，人直立時，其下肢的血液較頭部的血液不容易回流至心臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n26. Which of the following statements about diffusion and osmosis is correct?\n\n(A) Only plants have osmotic pressure\n\n(B) Diffusion occurs only in living cells\n\n(C) The presence of the cell membrane gives the cell the function of active transport\n\n(D) Osmosis can occur whenever the concentration of any substance differs between the inside and outside of a cell",
+     "problem_orig": "[單選題]\n\n26. 下列有關擴散和滲透的敘述，何者正確？\n\n(A)植物才有滲透壓\n\n(B)只有活細胞才有擴散作用\n\n(C)細胞膜的存在使細胞有主動運輸的功能\n\n(D)任何物質在細胞內外的濃度若有差異，均可發生滲透作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n27. Which of the following statements about reproduction is correct?\n\n(A) Meiosis necessarily occurs in the reproduction of organisms\n\n(B) Fertilisation of the egg nucleus of a flowering plant takes place inside the ovule\n\n(C) When a seed germinates, the cotyledons of the embryo develop into the young leaves, and the embryonic axis develops into the young root\n\n(D) The new individuals produced by sexual reproduction have hereditary traits exactly the same as those of the parents",
+     "problem_orig": "[單選題]\n\n27. 下列有關生殖的敘述，何者正確？\n\n(A)生物的生殖作用必有減數分裂發生\n\n(B)開花植物卵核的受精作用在胚珠內進行\n\n(C)種子萌發時，胚中的子葉發育成幼葉，而胚軸則發育成幼根\n\n(D)有性生殖所產生的新個體，其遺傳性狀與親代者完全相同",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n28. Which of the following statements about using a compound microscope to observe cells is correct?\n\n(A) In dim light, a convex mirror should be used to collect light\n\n(B) The shorter objective is the low-power objective and the longer one is the high-power objective\n\n(C) When observing with the high-power objective, cells can be seen clearly without bright light\n\n(D) To observe structures at different depths under the high-power objective, the coarse adjustment knob should be used",
+     "problem_orig": "[單選題]\n\n28. 下列有關使用複式顯微鏡觀察細胞的敘述，何者正確？\n\n(A)在弱光處，宜使用凸面反光鏡來採光\n\n(B)接物鏡較短者為低倍鏡，較長者為高倍鏡\n\n(C)使用高倍鏡觀察時，不需要明亮的光線也可清晰的看見細胞\n\n(D)欲在高倍鏡下觀察不同深度的構造，應使用粗調節輪",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n49. Which of the following statements about the structure and function of animal and plant cells are correct? (Choose two.)\n\n(A) Besides the cell membrane and nucleus, animal cells also have a Golgi apparatus, whereas plant cells have centrioles\n\n(B) Ribosomes in the cytoplasm are the sites of protein synthesis in animal and plant cells\n\n(C) Animal cells have no vacuoles, so they have no function of storing substances\n\n(D) The activities of animal and plant cells are controlled by their nuclei\n\n(E) DNA is the chromosome",
+     "problem_orig": "[多選題]\n\n49. 下列有關動植物細胞構造與功能的敘述，何者正確？(應選二項)\n\n(A)除細胞膜、細胞核外，動物細胞尚有高基氏體，而植物細胞則有中心粒\n\n(B)細胞質內的核糖體是動植物細胞合成蛋白質的場所\n\n(C)動物細胞內沒有液泡，所以沒有貯存物質的功能\n\n(D)動植物細胞的活動受其細胞核所控制\n\n(E)DNA就是染色體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n50. Which of the following statements about transport in plants are correct? (Choose two.)\n\n(A) Xylem is composed of vessels and sieve tubes\n\n(B) While the xylem transports water, the vessels are independent of one another and there is no flow between them\n\n(C) Transport in the stem xylem is a capillary phenomenon\n\n(D) When there is no transpiration, water absorbed by the roots can still be transported to the leaves by root pressure\n\n(E) Transport in the phloem is not controlled by transpiration",
+     "problem_orig": "[多選題]\n\n50. 下列有關植物運輸作用的敘述，何者正確？(應選二項)\n\n(A)木質部是導管與篩管所組成\n\n(B)木質部輸送水的過程中，導管與導管之間各自獨立，彼此之間不互相流通\n\n(C)莖木質部的輸送作用是毛細管的現象\n\n(D)在沒有蒸散作用時，根部所吸收的水仍然可以靠根壓輸送到葉部\n\n(E)韌皮部的輸送作用不受蒸散作用所控制",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 51,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n51. Which of the following statements about biological inheritance are correct? (Choose two.)\n\n(A) Mendel used peas as experimental material; one main reason is that peas are cross-pollinated, so pure-bred lines of plants are easily obtained\n\n(B) Taking the genotype Rr as an example, r is the allele of R\n\n(C) A man's colour blindness is inherited directly from his father\n\n(D) Every hereditary trait is determined by a single specific gene\n\n(E) The flower colour of the four-o’clock plant (Mirabilis jalapa) is the result of intermediate inheritance",
+     "problem_orig": "[多選題]\n\n51. 下列有關生物遺傳的敘述，何者正確？(應選二項)\n\n(A)孟德爾使用碗豆為實驗材料，其主要原因之一是碗豆係異花授粉，易獲得純種品系的植物\n\n(B)以基因型Rr為例，r為R的對偶基因\n\n(C)男子的色盲是直接由父親遺傳而來\n\n(D)每一種遺傳的性狀皆由單一個特定的基因所決定\n\n(E)紫茉莉的花色是屬於中間型遺傳的結果",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 1997,
+   "problems": [
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. Cells vary considerably in shape. Which of the following four different animal and plant cells is an animal cell?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig50.png",
+     "problem_orig": "[單選題]\n\n14. 細胞的外形頗多變化。下列四種不同的動植物細胞中，何者為動物細胞？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig50.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n15. In Figure 5, 甲, 乙 and 丙 are sucrose solutions of three different concentrations. A 2% sucrose solution was placed in bags made of a semipermeable membrane, which were tied tightly and then placed separately in the three sucrose solutions 甲, 乙 and 丙. After some time, the observations were as shown in Figure 5. Deduce the order, from high to low, of the concentrations of solutions 甲, 乙 and 丙.\n\n(A) 甲 > 乙 > 丙\n\n(B) 甲 > 丙 > 乙\n\n(C) 乙 > 甲 > 丙\n\n(D) 乙 > 丙 > 甲\n\n(E) 丙 > 甲 > 乙\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig5.png\n\nFigure labels (Chinese → English): 98%水 → 98% water; 2%蔗糖 → 2% sucrose",
+     "problem_orig": "[單選題]\n\n15. 圖5的甲、乙、丙是三種不同濃度的蔗糖濃液。將2%的蔗糖溶液置於用半透性膜做成的袋子中，綁緊後再分別置於甲、乙、丙三種蔗糖溶液中一段時間後，觀察其情形如圖5所示。試推測甲、乙、丙溶液濃度的高低順序為何？\n\n(A)甲＞乙＞丙\n\n(B)甲＞丙＞乙\n\n(C)乙＞甲＞丙\n\n(D)乙＞丙＞甲\n\n(E)丙＞甲＞乙\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig5.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n16. Which of the following correctly matches a substance with the direction (or route) of its movement in an organism?\n\n(A) Sugars made by photosynthesis: leaf → vessel (xylem) → root → storage\n\n(B) Nitrogenous metabolic wastes: kidney → urinary bladder → ureter → outside the body\n\n(C) Carbon dioxide: tissues → blood vessels → alveoli → atmosphere\n\n(D) Blood in the pulmonary circulation: right ventricle → pulmonary vein → pulmonary artery",
+     "problem_orig": "[單選題]\n\n16. 下列物質與該物質在生物體內流動的方向（或通路）何者正確？\n\n(A)光合作用合成的醣類：葉→導管→根→貯藏\n\n(B)含氮代謝物質：腎→膀恍→輸尿管→體外\n\n(C)二氧化碳：組織→血管→肺泡→大氣\n\n(D)肺循環中的血液：右心室→肺靜脈→肺動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n17. Which of the following reactions occurs mainly in the tissue capillaries?\n\n(A) Hemoglobin combines with oxygen to form oxyhemoglobin\n\n(B) Oxyhemoglobin dissociates into hemoglobin and oxygen\n\n(C) Carbonic acid breaks down into water and carbon dioxide\n\n(D) Carbaminohemoglobin breaks down into hemoglobin and carbon dioxide",
+     "problem_orig": "[單選題]\n\n17. 下列反應何者主要在組織微血管中發生？\n\n(A)血紅素與氧結合成氧合血紅素\n\n(B)氧合血紅素分解成血紅素與氧\n\n(C)碳酸分解成水和二氧化碳\n\n(D)碳酸血紅素分解成血紅素與二氧化碳",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n18. Which of the following modes of reproduction can cause genetic recombination in the offspring?\n\n(A) Binary fission\n\n(B) Budding\n\n(C) Sexual reproduction\n\n(D) Vegetative propagation",
+     "problem_orig": "[單選題]\n\n18. 下列何種生殖方式，可使子代的基因發生重組？\n\n(A)分裂生殖\n\n(B)出芽生殖\n\n(C)有性生殖\n\n(D)營養繁殖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n19. For the seed-coat colour trait of peas, a yellow seed coat is dominant and a green seed coat is recessive. Xiao Hua crossed pure-breeding peas with yellow and green seed coats to obtain the F1 generation, then crossed the F1 individuals with one another. The resulting ratio of dominant to recessive phenotypes was quite close to that of the F2 generation in Mendel's monohybrid cross experiments. Which of the following is most likely the result for the F2 generation in this experiment?\n\n(A) yellow : green = 2.96 : 1.00\n\n(B) yellow : green = 1.00 : 0.99\n\n(C) yellow : green = 1.00 : 3.01\n\n(D) yellow : green = 4.01 : 0.01",
+     "problem_orig": "[單選題]\n\n19. 碗豆種皮之顏色性狀中，黃色種皮為顯性，綠色種皮為隱性。小華以黃色種皮及綠色種皮之純種碗豆互相交配得第一子代，再以其第一子代彼此交配，結果其表型的顯隱性比率與孟德爾單性狀交配實驗中的第二子代之比率相當接近。下列何者最可能是本次實驗第二子代的結果？\n\n(A)黃色：綠色＝2.96：1.00\n\n(B)黃色：綠色＝1.00：0.99\n\n(C)黃色：綠色＝1.00：3.01\n\n(D)黃色：綠色＝4.01：0.01",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 20–21 form a group.\n\nIn Figure 6, 甲 to 戊 indicate five sites in and near a nephron. Answer questions 20–21:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig6.png\n\n20. At which site are most of the water, ions, fatty acids, glucose and amino acids reabsorbed and returned to the blood?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n20-21題為題組\n\n圖6中甲～戊所指為腎元及其附近約五個部位，回答20-21題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig6.png\n\n20. 大部分的水、離子及脂肪酸、葡萄糖、胺基酸在那一部位中被重新吸收再送回血液？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 20–21 form a group.\n\nIn Figure 6, 甲 to 戊 indicate five sites in and near a nephron. Answer questions 20–21:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig6.png\n\n21. If fluid is drawn from each of the sites in Figure 6, which site should not contain protein or glucose?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n20-21題為題組\n\n圖6中甲～戊所指為腎元及其附近約五個部位，回答20-21題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig6.png\n\n21. 從圖6各部位抽取液體，那一部位不應含有蛋白質及葡萄糖？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 22–23 form a group.\n\nSickle-cell anemia is a group of symptoms caused by variant hemoglobin, produced by mutation in a pair of alleles. Normal human hemoglobin is denoted HbA and the variant hemoglobin Hbs. Hbs molecules can still carry oxygen, but after releasing oxygen to other cells of the body they bind to other molecules in the red blood cell and stack into long, rigid rods, bending the red blood cell into a sickle shape. Individuals with genotypes $I^{A}I^{A}$ and $I^{A}I^{S}$ function completely normally, whereas $I^{S}I^{S}$ individuals show severe anemia. Answer questions 22–23:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig7.png\n\nFigure labels (Chinese → English): 表型正常女性 → phenotypically normal female; 表型正常男性 → phenotypically normal male; 鐮刀型貧血症患者 → person with sickle-cell anemia\n\n22. Figure 7 is a pedigree of sickle-cell anemia in a family. Which genotype can individual 丁 definitely not have?\n\n(A) $I^{A}I^{A}$\n\n(B) $I^{A}I^{S}$\n\n(C) $I^{S}I^{S}$\n\n(D) Cannot be determined",
+     "problem_orig": "[單選題]\n\n22-23題為題組\n\n鐮刀型貧血症是由一對對偶基因發生突變，而產生變異型血紅素所造成的一群症狀。正常人血紅素以HbA表示，變異型血紅素則以Hbs表示。Hbs分子仍可攜帶氧，但當它將氧釋出至體內其他細胞後，會與紅血球中的其他分子結合，並堆積為長型、堅固之棒狀，使紅血球彎曲成鐮刀型。基因$I^{A}I^{A}$與$I^{A}I^{S}$的個體具有完全正常的功能，而$I^{S}I^{S}$的個體則表現出嚴重之貧血症狀。回答22-23題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig7.png\n\n22. 圖7為某家族之鐮刀型貧血症之譜系圖，個體丁絕不可能的基因型為何？\n\n(A)$I^{A}I^{A}$\n\n(B)$I^{A}I^{S}$\n\n(C)$I^{S}I^{S}$\n\n(D)無法判斷",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 22–23 form a group.\n\nSickle-cell anemia is a group of symptoms caused by variant hemoglobin, produced by mutation in a pair of alleles. Normal human hemoglobin is denoted HbA and the variant hemoglobin Hbs. Hbs molecules can still carry oxygen, but after releasing oxygen to other cells of the body they bind to other molecules in the red blood cell and stack into long, rigid rods, bending the red blood cell into a sickle shape. Individuals with genotypes $I^{A}I^{A}$ and $I^{A}I^{S}$ function completely normally, whereas $I^{S}I^{S}$ individuals show severe anemia. Answer questions 22–23:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig7.png\n\nFigure labels (Chinese → English): 表型正常女性 → phenotypically normal female; 表型正常男性 → phenotypically normal male; 鐮刀型貧血症患者 → person with sickle-cell anemia\n\n23. With reference to Figure 7, what could the genotypes of individuals 甲 and 乙 be, respectively?\n\n(A) 甲: $I^{A}I^{S}$, 乙: $I^{A}I^{A}$\n\n(B) 甲: $I^{A}I^{S}$, 乙: $I^{A}I^{S}$\n\n(C) 甲: $I^{A}I^{S}$, 乙: $I^{S}I^{S}$\n\n(D) 甲: $I^{A}I^{A}$, 乙: $I^{S}I^{S}$",
+     "problem_orig": "[單選題]\n\n22-23題為題組\n\n鐮刀型貧血症是由一對對偶基因發生突變，而產生變異型血紅素所造成的一群症狀。正常人血紅素以HbA表示，變異型血紅素則以Hbs表示。Hbs分子仍可攜帶氧，但當它將氧釋出至體內其他細胞後，會與紅血球中的其他分子結合，並堆積為長型、堅固之棒狀，使紅血球彎曲成鐮刀型。基因$I^{A}I^{A}$與$I^{A}I^{S}$的個體具有完全正常的功能，而$I^{S}I^{S}$的個體則表現出嚴重之貧血症狀。回答22-23題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig7.png\n\n23. 參考圖7，個體甲與個體乙可能的基因型分別為何？\n\n(A)甲：$I^{A}I^{S}$，乙：$I^{A}I^{A}$\n\n(B)甲：$I^{A}I^{S}$，乙：$I^{A}I^{S}$\n\n(C)甲：$I^{A}I^{S}$，乙：$I^{S}I^{S}$\n\n(D)甲：$I^{A}I^{A}$，乙：$I^{S}I^{S}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n24. Colour blindness is a sex-linked trait; its gene is recessive and located on the X chromosome. Which of the following statements about colour blindness is reasonable?\n\n(A) If a colour-blind woman marries a normal man, all their daughters are colour-blind\n\n(B) If a colour-blind woman marries a normal man, all their sons are colour-blind\n\n(C) If a woman who does not carry the colour-blindness gene marries a colour-blind man, all their sons are colour-blind\n\n(D) If a woman who does not carry the colour-blindness gene marries a colour-blind man, all their daughters are colour-blind",
+     "problem_orig": "[單選題]\n\n24. 色盲遺傳屬於性聯遺傳，且其基因為隱性，位於X染色體上，下列有關色盲之敘述何者合理？\n\n(A)色盲女子與正常男子結婚，其女孩皆為色盲\n\n(B)色盲女子與正常男子結婚，其男孩皆為色盲\n\n(C)不帶色盲基因女子與色盲男子結婚，其男孩皆為色盲\n\n(D)不帶色盲基因女子與色盲男子結婚，其女孩皆為色盲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n25. Which of the following statements about populations and communities is correct?\n\n(A) When a population remains in dynamic equilibrium, this stable, unchanging state is called the climax\n\n(B) If the birth rate of a population in an area rises while other factors stay the same, the density of that population can increase\n\n(C) The carrying capacity of an area means that the number of species in the area stays at a constant number\n\n(D) If the community on newly formed land changes over time, the community usually tends to become simpler",
+     "problem_orig": "[單選題]\n\n25. 下列有關族群及群落的敘述，何者正確？\n\n(A)某一族群保持在機動的平衡狀態，這種穩定不變化的情形稱為極相\n\n(B)某地區某一族群的出生率提高，其他因素不變則可增加該族群的密度\n\n(C)某一地區之負荷量，指此地區的物種數維持一個恆定的數目\n\n(D)新生地的群落若隨時間而改變，則通常群落會趨向單純",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 26–27 form a group.\n\nFigure 8 is a cross-section of a leaf. Figure 9 is a model diagram of the opening and closing of guard cells. Answer questions 26–27:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig8.png\n\nFigure labels (Chinese → English): 上表皮 → upper epidermis; 柵狀組織 → palisade tissue; 海綿組織 → spongy tissue; 保衛細胞 → guard cell\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig9.png\n\n26. The oxygen escaping from the stomata in the lower epidermis is not produced by which part?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n26-27題為題組\n\n圖8為葉子的橫切面圖。圖9為保衛細胞開合的模式圖。回答26-27題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig8.png\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig9.png\n\n26. 位於下表皮的氣孔所逸出的氧不是由那一部位產生？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 26–27 form a group.\n\nFigure 8 is a cross-section of a leaf. Figure 9 is a model diagram of the opening and closing of guard cells. Answer questions 26–27:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig8.png\n\nFigure labels (Chinese → English): 上表皮 → upper epidermis; 柵狀組織 → palisade tissue; 海綿組織 → spongy tissue; 保衛細胞 → guard cell\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig9.png\n\n27. Guard cells are involved in the opening and closing of stomata. When (戊) in Figure 9 changes into (己), what change has occurred in the guard cells?\n\n(A) The cells take up water and the stoma closes\n\n(B) The cells lose water and the stoma opens\n\n(C) The cells take up water and the stoma opens\n\n(D) The cells lose water and the stoma closes",
+     "problem_orig": "[單選題]\n\n26-27題為題組\n\n圖8為葉子的橫切面圖。圖9為保衛細胞開合的模式圖。回答26-27題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig8.png\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig9.png\n\n27. 保衛細胞與氣孔的開合有關。圖9中(戊)轉變成(己)，試問保衛細胞發生了什麼變化？\n\n(A)細胞吸水，氣孔關閉\n\n(B)細胞失水，氣孔張開\n\n(C)細胞吸水，氣孔張開\n\n(D)細胞失水，氣孔關閉",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 28–29 form a group.\n\nFigure 10 is a model diagram of villi in the latter half of the small intestine. Answer questions 28–29:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig10.png\n\n28. Which of the following substances can be found at site 丁?\n\n(A) Fat\n\n(B) Amino acids\n\n(C) Disaccharides\n\n(D) Glucose",
+     "problem_orig": "[單選題]\n\n28-29題為題組\n\n圖10為小腸後半段的絨毛模式圖，回答28-29題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig10.png\n\n28. 下列何種物質可在丁部位發現？\n\n(A甲)脂肪\n\n(B)胺基酸\n\n(C)雙醣\n\n(D)葡萄糖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 28–29 form a group.\n\nFigure 10 is a model diagram of villi in the latter half of the small intestine. Answer questions 28–29:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig10.png\n\n29. Which of the following statements about the structure and function of small-intestinal villi is correct?\n\n(A) 甲 is a lacteal; it is the route that transports glucose\n\n(B) 乙 is a capillary; it is the route that transports amino acids\n\n(C) 丙 is the epithelial cells of the villus; the larger their surface area, the greater the absorptive capacity\n\n(D) 丁 is a vein; it carries the nutrients that enter 乙 to the liver",
+     "problem_orig": "[單選題]\n\n28-29題為題組\n\n圖10為小腸後半段的絨毛模式圖，回答28-29題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1997-1-fig10.png\n\n29. 下列有關小腸絨毛結構及功能的敘述，何者正確？\n\n(A)甲為乳靡管，它是輸送葡萄糖的通路\n\n(B)乙為微血管，它是輸送胺基酸的通路\n\n(C)內為絨毛表皮細胞，它的面積愈大吸收能力愈大\n\n(D)丁為靜脈，它將進入乙的養分送入肝臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 59,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n59. Table 4 lists structures that animal or plant cells may have. Which two structures are unique to plant cells?\n\nTable 4\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Cell structure} & \\text{Cell wall} & \\text{Mitochondrion} & \\text{Golgi apparatus} & \\text{Large vacuole} & \\text{Centrosome} \\\\ \\hline \\text{Option} & (A) & (B) & (C) & (D) & (E) \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[多選題]\n\n59. 表四為動物或植物細胞可能有的構造，那兩種構造是植物細胞所獨有？\n\n表四\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{細胞構造} & \\text{細胞壁} & \\text{粒線體} & \\text{高基氏體} & \\text{大液泡} & \\text{中心體} \\\\ \\hline \\text{選項} & (A) & (B) & (C) & (D) & (E) \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 1998,
+   "problems": [
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n2. Which of the following substances, used as a fertilizer, is more likely to promote the development of plant leaves?\n\n(A) Urea\n\n(B) Potassium sulfate\n\n(C) Superphosphate of lime\n\n(D) Calcium dihydrogen phosphate",
+     "problem_orig": "[單選題]\n\n2. 下列那一種物質作為肥料，比較能促使植物葉的發育？\n\n(A)尿素\n\n(B)硫酸鉀\n\n(C)過磷酸鈣\n\n(D)磷酸二氫鈣",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n3. Which of the following classes of substances is the principal nutrient in tofu?\n\n(A) Fats and oils\n\n(B) Carbohydrates\n\n(C) Proteins\n\n(D) Vitamins",
+     "problem_orig": "[單選題]\n\n3. 下列那一類物質是豆腐中最主要的營養素？\n\n(A)油脂\n\n(B)醣\n\n(C)蛋白質\n\n(D)維生素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n20. Studying fossils from different geological ages gives information about the evolution of organisms. In the analysis of fossils of the various body parts of the horse, the evolutionary trend of which part best supports the view that horses became increasingly adapted to a herbivorous life?\n\n(A) The canine teeth became more and more developed\n\n(B) The molar teeth became more and more developed\n\n(C) The limbs became taller and larger\n\n(D) The skull became more and more robust\n\n(E) The foot changed from five toes to a single toe",
+     "problem_orig": "[單選題]\n\n20. 研究不同地質時代的化石可以得到生物演化的訊息。對於馬的各部位化石分析中，那一部位的演化趨勢最能支持馬愈來愈適應草食性生活？\n\n(A)犬齒愈來愈發達\n\n(B)臼齒愈來愈發達\n\n(C)四肢愈來愈高大\n\n(D)頭顱愈來愈壯碩\n\n(E)足從五趾變成單趾",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n30. Which of the following substances does not affect the activity of starch?\n\n(A) Hydrochloric acid\n\n(B) Ice cubes\n\n(C) Cellulose\n\n(D) Sodium hydrogen carbonate\n\n(E) Hot water",
+     "problem_orig": "[單選題]\n\n30. 下列那一物質不會影響澱粉的活動？\n\n(A)鹽酸\n\n(B)冰塊\n\n(C)纖維素\n\n(D)碳酸氫鈉\n\n(E)熱水",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n31. Which of the following metabolic processes of cells requires the consumption of energy?\n\n(A) fatty acid + oxygen → carbon dioxide + water\n\n(B) protein + water → amino acid + amino acid + ……\n\n(C) starch + water → glucose + glucose + ……\n\n(D) carbon dioxide + water → glucose + oxygen\n\n(E) fat + water → fatty acid + glycerol",
+     "problem_orig": "[單選題]\n\n31. 下列細胞的代謝作用中，何者需要消耗能量？\n\n(A)脂肪酸 + 氧 → 二氧化碳 + 水\n\n(B)蛋白質 + 水 → 胺基酸 + 胺基酸 + ……\n\n(C)澱粉 + 水 → 葡萄糖 + 葡萄糖 + ……\n\n(D)二氧化碳 + 水 → 葡萄糖 + 氧\n\n(E)脂肪 + 水 → 脂肪酸 + 甘油",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n32. Which of the following substances is unrelated to the light reactions of plant photosynthesis?\n\n(A) $\\mathrm{O_2}$\n\n(B) $\\mathrm{CO_2}$\n\n(C) $\\mathrm{H_2O}$\n\n(D) ATP\n\n(E) NADPH",
+     "problem_orig": "[單選題]\n\n32. 下列那一物質與植物光合作用的光反應無關？\n\n(A)$\\mathrm{O_2}$\n\n(B)$\\mathrm{CO_2}$\n\n(C)$\\mathrm{H_2O}$\n\n(D)ATP\n\n(E)NADPH",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n33. Which of the following statements about the changes caused after a motor nerve conducts a nerve impulse to a muscle fibre is incorrect?\n\n(A) The myofilaments shorten\n\n(B) The myofilaments slide\n\n(C) The positions of the cross-striations of the muscle fibre change\n\n(D) The ions inside and outside the cell membrane change\n\n(E) The distance between Z lines in the myofibril shortens",
+     "problem_orig": "[單選題]\n\n33. 下列有關運動神經將神經衝動傳導到肌纖維後所引起的變化，何者是錯誤的？\n\n(A)肌絲縮短\n\n(B)肌絲滑動\n\n(C)肌纖維橫紋位置改變\n\n(D)細胞膜內外離子的改變\n\n(E)肌原纖維內的Z 線間距縮短",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n34. Which of the following is not involved in the reflex by which a foot is immediately withdrawn after kicking a stone?\n\n(A) Cerebrum\n\n(B) Spinal cord\n\n(C) Sensory neuron\n\n(D) Interneuron\n\n(E) Motor neuron",
+     "problem_orig": "[單選題]\n\n34. 下列何者與腳踢到石頭會立即縮回的反射動作無關？\n\n(A)大腦\n\n(B)脊髓\n\n(C)感覺神經元\n\n(D)聯絡神經元\n\n(E)運動神經元",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n35. Figure 5 is a pedigree showing the inheritance of colour blindness in a family; □ represents a normal male, ■ a colour-blind male and ○ a normal female. What is the probability that 辛, a daughter of 丁 and 戊, is colour-blind?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig5.png\n\n(A) 1/8\n\n(B) 1/4\n\n(C) 1/3\n\n(D) 1/2\n\n(E) 1",
+     "problem_orig": "[單選題]\n\n35. 圖5 為某一家族色盲遺傳的譜系圖，□表示正常男性，■表示色盲男性，○表示正常女性，則丁、戊所生的女孩辛，出現色盲的機率為何？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig5.png\n\n(A)1/8\n\n(B)1/4\n\n(C)1/3\n\n(D)1/2\n\n(E)1",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n36. As blood circulates in the human body, it can carry away the $\\mathrm{CO_2}$ produced by metabolism. Which of the following statements about the process by which the human body eliminates $\\mathrm{CO_2}$ is correct?\n\n(A) Metabolically produced $\\mathrm{CO_2}$ enters the blood by active transport\n\n(B) An enzyme in the blood catalyses the binding of $\\mathrm{CO_2}$ to haemoglobin\n\n(C) Most $\\mathrm{CO_2}$ is transported in the blood as hydrogencarbonate ions\n\n(D) Most $\\mathrm{CO_2}$ is transported in the blood as a gas\n\n(E) Most $\\mathrm{CO_2}$ is transported in the blood bound to haemoglobin",
+     "problem_orig": "[單選題]\n\n36. 血液在人體內循環時，能將代謝作用所產生的$\\mathrm{CO_2}$運走。下列有關人體排出$\\mathrm{CO_2}$過程的敘述，那一項是正確的？\n\n(A)代謝生成的$\\mathrm{CO_2}$藉主動運輸進入血液\n\n(B)血液中有酵素催化$\\mathrm{CO_2}$與血紅素結合\n\n(C)大部分的$\\mathrm{CO_2}$以碳酸氫根離子的形式在血液中運送\n\n(D)大部分的$\\mathrm{CO_2}$以氣體狀態在血液中運送\n\n(E)大部分的$\\mathrm{CO_2}$以與血紅素結合的方式在血液中運送",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n37. Figure 6 shows how the amount of a certain substance changes during human blood circulation. If I on the horizontal axis represents the alveolar capillaries and Ⅲ the tissue capillaries, what is this substance most likely to be?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig6.png\n\nFigure labels (Chinese → English): 某物質含量 → amount of a certain substance; 圖6 → Figure 6\n\n(A) Urea\n\n(B) Glucose\n\n(C) Oxygen\n\n(D) Carbon dioxide\n\n(E) Nitrogen",
+     "problem_orig": "[單選題]\n\n37. 圖6 為人體血液循環中某物質的含量變化情形，若橫軸中之I 代表肺泡微血管，Ⅲ代表組織微血管，則此物質最可能是什麼？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig6.png\n\n(A)尿素\n\n(B)葡萄糖\n\n(C)氧\n\n(D)二氧化碳\n\n(E)氮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n38. The scale-like structures seen when an onion is cut open (as in Figure 7) are what organ?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig7.png\n\n(A) Root\n\n(B) Stem\n\n(C) Leaf\n\n(D) Fruit",
+     "problem_orig": "[單選題]\n\n38. 把洋蔥切開後所見到的鱗片狀構造(如圖7)是什麼器官？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig7.png\n\n(A)根\n\n(B)莖\n\n(C)葉\n\n(D)果實",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 39–41 form a group.\n\nMangroves are an ecosystem characteristic of tropical and subtropical estuarine marshes. Species that can live in this ecosystem (such as Kandelia) must be able to tolerate the changes in salinity brought by the tides. Moreover, mangroves cannot grow at the mouth of every river; the following conditions are also needed: (甲) enough silt, (乙) abundant nutrient salts, (丙) sufficient dissolved oxygen in the water, (丁) viviparous seedlings drifting in with ocean currents or tides, and (戊) little human interference; only then may a mangrove forest form. Mangroves can protect estuarine areas and reduce the loss of soil caused by flood scouring. In addition, because matter cycles rapidly in marsh ecosystems and basic production is high, coastal organisms all depend on mangroves for their nurture. Unfortunately, our mangroves are rapidly disappearing, and the remaining areas are all very small. At present people in our country often go to places such as Guandu to observe mangroves. If you want to observe mangroves closely, it is best to choose the time of low tide, so that you can observe the rich biota on the marshland.\n\nBased on this short passage, answer Questions 39–41.\n\n39. The mouth of the Dadu River in central Taiwan consists mostly of gravel and sandy shores. Although viviparous seedlings of Kandelia have been seen on the sandy beach, there are no mangroves. The main reason is probably that which of the conditions listed in the passage above is lacking?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊",
+     "problem_orig": "[單選題]\n\n39-41 題為題組\n\n紅樹林是熱帶和亞熱帶河口沼澤特有的生態系，能生活在這個生態系中的物種(如水筆仔)，必須能忍受潮汐帶來的鹽度變化。此外，不是每條河流的河口都能生長紅樹林，它還需要下列的條件：(甲)足夠的淤泥、(乙)豐富的營養鹽、(丙)水中有充分的溶氧、(丁)隨海流或潮水漂來的胎苗、(戊)少受人為干預，才可能形成紅樹林。紅樹林能保護河口地帶，降低因洪水沖刷而導致的泥土流失。另外，由於沼澤生態系的物質循環快速，基礎生產量高，近海生物都須仰賴紅樹林的養育。可惜我們的紅樹林正在急速消失之中，所殘存的面積也都很小。目前國人常到關渡等地區觀察紅樹林。如果你想詳細觀察紅樹林，建議最好選在乾潮時間，以便觀察沼澤地上的豐富生物相。\n\n根據此短文，回答39--41 題。\n\n39. 台灣中部的大肚溪口多為礫石及砂岸，雖在砂灘上看到了水筆仔的胎苗，但卻沒有紅樹林，其主要原因可能缺少上述短文中所列的那一個條件？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 41,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 39–41 form a group.\n\nMangroves are an ecosystem characteristic of tropical and subtropical estuarine marshes. Species that can live in this ecosystem (such as Kandelia) must be able to tolerate the changes in salinity brought by the tides. Moreover, mangroves cannot grow at the mouth of every river; the following conditions are also needed: (甲) enough silt, (乙) abundant nutrient salts, (丙) sufficient dissolved oxygen in the water, (丁) viviparous seedlings drifting in with ocean currents or tides, and (戊) little human interference; only then may a mangrove forest form. Mangroves can protect estuarine areas and reduce the loss of soil caused by flood scouring. In addition, because matter cycles rapidly in marsh ecosystems and basic production is high, coastal organisms all depend on mangroves for their nurture. Unfortunately, our mangroves are rapidly disappearing, and the remaining areas are all very small. At present people in our country often go to places such as Guandu to observe mangroves. If you want to observe mangroves closely, it is best to choose the time of low tide, so that you can observe the rich biota on the marshland.\n\nBased on this short passage, answer Questions 39–41.\n\n41. For which of the following questions can no relevant information be found in this short passage?\n\n(A) Where can mangroves be found fairly easily?\n\n(B) The area of mangroves is so small, so why should we still protect it?\n\n(C) Why do fish, shrimps, shellfish and birds often live in estuarine areas?\n\n(D) How do cells regulate themselves to adapt to changes in seawater salinity?\n\n(E) The dead branches and fallen leaves of Kandelia cover the mudflats and look dirty; what use are they?",
+     "problem_orig": "[單選題]\n\n39-41 題為題組\n\n紅樹林是熱帶和亞熱帶河口沼澤特有的生態系，能生活在這個生態系中的物種(如水筆仔)，必須能忍受潮汐帶來的鹽度變化。此外，不是每條河流的河口都能生長紅樹林，它還需要下列的條件：(甲)足夠的淤泥、(乙)豐富的營養鹽、(丙)水中有充分的溶氧、(丁)隨海流或潮水漂來的胎苗、(戊)少受人為干預，才可能形成紅樹林。紅樹林能保護河口地帶，降低因洪水沖刷而導致的泥土流失。另外，由於沼澤生態系的物質循環快速，基礎生產量高，近海生物都須仰賴紅樹林的養育。可惜我們的紅樹林正在急速消失之中，所殘存的面積也都很小。目前國人常到關渡等地區觀察紅樹林。如果你想詳細觀察紅樹林，建議最好選在乾潮時間，以便觀察沼澤地上的豐富生物相。\n\n根據此短文，回答39--41 題。\n\n41. 下列那一問題在這篇短文找不到相關的資訊？\n\n(A)在何處較易找到紅樹林\n\n(B)紅樹林的面積那麼小，我們為什麼還要保護它\n\n(C)魚蝦貝類與禽鳥類為什麼常在河口地帶棲息\n\n(D)細胞如何調節以適應海水鹽度的變化\n\n(E)水筆仔的枯枝敗葉落滿了泥灘，髒兮兮的，有什麼用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 42,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n42. In which of the following ecosystems are phytoplankton the main producers?\n\n(A) Streams\n\n(B) Intertidal zone\n\n(C) Open ocean zone\n\n(D) Marshes\n\n(E) Large rivers",
+     "problem_orig": "[單選題]\n\n42. 下列那一生態系的主要生產者為浮游植物？\n\n(A)溪流\n\n(B)潮間帶\n\n(C)遠洋區\n\n(D)沼澤\n\n(E)江河",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 43,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n43. As shown in Figure 8, a thistle funnel is placed upside down in a beaker; the bottom of the funnel is covered with a semipermeable membrane and it contains a sucrose solution of unknown concentration. The beaker contains a 10% sucrose solution. After a period of time, the level of the solution in the funnel changes. Which of the following inferences is the most reasonable?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig8.png\n\nFigure labels (Chinese → English): 漏斗 → funnel; 10%蔗糖溶液 → 10% sucrose solution; 未知濃度蔗糖溶液 → sucrose solution of unknown concentration; 半透膜 → semipermeable membrane; 圖8 → Figure 8\n\n(A) Active transport changes the water level in the funnel\n\n(B) If the concentration of the sucrose solution in the funnel is greater than 10%, the water level rises\n\n(C) The change in water level in the funnel is unrelated to the concentration of the sucrose solution\n\n(D) Sucrose molecules pass in and out of the funnel through the semipermeable membrane, changing the water level\n\n(E) Both water and sucrose molecules pass in and out of the funnel through the semipermeable membrane, changing the water level",
+     "problem_orig": "[單選題]\n\n43. 如圖8 所示，薊頭漏斗倒放於燒杯中，漏斗底部包有半透膜，內有未知濃度的蔗糖溶液。燒杯中有10%的蔗糖溶液。經過一段時間後，漏斗內溶液的水位發生變化，則下列推測何者最合理？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig8.png\n\n(A)主動運輸使漏斗的水位改變\n\n(B)漏斗內蔗糖溶液濃度若大於10%，則水位上升\n\n(C)漏斗內的水位變化和蔗糖溶液的濃度無關\n\n(D)蔗糖分子通過半透膜進出漏斗，使水位改變\n\n(E)水和蔗糖分子皆通過半透膜進出漏斗，使水位改變",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n61. \"The main cause driving the evolution of organisms is the selection exerted by the natural environment on individual organisms in the struggle for existence\" is the central idea of Darwin's theory of evolution. Which two of the following are key points of this theory related to evolution? (Choose two)\n\n(A) Somatic mutations produce new strains\n\n(B) Genetic variation within a population\n\n(C) Natural selection creates new traits\n\n(D) Struggle for existence within a species\n\n(E) The environment affects the expression of traits",
+     "problem_orig": "[多選題]\n\n61. 「推動生物演化的主要原因，是天然環境對生存競爭中生物個體所施予的選擇作用」是達爾文演化論的中心思想。下列那兩項是此說中與演化有關的要點？(應選二項)\n\n(A)體細胞突變產生新品系\n\n(B)族群內的遺傳變異\n\n(C)天擇創造新的性狀\n\n(D)物種內的生存競爭\n\n(E)環境影響性狀的表現",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 67,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n67. Figure 18 is a model diagram of the 4 pairs of chromosomes of the fruit fly.\n\nWhich pair represents the sex chromosomes? (Choose one from A–D)\n\nAlso, on which chromosome is the white-eye gene of the fruit fly located? (Choose one from E–H)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig18.png\n\nFigure labels (Chinese → English): 圖18 → Figure 18\n\nChromosome pair\n\n(A) $1^a$ and $1^b$\n\n(B) $2^a$ and $2^b$\n\n(C) $3^a$ and $3^b$\n\n(D) $4^a$ and $4^b$\n\nChromosome\n\n(E) $1^a$\n\n(F) $2^a$\n\n(G) $3^a$\n\n(H) $4^a$",
+     "problem_orig": "[多選題]\n\n67. 圖18 為果蠅的4 對染色體模式圖。\n\n那一對代表性染色體？(A－D 選一項)\n\n又，果蠅的白眼基因位於那條染色體上？(E－H 選一項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1998-1-fig18.png\n\n染色體對\n\n(A)$1^a$與$1^b$\n\n(B)$2^a$與$2^b$\n\n(C)$3^a$與$3^b$\n\n(D)$4^a$與$4^b$\n\n染色體\n\n(E)$1^a$\n\n(F)$2^a$\n\n(G)$3^a$\n\n(H)$4^a$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 68,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n68. The appearance of the cloned sheep Dolly gave rise to a great deal of controversy. In the whole cloning process no sperm from a ram was needed at all. Scientists transplanted the nucleus of a mammary gland cell of one sheep into an enucleated egg of another sheep, made the egg divide by special treatment, and finally produced Dolly.\n\nTo which of the following modes of reproduction does the method the scientists used to produce Dolly belong? (Choose one from A–B)\n\nWhat is the characteristic of the mode of reproduction of the cloned sheep Dolly described above? (Choose one from C–E)\n\nMode of reproduction\n\n(A) Asexual reproduction\n\n(B) Sexual reproduction\n\nCharacteristic\n\n(C) The genetic material of the mammary gland cell undergoes genetic recombination in the egg cell\n\n(D) The genetic traits of the sheep that provided the mammary gland cell nucleus are completely retained\n\n(E) Dolly has the same genetic traits as the ewe that provided the enucleated egg cell",
+     "problem_orig": "[多選題]\n\n68. 複製羊桃莉(Dolly)出現之後，引發相當多的爭論。複製羊在整個複製過程中，完全不需雄羊的精子。科學家將一隻羊的乳腺細胞核移植到另一隻羊的去核卵子中，經特殊處理使卵分裂，最後產生出桃莉。\n\n試問科學家產生桃莉的方法屬於下列何種生殖方式？(A－B 選一項)\n\n上述複製羊桃莉的生殖方式有何特點？(C－E 選一項)\n\n生殖方式\n\n(A)無性生殖\n\n(B)有性生殖\n\n特點\n\n(C)乳腺細胞的遺傳物質在卵細胞中發生基因重組現象\n\n(D)將提供乳腺細胞核的羊之遺傳性狀完全保留\n\n(E)桃莉和提供去核卵細胞之母羊有相同的遺傳性狀",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 1999,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n1. What is the function of the lymph nodes of the human lymphatic system?\n\n(A) Filtering the blood\n\n(B) Defence\n\n(C) Transporting oxygen\n\n(D) Maintaining acid–base balance",
+     "problem_orig": "[單選題]\n\n1. 人體淋巴系統上的淋巴結有什麼功能？\n\n(A)過濾血液\n\n(B)防禦作用\n\n(C)運送氧氣\n\n(D)維持酸鹼平衡",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n2. Which kind of human cell has the larger number of ribosomes?\n\n(A) Red blood cell\n\n(B) White blood cell\n\n(C) Skeletal muscle cell\n\n(D) Pancreatic cell",
+     "problem_orig": "[單選題]\n\n2. 人體那一種細胞的核糖體的數量比較多？\n\n(A)紅血球\n\n(B)白血球\n\n(C)骨骼肌細胞\n\n(D)胰臟細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n3. When cells of an onion root tip divide, which of the following structures causes the chromosomes to be distributed equally to the two daughter cells?\n\n(A) Centrioles\n\n(B) Asters\n\n(C) Spindle fibres\n\n(D) Cleavage furrow",
+     "problem_orig": "[單選題]\n\n3. 洋蔥根尖細胞分裂時，下列那一構造會使染色體平均分配到二個子細胞中？\n\n(A)中心粒\n\n(B)星狀體\n\n(C)紡綞絲\n\n(D)分裂溝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n4. Water absorbed by the roots is able to reach the leaves mainly owing to the effect of which of the following processes?\n\n(A) Metabolism\n\n(B) Photosynthesis\n\n(C) Respiration\n\n(D) Transpiration",
+     "problem_orig": "[單選題]\n\n4. 由根部吸收的水分，最主要是受到下列那一種作用的影響而能被送達葉部？\n\n(A)代謝作用\n\n(B)光合作用\n\n(C)呼吸作用\n\n(D)蒸散作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n5. When a person inhales, which of the following statements is correct?\n\n(A) The thoracic cavity expands and the pressure inside the lungs rises\n\n(B) The muscles of the diaphragm relax\n\n(C) Muscles contract and the ribs move down\n\n(D) The pressure inside the lungs is lower than atmospheric pressure",
+     "problem_orig": "[單選題]\n\n5. 當人體吸氣時，下列那一敘述是正確的？\n\n(A)胸腔擴大，肺內的壓力上升\n\n(B)橫膈上的肌肉舒張\n\n(C)肌肉收縮，肋骨下降\n\n(D)肺內的壓力小於大氣壓力",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n6. When human skeletal muscle contracts, which of the following changes occurs in the muscle fibres?\n\n(A) Ion concentrations change\n\n(B) Actin shortens\n\n(C) Myosin shortens\n\n(D) The alternating light and dark striations disappear",
+     "problem_orig": "[單選題]\n\n6. 人體骨骼肌收縮時，肌纖維會發生下列那一變化？\n\n(A)離子的濃度改變\n\n(B)肌動蛋白縮短\n\n(C)肌凝蛋白縮短\n\n(D)明暗相間的橫紋消失",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. Although the reaction steps of photosynthesis are complex, the reaction can be summarised as which of the following?\n\n(A) A reaction converting chemical energy into chemical energy\n\n(B) A reaction converting light energy into heat energy\n\n(C) A reaction converting heat energy into chemical energy\n\n(D) A reaction converting light energy into chemical energy",
+     "problem_orig": "[單選題]\n\n7. 光合作用的反應步驟雖然繁雜，但其反應可歸納為下列那一種？\n\n(A)化學能轉為化學能的反應\n\n(B)光能轉為熱能的反應\n\n(C)熱能轉為化學能的反應\n\n(D)光能轉為化學能的反應",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n8. Because of the indiscriminate cultivation of hillsides in Taiwan, landslides occur in some areas when typhoons strike. After a period of time, which of the following is most likely to be the first vegetation to grow where the soil and rock have piled up?\n\n(A) Algae\n\n(B) Silver grass (Miscanthus)\n\n(C) Reeds\n\n(D) Azaleas",
+     "problem_orig": "[單選題]\n\n8. 由於台灣山坡地的濫墾，導致颱風侵襲時，有些地區發生山崩。經過一段時間後，土石堆積處首先長出來的植被，最可能是下列那一種？\n\n(A)藻類\n\n(B)芒草\n\n(C)蘆葦\n\n(D)杜鵑",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n9. Which of the following statements about reproduction in the green sea turtle, a protected animal, is correct?\n\n(A) When reproducing in water, it has external fertilisation\n\n(B) The eggs are very small and store very little nutrient\n\n(C) The eggs are protected on the outside by an eggshell and egg membranes\n\n(D) The female turtle incubates the eggs until the young hatch",
+     "problem_orig": "[單選題]\n\n9. 下列有關保育類動物綠蠵龜生殖的敘述，何者正確？\n\n(A)在水中生殖時，行體外受精\n\n(B)卵很小，儲存的養分很少\n\n(C)卵的外面有卵殼和卵膜保護\n\n(D)母龜孵卵直到幼體孵出",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n10. To compare photosynthetic activity, Xiaohua cut spinach leaves into small pieces, then homogenised them and separated out the cytoplasm and the chloroplasts; he then ground up the chloroplasts and separated out the chlorophyll and the stroma, giving four fractions in all. In which of the fractions obtained by Xiaohua can the light reactions of photosynthesis be observed?\n\n(A) Cytoplasm\n\n(B) Chloroplasts\n\n(C) Chlorophyll\n\n(D) Stroma",
+     "problem_orig": "[單選題]\n\n10. 為了比較光合作用活性，小華把菠菜葉切成碎片，再將其打碎分離出細胞質及葉綠體，然後把葉綠體磨碎分離出葉綠素及基質等四部分，問小華分離所得的那一部分，可觀測到光合作用的光反應？\n\n(A)細胞質\n\n(B)葉綠體\n\n(C)葉綠素\n\n(D)基質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n11. In ancient China there was a method called \"recognising kin by dripping blood\": a few drops of one's own fresh blood were mixed with a few drops of a baby's fresh blood, and the changes were then observed in order to tell whether the baby was one's own child. To which of the following modern methods of analysis does this method correspond?\n\n(A) Comparison of antigens in the blood\n\n(B) Comparison of DNA in the blood\n\n(C) Comparison of DNA and proteins in the blood",
+     "problem_orig": "[單選題]\n\n11. 中國古代有所謂「滴血認親」的方法，即把自己的鮮血數滴與嬰孩的鮮血數滴混合，再觀察其變化，以辨別嬰孩是否為自己親生的骨肉，這種方法是相當於現代的那一種分析法？\n\n(A)血液中抗原的比對\n\n(B)血液中DNA的比對\n\n(C)血液中DNA及蛋白質的比對",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n12. Which of the following statements about plant tissue structure and some physiological functions is correct?\n\n(A) The vascular bundles in the stem of a dicot are arranged in a ring\n\n(B) The cambium in the vascular bundles of the stem thickens the stems of both dicots and monocots\n\n(C) The transport of organic matter in sieve tubes does not require energy\n\n(D) If the phloem of a dicot stem is stripped off, the plant can still maintain normal growth, because the xylem still transports water and inorganic salts normally",
+     "problem_orig": "[單選題]\n\n12. 下列有關植物組織構造與一些生理功能的敘述，何者正確？\n\n(A)雙子葉植物莖中的維管束成環狀排列\n\n(B)莖維管束中的形成層使雙子葉植物及單子葉植物的莖加粗\n\n(C)有機物在篩管中的運輸不需消耗能量\n\n(D)若把雙子葉植物莖的韌皮部剝除，因木質部輸送水分及無機鹽類的功能仍然正常，所以植物仍可維持正常的生長",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n13. Which of the following statements about ecosystems is correct?\n\n(A) The factors making up the natural environment are five: solar radiation, water, atmosphere, soil and temperature\n\n(B) Population density is the number of individuals of a population per unit of space\n\n(C) The more kinds of populations there are, the greater the competition for survival, so the populations are less stable\n\n(D) A monk living in seclusion in a single room to cultivate himself shows that an individual of a population can exist alone in an environment",
+     "problem_orig": "[單選題]\n\n13. 下列有關生態系的敘述，何者正確？\n\n(A)自然環境組成的因素計有太陽輻射能、水、大氣、土壤及溫度五種\n\n(B)族群密度是指單位空間內，族群中的個體數\n\n(C)族群種類愈多，生存競爭愈大，所以族群愈不穩定\n\n(D)出家人閉關於一室內，修身養性，顯示族群中的個體，可單獨存在於一個環境中",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. Dr Wang took secretions from three parts of Xiaohua's digestive tract, put them into three test tubes 甲, 乙 and 丙, and measured their pH with litmus paper. The results are shown in Table 1. Which of the following options is correct?\n\nTable 1\n\n$$\\begin{array}{|c|l|}\\hline \\text{Test tube} & \\text{Result} \\\\ \\hline \\text{甲} & \\text{Changed from blue to red} \\\\ \\hline \\text{乙} & \\text{No obvious colour change} \\\\ \\hline \\text{丙} & \\text{Changed from red to blue} \\\\ \\hline \\end{array}$$\n\n(A) 甲 is gastric juice, 乙 is saliva, 丙 is small-intestinal juice\n\n(B) 甲 is small-intestinal juice, 乙 is gastric juice, 丙 is saliva\n\n(C) 甲 is gastric juice, 乙 is small-intestinal juice, 丙 is saliva\n\n(D) 甲 is small-intestinal juice, 乙 is saliva, 丙 is gastric juice",
+     "problem_orig": "[單選題]\n\n14. 王醫師自小華的消化道中的三個部位採取分泌液，分別裝在甲、乙、丙三支試管並用石蕊試紙測量其pH值，結果如表一所示，則下列那一選項是正確的？\n\n表一\n\n$$\\begin{array}{|c|l|}\\hline \\text{試管} & \\text{結果} \\\\ \\hline \\text{甲} & \\text{由藍色轉變成紅色} \\\\ \\hline \\text{乙} & \\text{沒有明顯顏色的變化} \\\\ \\hline \\text{丙} & \\text{由紅色轉變成藍色} \\\\ \\hline \\end{array}$$\n\n(A)甲為胃液、乙為唾液、丙為小腸液\n\n(B)甲為小腸液、乙為胃液、丙為唾液\n\n(C)甲為胃液、乙為小腸液、丙為唾液\n\n(D)甲為小腸液、乙為唾液、丙為胃液",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 24–26 form a group.\n\nThe discovery of a \"hole\" in the ozone layer over Antarctica caused alarm among scientists and attracted worldwide attention. Because the amount of ozone in the ozone layer has decreased greatly, large amounts of the ultraviolet rays in sunlight, which easily cause skin cancer, pass through the atmosphere and reach the ground, which affects the survival of organisms.\n\nOzone is a toxic gas. Although it is harmful to the human body, when it accumulates high in the atmosphere it can absorb harmful ultraviolet rays and so protect living things. This shows the ingenuity of nature; human activities should not rashly destroy this balance.\n\n25. Which of the following is the main effect of the hole in the ozone layer on organisms?\n\n(A) It reduces the damage that ultraviolet rays do to organisms\n\n(B) It increases the chance of mutations in DNA\n\n(C) It inhibits the occurrence of cancer\n\n(D) It promotes the growth of organisms",
+     "problem_orig": "[單選題]\n\n24-26題為題組\n\n在南極上空發現臭氧層「破洞」一事，引起科學家的恐慌與全球的重視。因為臭氧層中的臭氧含量大量降低，使陽光中容易引發皮膚癌的紫外線大量穿透大氣層抵達地面，會影響生物的生存。\n\n臭氧是一種有毒的氣體，雖然對人體有害，但聚集在高空，卻能吸收有害的紫外線以保護生物。由此可見大自然的巧妙，人類的活動不要輕易破壞這種平衡。\n\n25. 臭氧層的破洞對生物的影響，主要為下列那一項？\n\n(A)降低生物受紫外線的傷害\n\n(B)增加DNA發生突變的機會\n\n(C)抑制癌症的發生\n\n(D)促進生物的生長",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n61. Figure 7 is a schematic cross-section of the sea-floor topography, in which the distance between the high- and low-tide lines is exaggerated to make the figure easier to read. Referring to the positions of the four sea areas 甲, 乙, 丙 and 丁 shown in the figure, choose the correct options. (Choose two)\n\n(A) If area 甲 is a rocky shore, its main producers are large algae\n\n(B) There are very few kinds of marine organisms in area 乙\n\n(C) The main producers of area 丙 are phytoplankton\n\n(D) Area 丁 is a zone for placing artificial reefs\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1999-1-fig7.png\n\nFigure labels (Chinese → English): 公尺 → metres; 低潮線 → low-tide line; 高潮線 → high-tide line; 透光區 → photic zone; 海底 → sea floor",
+     "problem_orig": "[多選題]\n\n61. 圖7為一海底地形剖面示意圖，其中高低潮線間距係誇大表示，以利讀圖。參考本圖所示的甲、乙、丙、丁四海域的位置，選出正確選項。（應選二項）\n\n(A)甲區若為岩岸則主要生產者為大型藻類\n\n(B)乙區海洋生物的種類很少\n\n(C)丙區的主要生產者為浮游植物\n\n(D)丁區為人工魚礁設置區\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1999-1-fig7.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 62,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n62. In the cell structure shown in Figure 8, which of the organelles can produce adenosine triphosphate (ATP)? (Choose two)\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\n(E) 戊\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1999-1-fig8.png\n\nFigure labels (Chinese → English): 內質網 → endoplasmic reticulum; 細胞壁 → cell wall; 液泡 → vacuole",
+     "problem_orig": "[多選題]\n\n62. 依圖8所示的細胞構造，其中那些胞器可產生三磷酸腺苷(ATP)？（應選二項）\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁\n\n(E)戊\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-1999-1-fig8.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 76,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n76. The following are statements about the relationship between genotype and phenotype in Mendel's laws of inheritance. Which are correct? (Choose three)\n\n(A) A heterozygote can show the dominant trait\n\n(B) A heterozygote can show the recessive trait\n\n(C) A heterozygote can show an intermediate trait\n\n(D) A homozygote can show the dominant trait\n\n(E) A homozygote can show the recessive trait\n\n(F) Alleles express only the dominant trait\n\n(G) Alleles express only the recessive trait",
+     "problem_orig": "[多選題]\n\n76. 下列為孟德爾遺傳法則中基因型與表現型之間關係的敘述，何者正確？（應選三項）\n\n(A)異型合子可表現顯性性狀\n\n(B)異型合子可表現隱性性狀\n\n(C)異型合子可表現中間型性狀\n\n(D)同型合子可表現顯性性狀\n\n(E)同型合子可表現隱性性狀\n\n(F)對偶基因只表現顯性性狀\n\n(G)對偶基因只表現隱性性狀",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2000,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 1–3 form a group.\n\nFigure 1 is a schematic diagram of a complete cell that is dividing:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\nFigure labels (Chinese → English): 圖1 → Figure 1\n\n1. To which of the following organisms does the cell shown in Figure 1 most likely belong?\n\n(A) An animal\n\n(B) A plant\n\n(C) A fungus\n\n(D) A bacterium",
+     "problem_orig": "[單選題]\n\n1-3 題為題組\n\n圖1 為正在分裂的完整細胞示意圖：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\n1. 圖1 所示的細胞最可能屬於下列那一種生物？\n\n(A)動物\n\n(B)植物\n\n(C)真菌\n\n(D)細菌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 1–3 form a group.\n\nFigure 1 is a schematic diagram of a complete cell that is dividing:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\nFigure labels (Chinese → English): 圖1 → Figure 1\n\n2. Which of the structures shown in Figure 1 is the \"kinetochore (centromere)\"?\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n1-3 題為題組\n\n圖1 為正在分裂的完整細胞示意圖：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\n2. 圖1 所示構造中，何者為「著絲點」？\n\n(A)甲\n\n(B)乙\n\n(C)丙\n\n(D)丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 1–3 form a group.\n\nFigure 1 is a schematic diagram of a complete cell that is dividing:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\nFigure labels (Chinese → English): 圖1 → Figure 1\n\n3. In a test tube, glucose releases energy when it is burned to produce water and carbon dioxide; in living organisms, glucose can likewise be oxidized to water and carbon dioxide with the release of energy. Which of the following statements about the energy released when equal amounts of glucose are completely oxidized in a test tube or in a living organism is correct?\n\n(A) The reaction in the test tube produces more energy\n\n(B) The two cases produce the same amount of energy, and both can produce ATP\n\n(C) The two cases produce the same amount of energy, and in both it is released as heat\n\n(D) The two cases produce the same amount of energy. In the test tube it is released as heat; but in the living organism, some of the energy can be stored in ATP molecules",
+     "problem_orig": "[單選題]\n\n1-3 題為題組\n\n圖1 為正在分裂的完整細胞示意圖：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig1.png\n\n3. 在試管內，葡萄糖經燃燒產生水和二氧化碳時，會釋出能量；在生物體內，葡萄糖亦可氧化成水和二氧化碳並釋出能量。下列有關等量的葡萄糖在試管或生物體內完全氧化釋出能量的敘述，何者正確？\n\n(A)在試管內的反應會產生較多的能量\n\n(B)兩種情況產生的能量一樣多，且都可產生ATP\n\n(C)兩種情況所產生的能量一樣多，且都以熱的方式釋出\n\n(D)兩種情況所產生的能量一樣多。在試管內，以熱的方式釋出；但在生物體中，有些能量可儲存在ATP 分子中",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n4. After a bamboo stem has grown to a certain extent, it no longer keeps getting thicker. Which of the following explanations is correct?\n\n(A) Because the stem has no vascular bundles\n\n(B) Because the vascular bundles in the stem degenerate as it grows\n\n(C) Because the vascular bundles in the stem have no active cambium\n\n(D) Because the phloem cells and xylem cells produced by the cambium age as the stem grows",
+     "problem_orig": "[單選題]\n\n4. 竹子的莖生長到一定程度後就不會繼續長粗，下列解釋何者正確?\n\n(A)因為莖內沒有維管束\n\n(B)因為莖內維管束隨著生長而退化\n\n(C)因為莖內維管束沒有活躍的形成層\n\n(D)因為形成層產生的韌皮部細胞及木質部細胞隨著莖的生長而老化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n5. Figure 2 shows the pathway by which water in the soil passes from the root hairs or root epidermis into the vascular cylinder of the root. What are the structures 甲 → 乙 → 丙 → 丁 in the figure, in order?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig2.png\n\nFigure labels (Chinese → English): 表皮 → epidermis; 水 → water; 根毛 → root hair; 圖2 → Figure 2\n\n(A) Endodermis → pericycle → phloem → xylem\n\n(B) Endodermis → phloem → cambium → xylem\n\n(C) Cortex → endodermis → cambium → phloem\n\n(D) Cortex → endodermis → pericycle → xylem",
+     "problem_orig": "[單選題]\n\n5. 圖2 為土壤中的水分自根毛或根的表皮進入根維管束所經過的途徑，圖中甲 → 乙 → 丙 → 丁的構造依序為何？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig2.png\n\n(A)內皮層 → 周鞘 → 韌皮部 → 木質部\n\n(B)內皮層 → 韌皮部 → 形成層 → 木質部\n\n(C)皮層 → 內皮層 → 形成層 → 韌皮部\n\n(D)皮層 → 內皮層 → 周鞘 → 木質部",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n6. Table 1 shows the result of using a Punnett square to analyse the genotypes of the offspring in the inheritance of two pairs of genes; some of the genotypes are not listed and are only marked with Arabic numerals. Which of the following options is incorrect?\n\nTable 1\n\n$$\\begin{array}{cc|c|c|c|c|} & & \\text{Male gametes} & & & \\\\ & & \\mathrm{RY} & \\mathrm{Ry} & \\mathrm{rY} & \\mathrm{ry} \\\\ \\hline \\text{Female} & \\mathrm{RY} & 1 & 3 & \\mathrm{RrYY} & \\mathrm{RrYy} \\\\ \\hline \\text{gametes} & \\mathrm{Ry} & \\mathrm{RRYy} & \\mathrm{RRyy} & 4 & \\mathrm{Rryy} \\\\ \\hline  & \\mathrm{rY} & 2 & \\mathrm{RrYy} & \\mathrm{rrYY} & \\mathrm{rrYy} \\\\ \\hline & \\mathrm{ry} & \\mathrm{RrYy} & \\mathrm{Rryy} & \\mathrm{rrYy} & \\mathrm{rryy} \\\\ \\hline \\end{array}$$\n\n(A) The genotypes of 1, 2, 3 and 4 are RRYY, RrYY, RRYy and RrYy, respectively\n\n(B) The phenotypes of 1, 2, 3 and 4 are all the same\n\n(C) In this Punnett square, RRYY appears only once\n\n(D) In this Punnett square, RrYy appears four times in total\n\n(E) The order of the probabilities with which the genotypes appear is 4 > 3 > 2 > 1",
+     "problem_orig": "[單選題]\n\n6. 表一是用棋盤方格分析兩對基因遺傳子代的基因型所得的結果，其中部分基因型並未列出，而僅以阿拉伯數字標示。下列那一選項是錯誤的？\n\n表一\n\n$$\\begin{array}{cc|c|c|c|c|} & & \\text{雄配子} & & & \\\\ & & \\mathrm{RY} & \\mathrm{Ry} & \\mathrm{rY} & \\mathrm{ry} \\\\ \\hline \\text{雌} & \\mathrm{RY} & 1 & 3 & \\mathrm{RrYY} & \\mathrm{RrYy} \\\\ \\hline \\text{配} & \\mathrm{Ry} & \\mathrm{RRYy} & \\mathrm{RRyy} & 4 & \\mathrm{Rryy} \\\\ \\hline \\text{子} & \\mathrm{rY} & 2 & \\mathrm{RrYy} & \\mathrm{rrYY} & \\mathrm{rrYy} \\\\ \\hline & \\mathrm{ry} & \\mathrm{RrYy} & \\mathrm{Rryy} & \\mathrm{rrYy} & \\mathrm{rryy} \\\\ \\hline \\end{array}$$\n\n(A)1,2,3,4 的基因型分別為RRYY, RrYY, RRYy 和RrYy\n\n(B)1,2,3,4 的表型都一樣\n\n(C)在此棋盤方格中，RRYY 只出現一次\n\n(D)在此棋盤方格中，RrYy 共出現四次\n\n(E)基因型出現機率的大小順序為 4 > 3 > 2 > 1",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n7. Which of the following statements about mutation and evolution is correct?\n\n(A) Survival of the fittest can cause organisms to mutate and so produce new varieties\n\n(B) Natural selection can influence the direction of biological evolution\n\n(C) The key to evolution lies in variation arising in the somatic cells of organisms\n\n(D) The key to evolution lies in variation arising simultaneously in both somatic cells and reproductive cells",
+     "problem_orig": "[單選題]\n\n7. 下列有關突變與演化的敘述，何者正確？\n\n(A)適者生存可使生物產生突變而產生新的品種\n\n(B)天擇可影響生物演化的方向\n\n(C)演化的關鍵在於生物的體細胞產生變異\n\n(D)演化的關鍵在於體細胞及生殖細胞兩者同時產生變異",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n8. When oxygen from outside enters the human body, at which site does it diffuse into the capillaries?\n\n(A) Nostrils\n\n(B) Nasal cavity\n\n(C) Pharynx\n\n(D) Trachea\n\n(E) Alveoli",
+     "problem_orig": "[單選題]\n\n8. 外界的氧氣進入人體內，是在那一部位擴散進入微血管？\n\n(A)鼻孔\n\n(B)鼻腔\n\n(C)咽喉\n\n(D)氣管\n\n(E)肺泡",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n9. Whether a domestic rabbit produces yellow fat or white fat in its body is affected by genetic factors. Teacher Wang selected healthy yellow-fat rabbits and white-fat rabbits for study. He divided both kinds of rabbit into two groups and fed them different diets: one group's feed contained food with yellow pigment; the other group's feed contained no food with yellow pigment. The colours of the fat produced in the bodies of the rabbits in Teacher Wang's experiment are shown in Figure 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig3.png\n\nFigure labels (Chinese → English): 飼料 → diet; 帶有產生黃脂基因的家兔 → rabbits carrying the gene for yellow fat; 帶有產生白脂基因的家兔 → rabbits carrying the gene for white fat; 含黃色素的食物 → food containing yellow pigment; 不含黃色素的食物 → food without yellow pigment; 黃脂 → yellow fat; 白脂 → white fat\n\nWhich of the following conclusions can be drawn from the results of Teacher Wang's experiment?\n\n(A) Fat colour in rabbits is a case of incomplete dominance\n\n(B) The yellow-fat gene mutates because of food\n\n(C) The white-fat gene mutates because of food\n\n(D) The white-fat gene makes the fat colour of rabbits unaffected by food\n\n(E) The yellow-fat gene makes the fat colour of rabbits unaffected by food",
+     "problem_orig": "[單選題]\n\n9. 家兔體內是否產生黃脂或白脂，受遺傳因素的影響。王老師選擇健康的黃脂家兔和白脂家兔從事研究。他將兩種兔子都分成兩組，分別餵飼不同飼料：一組飼料中含黃色素的食物；另一組的飼料中則不含黃色素的食物，結果王老師所實驗的家兔體內產生脂質的顏色如圖3 所示。\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig3.png\n\n試問王老師的實驗結果可獲得下列何種結論？\n\n(A)家兔的脂質顏色是一種不完全顯性遺傳\n\n(B)黃脂基因會因食物而產生突變\n\n(C)白脂基因會因食物而產生突變\n\n(D)白脂基因使家兔脂質顏色不受食物影響\n\n(E)黃脂基因使家兔脂質顏色不受食物影響",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n10. The sand sac of a chicken is commonly called the gizzard. What is its main physiological function?\n\n(A) It is a specialized oesophagus that mainly carries out physical digestion\n\n(B) It is a specialized oesophagus that mainly carries out physical and chemical digestion\n\n(C) It is a specialized stomach that mainly carries out physical digestion\n\n(D) It is a specialized stomach that mainly carries out physical and chemical digestion\n\n(E) It is a specialized stomach that mainly carries out chemical digestion",
+     "problem_orig": "[單選題]\n\n10. 雞的砂囊俗稱雞肫，其主要生理功能是什麼？\n\n(A)是特化的食道，主要進行物理消化作用\n\n(B)是特化的食道，主要進行物理和化學消化作用\n\n(C)是特化的胃，主要進行物理消化作用\n\n(D)是特化的胃，主要進行物理和化學消化作用\n\n(E)是特化的胃，主要進行化學消化作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n11. The following are pictures of onion root tip cells undergoing mitosis. As far as the process of mitosis is concerned, which of the following gives the correct order from start to completion?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig50.png\n\n(A) 甲 → 乙 → 丙 → 丁 → 戊\n\n(B) 乙 → 丙 → 丁 → 戊 → 甲\n\n(C) 丙 → 丁 → 戊 → 甲 → 乙\n\n(D) 丁 → 戊 → 甲 → 乙 → 丙\n\n(E) 戊 → 甲 → 乙 → 丙 → 丁",
+     "problem_orig": "[單選題]\n\n11. 下列是有關洋蔥根尖細胞進行有絲分裂的圖片，就有絲分裂過程而言，從開始到完成之先後順序，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig50.png\n\n(A)甲 → 乙 → 丙 → 丁 → 戊\n\n(B)乙 → 丙 → 丁 → 戊 → 甲\n\n(C)丙 → 丁 → 戊 → 甲 → 乙\n\n(D)丁 → 戊 → 甲 → 乙 → 丙\n\n(E)戊 → 甲 → 乙 → 丙 → 丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n12. Figure 4 is a schematic diagram of the structure of a pond ecosystem. What are the producers in this ecosystem?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig4.png\n\nFigure labels (Chinese → English): 肉食性小動物 → small carnivorous animals; 浮游動物 → zooplankton; 太陽能 → solar energy; 魚類 → fish; 浮游植物 → phytoplankton; 水邊植物 → waterside plants; 無機及有機化合物 → inorganic and organic compounds; 草食性小動物 → small herbivorous animals; 細菌及黴菌 → bacteria and moulds; 圖4 → Figure 4\n\n(A) Phytoplankton\n\n(B) Zooplankton\n\n(C) Bacteria and moulds\n\n(D) Small herbivorous animals\n\n(E) Small carnivorous animals",
+     "problem_orig": "[單選題]\n\n12. 圖4 為一池塘生態系的結構示意圖。在此生態系中的生產者為何？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig4.png\n\n(A)浮游植物\n\n(B)浮游動物\n\n(C)細菌及黴菌\n\n(D)食草性小動物\n\n(E)肉食性小動物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 61,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n61. Which of the following animals have an open circulatory system? (Choose three.)\n\n(A) Snake\n\n(B) Locust\n\n(C) Frog\n\n(D) Cockroach\n\n(E) Crab",
+     "problem_orig": "[多選題]\n\n61. 下列那些動物有開放式循環系統？（應選三項）\n\n(A)蛇\n\n(B)蝗蟲\n\n(C)青蛙\n\n(D)蟑螂\n\n(E)螃蟹",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 62,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n62. Which of the following results does contraction of the diaphragm muscle cause? (Choose two.)\n\n(A) The floor of the thoracic cavity moves down\n\n(B) Exhalation\n\n(C) The thoracic cavity enlarges\n\n(D) The pressure inside the thoracic cavity rises\n\n(E) The lungs are compressed",
+     "problem_orig": "[多選題]\n\n62. 橫膈肌肉收縮會造成下列那些結果？（應選二項）\n\n(A)胸腔底部下移\n\n(B)呼氣\n\n(C)胸腔擴大\n\n(D)胸腔內部壓力上升\n\n(E)肺臟壓縮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 63,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n63. Which of the following hormones are related to the human body's use of carbohydrates? (Choose four.)\n\n(A) Parathyroid hormone\n\n(B) Adrenal cortical hormone\n\n(C) Adrenaline\n\n(D) Insulin\n\n(E) Anti-insulin\n\n(F) Oestrogen\n\n(G) Progesterone",
+     "problem_orig": "[多選題]\n\n63. 下列激素中，那些和人體利用醣類有關？（應選四項）\n\n(A)副甲狀腺素\n\n(B)腎上腺皮質素\n\n(C)腎上腺素\n\n(D)胰島素\n\n(E)抗胰島素\n\n(F)動情素\n\n(G)黃體激素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 64,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n64. Mendel used the pea as material for his genetics experiments and obtained good results. With which characteristics of the pea is this mainly connected? (Choose two.)\n\n(A) The pea is a cross-pollinating plant, so under natural conditions variation readily arises in the offspring\n\n(B) The pea is a cross-pollinating plant, so under natural conditions hybrid lines are readily obtained\n\n(C) The pea is a self-pollinating plant, so under natural conditions cross-pollination does not readily occur\n\n(D) The pea is a self-pollinating plant, so under natural conditions pure lines are readily maintained",
+     "problem_orig": "[多選題]\n\n64. 孟德爾以豌豆作為遺傳實驗材料而獲得良好的結果，主要是與豌豆的那些特性有關？（應選二項）\n\n(A)豌豆是一種異花授粉的植物，在自然情況下容易造成子代的變異\n\n(B)豌豆是一種異花授粉的植物，在自然情況下容易獲得雜交品系\n\n(C)豌豆是一種自花授粉的植物，在自然情況下不易行異花授粉\n\n(D)豌豆是一種自花授粉的植物，在自然情況下容易保存純種品系",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 70,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\nQuestions 70–77 form a group.\n\nIn the early morning of 21 September last year, the great Chi-Chi earthquake struck Taiwan. The Zhongliao high-voltage substation in Nantou, not far from the epicentre, was severely damaged by the quake, causing a major blackout in the northern region, which depends on power transmitted from the south to the north. Some residents in the north who were still awake late at night noticed that the power went off first and that they felt the violent shaking afterwards. Using data from observation stations around the country, the Central Weather Bureau determined the position of the epicentre and issued the earthquake report shown in Table 5. News of damage from the fault zone kept arriving, and the numbers of dead and trapped people kept rising. A few victims were rescued only after being trapped for several days. After these survivors were rushed to hospital, apart from their physical weakness, doctors were especially concerned whether their kidney function was normal, because they had gone without drinking water for a long time. After many days the disaster was gradually brought under control, and people began to wonder whether some unusual phenomena could predict earthquakes; for example, in a few places it was reported that several days before the earthquake there was the rare sight of underground mud welling up to the surface together with gas bubbles. Based on the above account, answer questions 70 to 77:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig51.png\n\nFigure labels (Chinese → English): 表五 → Table 5; 中央氣象局地震報告 → Central Weather Bureau earthquake report; 編號第88043號 → No. 88043; 日期88年9月21日 → date: 21 September, year 88 (1999); 時間1時47分12.6秒 → time: 01:47:12.6; 位置北緯23.85度，東經120.78度 → location: 23.85° N, 120.78° E; 即在日月潭西偏南12.5公里 → i.e. 12.5 km west-southwest of Sun Moon Lake; 地震深度1.1公里 → focal depth: 1.1 km; 地震規模7.3 → magnitude: 7.3; 各地最大震度 → maximum intensity (級 = level) by place: 南投縣名間 → Mingjian, Nantou County 6; 台中市 → Taichung City 6; 新竹縣竹北 → Zhubei, Hsinchu County 5; 台南縣永康 → Yongkang, Tainan County 5; 嘉義市 → Chiayi City 5; 宜蘭市 → Yilan City 5; 屏東縣九如 → Jiuru, Pingtung County 4; 台東縣成功站 → Chenggong station, Taitung County 4; 澎湖縣馬公 → Magong, Penghu County 4; 台北市 → Taipei City 4; 高雄市 → Kaohsiung City 4; 台東市 → Taitung City 4; 苗栗縣三義 → Sanyi, Miaoli County 3; 花蓮市 → Hualien City 3\n\n70. People trapped by the earthquake may have their kidney function affected because of a long lack of drinking water. Which of the following statements about kidney function are correct? (Choose two.)\n\n(A) The kidneys do very heavy work, so the hourly oxygen consumption of kidney tissue far exceeds that of an equal weight of cardiac muscle\n\n(B) When blood flows through the glomerulus, the water, salt ions and proteins in it are filtered into the renal tubule\n\n(C) The metabolic products of nucleic acids or proteins, although harmless to the body, must be excreted from the body by the kidneys\n\n(D) Most of the water taken in by the human body is removed from the body through excretion by the kidneys\n\n(E) The kidneys carry out reabsorption, so as to avoid fat and protein",
+     "problem_orig": "[多選題]\n\n70-77 為題組\n\n去年9 月21 日清晨，台灣發生集集大地震，當時離震央不遠的南投中寮高壓變電所，因大地震而嚴重受損，造成依賴南電北送的北部地區大停電。北部有些深夜未入睡的居民，察覺到先停電之後，再感受到天搖地動。中央氣象局依據各地觀測站的資料，測得震央位置，並發布地震報告如表五。位於斷層帶的災情陸續傳來，死亡及受困人數不斷增加。有少數災民在被困數日之後，才陸續獲救。這些倖存者被緊急送到醫院之後，除了身體虛弱之外，由於長時間缺乏飲水，醫生特別擔心倖存者腎功能是否正常。事隔多日，災情逐漸受到控制，而人們開始好奇，是否有些異象能預測地震的發生，例如在少數地方就曾報導在地震發生前數日，有地底泥漿伴隨氣泡湧出地表的罕見景觀。試依以上敘述，回答70 至77 題：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2000-1-fig51.png\n\n70. 地震受困者，由於長期缺乏飲水，腎臟機能可能受影響。下列有關腎臟功能的敘述何者正確？（應選二項）\n\n(A)腎臟的工作非常繁重，因此腎臟組織每小時之耗氧量遠超過同重量之心臟肌\n\n(B)血液流經腎小球時，其中的水分、鹽類離子及蛋白質，會被濾入腎小管中\n\n(C)核酸或蛋白質的代謝產物，雖對身體無害，但必須由腎臟排出體外\n\n(D)人體攝入的水，大部分經由腎臟的排泄作用排出體外\n\n(E)腎臟有再吸收作用，以免脂肪及蛋白質",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "problems": [
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n12. Figure 5 shows the dissolved oxygen of river water measured in 1900, 1950 and 1980, over the range from 20 km upstream to 40 km downstream of Bridge 甲. Assuming that the dissolved oxygen of the river water is inversely related to the degree of pollution, which of the following statements about Figure 5 is correct?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig5.png\n\nFigure labels (Chinese → English): 溶氧量 → dissolved oxygen; 甲橋 → Bridge 甲; 上游 → upstream; 下游 → downstream; 公里 → km; 圖5 → Figure 5\n\n(A) In 1900, pollution in the same area near Bridge 甲 was more severe than in 1950\n\n(B) Owing to rising environmental awareness, during the 80 years from 1900 to 1980, pollution in the same area near Bridge 甲 appears to have shown a trend of continuous improvement\n\n(C) In 1980, pollution in the same area near Bridge 甲 was milder than in 1900\n\n(D) The farther from Bridge 甲, the more severe the measured pollution",
+     "problem_orig": "[單選題]\n\n12. 圖5 表示1900、1950 及1980 三年，在甲橋上游20 公里至下游40 公里的範圍中，測得的河水溶氧量。假設河水的溶氧量是與污染程度成反比關係，則下列有關圖5 的敘述，何者正確？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig5.png\n\n(A) 在1900 年時，甲橋附近同地區的污染比1950 年時嚴重\n\n(B) 由於環保意識的抬頭，從1900 年到1980 年的80 年間，甲橋附近同地區的污染似乎有持續改善的趨勢\n\n(C) 在1980 年時，甲橋附近同地區的污染比1900 年時輕微\n\n(D) 距離甲橋愈遠，所測得的污染愈嚴重",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n13. The transport of carbon dioxide between the lungs and the tissues depends on partial pressure gradients. When the metabolic activity of a tissue increases, the partial pressure of oxygen falls, the production of carbon dioxide increases, the pH falls and the local temperature rises. The carbon dioxide produced in the tissue must be carried quickly by the blood to the lungs to be expelled. In the blood, carbon dioxide is mainly converted into which of the following?\n\n(A) $\\mathrm{H_2CO_3}$\n\n(B) $\\mathrm{HbCO_2}$\n\n(C) $\\mathrm{CO_3^{2-}}$\n\n(D) $\\mathrm{HCO_3^{-}}$",
+     "problem_orig": "[單選題]\n\n13. 肺與組織間二氧化碳的運輸是靠分壓梯度，當組織代謝活動增加時，氧分壓降低，二氧化碳產生量增加，pH 值下降及局部溫度升高，組織中所產生之二氧化碳必須經由血液快速的送至肺排出，在血液中的二氧化碳主要變為下列何者？\n\n(A) $\\mathrm{H_2CO_3}$\n\n(B) $\\mathrm{HbCO_2}$\n\n(C) $\\mathrm{CO_3^{2-}}$\n\n(D) $\\mathrm{HCO_3^{-}}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n14. Figure 6 is a cross-section of the stem of a dicotyledonous plant. Through which part in the figure are the nutrients obtained by photosynthesis transported to the roots, stem and other parts of the plant?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig6.png\n\nFigure labels (Chinese → English): 圖6 → Figure 6\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "problem_orig": "[單選題]\n\n14. 圖6 為雙子葉植物莖的橫切面，植物行光合作用所得之養分是由圖中哪一部分輸送到根、莖及其他部位？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig6.png\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n15. A muscle is made up of many muscle fibres, and each muscle fibre is in turn made up of many contractile myofibrils. Which of the following statements about myofibrils is correct?\n\n(A) A myofibril is made up of a group of filamentous proteins of different thicknesses\n\n(B) The contraction of a myofibril is caused by the shortening of the filamentous proteins that make it up\n\n(C) A great many muscle fibres make up a myofibril\n\n(D) A myofibril is a muscle cell",
+     "problem_orig": "[單選題]\n\n15. 肌肉是由許多條肌纖維組成，每一條肌纖維又由許多具收縮性質的肌原纖維所構成。下列有關肌原纖維的敘述何者正確？\n\n(A) 肌原纖維是由一群粗細不同的絲狀蛋白質所構成\n\n(B) 肌原纖維的收縮是因組成它的絲狀蛋白質收縮所致\n\n(C) 許許多多的肌纖維組成肌原纖維\n\n(D) 肌原纖維就是一個肌細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n16. A widow's peak is a forward projection of the hairline at the centre of the forehead and is caused by a dominant gene (W); tongue rolling means that the tongue can be rolled into the shape of the letter U and is caused by a dominant gene (R). Table 1 uses the Punnett square method to work out the genotypes of the offspring for these two pairs of alleles. Regarding the phenotypes for these two pairs of alleles, which of the following is correct?\n\nTable 1\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Egg}\\backslash\\text{Sperm} & WR & Wr & wR & wr \\\\ \\hline WR & \\text{甲} & WWRr & WwRR & WwRr \\\\ \\hline Wr & WWRr & \\text{乙} & WwRr & Wwrr \\\\ \\hline wR & WwRR & WwRr & \\text{丙} & wwRr \\\\ \\hline wr & WwRr & Wwrr & wwRr & \\text{丁} \\\\ \\hline \\end{array}$$\n\n(A) An individual with genotype 甲 has a widow's peak but cannot roll the tongue\n\n(B) An individual with genotype 乙 has no widow's peak but can roll the tongue\n\n(C) An individual with genotype 丙 has a widow's peak and can also roll the tongue\n\n(D) An individual with genotype 丁 has no widow's peak and cannot roll the tongue either",
+     "problem_orig": "[單選題]\n\n16. 美人尖是指前額中央之髮根區域向前突出，係由顯性基因(W) 所引起；捲舌是指舌捲成像英文字母的U 字形，係由顯性基因(R) 所引起。表一是用棋盤方格法計算此兩對對偶基因遺傳子代的基因型，對此兩對對偶基因的表現型，下列何者正確？\n\n表一\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{卵}\\backslash\\text{精子} & WR & Wr & wR & wr \\\\ \\hline WR & \\text{甲} & WWRr & WwRR & WwRr \\\\ \\hline Wr & WWRr & \\text{乙} & WwRr & Wwrr \\\\ \\hline wR & WwRR & WwRr & \\text{丙} & wwRr \\\\ \\hline wr & WwRr & Wwrr & wwRr & \\text{丁} \\\\ \\hline \\end{array}$$\n\n(A) 具有甲基因型的個體，有美人尖但不會捲舌\n\n(B) 具有乙基因型的個體，沒有美人尖但會捲舌\n\n(C) 具有丙基因型的個體，有美人尖也會捲舌\n\n(D) 具有丁基因型的個體，沒有美人尖也不會捲舌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n17. The bottom of a long-stemmed funnel is covered with a semipermeable membrane, and the funnel is filled with water. The long-stemmed funnel is placed in a beaker containing sucrose solution (Figure 7). After some time, compared with the original liquid level, which of the following happens to the liquid level in the long-stemmed funnel?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig7.png\n\nFigure labels (Chinese → English): 長頸漏斗 → long-stemmed funnel; 蔗糖溶液 → sucrose solution; 水 → water; 半透性膜 → semipermeable membrane; 圖7 → Figure 7\n\n(A) It rises\n\n(B) It stays the same\n\n(C) It falls",
+     "problem_orig": "[單選題]\n\n17. 長頸漏斗底部圍有半透性膜，漏斗內盛滿水。將長頸漏斗放入盛有蔗糖溶液的燒杯中(圖7)，若干時間後，長頸漏斗內的液面與原來液面比較，會出現下列何種情形？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig7.png\n\n(A) 上升\n\n(B) 不變\n\n(C) 下降",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n18. Figure 8 is a schematic diagram of the structure of a leaf in cross-section. Which of the following lists five structures of the leaf in order from the upper epidermis to the lower epidermis?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig8.png\n\nFigure labels (Chinese → English): 圖8 → Figure 8\n\n(A) palisade tissue, phloem, xylem, spongy tissue, guard cells\n\n(B) palisade tissue, xylem, phloem, spongy tissue, guard cells\n\n(C) spongy tissue, phloem, xylem, palisade tissue, guard cells\n\n(D) spongy tissue, xylem, phloem, palisade tissue, guard cells",
+     "problem_orig": "[單選題]\n\n18. 圖8 為一葉片橫切面的構造示意圖，下列何者是將葉片中的五種構造，由上表皮至下表皮的方向依序排列？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig8.png\n\n(A) 柵狀組織 韌皮部 木質部 海綿組織 保衛細胞\n\n(B) 柵狀組織 木質部 韌皮部 海綿組織 保衛細胞\n\n(C) 海綿組織 韌皮部 木質部 柵狀組織 保衛細胞\n\n(D) 海綿組織 木質部 韌皮部 柵狀組織 保衛細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n19. The environment outside the human body changes unpredictably, whereas the internal environment must be kept constant; for example, body temperature and the contents of oxygen, glucose, proteins and various ions must be kept within a certain range, otherwise the physiology of the body is disturbed. When the concentration of which of the following ions is too low do the muscles develop spasms?\n\n(A) Potassium ions\n\n(B) Sodium ions\n\n(C) Magnesium ions\n\n(D) Calcium ions\n\n(E) Copper ions",
+     "problem_orig": "[單選題]\n\n19. 人體外的環境變化無常，而體內的環境卻必須維持恆定，例如體溫及氧、葡萄糖、蛋白質和各種離子的含量，必須維持在一定範圍內，否則會使人體生理失常，下列哪一種離子濃度過低時，肌肉會發生痙攣現象？\n\n(A) 鉀離子\n\n(B) 鈉離子\n\n(C) 鎂離子\n\n(D) 鈣離子\n\n(E) 銅離子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\nQuestions 20–21 form a group.\n\n20. According to water depth, the marine ecosystem can be divided into the coastal zone and the oceanic zone. The oceanic zone usually refers to the whole sea area far from the shore with a depth of more than 200 metres (as in Figure 9). What are the main producers living in the oceanic zone?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig9.png\n\nFigure labels (Chinese → English): 遠洋區 → oceanic zone; 沿岸區 → coastal zone; (海平面)→0 → (sea level) → 0; 透光區 → photic zone; 深海區 → deep-sea zone; 深度(公尺) → depth (m); 低潮線 → low tide line; 潮間帶 → intertidal zone; 高潮線 → high tide line; 圖9 → Figure 9\n\n(A) Large aquatic plants\n\n(B) Phytoplankton\n\n(C) Sea lettuce (Ulva)\n\n(D) Algae",
+     "problem_orig": "[單選題]\n\n20-21 題為題組\n\n20. 海洋生態系依水深的程度可分為沿岸區與遠洋區。遠洋區通常指遠離岸邊深度超過200公尺以上的整個海域(如圖9)。試問生活在遠洋區內的主要生產者為何？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig9.png\n\n(A) 大型水生植物\n\n(B) 浮游植物\n\n(C) 石蓴\n\n(D) 藻類",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n22. Under normal conditions, which of the following statements about urine formation is correct?\n\n(A) The filtration of substances and the formation of urine consume energy throughout the whole process\n\n(B) Urea, uric acid, excess water and glucose are carried onward with the filtrate and form urine\n\n(C) When blood flows through the glomerulus, water, salt ions, fatty acids and amino acids can be filtered out and enter the renal tubule\n\n(D) When the filtrate passes the capillaries beside the convoluted parts of the renal tubule, the renal tubule reabsorbs most of the water and some of the amino acids",
+     "problem_orig": "[單選題]\n\n22. 在正常情況下，下列與尿液形成有關的敘述，何者正確？\n\n(A) 物質的濾過及尿液的形成，全程均需消耗能量\n\n(B) 尿素、尿酸和過多水分及葡萄糖會隨濾液往下輸送，形成尿液\n\n(C) 當血液流經腎小球時，水分及鹽類離子、脂肪酸、胺基酸可被濾過而進入腎小管\n\n(D) 濾過物通過腎小管彎曲部分旁的微血管時，腎小管會將大部分的水分及部分胺基酸再吸收",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Single choice]\n\n37. The most important nutrients for the human body include carbohydrates, proteins, lipids, vitamins and minerals. Which of the following statements about food and nutrition is correct?\n\n(A) Starch and cellulose are both polysaccharides, and both can be digested and absorbed by the human body\n\n(B) All the various amino acids that make up proteins can be synthesised by the human body itself\n\n(C) Lipids not only provide the human body with energy but can also form adipose tissue\n\n(D) The human body needs very little of minerals (such as $\\mathrm{Fe^{+3}}$, $\\mathrm{Na^{+}}$), so health is not affected even if they are not taken in",
+     "problem_orig": "[單選題]\n\n37. 人體最重要的營養成分包括醣類、蛋白質、脂質、維生素和礦物質。下列有關食品與營養的敘述，何者正確？\n\n(A) 澱粉與纖維素均屬多醣，兩者均可被人體消化吸收\n\n(B) 組成蛋白質的各種胺基酸均可在人體內自行合成\n\n(C) 脂質不僅可提供人體能量，也可形成脂肪組織\n\n(D) 人體中所需的礦物質（如$\\mathrm{Fe^{+3}}$、$\\mathrm{Na^{+}}$ 等）很少，不需攝取也不影響健康",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 62,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n62. Have you ever heard a laughing thrush sing? Do you find that the song of the White-eared Sibia sometimes sounds like the \"da, da, da\" of a machine gun and sometimes like whistling? A researcher was interested in the singing behaviour of these birds, so he took eggs from the nests of the White-eared Sibia and the Taiwan Scimitar Babbler, hatched them in an incubator and reared the hatchlings himself. The young White-eared Sibias and Taiwan Scimitar Babblers were raised together in the same environment. After the young birds had grown up, the researcher listened carefully to the tape recordings made of the White-eared Sibias and Taiwan Scimitar Babblers as they grew, and found that the males of both species could sing: the White-eared Sibia sang the White-eared Sibia song that we know well, while the Taiwan Scimitar Babbler likewise sang only the song its father liked to sing, which sounds like \"weng weng\" and \"du du\". Based on the procedure and results of this experiment, which of the following conclusions can we draw? (Choose two)\n\n(A) The singing behaviour of the White-eared Sibia and the Taiwan Scimitar Babbler seems not to be affected by the environment in which they are reared\n\n(B) The difference in singing behaviour between the White-eared Sibia and the Taiwan Scimitar Babbler is caused by a difference in age\n\n(C) The difference in singing behaviour between the White-eared Sibia and the Taiwan Scimitar Babbler is probably determined by heredity\n\n(D) The difference in singing behaviour between the White-eared Sibia and the Taiwan Scimitar Babbler is due to differences in the structure of their vocal cords",
+     "problem_orig": "[多選題]\n\n62. 你聽過畫眉鳥唱歌嗎？你覺得白耳畫眉鳥的歌聲，聽起來是否有時像機關槍「噠、噠、噠」的聲音，有時又像吹口哨一般呢？有一位研究人員對畫眉鳥的唱歌行為感興趣，於是他從白耳畫眉及小彎嘴畫眉的巢中將蛋拿走，然後放入孵化箱中孵化，並且親自養育孵化後的小鳥。白耳畫眉及小彎嘴畫眉的幼鳥，在同一環境下一起飼養。當幼鳥長大後，研究人員仔細聽白耳畫眉及小彎嘴畫眉的成長過程錄音帶，結果發現兩種鳥的雄鳥都會唱歌，白耳畫眉唱的我們所熟知的白耳畫眉歌，而小彎嘴畫眉也只會唱牠爸爸愛唱的歌，聽起來像「嗡嗡」及「嘟嘟」的聲音。根據本實驗的過程與結果，我們可以得到下列哪些結論？（應選二項）\n\n(A) 白耳畫眉與小彎嘴畫眉的唱歌行為，好像不受後天飼養環境所影響\n\n(B) 白耳畫眉與小彎嘴畫眉的唱歌行為不一樣，是因年齡差異所造成\n\n(C) 白耳畫眉與小彎嘴畫眉的唱歌行為不一樣，應是由遺傳所決定\n\n(D) 白耳畫眉與小彎嘴畫眉的唱歌行為不一樣，是因聲帶構造不同所致",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 63,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n63. Figure 17 is a schematic diagram of the circulation route of blood leaving the right ventricle, passing through the digestive organs and returning to the right atrium; the arrows show the direction of blood flow in the vessels. In which two sections of blood vessel in the figure does the blood have the highest oxygen content? (Choose two)\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig17.png\n\nFigure labels (Chinese → English): 右心房 → right atrium; 右心室 → right ventricle; 肺 → lung; 左心房 → left atrium; 左心室 → left ventricle; 消化器官 → digestive organs; 圖17 → Figure 17",
+     "problem_orig": "[多選題]\n\n63. 圖17 為血液由右心室離開，經消化器官，再回到右心房的循環途徑示意圖，箭頭指血管內血流方向。圖中哪二段血管中的血液含氧量最高？（應選二項）\n\n(A) 甲\n\n(B) 乙\n\n(C) 丙\n\n(D) 丁\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig17.png",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 64,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n64. Regarding the sources of human endocrine hormones and their physiological effects, which options are correct? (Choose two)\n\n$$\\begin{array}{|c|l|l|l|}\\hline \\text{Option} & \\text{Hormone} & \\text{Source} & \\text{Physiological effect} \\\\ \\hline (A) & \\text{Thyroxine} & \\text{Thyroid gland} & \\text{Lowers the basal metabolic rate} \\\\ \\hline (B) & \\text{Parathyroid hormone} & \\text{Parathyroid gland} & \\text{Regulates calcium ion concentration} \\\\ \\hline (C) & \\text{Insulin} & \\text{Spleen} & \\text{Increases glucose utilisation by cells} \\\\ \\hline (D) & \\text{Adrenaline} & \\text{Adrenal cortex} & \\text{Regulates blood circulation and metabolism} \\\\ \\hline (E) & \\text{Thyroid-stimulating hormone} & \\text{Pituitary gland} & \\text{Stimulates the secretion of thyroxine} \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[多選題]\n\n64. 下列有關人類內分泌激素的來源及其生理反應的現象，哪些選項正確？（應選二項）\n\n$$\\begin{array}{|c|l|l|l|}\\hline \\text{選項} & \\text{激素} & \\text{來源} & \\text{生理反應} \\\\ \\hline (A) & \\text{甲狀腺素} & \\text{甲狀腺} & \\text{降低基礎代謝率} \\\\ \\hline (B) & \\text{副甲狀腺素} & \\text{副甲狀腺} & \\text{調節鈣離子濃度} \\\\ \\hline (C) & \\text{胰島素} & \\text{脾臟} & \\text{提高細胞對葡萄糖的利用} \\\\ \\hline (D) & \\text{腎上腺素} & \\text{腎上腺皮質} & \\text{調節血液循環及代謝} \\\\ \\hline (E) & \\text{促甲狀腺激素} & \\text{腦垂腺} & \\text{刺激甲狀腺素的分泌} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 69,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n69. The main parts of an animal cell are the nucleus, the cytoplasm and the cell membrane, and the organelles in the cell are as shown in Figure 19. What are the particles attached to the surface of most of the endoplasmic reticulum? (Choose one of A-D) What is the function of these particles? (Choose one of E-H)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig19.png\n\nFigure labels (Chinese → English): 高基氏體 → Golgi apparatus; 內質網 → endoplasmic reticulum; 核糖體 → ribosome; 中心粒 → centriole; 粒線體 → mitochondrion; 細胞質 → cytoplasm; 核仁 → nucleolus; 核膜 → nuclear membrane; 細胞膜 → cell membrane; 圖19 → Figure 19\n\n(A) Golgi apparatus\n\n(B) Mitochondrion\n\n(C) Ribosome\n\n(D) Centriole\n\n(E) Concerned with the storage of cell secretions\n\n(F) Source of energy for the cell\n\n(G) Synthesis of proteins\n\n(H) Concerned with cell division",
+     "problem_orig": "[多選題]\n\n69. 動物細胞的主要部分有細胞核、細胞質與細胞膜，細胞內的胞器如圖19 所示，大部分的內質網表面附著的顆粒為何？(A-D 選一項)；上述顆粒的功能為何？(E-H 選一項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig19.png\n\n(A) 高基氏體\n\n(B) 粒線體\n\n(C) 核糖體\n\n(D) 中心粒\n\n(E) 與細胞分泌物貯藏有關\n\n(F) 細胞能量的來源\n\n(G) 合成蛋白質\n\n(H) 與細胞分裂有關",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 70,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n70. The egg-incubating behaviour of the father king penguins at Taipei Zoo is truly touching. As for the structure of a penguin's egg, it has an eggshell on the outside and a thin membrane inside the shell. The eggs of which of the following animals have an eggshell? (Choose three)\n\n(A) Human\n\n(B) Turtle\n\n(C) Frog\n\n(D) Goldfish\n\n(E) Lizard\n\n(F) Platypus",
+     "problem_orig": "[多選題]\n\n70. 台北市立動物園的國王企鵝，企鵝爸爸孵蛋的行為，著實令人感動。從企鵝卵的構造來說，其外面有卵殼，殼內有一層薄膜。下列哪幾種動物的卵具有卵殼的構造？(應選三項)\n\n(A) 人\n\n(B) 烏龜\n\n(C) 青蛙\n\n(D) 金魚\n\n(E) 蜥蜴\n\n(F) 鴨嘴獸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 71,
+     "paper_label": "General Scholastic Ability Test (學科能力測驗), Natural Science",
+     "problem": "[Multiple choice — one or more correct options]\n\n71. Figure 20 is a blood group pedigree of a family; □ represents a male and ○ represents a female. Except for the two people 甲 and 庚, the blood groups of all the others are marked in the figure as A, AB, B or O. From this pedigree, which blood groups could 甲 possibly have? (Choose two of A-D) And which blood groups can 庚 not have? (Choose two of E-H)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig20.png\n\nFigure labels (Chinese → English): 圖20 → Figure 20\n\n(A) Type A\n\n(B) Type B\n\n(C) Type O\n\n(D) Type AB\n\n(E) Type A\n\n(F) Type B\n\n(G) Type O\n\n(H) Type AB",
+     "problem_orig": "[多選題]\n\n71. 圖20 為某家族血型系譜圖，□代表男性，○代表女性，除了甲、庚兩人，其他人的血型都以A、AB、B、O 標示在圖中。由此系譜圖推測甲可能是什麼血型？(A-D 選二項)，而庚不可能為那種血型？(E-H 選二項)\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twgsat-2001-1-fig20.png\n\n(A) A 型\n\n(B) B 型\n\n(C) O 型\n\n(D) AB 型\n\n(E) A 型\n\n(F) B 型\n\n(G) O 型\n\n(H) AB 型",
+     "orig_lang": "zh"
+    }
+   ]
+  },
+  {
    "year": 2002,
    "problems": [
     {
