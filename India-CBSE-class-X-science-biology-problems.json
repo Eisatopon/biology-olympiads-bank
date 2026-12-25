@@ -2,8 +2,211 @@
  "competition": "India — Central Board of Secondary Education (CBSE) Secondary School Examination (Class X), Science: biology questions",
  "years": [
   {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Veins are thin walled and have valves. Justify."
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "How is the wall of small intestine adapted for performing the function of absorption of food?\n\nOR\n\nOut of a goat and a tiger, which one will have a longer small intestine? Justify your answer."
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Explain how ozone being a deadly poison can still perform an essential function for our environment.\n\nOR\n\nGive reason why a food chain cannot have more than four trophic levels."
+    },
+    {
+     "day": 90,
+     "number": 13,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "State the role of pancreas in digestion of food."
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "For question numbers 14, 15 and 16, two statements are given- one labeled Assertion (A) and the other labeled Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below:\n\na) Both A and R are true, and R is correct explanation of the assertion.\n\nb) Both A and R are true, but R is not the correct explanation of the assertion.\n\nc) A is true, but R is false.\n\nd) A is false, but R is true.\n\nAssertion: Food chain is responsible for the entry of harmful chemicals in our bodies.\n\nReason: The length and complexity of food chains vary greatly.\n\nOR\n\nAssertion: Greater number of individuals are present in lower trophic levels.\n\nReason: The flow of energy is unidirectional."
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "For question numbers 14, 15 and 16, two statements are given- one labeled Assertion (A) and the other labeled Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below:\n\na) Both A and R are true, and R is correct explanation of the assertion.\n\nb) Both A and R are true, but R is not the correct explanation of the assertion.\n\nc) A is true, but R is false.\n\nd) A is false, but R is true.\n\nAssertion: A geneticist crossed a pea plant having violet flowers with a pea plant with white flowers, he got all violet flowers in first generation.\n\nReason: White colour gene is not passed on to next generation."
+    },
+    {
+     "day": 90,
+     "number": 17,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Answer Q. No 17 - 20 contain five sub-parts each. You are expected to answer any four sub-parts in these questions.\n\nRead the following and answer any four questions from 17 (i) to 17 (v)\n\nAll living cells require energy for various activities. This energy is available by the breakdown of simple carbohydrates either using oxygen or without using oxygen.\n\n(i) Energy in the case of higher plants and animals is obtained by\n\na) Breathing\n\nb) Tissue respiration\n\nc) Organ respiration\n\nd) Digestion of food\n\n(ii) The graph below represents the blood lactic acid concentration of an athlete during a race of 400 m and shows a peak at point D.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2021-90-17-fig1.png\n\nLactic acid production has occurred in the athlete while running in the 400 m race. Which of the following processes explains this event?\n\na) Aerobic respiration\n\nb) Anaerobic respiration\n\nc) Fermentation\n\nd) Breathing\n\n(iii) Study the graph below that represents the amount of energy supplied with respect to the time while an athlete is running at full speed.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2021-90-17-fig2.png\n\nChoose the correct combination of plots and justification provided in the following table.\n\n$$\\begin{array}{|l|l|l|l|}\\hline  & \\text{Plot A} & \\text{Plot B} & \\text{Justification} \\\\ \\hline \\text{a)} & \\text{Aerobic} & \\text{Anaerobic} & \\text{Amount of energy is low and inconsistent in aerobic and high in anaerobic} \\\\ \\hline \\text{b)} & \\text{Aerobic} & \\text{Anaerobic} & \\text{Amount of energy is high and consistent in aerobic and low in anaerobic} \\\\ \\hline \\text{c)} & \\text{Anaerobic} & \\text{Aerobic} & \\text{Amount of energy is high and consistent in aerobic and low in anaerobic} \\\\ \\hline \\text{d)} & \\text{Anaerobic} & \\text{Aerobic} & \\text{Amount of energy is high and inconsistent in anaerobic and low in aerobic} \\\\ \\hline \\end{array}$$\n\n(iv) The characteristic processes observed in anaerobic respiration are\n\ni) presence of oxygen\n\nii) release of carbon dioxide\n\niii) release of energy\n\niv) release of lactic acid\n\na) i) ,ii) only\n\nb) i), ii), iii) only\n\nc) ii), iii), iv) only\n\nd) iv) only\n\n(v) Study the table below and select the row that has the incorrect information.\n\n$$\\begin{array}{|l|l|l|l|}\\hline  &  & \\text{Aerobic} & \\text{Anaerobic} \\\\ \\hline \\text{a)} & \\text{Location} & \\text{Cytoplasm} & \\text{Mitochondria} \\\\ \\hline \\text{b)} & \\text{End Product} & \\mathrm{CO_2}\\text{ and }\\mathrm{H_20} & \\text{Ethanol and }\\mathrm{CO_2} \\\\ \\hline \\text{c)} & \\text{Amount of ATP} & \\text{High} & \\text{Low} \\\\ \\hline \\text{d)} & \\text{Oxygen} & \\text{Needed} & \\text{Not needed} \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 90,
+     "number": 21,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Bile juice does not have any digestive enzyme but still plays a significant role in the process of digestion. Justify the statement.\n\nOR\n\nIn birds and mammals the left and right side of the heart are separated. Give reasons."
+    },
+    {
+     "day": 90,
+     "number": 22,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "State the events occurring during the process of photosynthesis. Is it essential that these steps take place one after the other immediately?"
+    },
+    {
+     "day": 90,
+     "number": 27,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "After self-pollination in pea plants with round, yellow seeds, following types of seeds were obtained by Mendel:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Seeds} & \\text{Number} \\\\ \\hline \\text{Round, yellow} & \\text{630} \\\\ \\hline \\text{Round, green} & \\text{216} \\\\ \\hline \\text{Wrinkled, yellow} & \\text{202} \\\\ \\hline \\text{Wrinkled, green} & \\text{64} \\\\ \\hline \\end{array}$$\n\nAnalyse the result and describe the mechanism of inheritance which explains these results.\n\nOR\n\nIn humans, there is a 50% probability of the birth of a boy and 50 % probability that a girl will be born. Justify the statement on the basis of the mechanism of sex-determination in human beings."
+    },
+    {
+     "day": 90,
+     "number": 29,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Explain where and how urine is produced?"
+    },
+    {
+     "day": 90,
+     "number": 35,
+     "paper_label": "Sample Question Paper 2020-21",
+     "problem": "Trace the changes that take place in a flower from gamete formation to fruit formation."
+    }
+   ]
+  },
+  {
    "year": 2022,
    "problems": [
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Carefully study the diagram of the human respiratory system with labels A, B, C and D. Select the option which gives correct identification and main function and /or characteristic.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-11-fig1.png\n\nA. (i) Trachea: It is supported by bony rings for conducting inspired air.\n\nB. (ii) Ribs: When we breathe out, ribs are lifted.\n\nC. (iii) Alveoli: Thin-walled sac like structures for exchange of gases.\n\nD. (iv) Diaphragm: It is pulled up when we breathe in."
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Identify the option that indicates the correct enzyme that is secreted in location A, B and C.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-12-fig1.png\n\nA. (i)-lipase, (ii)-trypsin, (iii)-pepsin\n\nB. (i)-amylase, (ii)-pepsin, (iii)-trypsin\n\nC. (i)-trypsin, (ii)-amylase, (iii)-carboxylase\n\nD. (i)-permease, (ii)-carboxylase, (iii)-oxidase"
+    },
+    {
+     "day": 90,
+     "number": 13,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Opening and closing of stomatal pore depends on:\n\nA. Atmospheric temperature\n\nB. oxygen concentration around stomata\n\nC. carbon dioxide concentration around stomata\n\nD. water content in the guard cells"
+    },
+    {
+     "day": 90,
+     "number": 14,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "The figure given below shows a schematic plan of blood circulation in humans with labels (i) to (iv). Identify the correct label with its functions?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-14-fig1.png\n\nA. (i) Pulmonary vein - takes impure blood from body part.\n\nB. (ii) Pulmonary artery - takes blood from lung to heart.\n\nC. (iii) Aorta - takes blood from heart to body parts.\n\nD. (iv) Vena cava takes - blood from body parts to right auricle."
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Identify the phase of circulation which is represented in the diagram of heart given below. Arrows indicate contraction of the chambers shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-15-fig1.png\n\nA. Blood transferred to the right ventricle and left ventricle simultaneously.\n\nB. Blood is transferred to lungs for oxygenation and is pumped into various organs simultaneously.\n\nC. Blood transferred to the right auricle and left auricle simultaneously.\n\nD. Blood is received from lungs after oxygenation and is received from various organs of the body."
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Observe the diagram of Human digestive system.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-16-fig1.png\n\nMatch the labeling referred in column I and correlate with the function in column II.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{i} & \\text{a. The length of this depends on food the organism eats.} \\\\ \\hline \\text{ii} & \\text{b. Initial phase of starch digestion} \\\\ \\hline \\text{iii} & \\text{c. Increases the efficiency of lipase enzyme action} \\\\ \\hline \\text{iv} & \\text{d. This is the site of the complete digestion of carbohydrates, proteins and fats.} \\\\ \\hline \\end{array}$$\n\nA. i.- a) ; ii – b) ; iii – c) ; iv- d)\n\nB. i.- b) ; ii – c) ; iii – d) ; iv- a)\n\nC. i.- b) ; ii – d) ; iii – c) ; iv- a)\n\nD. i.- d) ; ii – a) ; iii – b) ; iv- c)"
+    },
+    {
+     "day": 90,
+     "number": 33,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Question No. 31 to 35 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\nA. Both A and R are true and R is the correct explanation of A\n\nB. Both A and R are true and R is not the correct explanation of A\n\nC. A is true but R is false\n\nD. A is False but R is true\n\nAssertion: Resins and gums are stored in old xylem tissue in plants.\n\nReason:Resins and gums facilitate transport of water molecules."
+    },
+    {
+     "day": 90,
+     "number": 36,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "In which of the following groups of organisms, blood flows through the heart only once during one cycle of passage through the body?\n\nA. Rabbit, Parrot, Turtle\n\nB. Frog, crocodile, Pigeon\n\nC. Whale, Labeo, Penguin\n\nD. Shark, dog fish, sting ray"
+    },
+    {
+     "day": 90,
+     "number": 37,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "What is common between extensive network of blood vessels around walls of alveoli and in glomerulus of nephron?\n\nA. Thick walled arteries richly supplied with blood\n\nB. Thin walled veins poorly supplied with blood\n\nC. Thick walled capillaries poorly supplied with blood.\n\nD. Thin walled capillaries richly supplied with blood"
+    },
+    {
+     "day": 90,
+     "number": 38,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "Plants use completely different process for excretion as compared to animals. Which one of the following processes is NOT followed by plants for excretion?\n\nA. They can get rid of excess water by transpiration.\n\nB. They selectively filter toxic substances through their leaves.\n\nC. Waste products are stored as resins and gums in old xylem.\n\nD. They excrete waste substances into the soil around them."
+    },
+    {
+     "day": 90,
+     "number": 41,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "In which of the following groups of organisms, food material is broken down outside the body and then absorbed in?\n\nA. mushroom, green plants, amoeba\n\nB. yeast, mushroom, bread mould\n\nC. paramecium, amoeba, cuscuta\n\nD. cuscuta, lice, tapeworm"
+    },
+    {
+     "day": 90,
+     "number": 42,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "In a person the tubule part of the nephron is not functioning at all. What will its effect be on urine formation?\n\nA. The urine will not be formed.\n\nB. Quality and quantity of urine is unaffected.\n\nC. Urine is more concentrated.\n\nD. Urine is more diluted."
+    },
+    {
+     "day": 90,
+     "number": 53,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "The Figure shown below represents an activity to prove the requirements for photosynthesis. During this activity, two healthy potted plants were kept in the dark for 72 hours. After 72 hours, KOH is kept in the watch glass in setup X and not in setup Y. Both these setups are air tight and have been kept in light for 6 hours. Then, Iodine Test is performed with one leaf from each of the two plants X and Y.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-53-fig1.png\n\nThis experimental set up is used to prove essentiality of which of the following requirements of photosynthesis?\n\nA. Chlorophyll\n\nB. Oxygen\n\nC. Carbon dioxide\n\nD. Sunlight"
+    },
+    {
+     "day": 90,
+     "number": 55,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "The Figure shown below represents an activity to prove the requirements for photosynthesis. During this activity, two healthy potted plants were kept in the dark for 72 hours. After 72 hours, KOH is kept in the watch glass in setup X and not in setup Y. Both these setups are air tight and have been kept in light for 6 hours. Then, Iodine Test is performed with one leaf from each of the two plants X and Y.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-55-fig1.png\n\nWhich of the following statements shows the correct results of Iodine Test performed on the leaf from plant X and Y respectively?\n\nA. Blue - black colour would be obtained on the leaf of plant Xand no change in colour on leaf of plant Y.\n\nB. Blue - black colour would be obtained on the leaf of plant Y and no change in colour onleaf of plant X.\n\nC. Red colour would be obtained on the leaf of plant X and brown colour on the leaf of plant Y.\n\nD. Red colour would be obtained on the leaf of plant Y and brown colour on the leaf of plant X."
+    },
+    {
+     "day": 90,
+     "number": 56,
+     "paper_label": "Sample Question Paper 2021-22 Term 1",
+     "problem": "The Figure shown below represents an activity to prove the requirements for photosynthesis. During this activity, two healthy potted plants were kept in the dark for 72 hours. After 72 hours, KOH is kept in the watch glass in setup X and not in setup Y. Both these setups are air tight and have been kept in light for 6 hours. Then, Iodine Test is performed with one leaf from each of the two plants X and Y.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-90-56-fig1.png\n\nWhich of the following steps can be followed for making the apparatus air tight?\n\ni. placing the plants on glass plate\n\nii. using a suction pump.\n\niii. applying aseline to seal the bottom of jar.\n\niv. creating vacuum\n\nA. i and ii\n\nB. ii. and iii\n\nC. i. and iii\n\nD. ii. and iv"
+    },
+    {
+     "day": 91,
+     "number": 3,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "a. Trace the path a male gamete takes to fertilise a female gamete after being released from the penis.\n\nb. State the number of sets of chromosomes present in a zygote."
+    },
+    {
+     "day": 91,
+     "number": 4,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "Rajesh observed a patch of greenish black powdery mass on a stale piece of bread.\n\na. Name the organism responsible for this and its specific mode of asexual reproduction.\n\nb. Name its vegetative and reproductive parts."
+    },
+    {
+     "day": 91,
+     "number": 5,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "Mustard was growing in two fields- A and B. While Field A produced brown coloured seeds, field B produced yellow coloured seeds.\n\nIt was observed that in field A, the offsprings showed only the parental trait for consecutive generations, whereas in field B, majority of the offsprings showed a variation in the progeny.\n\nWhat are the probable reasons for these?\n\nOR\n\nIn an asexually reproducing species, if a trait X exists in 5% of a population and trait Y exists in 70% of the same population, which of the two trait is likely to have arisen earlier? Give reason."
+    },
+    {
+     "day": 91,
+     "number": 7,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "DDT was sprayed in a lake to regulate breeding of mosquitoes. How would it affect the trophic levels in the following food chain associated with a lake? Justify your answer.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-91-7-fig1.png\n\nOR\n\nIn the following food chain, vertical arrows indicate the energy lost to the environment and horizontal arrows indicate energy transferred to the next trophic level. Which one of the three vertical arrows (A, C and E) and which one of the two horizontal arrows (B and D) will represent more energy transfer? Give reason for your answer.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2022-91-7-fig2.png"
+    },
+    {
+     "day": 91,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "Two pea plants - one with round yellow seeds (RRYY) and another with wrinkled green (rryy) seeds produce F1 progeny that have round, yellow (RrYy) seeds.\n\nWhen F1 plants are self-pollinated, which new combination of characters is expected in F2 progeny? How many seeds with these new combinations of characters will be produced when a total 160 seeds are produced in F2 generation? Explain with reason."
+    },
+    {
+     "day": 91,
+     "number": 14,
+     "paper_label": "Sample Question Paper 2021-22 Term 2",
+     "problem": "Sahil performed an experiment to study the inheritance pattern of genes. He crossed tall pea plants (TT) with short pea plants (tt) and obtained all tall plants in F1 generation.\n\na. What will be set of genes present in the F1 generation?\n\nb. Give reason why only tall plants are observed in F1 progeny.\n\nc. When F1 plants were self - pollinated, a total of 800 plants were produced. How many of these would be tall, medium height or short plants? Give the genotype of F 2 generation.\n\nOR\n\nWhen F1 plants were cross - pollinated with plants having tt genes, a total of 800 plants were produced. How many of these would be tall, medium height or short plants? Give the genotype of F 2 generation."
+    },
     {
      "day": 161,
      "number": 3,
@@ -434,6 +637,90 @@
      "number": 25,
      "paper_label": "Set 31/5/3",
      "problem": "What is the difference between biodegradable and non-biodegradable substances ? List two methods of safe disposal of biodegradable domestic waste."
+    },
+    {
+     "day": 90,
+     "number": 8,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "In the given transverse section of the leaf identify the layer of cells where maximum photosynthesis occurs.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2023-90-8-fig1.png\n\n(a) I, II\n\n(b) II, III\n\n(c) III, IV\n\n(d) I, IV"
+    },
+    {
+     "day": 90,
+     "number": 9,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Observe the experimental setup shown below. Name the chemical indicated as ‘X’ that can absorb the gas which is evolved as a byproduct of respiration.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2023-90-9-fig1.png\n\n(a) NaOH\n\n(b) KOH\n\n(c) $\\mathrm{Ca\\,(OH)_2}$\n\n(d) $\\mathrm{K_2CO_3}$"
+    },
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "If a tall pea plant is crossed with a pure dwarf pea plant then, what percentage of F1 and F2 generation respectively will be tall?\n\n(a) 25%, 25%\n\n(b) 50%, 50%\n\n(c) 75%,100%\n\n(d) 100%, 75%"
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Observe the three figures given below. Which of the following depicts tropic movements appropriately?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2023-90-11-fig1.png\n\n(a) B and C\n\n(b) A and C\n\n(c) B only\n\n(d) C only"
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "The diagram shown below depicts pollination. Choose the options that will show a maximum variation in the offspring.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2023-90-12-fig1.png\n\n(a) A, B and C\n\n(b) B and D\n\n(c) B, C and D\n\n(d) A and C"
+    },
+    {
+     "day": 90,
+     "number": 18,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Q. no 17 to 20 are Assertion - Reasoning based questions.\n\nThese consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\n(a) Both A and R are true and R is the correct explanation of A\n\n(b) Both A and R are true and R is not the correct explanation of A\n\n(c) A is true but R is false\n\n(d) A is False but R is true\n\nAssertion: Height in pea plants is controlled by efficiency of enzymes and is thus genetically controlled.\n\nReason: Cellular DNA is the information source for making proteins in the cell."
+    },
+    {
+     "day": 90,
+     "number": 19,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Q. no 17 to 20 are Assertion - Reasoning based questions.\n\nThese consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\n(a) Both A and R are true and R is the correct explanation of A\n\n(b) Both A and R are true and R is not the correct explanation of A\n\n(c) A is true but R is false\n\n(d) A is False but R is true\n\nAssertion: Amphibians can tolerate mixing of oxygenated and deoxygenated blood.\n\nReason: Amphibians are animals with two chambered heart"
+    },
+    {
+     "day": 90,
+     "number": 22,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "How is the mode of action in beating of the heart different from reflex actions? Give four examples."
+    },
+    {
+     "day": 90,
+     "number": 24,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Name the substances other than water, that are reabsorbed during urine formation. What are the two parameters that decide the amount of water that is reabsorbed in the kidney?"
+    },
+    {
+     "day": 90,
+     "number": 26,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "A lot of waste is generated in neighborhood. However, almost all of it is biodegradable. What impact will it have on the environment or human health?"
+    },
+    {
+     "day": 90,
+     "number": 29,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "The leaves of a plant were covered with aluminium foil, how would it affect the physiology of the plant?\n\nOR\n\nHow is lymph an important fluid involved in transportation? If lymphatic vessels get blocked, how would it affect the human body? Elaborate."
+    },
+    {
+     "day": 90,
+     "number": 33,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Why is damage to the ozone layer a cause for concern? What are its causes and what steps are being taken to limit this damage?"
+    },
+    {
+     "day": 90,
+     "number": 35,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "(a) Why is it not possible to reconstruct the whole organism from a fragment in complex multicellular organisms?\n\n(b) Sexual maturation of reproductive tissues and organs are necessary link for reproduction. Elucidate.\n\nOR\n\n(a) How are variations useful for species if there is drastic alteration in the niches?\n\n(b) Explain how the uterus and placenta provide necessary conditions for proper growth and development of the embryo after implantation?"
+    },
+    {
+     "day": 90,
+     "number": 38,
+     "paper_label": "Sample Question Paper 2022-23",
+     "problem": "Pooja has green eyes while her parents and brother have black eyes. Pooja’s husband Ravi has black eyes while his mother has green eyes and father has black eyes.\n\n(a) On the basis of the above given information, is the green eye colour a dominant or recessive trait? Justify your answer.\n\n(b) What is the possible genetic makeup of Pooja’s brother’s eye colour?\n\n(c) What is the probability that the offspring of Pooja and Ravi will have green eyes? Also, show the inheritance of eye colour in the offspring with the help of a suitable cross.\n\nOR\n\n(d) 50% of the offspring of Pooja’s brother are green eyed. With help of cross show how this is possible."
     }
    ]
   },
@@ -697,6 +984,90 @@
      "number": 29,
      "paper_label": "Set 31/5/3",
      "problem": "Name a plant growth hormone synthesized at the shoot tip. Explain its effect on the growth of a plant in response to light."
+    },
+    {
+     "day": 90,
+     "number": 8,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Generally food is broken and absorbed within the body of organisms. In which of the following organisms is it done outside the body?\n\na) Amoeba\n\nb) Mushroom\n\nc) Paramoecium\n\nd) Lice"
+    },
+    {
+     "day": 90,
+     "number": 9,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Receptors are usually located in sense organs. Gustatory receptors are present in\n\na) tongue\n\nb) nose\n\nc) eye\n\nd) ear"
+    },
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "A farmer wants to grow banana plants genetically similar enough to the plants already available in his field. Which one of the following methods would you suggest for this purpose?\n\na) Regeneration\n\nb) Budding\n\nc) Vegetative propagation\n\nd) Sexual reproduction"
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Height of a plant is regulated by:\n\na) DNA which is directly influenced by growth hormone.\n\nb) Genes which regulate the proteins directly.\n\nc) Growth hormones under the influence of the enzymes coded by a gene.\n\nd) Growth hormones directly under the influence a gene."
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "A sportsman, after a long break of his routine exercise, suffered muscular cramps during a heavy exercise session. This happened due to:\n\na) lack of carbon dioxide and formation of pyruvate.\n\nb) presence of oxygen and formation of ethanol.\n\nc) lack of oxygen and formation of lactic acid.\n\nd) lack of oxygen and formation of carbon dioxide."
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "In 1987, an agreement was formulated by the United Nations Environment Programme (UNEP) to freeze the production of “X” to prevent depletion of “Y”. “X” and “Y” respectively referred here are:\n\na) Ozone; CFCs\n\nb) CFCs; rays UV\n\nc) CFCs; Ozone\n\nd) UV rays; Diatomic oxygen"
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Which of the following features relates to biodegradable substances?\n\na) Broken down by biological processes\n\nb) Remain inert\n\nc) Persist in environment for long time\n\nd) May harm the ecosystem"
+    },
+    {
+     "day": 90,
+     "number": 18,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true, and R is the correct explanation of A.\n\nb) Both A and R are true, and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion: Probability of survival of an organism produced through sexual reproduction is more than that of organism produced through asexual mode.\n\nReason: Variations provide advantages to individuals for survival."
+    },
+    {
+     "day": 90,
+     "number": 20,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below:\n\na) Both A and R are true, and R is the correct explanation of A.\n\nb) Both A and R are true, and R is not the correct explanation of A.\n\nc) A is true but R is false.\n\nd) A is false but R is true.\n\nAssertion: Biodegradable substances result in the formation of compost and natural replenishment.\n\nReason: It is due to breakdown of complex inorganic substances into simple organic substances."
+    },
+    {
+     "day": 90,
+     "number": 22,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "State the post-fertilisation changes that lead to fruit formation in plants."
+    },
+    {
+     "day": 90,
+     "number": 23,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "What is the purpose of making urine in the human body? Name the organs that stores and releases the urine.\n\nOR\n\nWhy do arteries have thick and elastic walls whereas veins have valves?"
+    },
+    {
+     "day": 90,
+     "number": 26,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Study the food chain given below and answer the questions that follow:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2024-90-26-fig1.png\n\na) If the amount of energy available at the third trophic level is 100 joules, then how much energy will be available at the producer level? Justify your answer.\n\nb) Is it possible to have 2 more trophic levels in this food chain just before the fourth trophic level? Justify your answer."
+    },
+    {
+     "day": 90,
+     "number": 35,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Given below are certain situations. Analyze and describe its possible impact on a person:\n\na) Testes of a male boy are not able to descend into scrotum during his embryonic development.\n\nb) Vas deferens of a man is plugged.\n\nc) Prostate and seminal vesicles are not functional.\n\nd) Egg is not fertilised in a human female.\n\ne) Placenta does not attach to the uterus optimally.\n\nOR\n\na) A doctor has advised Sameer to reduce sugar intake in his diet and do regular exercise after checking his blood test reports. Which disease do you think Sameer is suffering from? Name the hormone responsible for this disease and the organ producing the hormone.\n\nb) Which hormone is present in the areas of rapid cell division in a plant and which hormone inhibits the growth?"
+    },
+    {
+     "day": 90,
+     "number": 38,
+     "paper_label": "Sample Question Paper 2023-24",
+     "problem": "Figures (a) to (d) given below represent the type of ear lobes present in a family consisting of 2 children – Rahul, Nisha and their parents.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2024-90-38-fig1.png\n\nExcited by his observation of different types of ear lobes present in his family, Rahul conducted a survey of the type of ear lobes found {Figure (e) and (f)} in his classmates. He found two types of ear lobes in his classmates as per the frequency given below:\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Sex} & \\text{Free} & \\text{Attached} \\\\ \\hline \\text{Male} & \\text{36} & \\text{14} \\\\ \\hline \\text{Female} & \\text{31} & \\text{19} \\\\ \\hline \\end{array}$$\n\nOn the basis of above data answer the following questions.\n\na) Which of the two characteristics - ‘free ear lobe’ or ‘attached ear lobe’ appears to be dominant in this case? Why?\n\nb) Is the inheritance of the free ear lobe linked with sex of the individual? Give reason for your answer.\n\nc) What type of ear lobe is present in father, mother, Rahul and his sister Nisha? Write the genetic constitution of each of these family members which explains the inheritance of this character in this family?\n\n(Gene for Free ear lobe is represented by F and gene for attached ear lobe is represented by f for writing the genetic constitution).\n\nOR\n\nSuresh’s parents have attached earl obes. What type of ear lobe can be seen in Suresh and his sister Siya? Explain by giving the genetic composition of all."
     },
     {
      "day": 191,
@@ -1236,6 +1607,102 @@
      "number": 29,
      "paper_label": "Set 31/3/3",
      "problem": "Why is blood circulation in vertebrates known as “double circulation”? Trace its path in the form of a flow chart."
+    },
+    {
+     "day": 90,
+     "number": 8,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "During cellular oxidation of Glucose, ATP is produced along with formation of other products in this reaction. Which of the following events is associated with production of maximum ATP molecules per molecule of Glucose during this process? Synthesis of\n\nA. ethanol in yeast\n\nB. lactic acid in muscle cells\n\nC. carbon dioxide in yeast cells\n\nD. carbon dioxide in human cells"
+    },
+    {
+     "day": 90,
+     "number": 9,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "During which of the following stages of the circulation of blood in a normal human being, the oxygenated blood is pumped to all parts of the body?\n\nA. contraction of the left atrium\n\nB. contraction of left ventricle\n\nC. relaxation of the right atrium\n\nD. relaxation of the right ventricle"
+    },
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Which of the following adaptations in herbivores helps in digestions of cellulose?\n\nA. Longer large intestine\n\nB. Smaller large intestine\n\nC. Smaller small intestine\n\nD. Longer small intestine"
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "There was a cerebellar dysfunction in a patient. Which of the following activities will get disturbed in this patient as a result of this?\n\nA. Salivation\n\nB. Hunger control\n\nC. Posture and balance\n\nD. Regulation of blood pressure"
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "In snails individuals can begin life as male and depending on environmental conditions they can become female as they grow. This is because\n\nA. male snails have dominant genetic makeup.\n\nB. female snails have dominant genetic makeup.\n\nC. expression of sex chromosomes can change in a snail’s life time.\n\nD. sex is not genetically determined in snails."
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Identify the incorrect statement\n\n‘The energy available to the producers is maximum’ because:\n\nA. It is the first trophic level which absorbs1% of light energy directly from the source.\n\nB. It utilizes the most of the chemical energy for its own respiration, growth, reproduction, movement etc.\n\nC. It utilizes 10% of light energy and transfers the rest to the next trophic level.\n\nD. It transfers only 10% of light energy to the next trophic level."
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Which of the following is not a role of decomposers in the ecosystem?\n\nA. Natural replenishment of soil.\n\nB. Enrichment of oxygen in atmosphere.\n\nC. Waste decomposition.\n\nD. Break-down of dead remains."
+    },
+    {
+     "day": 90,
+     "number": 18,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true\n\nAssertion (A): Generally, the number of chromosomes in a cell and in a germ cell is not the same in species.\n\nReason (R): When two germ cells combine, they restore the normal number of chromosomes in a species."
+    },
+    {
+     "day": 90,
+     "number": 20,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true\n\nAssertion (A): If the lions are removed from a food chain it will not affect the food chain, however if the plants are removed from a food chain it will disturb the ecosystem.\n\nReason (R): Plants are producers who can make food using sunlight, while lions are consumers."
+    },
+    {
+     "day": 90,
+     "number": 22,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Differentiate between alveoli and nephron on the basis of the following points:\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{S. No.} & \\text{Feature} & \\text{Alveoli} & \\text{Nephron} \\\\ \\hline \\text{1} & \\text{Structure and location} &  &  \\\\ \\hline \\text{2} & \\text{Function} &  &  \\\\ \\hline \\end{array}$$"
+    },
+    {
+     "day": 90,
+     "number": 23,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Attempt either option A or B.\n\nA. List the steps for the synthesis of glucose by the plants. What special feature is found in desert plants related to this process?\n\nOR\n\nB. Explain the role of the following enzymes in the process of digestion of food in humans:\n\n(i) Salivary amylase\n\n(ii) Pepsin\n\n(iii) Trypsin\n\n(iv) Lipase"
+    },
+    {
+     "day": 90,
+     "number": 26,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "The cartoon below addresses a growing concern:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2025-90-26-fig1.png\n\n(frontiersin.org)\n\nWhat impact will the process shown in the image have on Humans if they occupy the last trophic level? Explain."
+    },
+    {
+     "day": 90,
+     "number": 29,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Water is used by the leaves of the plants for photosynthesis but rather than watering the leaves, we water the plant through the soil. How does this water reach the leaves of the plant?"
+    },
+    {
+     "day": 90,
+     "number": 30,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "A. In a family of four individuals, the father possessed long ears and the mother possessed short ears. If the parents had pure dominant and recessive traits respectively and F1 individual is married to an unrelated individual of the same genotype, then calculate the ratio of genetic makeup of F2 generation. Show a suitable cross.\n\nB. If father had short ears and the mother had long ears, and both the parents are homozygous for the allelic pair of genes, explain what effect it will have on the ratio of genetic makeup in F2 generation, if F1 individual is married to an unrelated individual of the same genotype."
+    },
+    {
+     "day": 90,
+     "number": 35,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Attempt either option A or B.\n\nA. The image below shows a banana plant which is growing with the help of suckers. These suckers are small plant stem outgrowths which can be separated from the main plant and planted separately and they will grow into a new plant subsequently.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2025-90-35-fig1.png\n\nFig.-1-Parts-of-Banana-plant-FAO-2021 (wp.com)\n\n(i) Give the name and type of reproduction that is shown in the image above.\n\n(ii) List two advantages the farmer will have on using the type of reproduction mentioned above.\n\n(iii) The above plant produces male flowers. Explain how this plant will be involved in the process of pollination.\n\n(iv) Why is the offspring of this banana plant not absolutely identical to its parent plant?\n\nOR\n\nB. The image below shows a developing fetus in the mother's womb. The developing fetus is connected to the placenta by means of umbilical cord. The Umbilical vein and artery run inside the umbilical cord.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2025-90-35-fig2.png\n\n(i) Name two substance that moves through the blood vessels.\n\n(ii) If the placenta has less villi how will it affect the baby’s growth?\n\n(iii) Name the region where the embryo develops inside the female body. Explain how this region is adapted for nourishing the baby.\n\n(iv) Some of the fetal cells fall off into the amniotic fluid and can be collected by careful procedure. The cells were screened and found to contain XY chromosome.\n\na) What is the sex of the foetus?\n\nb) How is this prenatal sex determination misused?"
+    },
+    {
+     "day": 90,
+     "number": 38,
+     "paper_label": "Sample Question Paper 2024-25",
+     "problem": "Mohan and Rohit observed that shoots of a plant growing in shade bend towards the sunlight. Whereas, leaves of ‘Touch me not’ plant fold and droop soon after touching. They were curious to know how these movements occur in plants.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2025-90-38-fig1.png\n\nIn order to help them understand the movements in the plants, answer the following questions:\n\nAttempt either subpart A or B.\n\nA. What causes the bending of shoots in the plants as shown in figure A?\n\nOR\n\nB. What causes the folding of the leaves in ‘Touch me not’ plant as shown in figure B?\n\nC. Compare the movement of growth of the pollen tube towards ovule with the movements shown in part A of the above figure.\n\nD. Compare the movement shown in figure B with the movement of body parts in the animals."
     },
     {
      "day": 191,
@@ -1969,6 +2436,102 @@
      "problem": "(a) Show a cross between a pea plant having round & green seed with a pea plant having wrinkled and yellow seeds upto $\\mathrm{F_2}$ generation.\n\n(b) Also write down results of $\\mathrm{F_2}$ generation."
     },
     {
+     "day": 90,
+     "number": 1,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Select the group in which all organisms have the same mode of nutrition.\n\nA. Cuscuta, yeast, legumes, leeches and tapeworm\n\nB. Cactus, ticks, lice, leeches and cow\n\nC. Cuscuta, ticks, lice, leeches and tapeworm\n\nD. Cactus, grass, lice, lion and tapeworm"
+    },
+    {
+     "day": 90,
+     "number": 2,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Which of the following options indicates the products formed after breakdown of the glucose in our muscle cells when there is lack of oxygen?\n\nA. Ethanol + carbon dioxide + Energy\n\nB. Lactic acid + Energy\n\nC. Lactic acid + carbon monoxide + Energy\n\nD. Carbon dioxide + Water + Energy"
+    },
+    {
+     "day": 90,
+     "number": 3,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Which of the following is a correct combination of function and part of the brain?\n\nA. Posture and balance: Cerebrum\n\nB. Salivation: Medulla in midbrain\n\nC. Hunger: Pons in hindbrain\n\nD. Blood pressure: Medulla in hindbrain"
+    },
+    {
+     "day": 90,
+     "number": 4,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "The blood glucose level in a patient was very high. It may be due to inadequate secretion of:\n\nA. growth hormone from pituitary gland\n\nB. oestrogen from ovary\n\nC. insulin from pituitary gland\n\nD. insulin from pancreas"
+    },
+    {
+     "day": 90,
+     "number": 5,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "In a cross between black furred rabbit (B) and white furred rabbit (b), all offspring were found to have black fur. What can be inferred about the genetic makeup of the parent rabbits?\n\nA. BB X bb\n\nB. Bb X Bb\n\nC. Bb X bb\n\nD. bb X bb"
+    },
+    {
+     "day": 90,
+     "number": 6,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Which are the correct statements related to ozone?\n\n(i) Ozone layer helps in increasing the UV radiations reaching earth.\n\n(ii) Ozone is a deadly poison.\n\n(iii) Ozone layer shields the earth from UV radiations.\n\n(iv) Ozone layer prevents UV rays which cause skin cancer.\n\n(v) Ozone is formed with the help of Chloroflurocarbons.\n\nA. (i), (ii), (iii)\n\nB. (ii), (iii), (iv)\n\nC. (iii), (iv), (v)\n\nD. (i), (iv), (v)"
+    },
+    {
+     "day": 90,
+     "number": 7,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Which of the following human activities has resulted in an increase of non-biodegradable substances?\n\nA. Organic farming\n\nB. Increase in tree plantation\n\nC. Use of plastic as packaging material\n\nD. Composting of kitchen waste"
+    },
+    {
+     "day": 90,
+     "number": 8,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true.\n\nAssertion (A): Tallness of a pea plant is controlled by an enzyme.\n\nReason (R): The gene for that enzyme makes proteins which help the plant to be tall."
+    },
+    {
+     "day": 90,
+     "number": 9,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true.\n\nAssertion (A): Vulture will always have the least amount of pesticides in a food chain.\n\nReason (R): Vulture occupies the last trophic level and it gets only 10% of energy of the previous trophic level."
+    },
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Unlike animals, plants do not have any excretory products as they do not eat food. Comment upon the statement with justification."
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Students to attempt either option A or B.\n\nA. How many chambers are there in the heart of the following organisms? How is mixing of oxygenated and deoxygenated blood prevented in their body?\n\n(i) Fishes\n\n(ii) Humans\n\nOR\n\nB. Explain the mechanism by which the water is transported in plants?"
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "About 100 acres of forest land was declared as Natural reserve park. The following organisms were predominant in the Natural reserve park:\n\nrabbit, frog, grass, fish, fox, water insects, zebra, peacock, snake, trees, bird, owl, insects, tiger, vulture, duck.\n\nCreate a food web comprising two separate food chains with different producers by using the above data."
+    },
+    {
+     "day": 90,
+     "number": 13,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Draw and explain how the nerve cells help in transmission of impulses?"
+    },
+    {
+     "day": 90,
+     "number": 14,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "In a genetic experiment, plants with pure round green seeds (RRyy) were crossed with plants with wrinkled yellow seeds (rrYY).\n\n(i) Show the gametes formed when F1 was self-pollinated.\n\n(ii) A total of 144 seeds were produced which developed into saplings. Show the ratio in which these traits are independently inherited in these144 sapling."
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Neha consumed boiled sweet potatoes and boiled eggs for breakfast. Help her to understand some steps in the process of digestion of the food taken by her by answering the questions given below.\n\nAttempt either subpart A or B.\n\nA. Which of these food items is rich in proteins? In which part of the alimentary canal is the digestion of this component initiated? Name the enzymes, conditions required and the glands associated with the digestion here.\n\nOR\n\nB. Which of these food items contains fats? How is it digested?\n\nC. Which of these food items is rich in starch? How is its digestion initiated?\n\nD. The figure given below represents parts of the human alimentary canal. Which of these parts will have the maximum amount of digested food as soon as the process of digestion is completed?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2026-90-15-fig1.png"
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2025-26",
+     "problem": "Attempt either option A or B.\n\nA. Puneet wanted to grow banana plants.\n\n(i) Based on your knowledge on plant reproduction should he opt for seeds or any alternate method of reproduction. Justify your answer.\n\n(ii) Offsprings of a banana plant usually show very little variation. What causes variation and are variations good or bad? Justify.\n\nOR\n\nB. Annie was conducting research on the number of fruits produced by watermelon under different conditions. She grew 25 watermelon plants each in both glass house A and B. She introduced pollinators in glass house A only.\n\n(i) What difference will she observe in the number of fruits produced in the two glass houses? Explain with reason.\n\n(ii) List 3 changes that will occur in a flower once it gets fertilized."
+    },
+    {
      "day": 171,
      "number": 1,
      "paper_label": "Second board exam, Set 31/7/1",
@@ -2129,6 +2692,107 @@
      "number": 14,
      "paper_label": "Second board exam, Set 31/7/3",
      "problem": "(a) List any two factors on which the amount of water reabsorbed from the filtrate depends in the human kidneys.\n\n(b) Write any two methods used by plants to get rid of excretory products."
+    }
+   ]
+  },
+  {
+   "year": 2027,
+   "problems": [
+    {
+     "day": 90,
+     "number": 1,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "During photosynthesis, what happens to carbon dioxide and water as glucose is formed?\n\nA. Carbon dioxide gains hydrogen, while water loses electrons.\n\nB. Carbon dioxide loses oxygen, while water gains oxygen.\n\nC. Carbon dioxide is oxidised, while water is reduced.\n\nD. Both carbon dioxide and water undergo reduction."
+    },
+    {
+     "day": 90,
+     "number": 2,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "Lime water turns cloudy in the presence of a gas, which is a by-product of respiration. Shown below are four setups kept in sunlight for 24 hours. In which setup is lime water expected to be the cloudiest?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2027-90-2-fig1.png\n\nA. P\n\nB. Q\n\nC. R\n\nD. S"
+    },
+    {
+     "day": 90,
+     "number": 3,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "During urine formation, tubular reabsorption and secretion take place in the kidneys. Which of the following sets correctly indicates both the substances that are reabsorbed in the kidneys?\n\nA. Glucose and salts\n\nB. Glucose and starch\n\nC. Glycogen and salts\n\nD. Glycogen and starch"
+    },
+    {
+     "day": 90,
+     "number": 4,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "In a controlled experiment, the anthers of a mustard plant's flowers were carefully removed in the bud stage before they matured. The bud was covered with a paper bag.\n\nWhat will be the most likely result for these flowers?\n\nA. They will still produce seeds and fruit through self-pollination.\n\nB. They will attract more insects and produce larger flowers but no fruit.\n\nC. They will not produce any seeds or fruits.\n\nD. They will produce seeds and fruits that are genetically identical to the parent."
+    },
+    {
+     "day": 90,
+     "number": 5,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "The Vas deferens and the Oviduct are both targets for surgical contraception (Vasectomy and Tubectomy respectively). Analysing the process of reproduction, what common biological event is prevented by blocking both these structures?\n\nA. The production of gametes (sperm and egg).\n\nB. The implantation of the fertilized egg into the uterine wall.\n\nC. The successful meeting and fusion of the male and the female gametes.\n\nD. The release of hormones - testosterone and estrogen."
+    },
+    {
+     "day": 90,
+     "number": 6,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "The male gamete of an apple plant has seventeen chromosomes. What is the number of chromosomes in the female gamete and in the cells of the adult plant respectively?\n\nA. 17,17\n\nB. 17,34\n\nC. 34,34\n\nD. 34,51"
+    },
+    {
+     "day": 90,
+     "number": 7,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "A fish living in a pond ecosystem feeds on small aquatic insects (larvae). These insect larvae, in turn, feed on green algae and small photosynthetic bacteria.\n\nIn this specific food chain, what is the trophic level classification of fish?\n\nA. Producer\n\nB. Primary Consumer\n\nC. Secondary Consumer\n\nD. Tertiary Consumer"
+    },
+    {
+     "day": 90,
+     "number": 8,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true.\n\nAssertion (A): The rate of breathing in aquatic organisms is much lower than in the terrestrial organisms.\n\nReason (R): The amount of oxygen dissolved in water is less as compared to the amount of oxygen in air."
+    },
+    {
+     "day": 90,
+     "number": 9,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below:\n\nA. Both A and R are true, and R is the correct explanation of A.\n\nB. Both A and R are true, and R is not the correct explanation of A.\n\nC. A is true but R is false.\n\nD. A is false but R is true.\n\nAssertion (A): In an ecosystem, 1% of energy is available for transfer from one trophic level to the next.\n\nReason (R): An average of 10% of the food eaten by organisms is available for flow in the form of chemical energy."
+    },
+    {
+     "day": 90,
+     "number": 10,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "A. Due to narrowing of the bile duct, the bile secretion from the liver to the small intestine was obstructed. How will the process of digestion be affected?\n\nB. How does the length of the intestine depend on the nature of food habit in different animals?"
+    },
+    {
+     "day": 90,
+     "number": 11,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "Students to attempt either option A or B.\n\nA. Which parts of the brain perform certain actions for which we do not have any thinking control? What are such actions called, give two examples.\n\nOR\n\nB. How is the information of touch in the ‘sensitive plant' controlled and coordinated?"
+    },
+    {
+     "day": 90,
+     "number": 12,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "What changes are observed in the uterus subsequent to implantation of the young embryo in a human female?"
+    },
+    {
+     "day": 90,
+     "number": 13,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "How do muscles move at the cellular level and respond when processed messages are received from the brain?"
+    },
+    {
+     "day": 90,
+     "number": 14,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "Study the food chain given below:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2027-90-14-fig1.png\n\nA. In the given food chain, the amount of energy available at the fourth trophic level is 10 kJ, what will be the energy available at the producer level?\n\nB. Is it possible to have three more trophic levels in the above food chain? Justify.\n\nC. Which of these trophic levels will have the maximum amount of pesticide, if it had washed down in the water body from agricultural fields. Why?"
+    },
+    {
+     "day": 90,
+     "number": 15,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "In order to study patterns of inheritance, Neha had performed typical Mendelian experiments with pea plants in the field. In experiment one, she crossed a pea plant having white flowers (vv) with another pea plant bearing violet flowers (VV). In another experiment, in addition to the colour of the flower she also focussed on the height of the pea plant. This time she crossed a pea plant having violet flowers and tall height (VVTT) with another pea plant having white flowers and short height (vvtt).\n\nWhat percentage is expected for the following traits as a result of these experiments? Give a reason.\n\nA. Violet flowers in F1 and F2 generation in experiment one?\n\nB. Tall height plants with white flowers in F2 generation in experiment two?\n\nAttempt either sub-part C or D.\n\nC. Percentage of medium height plants with light violet flowers in F1 and F2 generations in experiment two? Give a reason.\n\nOR\n\nD. Percentage of short height plants with white flowers in F1 and F2 generations in experiment two?"
+    },
+    {
+     "day": 90,
+     "number": 16,
+     "paper_label": "Sample Question Paper 2026-27",
+     "problem": "Attempt either option A or B\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2027-90-16-fig1.png\n\nA. Observe the structure of hearts A, B and C shown above and answer the following questions\n\nI. Which of the hearts depicted above is present in both birds and Mammals and how are they able to maintain their body temperature? Give reason for your answer.\n\nII. Which of the hearts depicted above is present in fishes, how does circulation of blood take place in them?\n\nOR\n\nB.\n\nI. Observe both the diagrams A and B. Which diagram indicates inhalation? Describe how it occurs.\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2027-90-16-fig2.png\n\nII. If diffusion were to move oxygen in our body, it is estimated that it would take 3 years for a molecule of oxygen to get to our toes from our lungs. Then, how is oxygen delivered to all parts of our body?"
     }
    ]
   }
