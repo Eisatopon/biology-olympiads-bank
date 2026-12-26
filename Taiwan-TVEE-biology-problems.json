@@ -2364,6 +2364,646 @@
    "year": 2004,
    "problems": [
     {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n1. Which of the following organs can be seen in a midsagittal section of the human body?\n\n(A) Lung\n\n(B) Stomach\n\n(C) Spleen\n\n(D) Appendix",
+     "problem_orig": "[單選題]\n\n1. 通過人體的正中矢狀切面，可以看到下列何器官？\n\n(A) 肺臟\n\n(B) 胃\n\n(C) 脾臟\n\n(D) 闌尾",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n2. Which of the following statements about the haemoglobin molecule is incorrect?\n\n(A) It has a tertiary structure\n\n(B) It contains four iron atoms\n\n(C) It can transport oxygen\n\n(D) It can buffer $\\mathrm{H^+}$",
+     "problem_orig": "[單選題]\n\n2. 下列關於血紅素分子之敘述，何者不正確？\n\n(A) 爲三級結構\n\n(B) 含四個鐵原子\n\n(C) 能運輸氧氣\n\n(D) 能緩衝 $\\mathrm{H^+}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n3. Which of the following is composed of dense connective tissue?\n\n(A) Ligamentum flavum\n\n(B) Suspensory ligament of the penis\n\n(C) True vocal cord\n\n(D) Renal fascia",
+     "problem_orig": "[單選題]\n\n3. 下列何者是由緻密結締組織所構成？\n\n(A) 黃韌帶\n\n(B) 陰莖懸韌帶\n\n(C) 真聲帶\n\n(D) 腎筋膜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n4. Which of the following serves as the keystone of the lateral longitudinal arch of the foot?\n\n(A) Calcaneus\n\n(B) Navicular\n\n(C) Cuboid\n\n(D) Talus",
+     "problem_orig": "[單選題]\n\n4. 下列何者可作爲足外側縱弓之基石？\n\n(A) 跟骨\n\n(B) 舟狀骨\n\n(C) 骰骨\n\n(D) 距骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n5. The tendon of which of the following covers the fibular collateral ligament of the knee joint?\n\n(A) Sartorius\n\n(B) Biceps femoris\n\n(C) Semitendinosus\n\n(D) Gracilis",
+     "problem_orig": "[單選題]\n\n5. 下列何者之肌腱覆蓋在膝關節之腓側副韌帶上？\n\n(A) 縫匠肌\n\n(B) 股二頭肌\n\n(C) 半腱肌\n\n(D) 股薄肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n6. Which of the following movements are possible at the intervertebral disc joints? ① flexion ② extension ③ rotation ④ abduction ⑤ circumduction\n\n(A) ①②③\n\n(B) ②④⑤\n\n(C) ③④⑤\n\n(D) ①②④",
+     "problem_orig": "[單選題]\n\n6. 椎間盤關節可以有下列那些動作？ ①屈曲 ②伸直 ③旋轉 ④外展 ⑤迴旋\n\n(A) ①②③\n\n(B) ②④⑤\n\n(C) ③④⑤\n\n(D) ①②④",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n7. Consider the lever action when the biceps brachii contracts to flex the elbow and lift a dumbbell. Which of the following features is correct?\n\n(A) The origin is on the radius\n\n(B) The elbow joint is the fulcrum\n\n(C) The insertion is on the scapula\n\n(D) The range of motion is relatively small",
+     "problem_orig": "[單選題]\n\n7. 解析肱二頭肌收縮使手肘彎曲舉起啞鈴時之槓桿作用，下列各特點何者正確？\n\n(A) 起端在橈骨\n\n(B) 肘關節爲支點\n\n(C) 止端在肩胛骨\n\n(D) 運動範圍較小",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n8. Which of the following is most closely related to the control of the dexterous movements performed by the intrinsic muscles of the hand?\n\n(A) Radial nerve\n\n(B) Ulnar nerve\n\n(C) Median nerve\n\n(D) Musculocutaneous nerve",
+     "problem_orig": "[單選題]\n\n8. 下列何者與控制手部內在肌所參與的靈巧運動最爲有關？\n\n(A) 橈神經\n\n(B) 尺神經\n\n(C) 正中神經\n\n(D) 肌皮神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n9. Which of the following statements about the fibularis (peroneus) longus muscle is correct?\n\n(A) It inserts on the fifth metatarsal\n\n(B) Part of its origin is on the lateral condyle of the tibia\n\n(C) Its actions are plantar flexion and inversion of the foot\n\n(D) It is innervated by the tibial nerve",
+     "problem_orig": "[單選題]\n\n9. 下列關於腓長肌之敘述，何者正確？\n\n(A) 止端在第五蹠骨\n\n(B) 部份起端在脛骨外髁\n\n(C) 作用爲足底彎曲及足內翻\n\n(D) 由脛神經支配",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n10. Which of the following does not attach to the scapula?\n\n(A) Biceps brachii\n\n(B) Pectoralis minor\n\n(C) Sternocleidomastoid\n\n(D) Deltoid",
+     "problem_orig": "[單選題]\n\n10. 下列何者不附著於肩胛骨？\n\n(A) 肱二頭肌\n\n(B) 胸小肌\n\n(C) 胸鎖乳突肌\n\n(D) 三角肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n11. The blood group whose plasma contains both agglutinins A and B is:\n\n(A) Type A\n\n(B) Type B\n\n(C) Type AB\n\n(D) Type O",
+     "problem_orig": "[單選題]\n\n11. 血漿中具有凝集素 ( agglutinins ) A 及 B 的血型是：\n\n(A) A 型\n\n(B) B 型\n\n(C) AB 型\n\n(D) O 型",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n12. In the cardiac cycle, a characteristic of the isovolumetric relaxation phase is that:\n\n(A) it begins with the opening of the aortic semilunar valve\n\n(B) it ends with the closure of the bicuspid (mitral) valve\n\n(C) left ventricular pressure rises sharply\n\n(D) left ventricular volume is about 80 ml",
+     "problem_orig": "[單選題]\n\n12. 心動週期中，等容積舒張期的特點爲：\n\n(A) 始於主動脈半月瓣開啓\n\n(B) 終於二尖瓣關閉\n\n(C) 左心室壓力急遽上升\n\n(D) 左心室容積約 80 ml",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n13. The vessel that runs along the region of the lateral sulcus and supplies blood to the lateral surface of the cerebrum is the:\n\n(A) Middle cerebral artery\n\n(B) Anterior cerebral artery\n\n(C) Posterior cerebral artery\n\n(D) Circle of Willis",
+     "problem_orig": "[單選題]\n\n13. 行走分佈於側腦溝一帶，提供大腦側面血液的是：\n\n(A) 大腦中動脈\n\n(B) 大腦前動脈\n\n(C) 大腦後動脈\n\n(D) 威利氏環",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n14. Which of the following has medullary cords?\n\n(A) Red pulp\n\n(B) White pulp\n\n(C) Splenic nodule\n\n(D) Lymph node",
+     "problem_orig": "[單選題]\n\n14. 下列何者具有髓索的結構？\n\n(A) 紅髓\n\n(B) 白髓\n\n(C) 脾小結\n\n(D) 淋巴結",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n15. Which of the following is a factor that lowers the respiratory rate or temporarily stops breathing?\n\n(A) A fall in blood pressure\n\n(B) Fever or a rise in body temperature\n\n(C) A sudden cold stimulus\n\n(D) A prolonged painful stimulus",
+     "problem_orig": "[單選題]\n\n15. 下列何者爲降低呼吸速率或暫停呼吸的因素？\n\n(A) 血壓下降\n\n(B) 發燒或體溫上升\n\n(C) 冰冷刺激\n\n(D) 長期之痛刺激",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n16. Which of the following has continuous capillaries?\n\n(A) Choroid plexus of the brain ventricles\n\n(B) Villi of the small intestine\n\n(C) Lung\n\n(D) Spleen",
+     "problem_orig": "[單選題]\n\n16. 下列何者具有連續性微血管？\n\n(A) 腦室脈絡叢\n\n(B) 小腸絨毛\n\n(C) 肺臟\n\n(D) 脾臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n17. Contraction of which of the following widens the glottis?\n\n(A) Lateral cricoarytenoid\n\n(B) Posterior cricoarytenoid\n\n(C) Thyroarytenoid\n\n(D) Cricothyroid",
+     "problem_orig": "[單選題]\n\n17. 下列何者收縮能使聲門變大？\n\n(A) 環杓側肌\n\n(B) 環杓後肌\n\n(C) 甲杓肌\n\n(D) 環甲肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n18. Which of the following is not produced by the liver?\n\n(A) Urobilinogen\n\n(B) Clotting factors\n\n(C) Plasma proteins\n\n(D) Bile",
+     "problem_orig": "[單選題]\n\n18. 下列何者不是由肝臟所製造？\n\n(A) 尿膽素原\n\n(B) 凝血因子\n\n(C) 血漿蛋白\n\n(D) 膽汁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n19. Which of the following statements about the defecation reflex is wrong?\n\n(A) It is triggered by distension of the rectal wall by the faecal mass\n\n(B) The lumbosacral spinal cord is the reflex centre\n\n(C) Contraction of the longitudinal muscle of the rectum shortens the rectum\n\n(D) The internal anal sphincter relaxes",
+     "problem_orig": "[單選題]\n\n19. 下列關於排便反射之敘述，何者錯誤？\n\n(A) 由糞便團塊擴張直腸壁而引發\n\n(B) 腰骶脊髓是反射中樞\n\n(C) 直腸縱走肌收縮使直腸變短\n\n(D) 肛門內括約肌鬆弛",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n20. Which of the following is a requirement or characteristic of axonal transport?\n\n(A) Transport occurs along microtubules and neurofilaments\n\n(B) Transport occurs by the flow of cytoplasm\n\n(C) Only retrograde transport is possible\n\n(D) The transport rate is slower than that of axoplasmic flow",
+     "problem_orig": "[單選題]\n\n20. 下列何者是軸突運輸之條件或特點？\n\n(A) 沿微小管及神經微纖維運送\n\n(B) 藉由細胞質的流動運輸\n\n(C) 僅允許逆向運送\n\n(D) 運送速率較軸突漿流爲慢",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n21. Which of the following is part of a cerebral hemisphere but does not lie directly beneath the skull?\n\n(A) Frontal lobe\n\n(B) Temporal lobe\n\n(C) Occipital lobe\n\n(D) Insula",
+     "problem_orig": "[單選題]\n\n21. 下列何者屬於大腦半球的一部份，但不貼在顱骨下方？\n\n(A) 額葉\n\n(B) 顳葉\n\n(C) 枕葉\n\n(D) 島腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n22. Which of the following belongs to the basal nuclei and, when it degenerates, causes chorea?\n\n(A) Substantia nigra\n\n(B) Caudate nucleus\n\n(C) Red nucleus\n\n(D) Dentate nucleus",
+     "problem_orig": "[單選題]\n\n22. 下列何者屬於基底核，且退化病變會引起舞蹈症？\n\n(A) 黑質\n\n(B) 尾核\n\n(C) 紅核\n\n(D) 齒核",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n23. Injury to which of the following causes difficulty in swallowing but does not affect taste?\n\n(A) Facial nerve\n\n(B) Glossopharyngeal nerve\n\n(C) Vagus nerve\n\n(D) Hypoglossal nerve",
+     "problem_orig": "[單選題]\n\n23. 下列何者受傷會造成吞嚥困難，但並不影響味覺？\n\n(A) 顏面神經\n\n(B) 舌咽神經\n\n(C) 迷走神經\n\n(D) 舌下神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n24. Which of the following is the neurotransmitter at the synapses of primary afferent pain fibres?\n\n(A) Substance P\n\n(B) Dopamine\n\n(C) Glutamic acid\n\n(D) Acetylcholine",
+     "problem_orig": "[單選題]\n\n24. 下列何者是痛覺初級傳入纖維突觸的神經傳遞物？\n\n(A) P 物質\n\n(B) 多巴胺\n\n(C) 麩胺酸\n\n(D) 乙醯膽鹼",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n25. Which of the following statements about the thyroid gland is correct?\n\n(A) The gland lies on both sides of the larynx\n\n(B) The upper border of the gland is higher than the thyroid cartilage\n\n(C) The follicular cells secrete thyroglobulin\n\n(D) The isthmus lies against the front of the cricoid cartilage",
+     "problem_orig": "[單選題]\n\n25. 下列關於甲狀腺的敘述，何者正確？\n\n(A) 腺體位於喉兩側\n\n(B) 腺體上緣高於甲狀軟骨\n\n(C) 濾泡細胞分泌甲狀腺球蛋白\n\n(D) 峽部貼在環狀軟骨前方",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n26. Which of the following is a sympathomimetic action of adrenaline (epinephrine)?\n\n(A) Decreased sweat gland secretion\n\n(B) A fall in blood glucose\n\n(C) Contraction of the ciliary muscle\n\n(D) Gluconeogenesis",
+     "problem_orig": "[單選題]\n\n26. 下列何者爲腎上腺素之擬交感神經性作用？\n\n(A) 汗腺分泌減少\n\n(B) 血糖下降\n\n(C) 睫狀肌收縮\n\n(D) 醣質新生",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n27. Which of the following is not a cause of large amounts of ketone bodies appearing in the urine?\n\n(A) Untreated diabetes mellitus\n\n(B) Prolonged starvation\n\n(C) A gout attack\n\n(D) A high-fat, low-carbohydrate diet",
+     "problem_orig": "[單選題]\n\n27. 下列何者不是造成尿液中出現大量酮體的因子？\n\n(A) 糖尿病未處理\n\n(B) 長期飢餓\n\n(C) 痛風發作\n\n(D) 高脂低糖飲食",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n28. Which of the following can act as a second messenger?\n\n(A) Cyclic adenosine monophosphate (cAMP)\n\n(B) Parathyroid hormone\n\n(C) Melatonin\n\n(D) Insulin",
+     "problem_orig": "[單選題]\n\n28. 下列何者可作爲第二傳訊者？\n\n(A) 環腺苷酸（cAMP）\n\n(B) 副甲狀腺素\n\n(C) 松果腺素\n\n(D) 胰島素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n29. Normal fertilisation takes place in the:\n\n(A) Infundibulum of the uterine tube\n\n(B) Isthmus of the uterine tube\n\n(C) Ampulla of the uterine tube\n\n(D) Fundus of the uterus",
+     "problem_orig": "[單選題]\n\n29. 正常的受精作用發生在：\n\n(A) 輸卵管漏斗\n\n(B) 輸卵管峽部\n\n(C) 輸卵管壺腹\n\n(D) 子宮底部",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "paper_label": "Nursing (護理類), Professional Subject I (anatomy and physiology questions only; the pharmacology questions are left out)",
+     "problem": "[Single choice]\n\n30. Which of the following secretes about 60% of the semen?\n\n(A) Seminal vesicle\n\n(B) Epididymis\n\n(C) Bulbourethral gland\n\n(D) Prostate gland",
+     "problem_orig": "[單選題]\n\n30. 下列何者負責分泌 60 % 左右的精液？\n\n(A) 精囊\n\n(B) 附睪\n\n(C) 尿道球腺\n\n(D) 前列腺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n1. Countries short of food encourage their people to use green plants and their seeds as staple foods. This is because, as energy is transferred, it successively, according to the trophic levels:\n\n(A) increases to the right\n\n(B) increases to the left\n\n(C) decreases going up\n\n(D) decreases going down",
+     "problem_orig": "[單選題]\n\n1. 糧食缺乏的國家，鼓勵人民以綠色植物和其種子爲主食，這是因爲能量在傳遞的過程中，會隨著食性層級的關係依次：\n\n(A) 向右遞增\n\n(B) 向左遞增\n\n(C) 向上遞減\n\n(D) 向下遞減",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n2. Which of the following human diseases is least related to heavy-metal pollution of the water in the food chain?\n\n(A) Blackfoot disease\n\n(B) Minamata disease\n\n(C) Itai-itai disease\n\n(D) Diabetes mellitus",
+     "problem_orig": "[單選題]\n\n2. 下列那一種人類的疾病，與食物鏈中的水被重金屬污染的相關性最小？\n\n(A) 烏腳病\n\n(B) 水俣病\n\n(C) 痛痛病\n\n(D) 糖尿病",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n3. In regions without submarine volcanic activity, which of the following statements about the aphotic zone of the marine ecosystem is wrong?\n\n(A) It is dark all year round\n\n(B) There are no organisms\n\n(C) The water pressure is high\n\n(D) The temperature is low",
+     "problem_orig": "[單選題]\n\n3. 在沒有海底火山活動的地區，下列關於海洋生態系之無光區的敘述，何者錯誤？\n\n(A) 終年黑暗\n\n(B) 沒有生物\n\n(C) 水壓大\n\n(D) 溫度低",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n4. Plants of the mangrove family (Rhizophoraceae) growing in swamp ecosystems have red bark mainly because it contains a large amount of which substance?\n\n(A) Tannic acid\n\n(B) Malic acid\n\n(C) Citric acid\n\n(D) Glacial acetic acid",
+     "problem_orig": "[單選題]\n\n4. 生長於沼澤生態系中之紅樹科植物，樹皮呈現紅色，主要是因爲大量含有何種物質？\n\n(A) 單寧酸\n\n(B) 蘋果酸\n\n(C) 檸檬酸\n\n(D) 冰醋酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n5. Which part of the pearl oyster is able to form pearls?\n\n(A) Pericardium\n\n(B) Suprabranchial chamber\n\n(C) Renal capsule\n\n(D) Mantle",
+     "problem_orig": "[單選題]\n\n5. 珠母貝之那一部位，具有形成珍珠的能力？\n\n(A) 圍心膜\n\n(B) 鰓上腔\n\n(C) 腎包膜\n\n(D) 外套膜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n6. Which of the following animals are homeothermic?\n\n(A) Birds\n\n(B) Amphibians\n\n(C) Fishes\n\n(D) Reptiles",
+     "problem_orig": "[單選題]\n\n6. 下列何種動物爲定溫動物？\n\n(A) 鳥類\n\n(B) 兩生類\n\n(C) 魚類\n\n(D) 爬蟲類",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n7. Which of the following animals has separate sexes and is capable of parthenogenesis?\n\n(A) Fluke\n\n(B) Aphid\n\n(C) Tapeworm\n\n(D) Caterpillar",
+     "problem_orig": "[單選題]\n\n7. 下列動物何者爲雌雄異體，並且具備孤雌生殖能力？\n\n(A) 吸蟲\n\n(B) 蚜蟲\n\n(C) 絛蟲\n\n(D) 毛毛蟲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n8. Under normal conditions, the human egg completes the second meiotic division:\n\n(A) before ovulation\n\n(B) when the sperm enter the cervix\n\n(C) after a sperm penetrates the egg\n\n(D) when the sperm reach the uterine tube",
+     "problem_orig": "[單選題]\n\n8. 正常情況下，人類卵子完成第二次減數分裂之時機爲：\n\n(A) 排卵前\n\n(B) 精子進入子宮頸時\n\n(C) 精子穿透卵子後\n\n(D) 精子到達輸卵管時",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n9. In the human uterus, which fetal membrane lies closest to the fetus and surrounds it completely?\n\n(A) Yolk sac membrane\n\n(B) Chorion\n\n(C) Allantoic membrane\n\n(D) Amnion",
+     "problem_orig": "[單選題]\n\n9. 人類子宮中，何種胎膜最接近而且完整的包圍胎兒？\n\n(A) 卵黃膜\n\n(B) 絨毛膜\n\n(C) 尿囊膜\n\n(D) 羊膜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n10. Which of the following human hereditary traits is not expressed by a homozygous recessive genotype of the alleles?\n\n(A) Early baldness\n\n(B) Attached earlobes\n\n(C) Haemophilia\n\n(D) Red-green colour blindness",
+     "problem_orig": "[單選題]\n\n10. 下列何種人類之遺傳性狀，不是由具有對偶基因之隱性的純合子基因型所表現？\n\n(A) 早禿\n\n(B) 耳垂緊貼\n\n(C) 血友病\n\n(D) 紅綠色盲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n11. Which of the following combinations of sex chromosome symbols represents a male bird?\n\n(A) XY\n\n(B) ZZ\n\n(C) XX\n\n(D) ZW",
+     "problem_orig": "[單選題]\n\n11. 下列各種性染色體代號的組合，何者爲代表雄鳥的組合？\n\n(A) XY\n\n(B) ZZ\n\n(C) XX\n\n(D) ZW",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n12. Down's syndrome in humans is caused by the non-disjunction of a certain pair of chromosomes. Therefore the number of chromosomes in a somatic cell of a patient is:\n\n(A) 48 chromosomes\n\n(B) 25 pairs\n\n(C) 47 chromosomes\n\n(D) 23 pairs",
+     "problem_orig": "[單選題]\n\n12. 人類之唐氏症（Down’s syndrome）是因爲某一對染色體不分離所造成的，因此患者體細胞的染色體數目有：\n\n(A) 48 條\n\n(B) 25 對\n\n(C) 47 條\n\n(D) 23 對",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n13. Which of the following statements about the human defence system is correct?\n\n(A) Vaccination against hepatitis B is a method of passive immunisation\n\n(B) T lymphocytes can secrete antibodies\n\n(C) Passive immunisation takes effect more slowly than active immunisation\n\n(D) B lymphocytes can secrete antibodies",
+     "problem_orig": "[單選題]\n\n13. 下列有關人體防禦系統的敘述，何者正確？\n\n(A) 接種 B 型肝炎疫苗是一種被動免疫方法\n\n(B) T 淋巴球可以分泌抗體\n\n(C) 被動免疫方法比主動免疫方法所產生的效果慢\n\n(D) B 淋巴球可以分泌抗體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n14. Which of the following bonds mainly links the light chains and heavy chains of an immunoglobulin?\n\n(A) Peptide bonds\n\n(B) Ionic bonds\n\n(C) Disulfide bonds\n\n(D) Hydrogen bonds",
+     "problem_orig": "[單選題]\n\n14. 免疫球蛋白的輕鏈和重鏈之間，主要由下列何種鍵結所連接？\n\n(A) 胜肽鍵\n\n(B) 離子鍵\n\n(C) 雙硫鍵\n\n(D) 氫鍵",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n15. Chitin is a kind of:\n\n(A) carbohydrate\n\n(B) lipid\n\n(C) protein\n\n(D) mineral",
+     "problem_orig": "[單選題]\n\n15. 幾丁質是一種：\n\n(A) 醣類\n\n(B) 脂質\n\n(C) 蛋白質\n\n(D) 礦物質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n16. The main difference between the rough and the smooth endoplasmic reticulum is that the membrane of the rough endoplasmic reticulum carries:\n\n(A) lysosomes\n\n(B) ribosomes\n\n(C) mitochondria\n\n(D) Golgi bodies",
+     "problem_orig": "[單選題]\n\n16. 粗糙內質網和平滑內質網最主要的差異處，在於粗糙內質網的膜上附有：\n\n(A) 溶小體\n\n(B) 核糖體\n\n(C) 粒線體\n\n(D) 高基氏體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n17. Which of the following processes occurring in the human body does not require biological energy in the form of ATP?\n\n(A) Reabsorption of nutrients by the renal tubules\n\n(B) Secretion of hormones\n\n(C) Dehydration of the skin when immersed in seawater\n\n(D) Uptake of iodine by the thyroid gland",
+     "problem_orig": "[單選題]\n\n17. 下列發生於人體之現象，何者不需要用到生物能量 ATP？\n\n(A) 腎小管對養分的再吸收\n\n(B) 賀爾蒙的分泌\n\n(C) 皮膚浸泡在海水中而脫水\n\n(D) 甲狀腺對碘的吸收",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n18. Which of the following nutrients cannot supply the energy needed by the human body?\n\n(A) Carbohydrates\n\n(B) Fats\n\n(C) Proteins\n\n(D) Minerals",
+     "problem_orig": "[單選題]\n\n18. 下列何種營養素不能提供人體所需之熱量？\n\n(A) 醣類\n\n(B) 脂肪\n\n(C) 蛋白質\n\n(D) 礦物質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n19. Which of the following fluids in the mammalian body is the most acidic?\n\n(A) Gastric juice\n\n(B) Saliva\n\n(C) Pancreatic juice\n\n(D) Intestinal juice",
+     "problem_orig": "[單選題]\n\n19. 下列哺乳動物體內之液體，以何者的酸性最強？\n\n(A) 胃液\n\n(B) 唾液\n\n(C) 胰液\n\n(D) 腸液",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n20. In mammalian cells, aerobic respiration takes place in which of the following organelles?\n\n(A) Lysosome\n\n(B) Ribosome\n\n(C) Mitochondrion\n\n(D) Golgi body",
+     "problem_orig": "[單選題]\n\n20. 哺乳動物細胞內之有氧呼吸作用，均在下列何種胞器進行？\n\n(A) 溶小體\n\n(B) 核糖體\n\n(C) 粒線體\n\n(D) 高基氏體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n21. In the structure of the human eye, the part that adjusts the size of the pupil by muscle contraction or relaxation is called the:\n\n(A) retina\n\n(B) iris\n\n(C) sclera\n\n(D) cornea",
+     "problem_orig": "[單選題]\n\n21. 人的眼球構造中，藉由肌肉收縮或舒張，以調節瞳孔大小的部位，稱爲：\n\n(A) 視網膜\n\n(B) 虹膜\n\n(C) 鞏膜\n\n(D) 角膜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n22. When a sudden dangerous situation occurs, from where is the human nervous reflex first issued to produce a response?\n\n(A) Pons\n\n(B) Cerebrum\n\n(C) Spinal cord\n\n(D) Cerebellum",
+     "problem_orig": "[單選題]\n\n22. 發生突發性的危險狀況時，人類的神經反射作用最先由何處發出，以產生反應動作？\n\n(A) 橋腦\n\n(B) 大腦\n\n(C) 脊髓\n\n(D) 小腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n23. What disease results when the human body secretes insufficient insulin?\n\n(A) Red-green colour blindness\n\n(B) Lupus erythematosus\n\n(C) Minamata disease\n\n(D) Diabetes mellitus",
+     "problem_orig": "[單選題]\n\n23. 人體的胰島素分泌不足時，會引起何種疾病？\n\n(A) 紅綠色盲\n\n(B) 紅斑性狼瘡\n\n(C) 水俣病\n\n(D) 糖尿病",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n24. Which of the following is least related to the mechanisms of evolution?\n\n(A) Natural selection\n\n(B) Asexual reproduction\n\n(C) Reproductive isolation\n\n(D) Mutation",
+     "problem_orig": "[單選題]\n\n24. 下列何者與演化的機制之間，相關性最小？\n\n(A) 天擇\n\n(B) 無性生殖\n\n(C) 生殖隔離\n\n(D) 突變",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n25. Which of the following is not a necessary property of a vector used in recombinant DNA work?\n\n(A) It can replicate on its own\n\n(B) It is also DNA\n\n(C) It can easily enter bacterial cells\n\n(D) It cannot be cut by enzymes",
+     "problem_orig": "[單選題]\n\n25. 下列何項不是重組 DNA 時所用之載體（vector）的必備條件？\n\n(A) 能夠自行複製\n\n(B) 也是 DNA\n\n(C) 容易進入細菌體內\n\n(D) 不能被酵素切割",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n26. In plant photosynthesis, the oxygen produced by the light reactions comes from the splitting of which of the following?\n\n(A) ATP\n\n(B) Chlorophyll\n\n(C) Water\n\n(D) Chloroplast stroma",
+     "problem_orig": "[單選題]\n\n26. 植物光合作用的過程，光反應產生的氧，是來自下列那一種物質的分解？\n\n(A) ATP\n\n(B) 葉綠素\n\n(C) 水\n\n(D) 葉綠體基質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n27. Which of the following plants is a fern?\n\n(A) Liverwort (Marchantia)\n\n(B) Sea lettuce (Ulva)\n\n(C) Haircap moss (Polytrichum)\n\n(D) Tree fern (Cyathea)",
+     "problem_orig": "[單選題]\n\n27. 下列那一種植物屬於蕨類？\n\n(A) 地錢\n\n(B) 石蓴\n\n(C) 土馬騌\n\n(D) 筆筒樹",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n28. Which of the following statements about gymnosperms is wrong?\n\n(A) The cone is the reproductive organ and is not differentiated into male and female\n\n(B) Pollination is by wind\n\n(C) The seeds are naked\n\n(D) Ginkgo is a gymnosperm",
+     "problem_orig": "[單選題]\n\n28. 下列有關裸子植物的敘述，何者錯誤？\n\n(A) 毬果爲生殖器官，沒有雌雄之分\n\n(B) 傳粉的方式屬於風媒傳粉\n\n(C) 種子裸露\n\n(D) 銀杏屬裸子植物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n29. Which of the following fruits is a false fruit (pseudocarp)?\n\n(A) Japanese apricot (mei)\n\n(B) Peach\n\n(C) Mango\n\n(D) Apple",
+     "problem_orig": "[單選題]\n\n29. 下列那一種果實屬於假果？\n\n(A) 梅\n\n(B) 桃\n\n(C) 芒果\n\n(D) 蘋果",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n30. Which of the following human diseases is caused by a bacterium?\n\n(A) Meningitis\n\n(B) Mumps\n\n(C) Chickenpox\n\n(D) Hepatitis B",
+     "problem_orig": "[單選題]\n\n30. 下列那一種人類的疾病，是由細菌引起的？\n\n(A) 腦膜炎\n\n(B) 腮腺炎\n\n(C) 水痘\n\n(D) B 型肝炎",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n31. To which group of algae does Spirogyra belong?\n\n(A) Blue-green algae\n\n(B) Golden algae\n\n(C) Green algae\n\n(D) Red algae",
+     "problem_orig": "[單選題]\n\n31. 水綿屬於那一種藻類？\n\n(A) 藍綠藻\n\n(B) 金黃藻\n\n(C) 綠藻\n\n(D) 紅藻",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n32. From which part of the flower does the seed of the broad bean develop?\n\n(A) Calyx\n\n(B) Receptacle\n\n(C) Ovule\n\n(D) Ovary",
+     "problem_orig": "[單選題]\n\n32. 蠶豆的種子，是由花的那一部分發育而來？\n\n(A) 花萼\n\n(B) 花托\n\n(C) 胚珠\n\n(D) 子房",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n33. In the double fertilisation of angiosperms, which of the following has a triploid set of chromosomes?\n\n(A) Endosperm\n\n(B) Embryo\n\n(C) Tube nucleus\n\n(D) Polar nucleus",
+     "problem_orig": "[單選題]\n\n33. 被子植物於雙重受精過程中，下列何者含有三倍體的染色體？\n\n(A) 胚乳\n\n(B) 胚\n\n(C) 管核\n\n(D) 極核",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n34. Which of the following is the mode of locomotion of Euglena?\n\n(A) Ciliary movement\n\n(B) Flagellar movement\n\n(C) Pseudopodial movement\n\n(D) Villous movement",
+     "problem_orig": "[單選題]\n\n34. 下列那一種是眼蟲的運動方式？\n\n(A) 纖毛運動\n\n(B) 鞭毛運動\n\n(C) 僞足運動\n\n(D) 絨毛運動",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n35. Which of the following statements about bacterial structure is wrong?\n\n(A) It has ribosomes\n\n(B) It has a cell wall\n\n(C) It has a cell membrane\n\n(D) It has mitochondria",
+     "problem_orig": "[單選題]\n\n35. 下列有關細菌構造的敘述，何者錯誤？\n\n(A) 有核糖體\n\n(B) 有細胞壁\n\n(C) 有細胞膜\n\n(D) 有粒線體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n36. In propagating plants by cuttings, which of the following plant hormones is commonly used to promote rooting of the cuttings?\n\n(A) Gibberellin (GA)\n\n(B) Cytokinin\n\n(C) Auxin\n\n(D) Abscisic acid (ABA)",
+     "problem_orig": "[單選題]\n\n36. 植物扦插繁殖時，常使用下列那一種植物激素，來促進扦插枝條發根？\n\n(A) 吉貝素（gibberellin；GA）\n\n(B) 細胞分裂素（cytokinin）\n\n(C) 生長素（auxin）\n\n(D) 離素（abscisic acid；ABA）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n37. The tendrils of the bottle gourd climb along the objects they touch. This phenomenon is called:\n\n(A) thigmotropism\n\n(B) a triggered movement\n\n(C) a difference in turgor pressure\n\n(D) nastic movement",
+     "problem_orig": "[單選題]\n\n37. 瓠瓜的捲鬚會向所接觸到的物體攀緣，這種現象稱之爲：\n\n(A) 向觸性\n\n(B) 觸發運動\n\n(C) 膨壓差異\n\n(D) 傾性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n38. Which of the following substances is most commonly used to ripen bananas?\n\n(A) Ethylene\n\n(B) Propylene\n\n(C) Butylene\n\n(D) Pentene",
+     "problem_orig": "[單選題]\n\n38. 下列那一種物質，最常用來催熟香蕉？\n\n(A) 乙烯\n\n(B) 丙烯\n\n(C) 丁烯\n\n(D) 戊烯",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n39. After a plant root absorbs water from the soil, the order of the pathway along which the water is transported inside the root is:\n\n① epidermis ② endodermis ③ cortex ④ pericycle ⑤ stele\n\n(A) ①④②③⑤\n\n(B) ①②③④⑤\n\n(C) ①④③②⑤\n\n(D) ①③②④⑤",
+     "problem_orig": "[單選題]\n\n39. 植物根部吸收土壤內的水分後，在根內部運輸的途徑，依序爲：\n\n①表皮 ②內皮 ③皮層 ④周鞘 ⑤中柱\n\n(A) ①④②③⑤\n\n(B) ①②③④⑤\n\n(C) ①④③②⑤\n\n(D) ①③②④⑤",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n40. Which of the following is least related to the principle by which water rises from the roots to the leaves?\n\n(A) Root pressure\n\n(B) Flower bud differentiation\n\n(C) Transpiration from the leaves\n\n(D) Cohesion between water molecules in the vessels",
+     "problem_orig": "[單選題]\n\n40. 水分由根到葉上升的原理，與下列何者的相關性最小？\n\n(A) 根壓作用\n\n(B) 花芽分化\n\n(C) 葉的蒸散作用\n\n(D) 導管內的水分子間的凝聚作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 41,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n41. Which of the following plants has a taproot system?\n\n(A) Pea\n\n(B) Sugarcane\n\n(C) Wheat\n\n(D) Maize",
+     "problem_orig": "[單選題]\n\n41. 下列那一種植物的根是屬於軸根系？\n\n(A) 豌豆\n\n(B) 甘蔗\n\n(C) 小麥\n\n(D) 玉米",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 42,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n42. Which of the following statements about the structure of the mature sunflower stem is wrong?\n\n(A) There is a cuticle on the surface of the epidermal cells\n\n(B) The cortical cells near the epidermis contain chloroplasts\n\n(C) The vascular bundles are arranged in a ring\n\n(D) There is no cambium between the phloem and the xylem",
+     "problem_orig": "[單選題]\n\n42. 下列有關向日葵的成熟莖構造的敘述，何者錯誤？\n\n(A) 表皮細胞表面，有角質層\n\n(B) 靠近表皮的皮層細胞，含有葉綠體\n\n(C) 維管束呈環狀排列\n\n(D) 韌皮部與木質部之間，沒有形成層",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 43,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n43. In the seed of which of the following crops are the cotyledons the main edible part?\n\n(A) Rice\n\n(B) Maize\n\n(C) Soybean\n\n(D) Wheat",
+     "problem_orig": "[單選題]\n\n43. 下列作物的種子，何者以子葉爲主要食用部位？\n\n(A) 水稻\n\n(B) 玉米\n\n(C) 大豆\n\n(D) 小麥",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 44,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n44. Which organelle does not appear in the cells of higher plants during cell division?\n\n(A) Golgi body\n\n(B) Centriole\n\n(C) Vacuole\n\n(D) Mitochondrion",
+     "problem_orig": "[單選題]\n\n44. 在細胞分裂時，高等植物細胞不會出現那一種胞器？\n\n(A) 高基氏體\n\n(B) 中心粒\n\n(C) 液泡\n\n(D) 粒線體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 45,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n45. Which of the following is a multiple fruit (formed from many flowers)?\n\n(A) Mulberry\n\n(B) Peach\n\n(C) Tomato\n\n(D) Watermelon",
+     "problem_orig": "[單選題]\n\n45. 下列那一種果實屬於多花果？\n\n(A) 桑椹\n\n(B) 桃\n\n(C) 蕃茄\n\n(D) 西瓜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 46,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n46. Which of the following fungi commonly produces new individuals by budding?\n\n(A) Yeast\n\n(B) Black mould\n\n(C) Penicillium\n\n(D) Shiitake mushroom",
+     "problem_orig": "[單選題]\n\n46. 下列那一種真菌，常以出芽生殖的方式產生新個體？\n\n(A) 酵母菌\n\n(B) 黑黴菌\n\n(C) 青黴菌\n\n(D) 香菇",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 47,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n47. Which of the following human diseases is caused by a protozoan?\n\n(A) Herpes\n\n(B) Smallpox\n\n(C) Cholera\n\n(D) Sleeping sickness",
+     "problem_orig": "[單選題]\n\n47. 下列那一種人類的疾病，是由原生動物引起的？\n\n(A) 疱疹\n\n(B) 天花\n\n(C) 霍亂\n\n(D) 睡眠病",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 48,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n48. Which of the following statements about the cells of the vascular bundles of a mature stem is wrong?\n\n(A) Sieve tube cells have no nucleus\n\n(B) The cell walls between two vertically adjacent sieve tube cells disappear completely\n\n(C) Vessel cells have no nucleus\n\n(D) The cell walls between two vertically adjacent vessel cells disappear completely",
+     "problem_orig": "[單選題]\n\n48. 下列有關成熟莖之維管束細胞的敘述，何者錯誤？\n\n(A) 篩管細胞無細胞核\n\n(B) 上下相鄰的兩篩管細胞之細胞壁，完全消失\n\n(C) 導管細胞無細胞核\n\n(D) 上下相鄰的兩導管細胞之細胞壁，完全消失",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 49,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n49. In plant photosynthesis, the dark reactions fix which of the following gases to synthesise glucose?\n\n(A) Nitrogen\n\n(B) Hydrogen\n\n(C) Carbon dioxide\n\n(D) Oxygen",
+     "problem_orig": "[單選題]\n\n49. 植物光合作用的過程，暗反應的部分是固定下列那一種氣體，來合成葡萄糖？\n\n(A) 氮\n\n(B) 氫\n\n(C) 二氧化碳\n\n(D) 氧",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 2,
+     "number": 50,
+     "paper_label": "Agriculture (農業類), Professional Subject I: Biology",
+     "problem": "[Single choice]\n\n50. The critical day length of a certain plant is 10 hours. It flowers with 13 hours of light but does not flower if given only 7 hours of light. This plant is therefore a:\n\n(A) day-neutral plant\n\n(B) long-day plant\n\n(C) short-day plant\n\n(D) intermediate-day plant",
+     "problem_orig": "[單選題]\n\n50. 某種植物的臨界日照是 10 小時，在光照 13 小時會開花，如只給予光照 7 小時則不開花，所以這種植物是屬於：\n\n(A) 中性日照植物\n\n(B) 長日照植物\n\n(C) 短日照植物\n\n(D) 中間性植物",
+     "orig_lang": "zh"
+    },
+    {
      "day": 3,
      "number": 1,
      "paper_label": "Two-year college entrance exam (二技), Nursing (護理類), Professional Subject I: Anatomy and Physiology (解剖生理學)",
