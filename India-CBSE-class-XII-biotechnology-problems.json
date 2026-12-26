@@ -2,6 +2,347 @@
  "competition": "India — Central Board of Secondary Education (CBSE) Senior School Certificate Examination (Class XII), Biotechnology",
  "years": [
   {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 11,
+     "number": 1,
+     "paper_label": "Set 99/1/1",
+     "problem": "What is the function of reverse transcriptase enzyme ?\n\nOR\n\nWhat is the advantage of using polylinker in a vector ?"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "paper_label": "Set 99/1/1",
+     "problem": "Why is macerozyme used in obtaining cell suspension culture from plant tissue ?\n\nOR\n\nName the hormone involved in fruit ripening."
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "paper_label": "Set 99/1/1",
+     "problem": "What does IUPAC single letter code ‘R’ stand for ?"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "paper_label": "Set 99/1/1",
+     "problem": "What is lipofection ?"
+    },
+    {
+     "day": 11,
+     "number": 5,
+     "paper_label": "Set 99/1/1",
+     "problem": "If the specific growth requirements of an isolated strain of bacterium are not known, which type of medium should be used to grow (culture) the same ?"
+    },
+    {
+     "day": 11,
+     "number": 6,
+     "paper_label": "Set 99/1/1",
+     "problem": "Which type of non-covalent interaction, through a weak attraction force, is important in biomolecules ?"
+    },
+    {
+     "day": 11,
+     "number": 7,
+     "paper_label": "Set 99/1/1",
+     "problem": "How does nerve gas cause death in humans ?"
+    },
+    {
+     "day": 11,
+     "number": 8,
+     "paper_label": "Set 99/1/1",
+     "problem": "Differentiate between primary and secondary metabolites in plants, with one example of each.\n\nOR\n\nInter-generic crosses hardly lead to successful production of hybrids. Why ?"
+    },
+    {
+     "day": 11,
+     "number": 9,
+     "paper_label": "Set 99/1/1",
+     "problem": "How was ‘Golden Rice’, a transgenic plant, developed using genetic engineering techniques ?"
+    },
+    {
+     "day": 11,
+     "number": 10,
+     "paper_label": "Set 99/1/1",
+     "problem": "OKT-3 can help in preventing transplant rejection. How ?\n\nOR\n\nHow can tPA prevent heart attack ?"
+    },
+    {
+     "day": 11,
+     "number": 11,
+     "paper_label": "Set 99/1/1",
+     "problem": "Maintenance of extra-cellular and intra-cellular pH is essential for survival of mammalian cells in culture. Why ?"
+    },
+    {
+     "day": 11,
+     "number": 12,
+     "paper_label": "Set 99/1/1",
+     "problem": "You are given a sequence without label. How will you find out if it is a DNA or RNA or a protein sequence ?"
+    },
+    {
+     "day": 11,
+     "number": 13,
+     "paper_label": "Set 99/1/1",
+     "problem": "A protein with molecular weight of 20,000 D contains 5 and 4 charges. At what m/z are protein ions detected by the mass spectrometer ?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsebt-2019-11-13-fig1.png"
+    },
+    {
+     "day": 11,
+     "number": 14,
+     "paper_label": "Set 99/1/1",
+     "problem": "In a given genome sequence, the relationship between number of genes and number of proteins is not linear. Why ? Give two reasons.\n\nOR\n\nHow are DNA chips useful in functional genomics ?"
+    },
+    {
+     "day": 11,
+     "number": 15,
+     "paper_label": "Set 99/1/1",
+     "problem": "Detergents now-a-days are provided with ‘biologically active enzymes’.\n\n(a) Name the enzyme commonly used.\n\n(b) Why is this enzyme inactivated in the presence of bleach ?\n\n(c) How is the engineered enzyme different from its natural form ?"
+    },
+    {
+     "day": 11,
+     "number": 16,
+     "paper_label": "Set 99/1/1",
+     "problem": "Draw a flow chart to show the various steps used for the isolation of recombinant insulin (Humulin) produced in E. coli.\n\nOR\n\nWhat are the main concerns for the safety aspects related to microbial biotechnology ?"
+    },
+    {
+     "day": 11,
+     "number": 17,
+     "paper_label": "Set 99/1/1",
+     "problem": "How does meta genomics approach help scientists to identify the novel gene products present in the environment ?"
+    },
+    {
+     "day": 11,
+     "number": 18,
+     "paper_label": "Set 99/1/1",
+     "problem": "Differentiate between Batch and Continuous culture.\n\nOR\n\n(a) Why are fermentors provided with baffles ?\n\n(b) Foaming of (in) medium can hinder microbial growth. Why ?\n\n(c) Microbial strains are usually exposed to chemicals like NTG (Nitrosoguanidine). Why ?"
+    },
+    {
+     "day": 11,
+     "number": 19,
+     "paper_label": "Set 99/1/1",
+     "problem": "Describe aqueous two-phase partition process for separation of proteins."
+    },
+    {
+     "day": 11,
+     "number": 20,
+     "paper_label": "Set 99/1/1",
+     "problem": "With an example, show\n\n(a) blunt-end cutter restriction enzyme.\n\n(b) sticky-end cutter restriction enzyme.\n\nWhich one of the ends are better for directional gene cloning and why ?"
+    },
+    {
+     "day": 11,
+     "number": 21,
+     "paper_label": "Set 99/1/1",
+     "problem": "Draw a labelled diagram showing the technique which can be used to identify and locate a specific sequence in a DNA gel using a probe.\n\nOR\n\nDraw a diagram to show and compare the features of pBR 322 and YEp . Why is YEp called a shuttle vector ?"
+    },
+    {
+     "day": 11,
+     "number": 22,
+     "paper_label": "Set 99/1/1",
+     "problem": "Describe any three methods used to introduce recombinant DNA into the host cells."
+    },
+    {
+     "day": 11,
+     "number": 23,
+     "paper_label": "Set 99/1/1",
+     "problem": "Define the terms : RefSeq, Homologues and Paralogs\n\nOR\n\nWhat is BLAST ? Write the principles that underlie BLAST search."
+    },
+    {
+     "day": 11,
+     "number": 24,
+     "paper_label": "Set 99/1/1",
+     "problem": "Name any three databases for Bioinformatics and the information available in them."
+    },
+    {
+     "day": 11,
+     "number": 25,
+     "paper_label": "Set 99/1/1",
+     "problem": "Why are genes difficult to count, even if we know where the genes are in a given genome ? Write any three reasons."
+    },
+    {
+     "day": 11,
+     "number": 26,
+     "paper_label": "Set 99/1/1",
+     "problem": "(a) What are stem cells ?\n\n(b) Differentiate between pluripotent and multipotent stem cells. Which of these act as repair system for the body and how ?\n\n(c) Give three applications of stem cells in the field of medicine.\n\nOR\n\n(a) What is a ‘gene knockout’ ?\n\n(b) Why are mouse models prepared using gene knockouts useful ?\n\n(c) Who developed the technique to grow Human Embryonic Stem Cells (hESCs) in culture and what is the source of these cells ?"
+    },
+    {
+     "day": 11,
+     "number": 27,
+     "paper_label": "Set 99/1/1",
+     "problem": "Explain how the desired genes are introduced in plants using vector mediated gene transfer. Draw diagram. How can one differentiate between the transgenic and non-transgenic plant ?\n\nOR\n\n(a) How are edible vaccines produced ?\n\n(b) Edible vaccines have advantages over recombinant vaccines produced by bacteria. List any three advantages."
+    },
+    {
+     "day": 11,
+     "number": 28,
+     "paper_label": "Set 99/1/1",
+     "problem": "(a) What are nutraceutical proteins ?\n\n(b) Curd has been used as a pro-biotic. Why ?\n\n(c) Whey protein can treat a spectrum of diseases. Explain.\n\n(d) In which food system is the water binding property of whey protein used ?"
+    },
+    {
+     "day": 111,
+     "number": 1,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "The pH of growth media for microbial growth is not always adjusted to 7·0. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 2,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Suggest one benefit of raising ‘haploid’ plants.\n\nOR\n\nFor obtaining ‘virus-free’ plants even from ‘virus-infected’ plants, apical meristem can be used. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 3,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "In a PCR reaction, following components were taken : double stranded DNA, Taq polymerase, dNTPs and double stranded primer. But even after 30 cycles, no amplification of the target DNA could be seen. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 4,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "In DNA sequence readouts occasionally an ‘S’ symbol appears. What does it mean ?"
+    },
+    {
+     "day": 111,
+     "number": 5,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "State the principle of ‘MALDI’ used in characterization of a protein.\n\nOR\n\nProtein chemists prefer to monitor absorbance of protein fractions eluting from a chromatographic column at 280 nm. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 6,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Specify the use of alkaline phosphatase in r-DNA technology."
+    },
+    {
+     "day": 111,
+     "number": 7,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "What is the technique by which proteins can be selectively altered for their amino acid sequence ? Indicate any one application of this technique.\n\nOR\n\nMention two problems which make the downstream processing of recombinant proteins difficult and costly."
+    },
+    {
+     "day": 111,
+     "number": 8,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Why do ‘in vitro’ cultures of plant cells require several nutrients unlike intact plants ? Name any two such nutrients."
+    },
+    {
+     "day": 111,
+     "number": 9,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "A DNA fragment of size 24 kbp has to be cloned. Indicate with reasons the cloning vector and host which can be used for this purpose."
+    },
+    {
+     "day": 111,
+     "number": 10,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "During organogenesis, what would happen if the amount of following hormones is high in the medium ?\n\n(a) Auxin\n\n(b) Cytokinin"
+    },
+    {
+     "day": 111,
+     "number": 11,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "What is FISH technique used for ? How are fluorescent colours introduced into chromosomes ?\n\nOR\n\nWhat are ESTs ? How are they useful in genome analysis ?"
+    },
+    {
+     "day": 111,
+     "number": 12,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "What purpose is served by the use of Laminar Air Flow hood during culture of animal cells ? State any two points.\n\nOR\n\nr-HuEPO is preferred over blood transfusion in persons with blood loss. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 13,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Differentiate chemically between dNTP and ddNTP. Explain why ddNTPs are used in Sanger’s method of DNA sequencing."
+    },
+    {
+     "day": 111,
+     "number": 14,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Administration of monoclonal antibodies against CD3 can accept renal allograft in patients. Why ?"
+    },
+    {
+     "day": 111,
+     "number": 15,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Indicate the use of the following in microbial culture :\n\n(a) Liquid nitrogen\n\n(b) Corn steep liquor\n\n(c) Aeration"
+    },
+    {
+     "day": 111,
+     "number": 16,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "What are RFLPs ? Indicate how these can be used in DNA fingerprinting."
+    },
+    {
+     "day": 111,
+     "number": 17,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Thalassaemic patients produce excess alpha or beta subunits of haemoglobin leading to impaired oxygen binding capacity by their erythrocytes. How can it be determined as to which subunit is produced in excess ? Describe one technique."
+    },
+    {
+     "day": 111,
+     "number": 18,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "In a genome analysis, is ‘in-silico’ prediction for gene number accurate ? Suggest any two reasons.\n\nOR\n\nIn biological language, what are the equivalents of the following : (a) Letters (b) Words. Why is it useful to search a database to identify newly determined DNA sequence ? Give any two reasons."
+    },
+    {
+     "day": 111,
+     "number": 19,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Indicate three conditions which are important in maximizing the stability of proteins during their production at industrial scale.\n\nOR\n\nIndicate three factors which decide the purification scheme for any given protein during their production at industrial scale."
+    },
+    {
+     "day": 111,
+     "number": 20,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Why are B-lymphocytes fused with myeloma cells in hybridoma technique ? Give an important application of this technique.\n\nOR\n\nThe animal cell culture became a routine laboratory technique in 1950s. State any three advantages of animal cell culture."
+    },
+    {
+     "day": 111,
+     "number": 21,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "State three reasons for completely sequencing a genome."
+    },
+    {
+     "day": 111,
+     "number": 22,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "For a fed-batch culture, draw a graph to illustrate the variation of cell density (X), concentration of substrate (S) and cell specific substrate turnover rate ($\\mathrm{Q_S}$) with time."
+    },
+    {
+     "day": 111,
+     "number": 23,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "What are the genetic engineering strategies used to create transgenic crops with the following traits :\n\n(a) Herbicide tolerance\n\n(b) Insect resistance\n\n(c) Virus resistance"
+    },
+    {
+     "day": 111,
+     "number": 24,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Calculate the generation time of a bacterial population in which the number of bacteria increases from $10^4$/mL to $10^7$/mL during four hours of exponential growth."
+    },
+    {
+     "day": 111,
+     "number": 25,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "An unusual plasmid has been discovered which has high transformation ability in E. coli and confers heat resistance to the host. Hence the host when transformed can safely grow at 45°C. Schematically indicate the various steps of cloning a foreign gene into this plasmid. How would you screen the transformed E. coli carrying the plasmid ?\n\nOR\n\nIndicate three main properties of restriction enzymes highlighting their role in r-DNA technology."
+    },
+    {
+     "day": 111,
+     "number": 26,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "(a) What is meant by the term proteomics ?\n\n(b) Name some of the important branches of proteomics.\n\n(c) Why is the study of proteome relevant in the age of genomics ?\n\nOR\n\nThe microarray technique can be used to compare gene products between normal and cancer cells. Explain the principle involved in this technique with a relevant diagram."
+    },
+    {
+     "day": 111,
+     "number": 27,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Suggest the essential steps involved in raising a chimeric mouse using stem cell technology. Also state any two characteristics of stem cells.\n\nOR\n\nIndicate two limitations of vegetative propagation of plants. How does micropropagation overcome these ? Briefly outline the steps of micropropagation."
+    },
+    {
+     "day": 111,
+     "number": 28,
+     "paper_label": "Compartment, Set 99/1/1",
+     "problem": "Describe briefly five protein-based commercial products with their uses."
+    }
+   ]
+  },
+  {
    "year": 2021,
    "problems": [
     {

@@ -2,6 +2,592 @@
  "competition": "India — Central Board of Secondary Education (CBSE) Secondary School Examination (Class X), Science: biology questions",
  "years": [
   {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 21,
+     "number": 10,
+     "paper_label": "Set 31/2/1",
+     "problem": "List in tabular form three distinguishing features between autotrophic nutrition and heterotrophic nutrition."
+    },
+    {
+     "day": 21,
+     "number": 11,
+     "paper_label": "Set 31/2/1",
+     "problem": "What is transpiration ? List its two functions.\n\nOR\n\n(a) What is translocation ? Why is it essential for plants ?\n\n(b) Where do the substances in plants reach as a result of translocation ?"
+    },
+    {
+     "day": 21,
+     "number": 15,
+     "paper_label": "Set 31/2/1",
+     "problem": "Write the essential function performed by ozone at the higher levels of the Earth’s atmosphere ? How is it produced ? Name the synthetic chemicals mainly responsible for the drop of amount of ozone in the atmosphere. How can the use of these chemicals be reduced ?"
+    },
+    {
+     "day": 21,
+     "number": 17,
+     "paper_label": "Set 31/2/1",
+     "problem": "(a) Why is the use of iodised salt advisable ? Name the disease caused due to deficiency of iodine in our diet and state its one symptom.\n\n(b) How do nerve impulses travel in the body ? Explain.\n\nOR\n\nWhat is hydrotropism ? Design an experiment to demonstrate this phenomenon."
+    },
+    {
+     "day": 21,
+     "number": 18,
+     "paper_label": "Set 31/2/1",
+     "problem": "(a) What are homologous structures ? Give an example.\n\n(b) ‘‘The sex of a newborn child is a matter of chance and none of the parents may be considered responsible for it.’’ Justify this statement with the help of a flow chart showing sex-determination in human beings."
+    },
+    {
+     "day": 21,
+     "number": 24,
+     "paper_label": "Set 31/2/1",
+     "problem": "List in proper sequence four steps of obtaining germinating dicot seeds.\n\nOR\n\nAfter examining a prepared slide under the high power of a compound microscope, a student concludes that the given slide shows the various stages of binary fission in a unicellular organism. Write two observations on the basis of which such a conclusion may be drawn."
+    },
+    {
+     "day": 21,
+     "number": 25,
+     "paper_label": "Set 31/2/1",
+     "problem": "List four precautions which a student should observe while preparing a temporary mount of a leaf peel to show stomata in his school laboratory."
+    },
+    {
+     "day": 22,
+     "number": 6,
+     "paper_label": "Set 31/2/2",
+     "problem": "List two types of the transport system in human beings and write the functions of any one of these."
+    },
+    {
+     "day": 22,
+     "number": 7,
+     "paper_label": "Set 31/2/2",
+     "problem": "Distinguish between pollination and fertilisation. Mention the site and the product of fertilisation in a flower."
+    },
+    {
+     "day": 22,
+     "number": 16,
+     "paper_label": "Set 31/2/2",
+     "problem": "(a) What are dominant and recessive traits ?\n\n(b) ‘‘Is it possible that a trait is inherited but may not be expressed in the next generation ?’’ Give a suitable example to justify this statement."
+    },
+    {
+     "day": 23,
+     "number": 7,
+     "paper_label": "Set 31/2/3",
+     "problem": "Define a food chain. Design a terrestrial food chain of four trophic levels. If a pollutant enters at the producer level, the organisms of which trophic level will have the maximum concentration of the pollutant in their bodies ? What is this phenomenon called ?"
+    },
+    {
+     "day": 23,
+     "number": 15,
+     "paper_label": "Set 31/2/3",
+     "problem": "(a) Budding, fragmentation and regeneration, all are considered as asexual mode of reproduction. Why ?\n\n(b) With the help of neat diagrams, explain the process of regeneration in Planaria."
+    },
+    {
+     "day": 23,
+     "number": 20,
+     "paper_label": "Set 31/2/3",
+     "problem": "What is sexual reproduction ? Explain how this mode of reproduction gives rise to more viable variations than asexual reproduction. How does this affect the evolution ?"
+    },
+    {
+     "day": 31,
+     "number": 2,
+     "paper_label": "Set 31/3/1",
+     "problem": "List two main components of an ecosystem."
+    },
+    {
+     "day": 31,
+     "number": 4,
+     "paper_label": "Set 31/3/1",
+     "problem": "How do auxins promote the growth of a tendril around a support ?\n\nOR\n\nWhat is a nerve impulse ? State the direction followed by a nerve impulse while travelling in the body of an organism."
+    },
+    {
+     "day": 31,
+     "number": 9,
+     "paper_label": "Set 31/3/1",
+     "problem": "List four functions of the human heart. Why is double circulation necessary in the human body ?"
+    },
+    {
+     "day": 31,
+     "number": 10,
+     "paper_label": "Set 31/3/1",
+     "problem": "Explain the ways in which glucose is broken down in absence or shortage of oxygen."
+    },
+    {
+     "day": 31,
+     "number": 12,
+     "paper_label": "Set 31/3/1",
+     "problem": "Explain the following :\n\n(a) Speciation\n\n(b) Natural Selection\n\nOR\n\nMendel, in one of his experiments with pea plants, crossed a variety of pea plant having round seeds with one having wrinkled seeds. State Mendel’s observations giving reasons of $\\mathrm{F_1}$ and $\\mathrm{F_2}$ progeny of this cross. Also, list any two contrasting characters, other than round seeds of pea plants that Mendel used in his experiments."
+    },
+    {
+     "day": 31,
+     "number": 18,
+     "paper_label": "Set 31/3/1",
+     "problem": "(a) What is reproduction ? List its two types.\n\n(b) How are the modes of reproduction different in unicellular and multicellular organisms ?\n\nOR\n\n(a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs.\n\n(b) What is contraception ? List three reasons for adopting contraceptive methods."
+    },
+    {
+     "day": 31,
+     "number": 24,
+     "paper_label": "Set 31/3/1",
+     "problem": "A student has set up an apparatus to show that ‘‘$\\mathrm{CO_2}$ is released during respiration’’. After about 1 hour he observes no change in the water level in the delivery tube. Write two possible reasons for the failure of the experiment."
+    },
+    {
+     "day": 31,
+     "number": 25,
+     "paper_label": "Set 31/3/1",
+     "problem": "In the experiment of preparing a temporary mount of a leaf peel to observe stomata, we use two liquids other than water. Name these two liquids and state when and why these liquids are used.\n\nOR\n\nList four precautions in proper sequence which we observe while preparing a temporary mount of a leaf peel."
+    },
+    {
+     "day": 32,
+     "number": 2,
+     "paper_label": "Set 31/3/2",
+     "problem": "Write various steps of a terrestrial food chain of four trophic levels."
+    },
+    {
+     "day": 32,
+     "number": 4,
+     "paper_label": "Set 31/3/2",
+     "problem": "What is insulin ? Why are some patients of diabetes treated by giving injections of insulin ?\n\nOR\n\nHow is the movement of leaves of the sensitive plants different from the movement of a shoot towards light ?"
+    },
+    {
+     "day": 32,
+     "number": 8,
+     "paper_label": "Set 31/3/2",
+     "problem": "(a) Name the part of human brain which controls (i) voluntary actions, and (ii) involuntary actions.\n\n(b) Write the function of peripheral nervous system. Name the components of this system stating their origin."
+    },
+    {
+     "day": 32,
+     "number": 12,
+     "paper_label": "Set 31/3/2",
+     "problem": "In a village of South India people started cultivating crops all around a lake. They added fertiliser to their field in order to enhance the yield. Soon after it was discovered that the water body was completely covered with green floating plants and the aquatic animals started dying in large numbers.\n\nAnalyse the situation and state reasons for the excessive growth of plants and death of aquatic animals in the lake."
+    },
+    {
+     "day": 33,
+     "number": 2,
+     "paper_label": "Set 31/3/3",
+     "problem": "Generally, we do not clean natural ponds or lakes but an aquarium needs periodic cleaning. Why ?"
+    },
+    {
+     "day": 33,
+     "number": 5,
+     "paper_label": "Set 31/3/3",
+     "problem": "List in tabular form two differences between reflex action and walking.\n\nOR\n\nList in tabular form two differences between pepsin and trypsin."
+    },
+    {
+     "day": 33,
+     "number": 12,
+     "paper_label": "Set 31/3/3",
+     "problem": "What is haemoglobin ? State the consequences of deficiency of haemoglobin in our bodies."
+    },
+    {
+     "day": 41,
+     "number": 6,
+     "paper_label": "Set 31/4/1",
+     "problem": "What are fossils ? Describe briefly two methods of determining the age of fossils."
+    },
+    {
+     "day": 41,
+     "number": 9,
+     "paper_label": "Set 31/4/1",
+     "problem": "(a) Natural water bodies are not regularly cleaned whereas an aquarium needs regular cleaning. Why ?\n\n(b) What are decomposers ? What will be the consequence if the decomposers are completely eradicated from an ecosystem ? Give justification in support of your answer.\n\nOR\n\nHow is ozone formed in the upper atmosphere ? State its importance. What is responsible for its depletion ? Write one harmful effect of ozone depletion."
+    },
+    {
+     "day": 41,
+     "number": 12,
+     "paper_label": "Set 31/4/1",
+     "problem": "(a) Write the function of the following in the human alimentary canal :\n\n(i) Saliva\n\n(ii) HCl in stomach\n\n(iii) Bile juice\n\n(iv) Villi\n\n(b) Write one function each of the following enzymes :\n\n(i) Pepsin\n\n(ii) Lipase"
+    },
+    {
+     "day": 41,
+     "number": 13,
+     "paper_label": "Set 31/4/1",
+     "problem": "(a) Plants do not have any nervous system but yet, if we touch a sensitive plant, some observable changes take place in its leaves. Explain how could this plant respond to the external stimuli and how it is communicated.\n\n(b) Name the hormone that needs to be administered to\n\n(i) increase the height of a dwarf plant.\n\n(ii) cause rapid cell division in fruits and seeds."
+    },
+    {
+     "day": 41,
+     "number": 20,
+     "paper_label": "Set 31/4/1",
+     "problem": "(a) Define vegetative propagation. List its two methods.\n\n(b) Why is this mode practised for growing some types of plants ?\n\n(c) Explain the process of budding in Hydra with the help of labelled diagrams.\n\nOR\n\nWhat is contraception ? List its four different methods. State four reasons for adopting contraceptive methods."
+    },
+    {
+     "day": 41,
+     "number": 21,
+     "paper_label": "Set 31/4/1",
+     "problem": "(a) List two visible traits of garden pea that Mendel considered in his experiments. How do Mendel’s experiments show that traits may be dominant or recessive ?\n\n(b) With the help of a flow diagram, how would you establish that in human beings the sex of a newborn is purely a matter of chance and none of the parents may be considered responsible for a particular sex of a newborn child ?"
+    },
+    {
+     "day": 41,
+     "number": 26,
+     "paper_label": "Set 31/4/1",
+     "problem": "Write four sequential steps of the procedure of the experiment ‘‘Preparing a temporary mount of a leaf peel to show stomata.’’\n\nOR\n\nIn the experimental set-up to show that ‘‘the germinating seeds give out carbon dioxide’’, answer the following questions :\n\n(i) Why do we keep the conical flask airtight ?\n\n(ii) Name the substance kept in the small test tube inside the conical flask. Write its role.\n\n(iii) Why does water rise in the delivery tube ?"
+    },
+    {
+     "day": 41,
+     "number": 27,
+     "paper_label": "Set 31/4/1",
+     "problem": "List two observations on the basis of which it may be concluded that the given slide shows binary fission in Amoeba."
+    },
+    {
+     "day": 42,
+     "number": 6,
+     "paper_label": "Set 31/4/2",
+     "problem": "Define the term evolution. ‘‘Evolution cannot be equated with progress.’’ Give examples to justify this statement."
+    },
+    {
+     "day": 42,
+     "number": 16,
+     "paper_label": "Set 31/4/2",
+     "problem": "(a) If we cross pure-bred tall (dominant) pea plants with pure-bred dwarf (recessive) pea plants we get pea plants of $\\mathrm{F_1}$ generation. If we now self-cross the pea plants of $\\mathrm{F_1}$ generation, then we obtain pea plants of $\\mathrm{F_2}$ generation.\n\n(i) What do the plants of $\\mathrm{F_1}$ generation look like ?\n\n(ii) What is the ratio of tall plants to dwarf plants in $\\mathrm{F_2}$ generation ?\n\n(iii) State the type of plants not found in $\\mathrm{F_1}$ generation but appeared in $\\mathrm{F_2}$ generation, mentioning the reason for the same.\n\n(b) What are homologous structures ? Give an example. Is it necessary that homologous structures always have common ancestors ?"
+    },
+    {
+     "day": 43,
+     "number": 13,
+     "paper_label": "Set 31/4/3",
+     "problem": "Draw a diagram of human excretory system and label the following :\n\n(i) Urinary bladder\n\n(ii) Left kidney\n\n(iii) Left ureter"
+    },
+    {
+     "day": 43,
+     "number": 17,
+     "paper_label": "Set 31/4/3",
+     "problem": "(a) List in tabular form two differences between acquired traits and inherited traits.\n\n(b) Give an example of body characteristics used to determine how close two species are in terms of evolution and explain it."
+    },
+    {
+     "day": 51,
+     "number": 6,
+     "paper_label": "Set 31/5/1",
+     "problem": "Define genetics. Why is decrease in the number of surviving tigers a cause of concern from the point of view of genetics ? Explain briefly."
+    },
+    {
+     "day": 51,
+     "number": 9,
+     "paper_label": "Set 31/5/1",
+     "problem": "What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly.\n\nOR\n\n(a) Why should National Parks be allowed to remain in their pristine form ?\n\n(b) Why is reuse of materials better than recycling ?"
+    },
+    {
+     "day": 51,
+     "number": 12,
+     "paper_label": "Set 31/5/1",
+     "problem": "(a) Write two water conducting tissues present in plants. How does water enter continuously into the root xylem ?\n\n(b) Explain why plants have low energy needs as compared to animals."
+    },
+    {
+     "day": 51,
+     "number": 13,
+     "paper_label": "Set 31/5/1",
+     "problem": "Why does the flow of signals in a synapse from axonal end of one neuron to dendritic end of another neuron take place but not in the reverse direction ? Explain."
+    },
+    {
+     "day": 51,
+     "number": 20,
+     "paper_label": "Set 31/5/1",
+     "problem": "(a) Distinguish between cross-pollination and self-pollination. Mention the site and product of fertilization in a flower.\n\n(b) Draw labelled diagram of a pistil showing the following parts :\n\nStigma, Style, Ovary, Female germ cell\n\nOR\n\n(a) Draw a diagram of human female reproductive system and label the parts :\n\n(i) which produce an egg.\n\n(ii) where fertilization takes place.\n\n(b) List two bacterial diseases which are transmitted sexually.\n\n(c) What are contraceptive devices ? Give two reasons for adopting contraceptive devices in humans."
+    },
+    {
+     "day": 51,
+     "number": 21,
+     "paper_label": "Set 31/5/1",
+     "problem": "(a) How do the following provide evidences in favour of evolution in organisms ? Explain with an example for each.\n\n(i) Homologous organs\n\n(ii) Analogous organs\n\n(iii) Fossils\n\n(b) Explain two methods to determine the age of fossils."
+    },
+    {
+     "day": 51,
+     "number": 26,
+     "paper_label": "Set 31/5/1",
+     "problem": "In the experiment ‘‘To prepare a temporary mount of a leaf peel to show stomata’’, glycerine and safranin are used. When and why are these two liquids used ? Explain."
+    },
+    {
+     "day": 51,
+     "number": 27,
+     "paper_label": "Set 31/5/1",
+     "problem": "Draw labelled diagram to show the following parts in an embryo of a pea seed :\n\nCotyledon, Plumule, Radical\n\nOR\n\nA student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also."
+    },
+    {
+     "day": 52,
+     "number": 11,
+     "paper_label": "Set 31/5/2",
+     "problem": "List in tabular form three differences between blood and lymph."
+    },
+    {
+     "day": 52,
+     "number": 13,
+     "paper_label": "Set 31/5/2",
+     "problem": "How does the creation of variations in a species promote survival ? Explain with the help of an example."
+    },
+    {
+     "day": 53,
+     "number": 9,
+     "paper_label": "Set 31/5/3",
+     "problem": "‘‘Nervous and hormonal systems together perform the function of control and coordination in human beings.’’ Justify the statement."
+    },
+    {
+     "day": 53,
+     "number": 17,
+     "paper_label": "Set 31/5/3",
+     "problem": "(a) How is equal genetic contribution of male and female parents ensured in the progeny ? Explain.\n\n(b) Does the occurrence of diversity of animals on Earth suggest their diverse ancestry also ? Discuss this point in the light of evolution."
+    },
+    {
+     "day": 111,
+     "number": 1,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "Name an enzyme present in pancreatic juice."
+    },
+    {
+     "day": 111,
+     "number": 9,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "Draw a diagram of neuron and name and label the part\n\n(a) where information is acquired,\n\n(b) through which information travels as an electric impulse, and\n\n(c) where the electric impulse must be converted into a chemical signal for onward transmission.\n\nOR\n\nState the function of each of the following plant hormones :\n\n(a) Gibberellins\n\n(b) Auxins\n\n(c) Abscisic acid"
+    },
+    {
+     "day": 111,
+     "number": 10,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "(a) List in tabular form two differentiating features between xylem and phloem.\n\n(b) Write two advantages of transpiration in plants."
+    },
+    {
+     "day": 111,
+     "number": 15,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "(a) A food chain generally has three or four trophic levels. Explain.\n\n(b) What is biological magnification ? Explain."
+    },
+    {
+     "day": 111,
+     "number": 18,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "(a) Although Amoeba and Leishmania, both show same mode of reproduction, but the process of reproduction is carried out in different ways.\n\nIdentify their mode of reproduction and mention the way it is carried out in the two species.\n\n(b) What is regeneration ? Explain with the help of a diagram how this process is carried out in Planaria.\n\n(c) Name the part of Rhizopus in which spores are formed.\n\nState the condition under which spores grow into a new individual.\n\nOR\n\n(a) Name any two bacterial infections that are sexually transmitted. How can they be prevented ?\n\n(b) List three different ways, other than the one stated in (a) above, that help an individual to avoid unwanted pregnancies.\n\n(c) List three advantages for adopting contraceptive measures."
+    },
+    {
+     "day": 111,
+     "number": 19,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "(a) With the help of Mendel’s experiments show that\n\n(i) traits may be dominant or recessive, and\n\n(ii) traits are inherited independently.\n\n(b) Birds and bats are more closely related to each other than to squirrels or lizards. Comment."
+    },
+    {
+     "day": 111,
+     "number": 24,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "A student wants to germinate dicot seeds. Write the four steps in correct sequence that will help him to perform the experiment in the right way.\n\nOR\n\nIdentify the following diagram and name the parts marked as A, B and C :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2019-111-24-fig1.png"
+    },
+    {
+     "day": 111,
+     "number": 25,
+     "paper_label": "Compartment, Set 31/1/1",
+     "problem": "In the experimental set-up shown,\n\n(a) name the material X filled in the small test tube and the material Y placed at the bottom of the conical flask.\n\n(b) why is there a rise in water level in the delivery tube ?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2019-111-25-fig1.png"
+    },
+    {
+     "day": 112,
+     "number": 12,
+     "paper_label": "Compartment, Set 31/1/2",
+     "problem": "(a) Define the term excretion. Why should animals excrete waste matter ?\n\n(b) Name the main excretory organ of human beings and state the form in which the excretory matter is thrown out of the body."
+    },
+    {
+     "day": 112,
+     "number": 21,
+     "paper_label": "Compartment, Set 31/1/2",
+     "problem": "(a) List two reasons in favour of Mendel’s choice of pea plants for his experiments.\n\n(b) ‘‘The geographical isolation of individuals of a species can lead to formation of a new species.’’ Provide suitable explanation to justify this statement."
+    },
+    {
+     "day": 113,
+     "number": 4,
+     "paper_label": "Compartment, Set 31/1/3",
+     "problem": "What is multiple fission ? Draw a diagram to show multiple fission in Plasmodium."
+    },
+    {
+     "day": 113,
+     "number": 10,
+     "paper_label": "Compartment, Set 31/1/3",
+     "problem": "What is ozone ? How is it formed at the higher level of the atmosphere ? What is likely to happen if the ozone layer is continuously damaged, which is in fact happening at the moment ? List any two consequences of it."
+    },
+    {
+     "day": 113,
+     "number": 15,
+     "paper_label": "Compartment, Set 31/1/3",
+     "problem": "List six methods used by plants to get rid of their excretory products."
+    },
+    {
+     "day": 113,
+     "number": 16,
+     "paper_label": "Compartment, Set 31/1/3",
+     "problem": "(a) ‘‘Sexual reproduction gives rise to more viable variations than asexual reproduction.’’ Justify this statement and explain how the viable variations affect the evolution of those organisms that reproduce sexually.\n\n(b) Does genetic combination of mothers play a significant role in determining the sex of a newborn ? Give reason to justify your answer."
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 21,
+     "number": 21,
+     "paper_label": "Set 31/2/1",
+     "problem": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained."
+    },
+    {
+     "day": 21,
+     "number": 28,
+     "paper_label": "Set 31/2/1",
+     "problem": "(a) List three different categories of contraception methods.\n\n(b) Why has Government of India prohibited prenatal sex determination by law ? State its benefits in the long run.\n\n(c) Unsafe sexual act can lead to various infections. Name two bacterial and two viral infections caused due to unsafe sex.\n\nOR\n\n(a) In the female reproductive system of human beings, state the funtions of\n\n(i) ovary (ii) oviduct\n\n(b) Mention the changes which the uterus undergoes, when\n\n(i) it has to receive a zygote.\n\n(ii) no fertilization takes place.\n\n(c) State the function of placenta."
+    },
+    {
+     "day": 22,
+     "number": 3,
+     "paper_label": "Set 31/2/2",
+     "problem": "Answer question numbers 3(a) to 3(d) on the basis of your understanding of the following information and related studied concepts.\n\nThyroid gland is a bilobed structure situated in our neck region. It secretes a hormone called thyroxine. Iodine is necessary for the thyroid gland to make thyroxine. Thyroxine regulates carbohydrate, protein and fat metabolism in the body. It promotes growth of body tissues also. When there is an excess of thyroxine in the body, a person suffers from hyperthyroidism and if this gland is underactive it results in hypothyroidism. Hyperthyroidism is diagnosed by blood tests that measure the levels of thyroxine and Thyroid Stimulating Hormone (TSH). Hypothyroidism is caused due to the deficiency of iodine in our diet resulting in a disease called goitre. Iodised salt can be included in our diet to control it.\n\n(a) Where is thyroid gland situated in our body ?\n\n(b) State the function of thyroxine in human body.\n\n(c) What is hyperthyroidism ?\n\n(d) How can we control hypothyroidism ?"
+    },
+    {
+     "day": 22,
+     "number": 21,
+     "paper_label": "Set 31/2/2",
+     "problem": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ?\n\n(b) What were his findings with respect to inheritance of traits in $\\mathrm{F_1}$ and $\\mathrm{F_2}$ generation ?\n\n(c) State the ratio obtained in the $\\mathrm{F_2}$ generation in the above mentioned experiment."
+    },
+    {
+     "day": 23,
+     "number": 18,
+     "paper_label": "Set 31/2/3",
+     "problem": "(a) State one important function of ozone layer at the higher level in the atmosphere.\n\n(b) How is ozone formed ?\n\n(c) It has been observed that ozone layer is getting depleted. Name the compound responsible for ozone depletion.\n\nOR\n\nWhat are decomposers ? List two consequences of their absence in the ecosystem."
+    },
+    {
+     "day": 31,
+     "number": 21,
+     "paper_label": "Set 31/3/1",
+     "problem": "A green stemmed rose plant denoted by GG and a brown stemmed rose plant denoted by gg are allowed to undergo a cross with each other.\n\n(a) List your observations regarding\n\n(i) Colour of stem in their $\\mathrm{F_1}$ progeny\n\n(ii) Percentage of brown stemmed plants in $\\mathrm{F_2}$ progeny if $\\mathrm{F_1}$ plants are self pollinated.\n\n(iii) Ratio of GG and Gg in the $\\mathrm{F_2}$ progeny.\n\n(b) Based on the findings of this cross, what conclusion can be drawn ?"
+    },
+    {
+     "day": 31,
+     "number": 28,
+     "paper_label": "Set 31/3/1",
+     "problem": "(a) Draw a diagram showing germination of pollen on stigma of a flower and mark on it the following organs/parts :\n\n(i) Pollen Grain\n\n(ii) Pollen tube\n\n(iii) Stigma\n\n(iv) Female germ cell\n\n(b) State the significance of pollen tube.\n\n(c) Name the parts of flower that develop after fertilization into\n\n(i) Seed\n\n(ii) Fruit\n\nOR\n\n(a) “Use of a condom is beneficial for both the sexes involved in a sexual act.” Justify this statement giving two reasons.\n\n(b) How do oral contraceptive help in avoiding pregnancies ?\n\n(c) What is sex selective abortion ? How does it affect a healthy society ? (State any one consequence)"
+    },
+    {
+     "day": 32,
+     "number": 3,
+     "paper_label": "Set 31/3/2",
+     "problem": "Questions numbers 3(a) to 3(d) are based on table given below. Study the table in which the levels of Thyroid Stimulating Hormone (TSH) in women are given and answer the questions that follow on the basis of understanding of the following paragraph and the related studied concepts.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Age Range} & \\text{Normal (mU/L)} & \\text{Low (mU/L)} \\\\ \\hline \\text{18 – 29 years} & \\text{0.4 – 2.34 mU/L} & \\text{< 0.4 mU/L} \\\\ \\hline \\text{30 – 49 years} & \\text{0.4 – 4.0 mU/L} & \\text{< 0.4 mU/L} \\\\ \\hline \\text{50 – 79 years} & \\text{0.46 – 4.68 mU/L} & \\text{< 0.46 mU/L} \\\\ \\hline \\end{array}$$\n\nWomen are at greater risk for developing abnormal TSH levels during menstruation, while giving birth and after going through menopause. Around 5% of women in the United States have some kind of thyroid problem compared to 3% of men. Despite claims that high TSH increases your risk for heart disease, a 2013 study found no link between high TSH and heart diseases. But a 2017 study showed that older women are especially at risk for developing thyroid cancer if they have high TSH levels along with thyroid nodules.\n\n(a) A 35 year old woman has TSH level 6.03 mU/L. What change should she bring in her diet to control this level ?\n\n(b) When do women face a greater risk of abnormal TSH level ?\n\n(c) State the consequence of low TSH level.\n\n(d) Name the mineral that is responsible for synthesis of hormone secreted by thyroid gland."
+    },
+    {
+     "day": 32,
+     "number": 18,
+     "paper_label": "Set 31/3/2",
+     "problem": "(a) State the role played by the following in the process of digestion.\n\n(i) Enzyme trypsin\n\n(ii) Enzyme lipase\n\n(b) List two functions of finger like projections present in the small intestine."
+    },
+    {
+     "day": 33,
+     "number": 18,
+     "paper_label": "Set 31/3/3",
+     "problem": "(a) State with reason the consequence of decrease in number of carnivores in an ecosystem.\n\n(b) In a food chain, state the trophic level at which the concentration of harmful chemicals is maximum. Why is it so ?\n\nOR\n\nHow is ozone layer formed ? State its importance to all life forms on earth ? Why the amount of ozone in the atmosphere dropped sharply in the 1980s ?"
+    },
+    {
+     "day": 41,
+     "number": 7,
+     "paper_label": "Set 31/4/1",
+     "problem": "Fertilisation is the process of\n\n(A) transfer of male gamete to female gamete.\n\n(B) fusion of nuclei of male and female gamete.\n\n(C) adhesion of male and female reproductive organs.\n\n(D) the formation of gametes by a reproductive organ."
+    },
+    {
+     "day": 41,
+     "number": 12,
+     "paper_label": "Set 31/4/1",
+     "problem": "Choose the incorrect statement from the following :\n\n(A) Ozone is a molecule formed by three atoms of oxygen.\n\n(B) Ozone shields the surface of the Earth from ultraviolet radiations.\n\n(C) Ozone is deadly poisonous.\n\n(D) Ozone gets decomposed by UV radiations."
+    },
+    {
+     "day": 41,
+     "number": 28,
+     "paper_label": "Set 31/4/1",
+     "problem": "Draw a neat diagram showing fertilisation in a flower and label (a) Pollen tube, (b) Male germ cell and (c) Female germ cell, on it. Explain the process of fertilisation in a flower. What happens to the (i) ovary and (ii) ovule after fertilisation ?\n\nOR\n\n(a) What is puberty ?\n\n(b) Describe in brief the functions of the following parts in the human male reproductive system :\n\n(i) Testes\n\n(ii) Seminal vesicle\n\n(iii) Vas deferens\n\n(iv) Urethra\n\n(c) Why are testes located outside the abdominal cavity ?\n\n(d) State how sperms move towards the female germ cell."
+    },
+    {
+     "day": 42,
+     "number": 7,
+     "paper_label": "Set 31/4/2",
+     "problem": "Which one of the following statements is correct about the human circulatory system ?\n\n(A) Blood transports only oxygen and not carbon dioxide.\n\n(B) Human heart has five chambers.\n\n(C) Valves ensure that the blood does not flow backwards.\n\n(D) Both oxygen-rich and oxygen-deficient blood gets mixed in the heart."
+    },
+    {
+     "day": 43,
+     "number": 29,
+     "paper_label": "Set 31/4/3",
+     "problem": "(a) Why is nutrition necessary for the human body ?\n\n(b) What causes movement of food inside the alimentary canal ?\n\n(c) Why is small intestine in herbivores longer than in carnivores ?\n\n(d) What will happen if mucus is not secreted by the gastric glands ?"
+    },
+    {
+     "day": 51,
+     "number": 19,
+     "paper_label": "Set 31/5/1",
+     "problem": "(a) In the process of respiration, state the function of alveoli.\n\n(b) Rate of breathing in aquatic organisms is much faster than that in terrestrial organisms. Give reasons.\n\n(c) Complete the following pathway showing the breakdown of glucose :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2020-51-19-fig1.png"
+    },
+    {
+     "day": 51,
+     "number": 27,
+     "paper_label": "Set 31/5/1",
+     "problem": "Give reasons :\n\n(a) Ventricles have thicker muscular walls than atria.\n\n(b) Transport system in plants is slow.\n\n(c) Circulation of blood in aquatic vertebrates differs from that in terrestrial vertebrates.\n\n(d) During the daytime, water and minerals travel faster through xylem as compared to the night.\n\n(e) Veins have valves whereas arteries do not."
+    },
+    {
+     "day": 51,
+     "number": 28,
+     "paper_label": "Set 31/5/1",
+     "problem": "Based on the given diagram answer the questions given below :\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/cbsex-2020-51-28-fig1.png\n\n(a) Label the parts A, B, C and D.\n\n(b) Name the hormone secreted by testis and mention its role.\n\n(c) State the functions of B and C in the process of reproduction.\n\nOR\n\n(a) Name the mode of reproduction of the following organisms and state the important feature of each mode :\n\n(i) Planaria\n\n(ii) Hydra\n\n(iii) Rhizopus\n\n(b) We can develop new plants from the leaves of Bryophyllum. Comment.\n\n(c) List two advantages of vegetative propagation over other modes of reproduction."
+    },
+    {
+     "day": 52,
+     "number": 3,
+     "paper_label": "Set 31/5/2",
+     "problem": "Question numbers 3(a) – 3(d) are based on the table and related information in the passage given below.\n\nThyroid Stimulating Hormone (TSH) stimulates thyroid gland to produce thyroxine. Study the table given below.\n\nTable : TSH levels during pregnancy\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Stage of pregnancy} & \\text{Normal (mU/L)} & \\text{Low (mU/L)} & \\text{High (mU/L)} \\\\ \\hline \\text{First trimester} & \\text{0·2 – 2·5} & \\text{< 0·2} & \\text{2·5 – 10} \\\\ \\hline \\text{Second trimester} & \\text{0·3 – 3·0} & \\text{< 0·3} & \\text{3·01 – 4·5} \\\\ \\hline \\text{Third trimester} & \\text{0·8 – 5·2} & \\text{< 0·8} & \\text{> 5·3} \\\\ \\hline \\end{array}$$\n\nIt is important to monitor TSH levels during pregnancy. High TSH levels and hypothyroidism can especially affect chances of miscarriage. Therefore, proper medication in consultation with a doctor is required to regulate/control the proper functioning of the thyroid gland.\n\n3(a) Give the full form of TSH.\n\n3(b) State the main function of TSH.\n\n3(c) Why do TSH levels in pregnant women need to be monitored ?\n\n3(d) A pregnant woman has TSH level of 8·95 mU/L. What care is needed for her ?"
+    },
+    {
+     "day": 53,
+     "number": 19,
+     "paper_label": "Set 31/5/3",
+     "problem": "(a) What provides nutrition to human sperms ? State the genetic constitution of a sperm.\n\n(b) Mention the chromosome pair present in zygote which determines the sex of (i) a female child, and (ii) a male child."
+    },
+    {
+     "day": 53,
+     "number": 27,
+     "paper_label": "Set 31/5/3",
+     "problem": "(a) List two reasons of using contraceptive methods by married couples.\n\n(b) Write in proper sequence the processes going on in the different organs of the reproductive system of a human female starting from the time of egg production to childbirth.\n\nOR\n\n(a) Identify the modes of asexual reproduction in each of the following organisms :\n\n(i) Hydra\n\n(ii) Planaria\n\n(iii) Amoeba\n\n(iv) Spirogyra\n\n(v) Rhizopus\n\n(b) List three advantages of vegetative propagation.\n\n(c) Why can fertilisation not take place in flowers if pollination does not occur ?"
+    },
+    {
+     "day": 171,
+     "number": 9,
+     "paper_label": "Compartment, Set 31/A/1",
+     "problem": "The stamen contains\n\n(A) stigma\n\n(B) pollen grain\n\n(C) sepal\n\n(D) ovule\n\nOR\n\nSeeds are called products of sexual reproduction because they\n\n(A) give rise to new plants.\n\n(B) are formed by fusion of gametes.\n\n(C) are formed by the fusion of pollen tubes.\n\n(D) can survive for a longer period."
+    },
+    {
+     "day": 171,
+     "number": 14,
+     "paper_label": "Compartment, Set 31/A/1",
+     "problem": "For question numbers 13 and 14, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (i), (ii), (iii) and (iv) as given below :\n\n(i) Both (A) and (R) are true and (R) is the correct explanation of the assertion (A).\n\n(ii) Both (A) and (R) are true, but (R) is not the correct explanation of the assertion (A).\n\n(iii) (A) is true, but (R) is false.\n\n(iv) (A) is false, but (R) is true.\n\nAssertion (A) : Amoeba always produces two daughter amoebae while Plasmodium divides into many daughter cells.\n\nReason (R) : Amoeba undergoes binary fission while Plasmodium undergoes multiple fission."
+    },
+    {
+     "day": 171,
+     "number": 20,
+     "paper_label": "Compartment, Set 31/A/1",
+     "problem": "The plants were wilting in a garden and the gardener watered the plants. The plants became fresh again. Which part of the plant is responsible for conducting water in it and how does the process of conduction of water take place in plants ?"
+    },
+    {
+     "day": 172,
+     "number": 9,
+     "paper_label": "Compartment, Set 31/A/2",
+     "problem": "If vast tracts of forests are cleared and a single species of plant is cultivated, then this practice will promote\n\n(A) biodiversity in the area.\n\n(B) monoculture in the area.\n\n(C) soil fertility.\n\n(D) preservation of the natural ecosystem."
+    },
+    {
+     "day": 172,
+     "number": 21,
+     "paper_label": "Compartment, Set 31/A/2",
+     "problem": "What are sexually transmitted diseases ? Name one sexually transmitted disease each, caused by a virus and a bacterium. List two benefits of using mechanical barriers during the sexual act.\n\nOR\n\nName the type of asexual reproduction in which two individuals are formed from a single parent and the parental identity is lost. Draw the initial and final stages of this type of reproduction. Write the event with which this process starts and draw its labelled diagram."
+    },
+    {
+     "day": 172,
+     "number": 30,
+     "paper_label": "Compartment, Set 31/A/2",
+     "problem": "(a) We see eyes in Planaria, insects, octopus and vertebrates.\n\n(i) Can eyes be grouped together in case of the above mentioned organisms to establish a common evolutionary origin ? Why ?\n\n(ii) Can these organisms be grouped together on the basis of the eyes they possess ? Give justification to your answer.\n\n(b) State evidence to prove that birds have evolved from reptiles.\n\nOR\n\nWhat are fossils ? How are they formed ? How do we determine the age of fossils ?"
+    },
+    {
+     "day": 173,
+     "number": 10,
+     "paper_label": "Compartment, Set 31/A/3",
+     "problem": "A system of inter-dependent food chains represents\n\n(A) Food web\n\n(B) Trophic levels\n\n(C) Ecosystem\n\n(D) Community\n\nOR\n\nDisposable plastic plates should not be used because\n\n(A) they are made of non-biodegradable materials.\n\n(B) they are made of biodegradable materials.\n\n(C) they are made of toxic materials.\n\n(D) they are made of materials with light weight."
+    },
+    {
+     "day": 173,
+     "number": 23,
+     "paper_label": "Compartment, Set 31/A/3",
+     "problem": "Name the most suitable method of raising a banana plant. Is this mode of reproduction sexual or asexual ? List three advantages of growing plants by such a method.\n\nOR\n\nName the process of reproduction observed in yeast. Design an activity to observe this mode of reproduction in a school laboratory. Name one more organism which reproduces by this mode."
+    },
+    {
+     "day": 173,
+     "number": 26,
+     "paper_label": "Compartment, Set 31/A/3",
+     "problem": "(a) Name the hormone secreted by (i) Pituitary, and (ii) Thyroid stating one main function of each. Name the disorder a person is likely to suffer from due to the deficiency of the above mentioned hormones.\n\n(b) How is the timing and amount of hormone released regulated ? Explain with an example."
+    }
+   ]
+  },
+  {
    "year": 2021,
    "problems": [
     {
