@@ -2434,6 +2434,406 @@
      "orig_lang": "zh"
     },
     {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n1. Which of the following vaccines is a live attenuated virus vaccine?\n\n(A) Measles virus vaccine\n\n(B) Hepatitis B vaccine\n\n(C) Salk vaccine\n\n(D) Influenza virus vaccine",
+     "problem_orig": "[單選題]\n\n1. 下列疫苗中何者爲減毒之活病毒疫苗？\n\n(A) 麻疹病毒疫苗\n\n(B) B型肝炎疫苗\n\n(C) 沙克疫苗\n\n(D) 流行性感冒病毒疫苗",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n2. Infectious proteins (prions) mainly attack the tissues of which system in mammals?\n\n(A) Respiratory\n\n(B) Nervous\n\n(C) Digestive\n\n(D) Urinary",
+     "problem_orig": "[單選題]\n\n2. 感染性蛋白質（prion）主要侵襲哺乳動物何種系統的組織？\n\n(A) 呼吸\n\n(B) 神經\n\n(C) 消化\n\n(D) 泌尿",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n3. Which of the following statements about viroids is correct?\n\n(A) They are transmitted between plants\n\n(B) They can cause mad cow disease\n\n(C) They contain a DNA core\n\n(D) They have a protein coat",
+     "problem_orig": "[單選題]\n\n3. 下列有關類病毒（viroid）之敘述何者正確？\n\n(A) 在植物間傳染\n\n(B) 可造成狂牛病\n\n(C) 含DNA之核心\n\n(D) 具蛋白質外殼",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n4. Which of the following nucleic acid compositions could be the genetic material in a retrovirus particle?\n\n(A) -ATCCGA-\n\n(B) -AUCGUG-\n\n(C) -ATAGTC- / -TATCAG-\n\n(D) -ACGUAG- / -UGCAUC-",
+     "problem_orig": "[單選題]\n\n4. 下列哪一種核酸成份可能爲反轉錄病毒顆粒中之遺傳物質？\n\n(A) -ATCCGA-\n\n(B) -AUCGUG-\n\n(C) -ATAGTC- / -TATCAG-\n\n(D) -ACGUAG- / -UGCAUC-",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n5. A wealthy woman died and left a large estate. A man then came forward claiming to be her illegitimate son born of an affair and asked for a share of the property. To prove that he is her child, a DNA test is to be carried out. Which of the following is the best subject from whom to take a sample for DNA comparison?\n\n(A) The wealthy woman's cremated ashes\n\n(B) The wealthy woman's daughter\n\n(C) The wealthy woman's husband\n\n(D) The wealthy woman's father",
+     "problem_orig": "[單選題]\n\n5. 一位富婆去世後留下大批遺產，此時一位自稱是其外遇所生之私生子前來要求分配財產，爲証明他與該富婆之親子關係，於是將進行DNA鑑定。請問下列哪一項是其採樣比對DNA之最佳對象？\n\n(A) 富婆的骨灰\n\n(B) 富婆的女兒\n\n(C) 富婆的先生\n\n(D) 富婆的爸爸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n6. The emergence of drug-resistant bacteria is an increasingly serious problem. Which of the following is NOT a cause that promotes this phenomenon?\n\n(A) Bacterial conjugation\n\n(B) Transfer of plasmids between bacteria\n\n(C) The prevalence of immune diseases\n\n(D) Misuse of antibiotics",
+     "problem_orig": "[單選題]\n\n6. 抗藥性細菌的產生是目前日趨嚴重的課題，下列哪一項不是助長此現象的原因？\n\n(A) 細菌的接合（conjugation）作用\n\n(B) 質體（plasmid）在細菌間的傳遞\n\n(C) 免疫性疾病的盛行\n\n(D) 抗生素的濫用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n7. The occurrence of immediate hypersensitivity reactions such as urticaria and asthma is inseparably linked to the presence of which antibody in the body?\n\n(A) IgG\n\n(B) IgD\n\n(C) IgM\n\n(D) IgE",
+     "problem_orig": "[單選題]\n\n7. 蕁麻疹、氣喘等即發型過敏反應的發生，和體内哪一種抗體的存在有著密不可分的關係？\n\n(A) IgG\n\n(B) IgD\n\n(C) IgM\n\n(D) IgE",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n8. Which of the following statements about exotoxins is correct?\n\n(A) They are protein products of viral genes\n\n(B) They cause symptoms of fever\n\n(C) They can be destroyed by heating\n\n(D) They are lipid components of the bacterial outer membrane",
+     "problem_orig": "[單選題]\n\n8. 下列有關外毒素之敘述何者正確？\n\n(A) 是病毒基因的蛋白質產物\n\n(B) 會引起發燒症狀\n\n(C) 加熱可將之破壞\n\n(D) 爲細菌外膜之脂肪成份",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n9. There are many differences between Gram-positive and Gram-negative bacteria. Which of the following statements is correct?\n\n(A) Gram-positive bacteria have a thicker cell membrane\n\n(B) Gram-negative bacteria resist phagocytosis because of their additional outer membrane\n\n(C) Gram-positive bacteria tolerate crystal violet, so their multiplication is not affected by it\n\n(D) Gram-negative bacteria are sensitive to bile, and their growth is inhibited by it",
+     "problem_orig": "[單選題]\n\n9. 革蘭氏陽性細菌與革蘭氏陰性細菌之間有許多差異，請問下列哪一項爲正確之敘述？\n\n(A) 陽性細菌之細胞膜較厚\n\n(B) 陰性細菌因多了細胞外膜而有抗吞噬作用\n\n(C) 陽性細菌對結晶紫具耐受性，故繁殖不受其影響\n\n(D) 陰性細菌對胆汁敏感，生長會受其抑制",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n10. After the human body is stimulated by an antigen for the first time, a primary antibody response is produced; on a second infection with the same antigen, a secondary antibody response is produced. Compared with the primary response, what characterizes the secondary antibody response?\n\n(A) A longer lag phase\n\n(B) IgM appears before IgG\n\n(C) The antibodies have a higher affinity for the antigen\n\n(D) Regulation by cytokines is no longer needed",
+     "problem_orig": "[單選題]\n\n10. 人體第一次受到某種抗原刺激後，會有原發性抗體反應產生，第二次再遭遇相同抗原感染時，會產生續發性抗體反應，兩相比較之下續發性抗體反應有何特性？\n\n(A) 延滯期（lag）較長\n\n(B) IgM比IgG先出現\n\n(C) 抗體對抗原之親和力更高\n\n(D) 不再需要細胞動素（cytokines）的調節",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n11. What do the delicious button mushrooms on the dining table, the azaleas blooming in the garden and the puppies chasing each other on the grass have in common?\n\n(A) They all have cell walls\n\n(B) They are all prokaryotes\n\n(C) They are all made of cells with nuclei\n\n(D) They all belong to the same kingdom",
+     "problem_orig": "[單選題]\n\n11. 餐桌上美味的洋菇、花園中綻放的杜鵑花、以及草地上追逐中的小狗，他們有甚麼共同點呢？\n\n(A) 都具有細胞壁\n\n(B) 都是原核生物\n\n(C) 都是由具有細胞核的細胞所組成\n\n(D) 都屬於同一個生物界（kingdom）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n12. Among biological molecules, proteins are the most diverse in kind and function. The differences between proteins mainly arise from which of the following?\n\n(A) Differences in the peptide bonds linking amino acid molecules\n\n(B) Differences in the order of amino acid molecules in the polypeptide chain\n\n(C) Sugar molecules arranged in different orders\n\n(D) Differences in the number of nitrogen atoms they contain",
+     "problem_orig": "[單選題]\n\n12. 生物分子中，蛋白質的種類和功能最多樣化。試問不同蛋白質間的差異主要來自於下列哪一項原因？\n\n(A) 連結胺基酸分子間的肽鍵不同\n\n(B) 多肽鏈中胺基酸分子的排列順序不同\n\n(C) 具有不同排列順序的糖類分子\n\n(D) 所含氮原子的數目不同",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n13. The ATP needed for the activities of eukaryotic cells comes mainly from which stage of cellular respiration?\n\n(A) Glycolysis\n\n(B) Krebs cycle\n\n(C) Electron transport chain\n\n(D) Fermentation",
+     "problem_orig": "[單選題]\n\n13. 真核生物細胞活動所需的ATP，主要來自細胞呼吸作用中的哪一階段？\n\n(A) 糖解作用（glycolysis）\n\n(B) 克氏循環（Krebs cycle）\n\n(C) 電子傳遞鏈（electron transport chain）\n\n(D) 發酵作用（fermentation）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n14. Which of the following statements about the human digestive system is incorrect?\n\n(A) The stomach wall can secrete gastrin\n\n(B) The pancreas can secrete secretin\n\n(C) The small intestine secretes enterogastrone\n\n(D) The duodenum secretes cholecystokinin (CCK)",
+     "problem_orig": "[單選題]\n\n14. 下列有關人體消化系統的敘述，何者錯誤？\n\n(A) 胃壁能分泌胃泌素（gastrin）\n\n(B) 胰臟能分泌胰泌素（secretin）\n\n(C) 小腸分泌腸抑胃激素（enterogastrone）\n\n(D) 十二指腸分泌膽囊收縮素（CCK）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n15. In which of the following animals can oxygen from the outside air diffuse directly through a moist respiratory surface into the body cells, without being transported by blood?\n\n(A) Squirrel\n\n(B) Earthworm\n\n(C) Ant\n\n(D) Shark",
+     "problem_orig": "[單選題]\n\n15. 下列哪一種動物，能不需血液的運送，而將外界空氣中的氧氣直接經由潮濕的呼吸表面，擴散入體內細胞中？\n\n(A) 松鼠\n\n(B) 蚯蚓\n\n(C) 螞蟻\n\n(D) 鯊魚",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n16. Regarding the human cardiac cycle, which of the following occurs between the first and second heart sounds?\n\n(A) Ventricular contraction\n\n(B) Atrial contraction\n\n(C) Opening of the tricuspid valve\n\n(D) The P wave of the electrocardiogram",
+     "problem_orig": "[單選題]\n\n16. 下列有關人類心週期的敘述，何者發生於第一心音與第二心音之間？\n\n(A) 心室的收縮\n\n(B) 心房的收縮\n\n(C) 三尖瓣的開啓\n\n(D) 心電圖的P波",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n17. A pregnant mother can supply the oxygen the fetus needs to survive. Which of the following is a condition that must be met?\n\n(A) In early pregnancy, the affinity of maternal hemoglobin for oxygen increases, to raise the oxygen content of the blood\n\n(B) The affinity of fetal hemoglobin for oxygen must be greater than that of maternal hemoglobin\n\n(C) Early in development, the fetus must make more myoglobin to store more oxygen\n\n(D) The pH of the mother's blood must be kept, as far as possible, slightly more alkaline than usual",
+     "problem_orig": "[單選題]\n\n17. 懷孕的母親能供應胎兒存活所需的氧氣，下列敘述中何者爲必須具備的條件？\n\n(A) 在懷孕的早期，母親血紅素對氧氣的親合力增加，以增加血中氧氣含量\n\n(B) 胎兒血紅素對氧氣的親合力必須大於母親血紅素對氧氣的親合力\n\n(C) 在發育的早期，胎兒必須製造較多的肌紅素，以儲存較多的氧氣\n\n(D) 母親血液之酸鹼度，必須盡可能保持在比平常稍微偏鹼性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n18. Suppose that human \"male pattern baldness\" is controlled by one pair of genes with two forms of alleles, of which Hb causes baldness and Hn does not. In a heterozygote that is male, Hb is dominant because of the influence of male hormones. If a man and a woman who both have the Hb/Hn genotype marry, what is the probability that a son of theirs will be bald as an adult?\n\n(A) 25%\n\n(B) 37.5%\n\n(C) 50%\n\n(D) 75%",
+     "problem_orig": "[單選題]\n\n18. 假設人類的「雄性禿」是由一對基因所控制，此基因具有兩種形式之對偶基因（alleles），其中Hb會導致禿頭，Hn則不禿。在異型合子（heterozygote）中，若爲男性，則因雄性激素的影響使得Hb爲顯性（dominant）。如果同樣具有Hb/Hn基因型的一男一女結婚，他們所生的兒子中，成年後會禿頭的可能性有多少？\n\n(A) 25%\n\n(B) 37.5%\n\n(C) 50%\n\n(D) 75%",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n19. Many people find that after drinking beer their urine volume increases greatly and they go to the toilet often. What is the main reason for the large increase in urine after drinking beer?\n\n(A) Drinking a large amount of fluid raises blood pressure\n\n(B) Water reabsorption in the proximal renal tubule increases\n\n(C) The concentration of antidiuretic hormone (ADH) in the blood decreases\n\n(D) The concentration of aldosterone in the blood increases",
+     "problem_orig": "[單選題]\n\n19. 許多人在喝入啤酒之後，都有尿量大增、常跑廁所的經驗。請問喝啤酒後尿量大增的主要原因爲何？\n\n(A) 喝入大量液體，造成血壓增加\n\n(B) 近端腎小管對水分的再吸收作用增加\n\n(C) 血中抗利尿激素（ADH）的濃度減少\n\n(D) 血中醛固酮（aldosterone）的濃度增加",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n20. Birth control pills can prevent fertilization. What is their main mechanism of action?\n\n(A) Making the endometrium unsuitable for sperm survival\n\n(B) Preventing follicle development and ovulation\n\n(C) Suppressing menstruation\n\n(D) Preventing implantation",
+     "problem_orig": "[單選題]\n\n20. 避孕丸（birth control pills）能防止受精作用的產生，其主要作用機制爲何？\n\n(A) 使子宮內膜不適合精子存活\n\n(B) 阻止濾泡的發育和排卵的產生\n\n(C) 抑制月經的產生\n\n(D) 阻止著床作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n21. Which of the following events occurs at the time corresponding to the secretory phase of the menstrual cycle?\n\n(A) The endometrium begins to degenerate and break down, and menstrual blood flows out (menstruation)\n\n(B) Follicles in the ovary begin to develop and grow\n\n(C) The concentrations of estrogens and progesterone in the blood gradually decrease\n\n(D) The follicle in the ovary develops into a corpus luteum",
+     "problem_orig": "[單選題]\n\n21. 下列哪一事件的發生時間，相當於月經週期中的分泌期（secretory phase）？\n\n(A) 子宮內膜開始退化崩潰，流出經血（menstruation）\n\n(B) 卵巢中的濾泡開始發育成長\n\n(C) 血液中動情激素（estrogens）與黃體激素（progesterone）的濃度逐漸減少\n\n(D) 卵巢中的濾泡發育成黃體（corpus luteum）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n22. Which of the following is NOT a cause of drug addiction?\n\n(A) The action of the drug molecules causes overstimulation of certain postsynaptic membranes\n\n(B) While the drug is being taken, the number of receptors on certain postsynaptic membranes increases\n\n(C) Once the drug is stopped, transmission at this synapse becomes less effective\n\n(D) The drug must continue to be taken to maintain normal synaptic function",
+     "problem_orig": "[單選題]\n\n22. 下列何者不是藥物成癮（drug addiction）的原因？\n\n(A) 藥物分子的作用，造成某些突觸後細胞膜（postsynaptic membrane）的過度刺激\n\n(B) 在服用此藥物期間，某些突觸後細胞膜上的接受器數目增加\n\n(C) 一旦停止服藥，此突觸的傳遞效能變差\n\n(D) 必須繼續服藥，以維持正常的突觸效能",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n23. Which of the following statements about memory is correct?\n\n(A) Long-term memory disappears after an electric shock\n\n(B) In many patients with amnesia, it is usually long-term memory that is damaged\n\n(C) Long-term memory may be a chemical or structural change in neural networks\n\n(D) There are two specific locations in the brain that store short-term and long-term memory respectively",
+     "problem_orig": "[單選題]\n\n23. 下列有關記憶的敘述，何者正確？\n\n(A) 長期記憶會在電擊後消失\n\n(B) 許多失憶症的病人，通常是長期記憶受損\n\n(C) 長期記憶可能是神經網路產生化學性或結構性的變化\n\n(D) 腦中有兩個特定位置分別存放短期記憶和長期記憶",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n24. In patients with multiple sclerosis, the so-called \"gradually frozen people\", the muscles gradually become paralysed and no longer obey commands, until in the end they cannot move and are confined to bed. The main cause of this disease is degeneration of the myelin sheath surrounding nerve fibres. What is the function of the myelin sheath?\n\n(A) It insulates; action potentials are conducted faster in myelinated nerve fibres\n\n(B) It insulates; only myelinated nerve fibres can generate action potentials\n\n(C) It conducts electricity; only myelinated nerve fibres can release neurotransmitters\n\n(D) It conducts electricity; myelinated nerve fibres generate action potentials more easily",
+     "problem_orig": "[單選題]\n\n24. 多重硬化症（multiple sclerosis）的病人，即所謂的「漸凍人」，他們的肌肉逐漸麻痺不受指揮，以至於最後無法行動、癱瘓在床。導致此病症的主要原因是包圍在神經纖維上的髓鞘產生退化。請問髓鞘的功能爲何？\n\n(A) 具有絕緣作用，有髓鞘的神經纖維其動作電位的傳導較快速\n\n(B) 具有絕緣作用，有髓鞘的神經纖維才能產生動作電位\n\n(C) 具有導電作用，有髓鞘的神經纖維才能釋放神經傳遞物質\n\n(D) 具有導電作用，有髓鞘的神經纖維較容易產生動作電位",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n25. Secretion of too much or too little hormone by endocrine glands causes abnormal physiological function in animals. Choose the correct pairing from the following options:\n\n(A) Thyroxine, cretinism\n\n(B) Secretin, diabetes mellitus\n\n(C) Antidiuretic hormone (ADH), uremia\n\n(D) Growth hormone, myxedema",
+     "problem_orig": "[單選題]\n\n25. 內分泌腺分泌的激素（hormone）量過多或不足，都會引起動物生理機能異常。試由下列選項中選擇正確的配對：\n\n(A) 甲狀腺素（thyroxine）、呆小症（cretinism）\n\n(B) 胰泌素（secretin）、糖尿病（diabetes mellitus）\n\n(C) 抗利尿激素（ADH）、尿毒症（uremia）\n\n(D) 生長激素（growth hormone）、黏液性水腫（myxedema）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n26. The sympathetic nerves control the functions of many internal organs. Which of the following statements is correct?\n\n(A) The endings of sympathetic preganglionic neurons secrete norepinephrine, which can raise the blood glucose concentration\n\n(B) During exercise, excitation of the sympathetic nerves dilates the airways\n\n(C) After a meal, sympathetic activity increases, speeding up peristalsis of the gastrointestinal tract\n\n(D) On waking, sympathetic activity increases, causing the heart to beat more slowly",
+     "problem_orig": "[單選題]\n\n26. 交感神經控制許多內臟的功能，下列哪一項是正確的敘述？\n\n(A) 交感節前神經元末梢分泌正腎上腺素，可提升血中葡萄糖濃度\n\n(B) 運動時交感神經的興奮會讓氣管擴張\n\n(C) 飯後交感神經活性增加，使得腸胃道的蠕動加快\n\n(D) 睡醒時交感神經活性增加，造成心臟的跳動變慢",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n27. Muscle contraction results from sliding between the thin and thick filaments in the sarcomere, and the whole process requires some regulatory proteins. Which of the following is NOT one of these regulatory proteins?\n\n(A) Troponin\n\n(B) Tropomyosin\n\n(C) Calmodulin\n\n(D) Actin",
+     "problem_orig": "[單選題]\n\n27. 肌肉收縮是由肌節中的細肌絲和粗肌絲間產生滑動所造成，整個過程需要一些調節蛋白的參與，下列何者不屬於這些調節蛋白？\n\n(A) 肌鈣蛋白（troponin）\n\n(B) 原肌球蛋白（tropomyosin）\n\n(C) 攜鈣蛋白（calmodulin）\n\n(D) 肌動蛋白（actin）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n28. Starting from one fertilized egg, cells divide and differentiate and finally develop into an embryo with all kinds of cells; this process holds many of the mysteries of life. Which of the following is likely the main cause of cell specialization during embryonic development?\n\n(A) Different gene mutations\n\n(B) Different degrees of gene amplification\n\n(C) Different gene expression\n\n(D) Different genetic recombination",
+     "problem_orig": "[單選題]\n\n28. 由一個受精卵開始進行細胞分裂、分化，最後發育成擁有各色各樣細胞的胚胎個體，這過程蘊藏著許多生命的奧妙。你認爲下列哪一項可能是胚胎發生過程中細胞產生特化（cell specialization）的主要原因呢？\n\n(A) 不同的基因突變\n\n(B) 基因放大的程度不同\n\n(C) 不同的基因表現\n\n(D) 不同的基因重組",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n29. A biologist is studying a population of macaques. If he wants to know whether this macaque population will grow in the future, which of the following analyses should he carry out on it first?\n\n(A) Survivorship curve\n\n(B) Age structure\n\n(C) Population density\n\n(D) Carrying capacity",
+     "problem_orig": "[單選題]\n\n29. 一位生物學家正在研究某個獼猴族群，如果他想知道此獼猴族群將來是否會增大，首先應對此族群進行下列哪一種分析？\n\n(A) 存活曲線\n\n(B) 年齡結構\n\n(C) 族群密度\n\n(D) 環境負載量",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n30. Different species in the same community differ in their use of resources in order to survive and reproduce, including all sorts of interactions and activities; this is the ecological niche. Which of the following can cause an organism's realized niche to differ from its fundamental niche?\n\n(A) Limits of temperature\n\n(B) Limits of food sources\n\n(C) Limits of water sources\n\n(D) Competition between species",
+     "problem_orig": "[單選題]\n\n30. 同一群集（community）中的不同物種，爲了生存和繁殖而在資源的使用上有所區別，其中包括了各種不同的互動關係和各色各樣的活動等等，此即爲生態區位（ecological niche）。下列何者能造成生物的實際區位（realized niche）與基本區位（fundamental niche）有所差異？\n\n(A) 溫度的限制\n\n(B) 食物來源的限制\n\n(C) 水源的限制\n\n(D) 物種間的競爭",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n31. What is the age of the Earth, in millions of years, as estimated by scientists? And after about how many million years did the oldest prokaryotes discovered so far appear on Earth?\n\n(A) 250; 200\n\n(B) 340; 100\n\n(C) 3400; 2000\n\n(D) 4600; 1000",
+     "problem_orig": "[單選題]\n\n31. 科學家所估計之地球的年齡，爲多少百萬年？又大約經歷了多少百萬年後，地球上出現了至今所發現之最古老的原核生物？\n\n(A) 250；200\n\n(B) 340；100\n\n(C) 3400；2000\n\n(D) 4600；1000",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n32. Among the five kingdoms of life, to which kingdom do the most primitive eukaryotes belong?\n\n(A) Protista\n\n(B) Fungi\n\n(C) Plantae\n\n(D) Animalia",
+     "problem_orig": "[單選題]\n\n32. 生物五界（kingdoms）中，最原始的真核生物應屬於下列哪一界？\n\n(A) 原生生物界（Protista）\n\n(B) 菌物界（Fungi）\n\n(C) 植物界（Plantae）\n\n(D) 動物界（Animalia）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n33. In photosynthesis, carbon dioxide is fixed through the Calvin cycle. What is the first detectable product of this reaction?\n\n(A) Phosphoglyceric acid\n\n(B) Oxaloacetic acid\n\n(C) Malic acid\n\n(D) Pyruvic acid",
+     "problem_orig": "[單選題]\n\n33. 光合作用中，經過卡氏反應環（Calvin cycle）將二氧化碳固定下來，試問此反應第一個可被測到的產物爲何？\n\n(A) 磷酸甘油酸（phosphoglyceric acid）\n\n(B) 草醯乙酸（oxaloacetic acid）\n\n(C) 蘋果酸（malic acid）\n\n(D) 丙酮酸（pyruvic acid）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n34. Which of the following is a feature specific to meiosis that mitosis does not have?\n\n(A) Cytoplasmic division occurs only once\n\n(B) DNA replication occurs only once\n\n(C) The new and old nuclei contain different numbers of chromosomes\n\n(D) There is only one nuclear division",
+     "problem_orig": "[單選題]\n\n34. 下列何者是減數分裂特有的，而有絲分裂不具有的特性？\n\n(A) 細胞質的分裂只進行一次\n\n(B) DNA的複製只進行一次\n\n(C) 新、舊細胞核所含染色體數目不同\n\n(D) 僅有一次的細胞核分裂",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n35. In human cytoplasmic inheritance, where are the genes mainly located?\n\n(A) Cytosol\n\n(B) Endoplasmic reticulum\n\n(C) Plastid\n\n(D) Mitochondrion",
+     "problem_orig": "[單選題]\n\n35. 就人類的細胞質遺傳而言，其基因主要存在於何處？\n\n(A) 細胞基質\n\n(B) 內質網\n\n(C) 色素體\n\n(D) 粒線體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n36. Ulva (sea lettuce) is a marine green alga whose sporophyte is leaf-like, and its cells are known to contain 13 pairs of chromosomes. If no crossing over occurs when spores are produced, how many gene combinations are possible?\n\n(A) $2^{26}$\n\n(B) $2^{13}$\n\n(C) $13^{2}$\n\n(D) $26^{2}$",
+     "problem_orig": "[單選題]\n\n36. 石蓴爲一種海產的綠藻，孢子體呈葉狀，已知其細胞內含有13對染色體，試問當產生孢子時，若基因無互換發生，則其基因的組合有幾種？\n\n(A) $2^{26}$\n\n(B) $2^{13}$\n\n(C) $13^{2}$\n\n(D) $26^{2}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n37. What is the main purpose of nucleic acid in situ hybridization?\n\n(A) To locate a particular gene\n\n(B) To obtain a gene library\n\n(C) To learn the nitrogenous base sequence of a particular gene\n\n(D) To pick out a particular gene",
+     "problem_orig": "[單選題]\n\n37. 核酸原位雜交試驗（in situ hybridization）之主要目的爲何？\n\n(A) 定位一特殊的基因\n\n(B) 得到基因庫\n\n(C) 得知一特殊基因的含氮鹼基的序列\n\n(D) 挑選出特殊的基因",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n38. Which of the following is NOT a plant hormone?\n\n(A) Auxin\n\n(B) Phytochrome\n\n(C) Gibberellin\n\n(D) Abscisic acid",
+     "problem_orig": "[單選題]\n\n38. 下列何者不屬於植物激素（plant hormone）？\n\n(A) 生長素（auxin）\n\n(B) 光敏素（phytochrome）\n\n(C) 吉貝素（gibberellin）\n\n(D) 離素（abscisic acid）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n39. Which of the following statements about seed development is incorrect?\n\n(A) A maize kernel develops from one fertilized egg through a series of cell divisions and differentiation\n\n(B) In a soybean ovule, the polarity of the embryo is already established after the first mitotic division of the fertilized egg\n\n(C) The mature pea embryo consists of the radicle, the embryonic axis, the plumule and two cotyledons\n\n(D) The endosperm in a rice grain develops by mitosis and differentiation of cells after fertilization of the polar nuclei by a sperm",
+     "problem_orig": "[單選題]\n\n39. 下列有關種子發育過程的敘述，何者錯誤？\n\n(A) 一個玉米粒是一個受精卵經由一連串的細胞分裂與分化而發育成的\n\n(B) 大豆之胚珠內的受精卵經第一次有絲分裂後，其胚胎的極性（polarity）已確立\n\n(C) 豌豆的成熟胚包含胚根、胚軸、胚芽與兩片子葉\n\n(D) 稻米內的胚乳是精子與極核受精作用後，細胞經由有絲分裂與分化而發育成的",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n40. Regarding plant life cycles, which of the following gives the correct order in which the processes or structures occur?\n\n(A) Microspore →→ meiosis →→ gametophyte →→ sperm\n\n(B) Meiosis →→ megaspore →→ gametophyte →→ egg\n\n(C) Gametophyte →→ meiosis →→ microspore →→ sperm\n\n(D) Meiosis →→ gametophyte →→ megaspore →→ egg",
+     "problem_orig": "[單選題]\n\n40. 下列有關植物的生活史中，各個過程或構造形成的次序，何者正確？\n\n(A) 小孢子→→減數分裂→→配子體→→精子\n\n(B) 減數分裂→→大孢子→→配子體→→卵\n\n(C) 配子體→→減數分裂→→小孢子→→精子\n\n(D) 減數分裂→→配子體→→大孢子→→卵",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n41. The following are physiological phenomena of plants. Which one is related to light?\n\n(A) Sleep movements of kidney beans\n\n(B) Vernalization of winter wheat\n\n(C) Touch-triggered movement of the sensitive plant (Mimosa)\n\n(D) Gravitropism of maize roots",
+     "problem_orig": "[單選題]\n\n41. 下列爲植物的生理現象，試問何者與光線相關？\n\n(A) 菜豆的睡眠運動\n\n(B) 冬小麥的春化作用\n\n(C) 含羞草的觸發運動\n\n(D) 玉米根的向地作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n42. The cortex of rice roots has large intercellular spaces. Which of the following is their main function?\n\n(A) Storing water\n\n(B) Storing inorganic nutrients dissolved in water\n\n(C) Storing organic nutrients transported from the stem\n\n(D) Providing gas exchange for root cells",
+     "problem_orig": "[單選題]\n\n42. 水稻根部的皮層組織具有大的細胞間隙（intercellular spaces），下列何者爲其主要的功能？\n\n(A) 儲存水分\n\n(B) 儲存溶解於水中的無機養分\n\n(C) 儲存由莖部運送來的有機養分\n\n(D) 供根部細胞的氣體交換",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n43. In respiration, which of the following substances is also formed when pyruvate produces acetyl CoA?\n\n(A) $\\mathrm{CO_2}$\n\n(B) ATP\n\n(C) $\\mathrm{O_2}$\n\n(D) $\\mathrm{FAD^{+}}$",
+     "problem_orig": "[單選題]\n\n43. 呼吸作用中，丙酮酸產生乙醯輔酶A（acetyl CoA）的過程也會形成下列何種物質？\n\n(A) $\\mathrm{CO_2}$\n\n(B) ATP\n\n(C) $\\mathrm{O_2}$\n\n(D) $\\mathrm{FAD^{+}}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n44. The following are secondary metabolites of organisms. Which one has the main function of giving plant cell walls compression resistance, support and waterproofing?\n\n(A) Tannin\n\n(B) Cellulose\n\n(C) Lignin\n\n(D) Chitin",
+     "problem_orig": "[單選題]\n\n44. 下列爲生物之次級代謝物（secondary metabolites），試問哪一種的主要功能爲提供植物細胞壁的抗壓性、支持性與防水性？\n\n(A) 單寧（tannin）\n\n(B) 纖維素（cellulose）\n\n(C) 木質素（lignin）\n\n(D) 幾丁質（chitin）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n45. Which of the following statements about the properties of enzymes is incorrect?\n\n(A) They allow the biochemical reactions of cells to proceed at ordinary temperatures\n\n(B) They can take part in reactions repeatedly\n\n(C) They can lower the activation energy of reactions\n\n(D) They can take part in reactions effectively only at high concentrations",
+     "problem_orig": "[單選題]\n\n45. 有關酵素性質的敘述，下列何者錯誤？\n\n(A) 在常溫下可使細胞的生化反應得以進行\n\n(B) 可重覆地參與反應\n\n(C) 可降低反應的活化能\n\n(D) 在高濃度下方可有效地參與反應",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n46. Plants contain many pigments. Which of the following statements is correct?\n\n(A) Chlorophyll is located in chloroplasts and mainly absorbs green light\n\n(B) Anthocyanins and carotene are located in the vacuole and cannot absorb light energy\n\n(C) Anthocyanins are soluble in water, while chlorophyll and carotene can be extracted with acetone or alcohol\n\n(D) Anthocyanins and carotene are soluble in water, while chlorophyll can be extracted with acetone or alcohol",
+     "problem_orig": "[單選題]\n\n46. 植物體內含有多種色素，下列敘述何者正確？\n\n(A) 葉綠素存在於葉綠體中，主要是吸收綠光\n\n(B) 花青素與胡蘿蔔素存在於液胞中，不能吸收光能\n\n(C) 花青素可溶於水中，葉綠素與胡蘿蔔素則可用丙酮或酒精萃取\n\n(D) 花青素與胡蘿蔔素可溶於水中，葉綠素則可用丙酮或酒精萃取",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n47. Which of the following ecosystems has the greatest capacity for natural regulation?\n\n(A) Rice paddy\n\n(B) Grassland\n\n(C) Tropical rainforest\n\n(D) Coniferous forest",
+     "problem_orig": "[單選題]\n\n47. 下列生態系統中，何者的自然調節能力最大？\n\n(A) 水稻田\n\n(B) 草地\n\n(C) 熱帶雨林\n\n(D) 針葉林",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n48. Which of the following is NOT a statement about biomass?\n\n(A) 200 broiler chickens gained a total of twenty kilograms in one week\n\n(B) There are six thousand grams of Chinese cabbage per square metre of cultivated land\n\n(C) Each square metre of sugarcane field can produce two kilograms of dry matter in a year\n\n(D) All ecosystems on Earth can produce $10^{9}$ metric tons of dry matter each year",
+     "problem_orig": "[單選題]\n\n48. 下列選項中，何者不屬於生物量（biomass）之敘述？\n\n(A) 200隻肉雞一星期內共增加重量二十公斤\n\n(B) 每平方公尺耕地上有六千公克白菜\n\n(C) 每平方公尺甘蔗地一年能生產兩公斤乾物質\n\n(D) 全球所有生態系統每年能生產$10^{9}$公噸的乾物質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n49. In a food chain consisting of plants → sparrows → birds of prey, if all the birds of prey disappear, how will the number of sparrows change?\n\n(A) It will remain relatively stable\n\n(B) It will rise rapidly\n\n(C) It will rise slowly\n\n(D) It will first rise rapidly and then fall sharply",
+     "problem_orig": "[單選題]\n\n49. 在一個由植物→麻雀→猛禽所組成的食物鏈中，若所有的猛禽都消失了，則麻雀的數量將會有何種變化？\n\n(A) 仍保持相對穩定\n\n(B) 迅速上升\n\n(C) 緩慢上升\n\n(D) 先迅速上升而後再急遽下降",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n50. The evolution between flowers and their pollinating insects is of which of the following kinds?\n\n(A) Parallel evolution\n\n(B) Regressive evolution\n\n(C) Coevolution\n\n(D) Convergent evolution",
+     "problem_orig": "[單選題]\n\n50. 花與其授粉昆蟲之間的演化，屬於下列何種方式？\n\n(A) 平行演化（parallel evolution）\n\n(B) 退化（regressive evolution）\n\n(C) 共同演化（coevolution）\n\n(D) 趨同演化（convergent evolution）",
+     "orig_lang": "zh"
+    },
+    {
      "day": 5,
      "number": 1,
      "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
@@ -6361,6 +6761,1206 @@
      "paper_label": "Two-year college entrance exam (二技), Nursing (護理類), Professional Subject I: Anatomy and Physiology (解剖生理學)",
      "problem": "[Single choice]\n\n50. Which of the following statements about the renal countercurrent mechanism is incorrect?\n\n(A) It takes place between the loop of Henle and the vasa recta\n\n(B) It is the mechanism by which the kidney concentrates urine\n\n(C) It increases the solute concentration in the interstitial fluid of the renal medulla\n\n(D) Its main function is to maintain the acid-base balance of urine",
      "problem_orig": "[單選題]\n\n50. 下列有關腎臟逆流機轉（countercurrent mechanism）之敘述，何者錯誤？\n\n(A) 發生在亨利氏環與直行血管（vasa recta）之間\n\n(B) 是腎臟濃縮尿液的機制\n\n(C) 會造成腎髓質組織間液內之溶質濃度增加\n\n(D) 主要功能是維持尿液的酸鹼平衡",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n1. Which of the following descriptions of the cell wall is correct?\n\n(A) A structure unique to plant cells\n\n(B) A structure unique to animal cells\n\n(C) A structure common to animal and plant cells\n\n(D) A structure lacking in both animal and plant cells",
+     "problem_orig": "[單選題]\n\n1. 下列關於細胞壁的描述何者正確？\n\n(A) 植物細胞特有的構造\n\n(B) 動物細胞特有的構造\n\n(C) 動植物細胞共同的構造\n\n(D) 動植物細胞均缺少的構造",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n2. An exercise physiologist at an Olympic training centre wants to know when an athlete's body becomes short of oxygen. The appearance of which of the following would he choose to monitor?\n\n(A) ATP\n\n(B) Lactic acid\n\n(C) Carbon dioxide\n\n(D) Oxygen",
+     "problem_orig": "[單選題]\n\n2. 奧運集訓中心的運動生理學家想知道運動員體內何時會呈現缺氧狀態，他會選擇監測下列何者的出現？\n\n(A) ATP\n\n(B) 乳酸\n\n(C) 二氧化碳\n\n(D) 氧氣",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n3. Which of the following best describes the general structure of the cell membrane?\n\n(A) A layer of protein covering a layer of phospholipid\n\n(B) Proteins embedded in a double layer of phospholipid\n\n(C) Phospholipids embedded in a double layer of protein\n\n(D) Phospholipids covering proteins",
+     "problem_orig": "[單選題]\n\n3. 下列何者是有關細胞膜一般結構的最佳敘述？\n\n(A) 一層蛋白質覆蓋在一層磷脂質上\n\n(B) 蛋白質埋在二層磷脂質中\n\n(C) 磷脂質埋在二層蛋白質中\n\n(D) 磷脂質覆蓋在蛋白質上",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n4. For one glucose molecule, which of the following processes can produce the most ATP?\n\n(A) Glycolysis\n\n(B) Krebs cycle\n\n(C) Lactic acid fermentation\n\n(D) Electron transport and chemiosmotic phosphorylation",
+     "problem_orig": "[單選題]\n\n4. 一個葡萄糖分子，在下列哪一個過程可產生最多的ATP？\n\n(A) 醣解作用\n\n(B) 克氏循環\n\n(C) 乳酸性醱酵作用\n\n(D) 電子傳遞與化學滲透壓磷酸化作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n5. If an intestinal cell of a grasshopper has 24 chromosomes, how many chromosomes does its sperm cell have?\n\n(A) 12\n\n(B) 48\n\n(C) 6\n\n(D) 24",
+     "problem_orig": "[單選題]\n\n5. 如果蚱蜢的腸細胞有24條染色體，那麼其精子細胞有多少條染色體？\n\n(A) 12\n\n(B) 48\n\n(C) 6\n\n(D) 24",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n6. When a biochemist measures the amount of DNA in cells growing in the laboratory, when will the DNA content of a cell be found to double?\n\n(A) During the M phase of the cell cycle\n\n(B) Between prophase and anaphase of cell division\n\n(C) Between the $\\mathrm{G_1}$ phase and the $\\mathrm{G_2}$ phase of the cell cycle\n\n(D) Between anaphase and telophase of cell division",
+     "problem_orig": "[單選題]\n\n6. 生化學家在測量實驗室中生長之細胞的DNA量時，會在甚麼時候發現細胞之DNA量加倍？\n\n(A) 細胞週期的M期時\n\n(B) 細胞分裂的前期和後期之間\n\n(C) 細胞週期的$\\mathrm{G_1}$期到$\\mathrm{G_2}$期之間\n\n(D) 細胞分裂的後期和末期之間",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n7. In some experiments Mendel studied the inheritance patterns of two characters at the same time, for example flower colour and pod colour. What was he trying to show with these experiments?\n\n(A) Whether genes are on chromosomes\n\n(B) How many genes determine one character\n\n(C) Whether the genes for two different characters are inherited together or separately\n\n(D) How many genes a pea plant has",
+     "problem_orig": "[單選題]\n\n7. 孟德爾在一些實驗中，同時研究兩個性狀的遺傳模式，例如花色及豆莢的顏色，他進行這些實驗是爲了證明甚麼？\n\n(A) 是否基因在染色體上\n\n(B) 多少基因決定一個性狀\n\n(C) 兩個不同性狀的基因爲共同遺傳或分開遺傳\n\n(D) 豌豆植物有多少基因",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n8. All the offspring of a white hen and a black rooster are grey. What is the simplest explanation for this pattern of inheritance?\n\n(A) Sex linkage\n\n(B) Independent assortment\n\n(C) Pleiotropy\n\n(D) Incomplete dominance",
+     "problem_orig": "[單選題]\n\n8. 白色母雞和黑色公雞的所有子代皆爲灰色，這個遺傳模式的最簡單解釋爲何？\n\n(A) 性聯\n\n(B) 獨立分配\n\n(C) 多效性\n\n(D) 不完全顯性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n9. Auxin can make a stem bend toward a light source. What is the reason?\n\n(A) It stimulates growth on the dark side of the stem\n\n(B) It inhibits growth on the dark side of the stem\n\n(C) It causes cells on the dark side of the stem to shrink\n\n(D) It causes cells on the illuminated side of the stem to shrink",
+     "problem_orig": "[單選題]\n\n9. 植物生長素（auxin）可以使莖彎向光源，其原因爲何？\n\n(A) 刺激莖黑暗一側的生長\n\n(B) 抑制莖黑暗一側的生長\n\n(C) 造成莖黑暗邊的細胞收縮\n\n(D) 造成莖照光面的細胞收縮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n10. A geneticist finds a particular mutation that has no effect at all on the polypeptide produced by the gene. Which of the following descriptions of this mutation is correct?\n\n(A) Substitution of one nucleotide\n\n(B) Deletion of one nucleotide\n\n(C) Insertion of one nucleotide\n\n(D) A change in a series of bases",
+     "problem_orig": "[單選題]\n\n10. 一位基因學家發現一個特殊的突變，對此基因所產生的多胜肽沒有任何的影響，下列對此突變的敘述，何者正確？\n\n(A) 一個核苷酸的取代\n\n(B) 一個核苷酸的刪除\n\n(C) 一個核苷酸的插入\n\n(D) 一連串鹼基的改變",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n11. Which of the following correctly arranges the structures in order of size, from largest to smallest?\n\n(A) Chromosome – gene – nucleotide – codon\n\n(B) Gene – chromosome – nucleotide – codon\n\n(C) Chromosome – gene – codon – nucleotide\n\n(D) Gene – chromosome – codon – nucleotide",
+     "problem_orig": "[單選題]\n\n11. 下列結構之尺寸由大到小，何者的排列順序是正確的？\n\n(A) 染色體－基因－核苷酸－密碼子\n\n(B) 基因－染色體－核苷酸－密碼子\n\n(C) 染色體－基因－密碼子－核苷酸\n\n(D) 基因－染色體－密碼子－核苷酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n12. Which of the following structures produces sperm and eggs?\n\n(A) The fruiting body of a fungus\n\n(B) The anther of a flower\n\n(C) The sporophyte of a fern\n\n(D) The gametophyte of a bryophyte",
+     "problem_orig": "[單選題]\n\n12. 下列哪一個結構會產生精子和卵？\n\n(A) 真菌的子實體\n\n(B) 花的花藥\n\n(C) 蕨類的孢子體\n\n(D) 苔蘚類的配子體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n13. Which of the following statements about cells is correct?\n\n(A) The cell is the basic unit of organisms, so although cells lie in different tissues, their internal structures are exactly the same\n\n(B) Cells in endocrine organs contain more lysosomes\n\n(C) Cells with more active protein synthesis have a better developed Golgi apparatus\n\n(D) Very active cells need energy, so they contain more mitochondria",
+     "problem_orig": "[單選題]\n\n13. 下列有關細胞的敘述，何者正確？\n\n(A) 細胞是構成生物的基本單位，因此雖然位在不同的組織，但其細胞的內部構造卻完全相同\n\n(B) 內分泌器官中的細胞含有較多的溶體（lysosome）\n\n(C) 蛋白質合成較旺盛的細胞，含有較發達的高基氏體（Golgi apparatus）\n\n(D) 活力旺盛的細胞因需要能量，所以細胞內含較多的粒線體（mitochondria）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n14. In angiosperms each pollen grain produces two sperm. What happens to them afterwards?\n\n(A) One unites with the egg and the other fuses with the polar nuclei\n\n(B) One unites with the egg and the other fuses with an antipodal cell\n\n(C) Both fertilize the same egg\n\n(D) Only one fertilizes the egg",
+     "problem_orig": "[單選題]\n\n14. 被子植物每個花粉產生兩個精子，其後續過程爲：\n\n(A) 一個與卵結合，另一個與極核融合\n\n(B) 一個與卵結合，另一個與反足細胞融合\n\n(C) 兩個都和同一卵受精\n\n(D) 只有一個與卵受精",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n15. \"The nucleus is extremely important to the life of organisms.\" Which of the following observations best supports this statement?\n\n(A) The nucleus contains chromosomes\n\n(B) A cell dies once its nucleus is removed\n\n(C) Animal and plant cells can survive even without a cell membrane\n\n(D) The nucleus disappears during cell division",
+     "problem_orig": "[單選題]\n\n15. 「細胞核對生物的生命極爲重要」，下列哪一項觀察最能支持這一段話？\n\n(A) 細胞核內有染色體\n\n(B) 移除細胞核後細胞即死亡\n\n(C) 動植物細胞就算沒有細胞膜也可存活\n\n(D) 細胞核在細胞分裂時會消失",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n16. Which of the following statements about mature seeds is correct?\n\n(A) Most dicots lack endosperm\n\n(B) Most monocots lack endosperm\n\n(C) Both dicots and monocots have endosperm\n\n(D) Neither dicots nor monocots have endosperm",
+     "problem_orig": "[單選題]\n\n16. 下列關於發育成熟種子的敘述，何者正確？\n\n(A) 雙子葉植物大多無胚乳\n\n(B) 單子葉植物大多無胚乳\n\n(C) 雙子葉、單子葉植物都有胚乳\n\n(D) 雙子葉、單子葉植物都沒有胚乳",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n17. Which of the following statements about the life cycle of ferns is correct?\n\n(A) The gametophyte is better developed\n\n(B) The sporophyte is better developed\n\n(C) The gametophyte and sporophyte are equally developed\n\n(D) Both the gametophyte and the sporophyte are reduced",
+     "problem_orig": "[單選題]\n\n17. 在蕨類的生活史中，下列敘述何者正確？\n\n(A) 配子體較發達\n\n(B) 孢子體較發達\n\n(C) 配子體與孢子體同樣發達\n\n(D) 配子體與孢子體都退化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n18. Glucose is to starch as which of the following?\n\n(A) Steroid is to lipid\n\n(B) Protein is to amino acid\n\n(C) Nucleotide is to nucleic acid\n\n(D) Amino acid is to nucleic acid",
+     "problem_orig": "[單選題]\n\n18. 葡萄糖對於澱粉，相當於下列何者？\n\n(A) 類固醇對脂質\n\n(B) 蛋白質對胺基酸\n\n(C) 核苷酸對核酸\n\n(D) 胺基酸對核酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n19. In cellular respiration, which of the following is the final electron acceptor in the oxidation of glucose?\n\n(A) Oxygen\n\n(B) Carbon dioxide\n\n(C) $\\mathrm{NAD^{+}}$\n\n(D) Cytochrome",
+     "problem_orig": "[單選題]\n\n19. 細胞呼吸過程中，葡萄糖氧化的最後電子接受者是下列何者？\n\n(A) 氧\n\n(B) 二氧化碳\n\n(C) $\\mathrm{NAD^{+}}$\n\n(D) 細胞色素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n20. Which of the following is the structure in the cell most closely involved in releasing energy by respiration?\n\n(A) Chromosome\n\n(B) Ribosome\n\n(C) Centrosome\n\n(D) Mitochondrion",
+     "problem_orig": "[單選題]\n\n20. 下列何者爲細胞內與呼吸釋能最有關的構造？\n\n(A) 染色體\n\n(B) 核醣體\n\n(C) 中心體\n\n(D) 粒線體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n21. Which of the following statements about enzymes is correct?\n\n(A) Enzymes are products of fermentation\n\n(B) An enzyme is an inorganic substance that catalyses chemical reactions\n\n(C) An enzyme is a protein that can promote chemical reactions in organisms\n\n(D) A reaction enzyme is a vitamin that can promote the body's metabolism",
+     "problem_orig": "[單選題]\n\n21. 下列有關酵素的敘述，何者正確？\n\n(A) 酵素是醱酵作用所產生的產物\n\n(B) 酵素是一種無機物，爲化學反應的催化劑\n\n(C) 酵素是一種蛋白質，可促進生物體內之化學反應\n\n(D) 反應酵素是一種維生素，可促進身體的新陳代謝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n22. A common saying goes: \"Dragons beget dragons, phoenixes beget phoenixes, and the son of a mouse can dig holes.\" What chemical substance is related to this property of living things?\n\n(A) Ribonucleic acid\n\n(B) Deoxyribonucleic acid\n\n(C) ATP\n\n(D) Protein",
+     "problem_orig": "[單選題]\n\n22. 俗話說「龍生龍，鳳生鳳，老鼠的兒子會打洞」，與這種生物特性有關的化學物質是什麼？\n\n(A) 核醣核酸\n\n(B) 去氧核醣核酸\n\n(C) ATP\n\n(D) 蛋白質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n23. In winter or during drought, which of the following plant hormones inhibits growth and seed germination?\n\n(A) Ethylene\n\n(B) Gibberellin\n\n(C) Auxin\n\n(D) Abscisic acid",
+     "problem_orig": "[單選題]\n\n23. 當冬天或乾旱時，下列哪一種植物激素會抑制生長及種子發芽？\n\n(A) 乙烯（ethylene）\n\n(B) 吉貝素（gibberellin）\n\n(C) 植物生長素（auxin）\n\n(D) 離層酸（abscisic acid）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n24. Which of the following statements about cell physiology is correct?\n\n(A) The endoplasmic reticulum is called \"the power plant of the cell\"\n\n(B) The Golgi apparatus is where proteins are synthesized\n\n(C) The energy a cell needs comes directly from the hydrolysis of ATP\n\n(D) The energy a cell needs comes mainly from the oxidation of fat",
+     "problem_orig": "[單選題]\n\n24. 下列有關細胞生理的敘述，何者正確？\n\n(A) 內質網有「細胞內的發電廠」之稱\n\n(B) 高基氏體是合成蛋白質所在\n\n(C) 細胞所需的能量是直接來自ATP的水解\n\n(D) 細胞所需的能量主要是來自脂肪的氧化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n25. Which of the following statements about vessel cells and sieve tube cells is correct?\n\n(A) Vessels can transport only nutrients, while sieve tubes can transport water\n\n(B) Transport in vessels is one-way, while conduction in sieve tubes is two-way\n\n(C) Mature vessel and sieve tube cells have no nucleus or cytoplasm and are all dead cells\n\n(D) Vessels are found in the phloem and sieve tubes in the xylem",
+     "problem_orig": "[單選題]\n\n25. 下列有關導管和篩管細胞的敘述，何者正確？\n\n(A) 導管只能輸送養分，而篩管則可輸送水分\n\n(B) 導管的輸送是單向性，而篩管的輸導是雙向性\n\n(C) 成熟的導管和篩管細胞不具有細胞核和細胞質，皆爲死細胞\n\n(D) 導管存在於韌皮部中，篩管存在於木質部",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n26. Which of the following is NOT a correct characteristic of the animal kingdom?\n\n(A) No cell wall\n\n(B) Prokaryotic cells\n\n(C) Heterotrophic\n\n(D) Well-developed tissues and organs",
+     "problem_orig": "[單選題]\n\n26. 下列有關動物界的特徵，何者不正確？\n\n(A) 無細胞壁\n\n(B) 原核細胞\n\n(C) 異營\n\n(D) 發達的組織和器官",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n27. Which of the following statements about vertebrates is correct?\n\n(A) Most of the animal kingdom consists of vertebrates\n\n(B) Their evolution went from land into water\n\n(C) Terrestrial species breathe with book lungs\n\n(D) The neural tube differentiates into the spinal cord, brain, eyes and so on",
+     "problem_orig": "[單選題]\n\n27. 下列有關脊椎動物的敘述，何者正確？\n\n(A) 動物界大多屬於脊椎動物\n\n(B) 演化過程是從陸地到水中\n\n(C) 陸生種類以書肺呼吸（lung book）\n\n(D) 神經管分化爲脊髓、腦、眼等",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n28. Which of the following statements about humans is NOT correct?\n\n(A) They belong to the subphylum Vertebrata\n\n(B) They belong to the class Mammalia\n\n(C) They belong to the subclass Eutheria\n\n(D) They are in the same family as gibbons",
+     "problem_orig": "[單選題]\n\n28. 下列有關人類的敘述，何者不正確？\n\n(A) 屬脊椎動物亞門\n\n(B) 屬哺乳綱\n\n(C) 屬真獸亞綱\n\n(D) 與長臂猿同科",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n29. Which organs can adult amphibians use for respiration?\n\n(A) Gills and tracheal system\n\n(B) Lungs and tracheal system\n\n(C) Skin and gills\n\n(D) Lungs and skin",
+     "problem_orig": "[單選題]\n\n29. 兩棲動物之成體可用下列何種器官呼吸？\n\n(A) 鰓與氣管系統\n\n(B) 肺與氣管系統\n\n(C) 皮膚和鰓\n\n(D) 肺和皮膚",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n30. Which of the following kinds of cell can produce cytokines?\n\n(A) Platelets\n\n(B) Lymphocytes\n\n(C) Red blood cells\n\n(D) Nerve cells",
+     "problem_orig": "[單選題]\n\n30. 下列哪一種細胞可產生細胞素（cytokine）？\n\n(A) 血小板\n\n(B) 淋巴細胞\n\n(C) 紅血球\n\n(D) 神經細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n31. Which of the following is NOT a human digestive gland?\n\n(A) Salivary gland\n\n(B) Large intestine\n\n(C) Pancreas\n\n(D) Liver",
+     "problem_orig": "[單選題]\n\n31. 下列何者不屬於人體的消化腺？\n\n(A) 唾腺\n\n(B) 大腸\n\n(C) 胰臟\n\n(D) 肝臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n32. Which of the following statements about the electron transport chain in animal cells is NOT correct?\n\n(A) It consists of protein complexes on the cell membrane\n\n(B) It contains a series of electron carriers\n\n(C) It can pass high-energy electrons via NADH and $\\mathrm{FADH_2}$ to $\\mathrm{O_2}$\n\n(D) It is also called the respiratory chain",
+     "problem_orig": "[單選題]\n\n32. 下列有關動物細胞中的電子傳遞鏈（electron transport chain）之敘述，何者不正確？\n\n(A) 爲在細胞膜上的蛋白複合體\n\n(B) 包含一系列的電子載體\n\n(C) 能將高能電子經由NADH和$\\mathrm{FADH_2}$傳遞給$\\mathrm{O_2}$\n\n(D) 又稱呼吸鏈（respiratory chain）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n33. Which of the following is the respiratory centre of the human body?\n\n(A) Cerebrum\n\n(B) Cerebellum\n\n(C) Lungs\n\n(D) Medulla oblongata",
+     "problem_orig": "[單選題]\n\n33. 下列何者爲人體的呼吸中樞？\n\n(A) 大腦\n\n(B) 小腦\n\n(C) 肺\n\n(D) 延腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n34. Taking the human body as an example, into which of the following does oxygenated blood from the lungs flow?\n\n(A) Inferior vena cava\n\n(B) Pulmonary artery\n\n(C) Left atrium and left ventricle\n\n(D) Right atrium and right ventricle",
+     "problem_orig": "[單選題]\n\n34. 以人體爲例，來自肺部的充氧血會流入下列哪一個部位？\n\n(A) 下腔靜脈\n\n(B) 肺動脈\n\n(C) 左心房和左心室\n\n(D) 右心房和右心室",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n35. Which of the following is the nitrogenous waste of insects?\n\n(A) Uric acid\n\n(B) Ammonia\n\n(C) Urea\n\n(D) Amino acids",
+     "problem_orig": "[單選題]\n\n35. 下列何者爲昆蟲的含氮排泄物？\n\n(A) 尿酸\n\n(B) 氨\n\n(C) 尿素\n\n(D) 氨基酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n36. After a nerve fibre is stimulated, the permeability of the cell membrane at the excited site changes. Which of the following statements is NOT correct?\n\n(A) The permeability of the membrane to $\\mathrm{Na^{+}}$ increases ($\\mathrm{Na^{+}}$ channels open)\n\n(B) $\\mathrm{Na^{+}}$ entering the cell depolarizes the membrane\n\n(C) After the permeability to $\\mathrm{Na^{+}}$ falls, the permeability to $\\mathrm{Ca^{2+}}$ rises and $\\mathrm{Ca^{2+}}$ channels open, so that $\\mathrm{Ca^{2+}}$ flows out of the cell\n\n(D) The return of the membrane to its original polarized state is repolarization",
+     "problem_orig": "[單選題]\n\n36. 神經纖維接受刺激後會導致興奮部位之細胞膜通透性發生改變，下列敘述何者不正確？\n\n(A) 膜對$\\mathrm{Na^{+}}$的通透性增加（$\\mathrm{Na^{+}}$通道打開）\n\n(B) 進入細胞內的$\\mathrm{Na^{+}}$使膜去極化\n\n(C) 俟$\\mathrm{Na^{+}}$通透性降低後$\\mathrm{Ca^{2+}}$的通透性提高$\\mathrm{Ca^{2+}}$的通道打開，使$\\mathrm{Ca^{2+}}$流出細胞\n\n(D) 膜恢復原來的極化狀態即再極化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n37. Which of the following statements about the cause of myopia is correct?\n\n(A) The front-to-back diameter of the eyeball is elongated and the distance between retina and lens becomes longer\n\n(B) The front-to-back diameter of the eyeball is shortened and the distance between retina and lens becomes shorter\n\n(C) The retina is detached and cannot sense light\n\n(D) The lens cannot focus light",
+     "problem_orig": "[單選題]\n\n37. 下列有關近視的原因之敘述，何者正確？\n\n(A) 眼球前後徑拉長及視網膜與水晶體距離變長\n\n(B) 眼球前後徑縮短及視網膜與水晶體距離變短\n\n(C) 視網膜剝離，無法感光\n\n(D) 水晶體無法聚光",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n38. What is the mode of reproduction that takes place through fertilization?\n\n(A) Sexual reproduction\n\n(B) Asexual reproduction\n\n(C) Parthenogenesis\n\n(D) Vegetative propagation",
+     "problem_orig": "[單選題]\n\n38. 經由受精作用（fertilization）的生殖方式爲何？\n\n(A) 有性生殖\n\n(B) 無性生殖\n\n(C) 孤雌生殖\n\n(D) 營養繁殖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n39. Which of the following statements about the female ovum is NOT correct?\n\n(A) It develops from follicle cells\n\n(B) The primary oocyte becomes an ovum through meiosis\n\n(C) The egg has a diploid set of chromosomes and is discharged from the ovary through the oviduct\n\n(D) After ovulation, follicle cells develop into the corpus luteum under stimulation by female hormones",
+     "problem_orig": "[單選題]\n\n39. 下列有關女性卵子的敘述，何者不正確？\n\n(A) 由濾泡（follicles）細胞發育而成\n\n(B) 初級卵母細胞經減數分裂而成卵子\n\n(C) 卵的染色體爲雙套經由輸卵管排出卵巢\n\n(D) 排卵後卵泡細胞在雌性激素刺激下發育爲黃體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n40. Which of the following statements about the human ovarian cycle is NOT correct?\n\n(A) It is divided into the follicular phase and the luteal phase\n\n(B) Follicle-stimulating hormone (FSH) stimulates follicle development\n\n(C) The follicle secretes progesterone\n\n(D) Luteinizing hormone (LH) promotes development of the corpus luteum",
+     "problem_orig": "[單選題]\n\n40. 下列有關人體卵巢週期的敘述，何者不正確？\n\n(A) 分爲濾泡期和黃體期\n\n(B) 濾泡刺激素（follicle-stimulating hormone, FSH）刺激濾泡發育\n\n(C) 濾泡分泌孕固酮（progesterone）\n\n(D) 黃體化激素（Luteinizing hormone, LH）促進黃體發育",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n41. Which of the following is NOT an organ developed from the ectoderm?\n\n(A) Dermis of the skin\n\n(B) Nervous system\n\n(C) Nails\n\n(D) Sweat glands",
+     "problem_orig": "[單選題]\n\n41. 下列何者不是由外胚層發育形成的器官？\n\n(A) 皮膚之真皮\n\n(B) 神經系統\n\n(C) 指甲\n\n(D) 汗腺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n42. Which of the following has an exoskeleton?\n\n(A) Earthworm\n\n(B) Sea anemone\n\n(C) Lobster\n\n(D) Human",
+     "problem_orig": "[單選題]\n\n42. 下列何者具有外骨骼？\n\n(A) 蚯蚓\n\n(B) 海葵\n\n(C) 龍蝦\n\n(D) 人類",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n43. Which of the following statements about muscle contraction is NOT correct?\n\n(A) Actin and myosin take part in the reaction\n\n(B) Myosin has cross-bridges\n\n(C) ATP provides the energy\n\n(D) During strenuous exercise, excessive contraction of muscles causes $\\mathrm{CO_2}$ to accumulate, putting the muscles into a state of oxygen debt",
+     "problem_orig": "[單選題]\n\n43. 下列有關肌肉收縮的敘述，何者不正確？\n\n(A) 由肌動蛋白（actin）及肌凝蛋白（myosin）參與反應\n\n(B) 肌凝蛋白具有橫橋（cross-bridge）\n\n(C) ATP提供能量\n\n(D) 激烈運動時，肌肉過度收縮會造成$\\mathrm{CO_2}$堆積，使肌肉處於氧債（oxygen debt）的狀態",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n44. Which of the following is the largest phylum in the animal kingdom?\n\n(A) Arthropods\n\n(B) Annelids\n\n(C) Echinoderms\n\n(D) Mammals",
+     "problem_orig": "[單選題]\n\n44. 下列何者是動物界中最大的一門？\n\n(A) 節肢動物\n\n(B) 環節動物\n\n(C) 棘皮動物\n\n(D) 哺乳動物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n45. The brainstem integrates and relays sensory information. Which of the following is NOT part of its structure?\n\n(A) Midbrain\n\n(B) Pons\n\n(C) Diencephalon\n\n(D) Medulla oblongata",
+     "problem_orig": "[單選題]\n\n45. 腦幹具有整合和傳送感官訊息的功能，其構造不包括下列何者？\n\n(A) 中腦\n\n(B) 橋腦\n\n(C) 間腦\n\n(D) 延腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n46. Which neurotransmitter does the brain release when there is a feeling of pleasure?\n\n(A) Acetylcholine\n\n(B) Norepinephrine\n\n(C) Serotonin\n\n(D) Dopamine",
+     "problem_orig": "[單選題]\n\n46. 當有愉悅的感覺時，腦部會釋出何種神經傳導物質？\n\n(A) 乙醯膽鹼（acetylcholine）\n\n(B) 新腎上腺素（norepinephrine）\n\n(C) 血清素（serotonin）\n\n(D) 多巴胺（dopamine）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n47. Which of the following is NOT evidence for biological evolution?\n\n(A) The fossil record of ancient organisms\n\n(B) Comparative anatomy\n\n(C) Mendel's laws of inheritance\n\n(D) Analysis of homologous DNA sequences",
+     "problem_orig": "[單選題]\n\n47. 下列敘述何者不是生物演化的證據？\n\n(A) 古生物化石紀錄\n\n(B) 比較解剖學\n\n(C) 孟德爾（Mendel）遺傳定律\n\n(D) DNA多同源序列分析",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n48. A certain small human population has a higher rate of genetic disease than human populations in general. This is because of:\n\n(A) Mutation\n\n(B) Gene flow\n\n(C) Genetic drift\n\n(D) Natural selection",
+     "problem_orig": "[單選題]\n\n48. 某個小的人類族群會有比一般人類族群遺傳疾病發生比率偏高的情況出現，這是因爲：\n\n(A) 突變（mutation）\n\n(B) 基因流（gene flow）\n\n(C) 遺傳漂變（genetic drift）\n\n(D) 自然選擇（nature selection）",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n49. Which of the following statements is NOT consistent with Darwin's theory of evolution?\n\n(A) Present-day organisms all evolved from organisms of the past\n\n(B) Natural selection is the driving force by which organisms evolve in adapting to their environment\n\n(C) The natural environment can select hereditary traits suited to survival\n\n(D) Characteristics of organisms are passed on by heredity from generation to generation and never change",
+     "problem_orig": "[單選題]\n\n49. 下列敘述，何者不符合達爾文的演化論？\n\n(A) 現在生物都是過去生物演化而來的\n\n(B) 天擇是生物適應環境而演化的動力\n\n(C) 自然環境能篩選出適合生存的遺傳性狀\n\n(D) 生物特徵會因遺傳而代代相傳永遠不變",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 4,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
+     "problem": "[Single choice]\n\n50. Bacteria in the human intestine use the human body to obtain the food they need, and at the same time give vitamins back to the body. Which of the following kinds of relationship is this?\n\n(A) Commensalism\n\n(B) Parasitism\n\n(C) Competition\n\n(D) Mutualism",
+     "problem_orig": "[單選題]\n\n50. 人體腸道內的細菌利用人體來獲得需要的食物，同時回饋給人體維生素，這樣的關係屬於下列哪一種？\n\n(A) 片利共生\n\n(B) 寄生\n\n(C) 競爭\n\n(D) 互利共生",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n1. In maize growing in flooded soil, the adventitious roots that grow near the ground surface are called:\n\n(A) Climbing roots\n\n(B) Prop roots\n\n(C) Aquatic roots\n\n(D) Storage roots",
+     "problem_orig": "[單選題]\n\n1. 玉米在淹水土壤中，離地表面處所生長的不定根稱爲：\n\n(A) 攀緣根\n\n(B) 支持根\n\n(C) 水生根\n\n(D) 貯藏根",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n2. The chromosome number of an ordinary normal pollen mother cell is:\n\n(A) Haploid\n\n(B) Diploid\n\n(C) Triploid\n\n(D) Tetraploid",
+     "problem_orig": "[單選題]\n\n2. 一般正常花粉母細胞的染色體數爲：\n\n(A) 單倍體\n\n(B) 二倍體\n\n(C) 三倍體\n\n(D) 四倍體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n3. The inflorescence of the common anthurium (flamingo flower) is a:\n\n(A) Capitulum (head)\n\n(B) Hypanthodium\n\n(C) Spathe inflorescence (spadix)\n\n(D) Umbel",
+     "problem_orig": "[單選題]\n\n3. 一般火鶴花的花序屬於：\n\n(A) 頭狀花序\n\n(B) 隱頭花序\n\n(C) 佛燄花序 (肉穗花序)\n\n(D) 繖形花序",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n4. From which of the following structures does the perisperm of a seed develop?\n\n(A) Antipodal nuclei\n\n(B) Integument\n\n(C) Ovule\n\n(D) Nucellus",
+     "problem_orig": "[單選題]\n\n4. 種子的外胚乳是由下列那種構造發育而來？\n\n(A) 反足核\n\n(B) 珠被\n\n(C) 胚珠\n\n(D) 珠心",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n5. Which of the following statements about leaf transpiration is incorrect?\n\n(A) When the potassium ion content of the guard cells increases, the stomata open\n\n(B) When the abscisic acid content of the guard cells increases, the stomata open\n\n(C) When the malic acid content of the guard cells increases, the stomata open\n\n(D) When the chloride ion content of the guard cells increases, the stomata open",
+     "problem_orig": "[單選題]\n\n5. 下列有關葉片蒸散作用的敘述，何者錯誤？\n\n(A) 保衛細胞內鉀離子含量增加，氣孔張開\n\n(B) 保衛細胞內離層酸含量增加，氣孔張開\n\n(C) 保衛細胞內蘋果酸含量增加，氣孔張開\n\n(D) 保衛細胞內氯離子含量增加，氣孔張開",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n6. Which of the following statements about organisms is incorrect?\n\n(A) Yeast is a eukaryote belonging to the ascomycetes\n\n(B) Kelp is a eukaryote belonging to the brown algae\n\n(C) Mosses and liverworts are eukaryotes belonging to the plant kingdom\n\n(D) Blue-green algae are eukaryotes capable of photosynthesis",
+     "problem_orig": "[單選題]\n\n6. 下列有關生物的敘述，何者錯誤？\n\n(A) 酵母菌屬於子囊菌類 (ascomycetes) 的真核生物\n\n(B) 海帶屬於褐藻的真核生物\n\n(C) 苔蘚類屬於植物界的真核生物\n\n(D) 藍綠藻 (blue–green algae) 屬於可進行光合作用的真核生物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n7. Which of the following statements about prokaryotes is incorrect?\n\n(A) The genetic material is located in a nucleus surrounded by a nuclear membrane\n\n(B) They have ribosomes\n\n(C) Rhizobia are prokaryotes\n\n(D) Bacteria have a cell wall",
+     "problem_orig": "[單選題]\n\n7. 下列有關原核生物 (prokaryotes) 的敘述，何者錯誤？\n\n(A) 遺傳物質位於核膜所包圍的細胞核內\n\n(B) 具有核糖體 (ribosome)\n\n(C) 根瘤菌屬於原核生物\n\n(D) 細菌具有細胞壁 (cell wall)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n8. The symbiosis between legumes and rhizobia belongs to which of the following types of coexistence?\n\n(A) Mutualism\n\n(B) Parasitism\n\n(C) Amensalism\n\n(D) Commensalism",
+     "problem_orig": "[單選題]\n\n8. 豆科植物與根瘤菌共生現象，屬於下列何種共存方式？\n\n(A) 互依共存 (mutualism)\n\n(B) 侵食共存 (parasitism)\n\n(C) 偏害共存 (amensalism)\n\n(D) 偏依共存 (commensalism)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n9. Which of the following tissues is a secondary meristem?\n\n(A) Protoderm\n\n(B) Epidermis\n\n(C) Ground meristem\n\n(D) Vascular cambium",
+     "problem_orig": "[單選題]\n\n9. 下列組織，何者屬於次生分生組織 (secondary meristem)？\n\n(A) 原皮組織 (protoderm)\n\n(B) 表皮 (epidermis)\n\n(C) 基本分生組織 (ground meristem)\n\n(D) 維管束形成層 (vascular cambium)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n10. Which of the following tissues is a complex tissue?\n\n(A) Parenchyma\n\n(B) Xylem\n\n(C) Collenchyma\n\n(D) Sclerenchyma",
+     "problem_orig": "[單選題]\n\n10. 下列組織，何者屬於複合組織 (complex tissues)？\n\n(A) 薄壁組織 (parenchyma)\n\n(B) 木質部 (xylem)\n\n(C) 厚角組織 (collenchyma)\n\n(D) 厚壁組織 (sclerenchyma)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n11. Which of the following cells is dead at maturity?\n\n(A) Companion cells\n\n(B) Guard cells\n\n(C) Collenchyma cells\n\n(D) Vessel members",
+     "problem_orig": "[單選題]\n\n11. 下列細胞，何者在成熟時爲死細胞？\n\n(A) 伴細胞 (companion cells)\n\n(B) 保衛細胞 (guard cells)\n\n(C) 厚角細胞 (collenchyma cells)\n\n(D) 導管細胞 (vessel member)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n12. Which of the following statements about respiration is incorrect?\n\n(A) $\\mathrm{CO_2}$ is produced during glycolysis\n\n(B) NADH can be produced in the Krebs cycle\n\n(C) In the electron transport chain, $\\mathrm{O_2}$ is the electron acceptor\n\n(D) Pyruvic acid is produced in glycolysis",
+     "problem_orig": "[單選題]\n\n12. 下列有關呼吸作用的敘述，何者錯誤？\n\n(A) 糖解作用 (glycolysis) 中有 $\\mathrm{CO_2}$ 生成\n\n(B) NADH 可在克氏循環 (krebs cycle) 產生\n\n(C) 電子傳遞鏈 (electric transport chain) 中，$\\mathrm{O_2}$ 爲電子接受者\n\n(D) 丙酮酸 (pyruvic acid) 在糖解作用產生",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n13. In C4 plants, with which of the following compounds must $\\mathrm{CO_2}$ react before a four-carbon acid can be formed?\n\n(A) Fructose-1,6-diphosphate\n\n(B) Phosphoglyceric acid\n\n(C) Phosphoenolpyruvate\n\n(D) Ribulose-1,5-diphosphate",
+     "problem_orig": "[單選題]\n\n13. 在 C4 植物中，$\\mathrm{CO_2}$ 必須與下列何種化合物作用後才能生成四碳酸？\n\n(A) 果糖－1,6－二磷酸 (fructose－1,6－diphosphate)\n\n(B) 磷酸甘油酸 (phosphoglyceric acid)\n\n(C) 磷酸烯醇丙酮酸 (phosphoenolpyruvate)\n\n(D) 核酮糖－1,5－二磷酸 (ribulose－1,5－diphosphate)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n14. Which of the following tissues is not present among the primary tissues of the root?\n\n(A) Phelloderm\n\n(B) Stele\n\n(C) Cortex\n\n(D) Pericycle",
+     "problem_orig": "[單選題]\n\n14. 下列組織，何者不存在於根部的原生組織 (primary tissues)？\n\n(A) 栓皮層 (phelloderm)\n\n(B) 中軸 (stele)\n\n(C) 皮層 (cortex)\n\n(D) 周鞘 (pericycle)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n15. In the flowers of which of the following plants are the stamens diadelphous?\n\n(A) Cotton\n\n(B) Lemon\n\n(C) Soybean\n\n(D) Orchid",
+     "problem_orig": "[單選題]\n\n15. 下列何種植物的花器，其雄蕊屬於二體雄蕊？\n\n(A) 棉花\n\n(B) 檸檬\n\n(C) 大豆\n\n(D) 蘭花",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n16. Which of the following are what are called producers in natural ecosystems?\n\n(A) Humans\n\n(B) Green plants\n\n(C) Parasitic plants\n\n(D) Herbivorous animals",
+     "problem_orig": "[單選題]\n\n16. 下列何者爲自然界生態系中所稱的生產者 (producers)？\n\n(A) 人類\n\n(B) 綠色植物\n\n(C) 寄生性植物\n\n(D) 草食性動物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n17. Which of the following organelles does not take part in photorespiration?\n\n(A) Chloroplast\n\n(B) Mitochondria\n\n(C) Golgi apparatus\n\n(D) Peroxisomes",
+     "problem_orig": "[單選題]\n\n17. 下列何種胞器，不參與光呼吸作用 (photorespiration)？\n\n(A) 葉綠體 (chloroplast)\n\n(B) 粒線體 (mitochondria)\n\n(C) 高爾基體 (golgi apparatus)\n\n(D) 過氧化體 (peroxisomes)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n18. Which of the following crops often shows inbreeding depression after selfing, so that double-cross hybridization is often used to increase yield?\n\n(A) Rice\n\n(B) Wheat\n\n(C) Soybean\n\n(D) Maize",
+     "problem_orig": "[單選題]\n\n18. 下列何種作物，在自交後常表現自交弱勢，因此常利用雙雜交法來增進產量？\n\n(A) 水稻\n\n(B) 小麥\n\n(C) 大豆\n\n(D) 玉米",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n19. When plants are propagated by cuttings, which of the following substances is often applied to the cut surface to promote rooting?\n\n(A) NAA\n\n(B) ABA\n\n(C) CCC\n\n(D) Zeatin",
+     "problem_orig": "[單選題]\n\n19. 植物進行扦插繁殖時，在切口處常塗抹下列何種物質以促進生根？\n\n(A) NAA\n\n(B) ABA\n\n(C) CCC\n\n(D) Zeatin",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n20. Which of the following statements about plant communities is incorrect?\n\n(A) A climax community often forms in a stable community\n\n(B) The intermediate, transitional, temporary communities are generally called seral stages\n\n(C) Succession of plant communities is the gradual change of a climax community into a pioneer community\n\n(D) On newly formed bare ground, the pioneer community appears first",
+     "problem_orig": "[單選題]\n\n20. 下列有關植物群落 (plant community) 的敘述，何者錯誤？\n\n(A) 在安定群落 (stable community) 中常有極致群落 (climax community) 形成\n\n(B) 一般稱中間過渡的暫時性群落爲演替期 (seral stages)\n\n(C) 植物群落的演替，爲極致群落漸漸演變成前鋒群落 (pioneer community)\n\n(D) 在新形成的空地上，前鋒群落最早出現",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n21. Which of the following statements about roots is correct?\n\n(A) The Casparian strip is located in the cell walls of the endodermis\n\n(B) The arrangement of xylem in the root is endarch\n\n(C) Lateral roots are formed by repeated division of epidermal parenchyma cells\n\n(D) The pericycle is generally arranged between the epidermal cells and the cortical cells",
+     "problem_orig": "[單選題]\n\n21. 下列有關根的敘述，何者正確？\n\n(A) 卡氏帶 (casparian strip) 位在內皮層細胞壁\n\n(B) 根部木質部的排列方式爲內源型 (endarch)\n\n(C) 支根由表皮薄壁細胞反覆分裂形成\n\n(D) 周鞘一般排列在表皮細胞與皮層細胞之間",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n22. Which of the following crops has a determinate inflorescence?\n\n(A) Rice\n\n(B) Carrot\n\n(C) Dianthus (pink)\n\n(D) Wheat",
+     "problem_orig": "[單選題]\n\n22. 下列何種作物的花序屬於有限花序？\n\n(A) 水稻\n\n(B) 胡蘿蔔\n\n(C) 石竹\n\n(D) 小麥",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n23. In which part of the plant tissues are companion cells located?\n\n(A) Xylem\n\n(B) Cortex\n\n(C) Phelloderm\n\n(D) Phloem",
+     "problem_orig": "[單選題]\n\n23. 伴細胞位於植物組織的何種部位？\n\n(A) 木質部 (xylem)\n\n(B) 皮層 (cortex)\n\n(C) 栓皮層 (phelloderm)\n\n(D) 韌皮部 (phloem)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n24. Which of the following statements applies to pollination in maize?\n\n(A) It is a naturally self-pollinating crop\n\n(B) It is a dioecious crop\n\n(C) It is a monoecious crop with bisexual flowers\n\n(D) It is a monoecious crop with separate male and female flowers",
+     "problem_orig": "[單選題]\n\n24. 下列敘述，何者適用於玉米的授粉作用？\n\n(A) 屬於天然自交作物\n\n(B) 爲雌雄異株作物\n\n(C) 爲雌雄同株同花作物\n\n(D) 爲雌雄同株異花作物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n25. Which of the following statements about roots is correct?\n\n(A) The quiescent center is usually located in the zone of elongation\n\n(B) Root cap cells can guide the direction of root growth\n\n(C) Spinach has a fibrous root system\n\n(D) The seminal roots of maize are very long-lived and can persist until the plant dies",
+     "problem_orig": "[單選題]\n\n25. 下列有關根的敘述，何者正確？\n\n(A) 安定中心 (quiescent center) 通常位在延長區部位\n\n(B) 根帽 (root cap) 細胞可導引根生長方向\n\n(C) 菠菜的根系爲鬚根系\n\n(D) 玉米種生根 (seminal roots) 壽命很長，可維持到植株枯死",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n26. Which of the following statements about plant cell chemistry is incorrect?\n\n(A) Cellulose is a polymer of glucose molecules\n\n(B) Proteins are polymers of amino acid molecules\n\n(C) Translation can synthesize RNA molecules\n\n(D) DNA contains deoxyribose, nitrogenous bases and phosphate",
+     "problem_orig": "[單選題]\n\n26. 下列有關植物細胞化學的敘述，何者錯誤？\n\n(A) 纖維素是由葡萄糖分子聚合而成\n\n(B) 蛋白質是由胺基酸分子聚合而成\n\n(C) 轉譯作用 (translation) 可合成 RNA 分子\n\n(D) DNA 含有去氧核糖、含氮的鹽基與磷酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n27. Which of the following organelles in a plant cell can produce energy?\n\n(A) Golgi apparatus\n\n(B) Endoplasmic reticulum\n\n(C) Vacuole\n\n(D) Chloroplast",
+     "problem_orig": "[單選題]\n\n27. 下列植物細胞中的胞器，何者能產生能量？\n\n(A) 高爾基體 (golgi apparatus)\n\n(B) 內質網 (endoplasmic reticulum)\n\n(C) 液胞 (vacuole)\n\n(D) 葉綠體 (chloroplast)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n28. Which of the following parts of the cell does not contain ribosomes?\n\n(A) Cytoplasm\n\n(B) Vacuole\n\n(C) Mitochondria\n\n(D) Chloroplast",
+     "problem_orig": "[單選題]\n\n28. 下列細胞內的部位，何者不含有核糖體？\n\n(A) 細胞質 (cytoplasm)\n\n(B) 液胞 (vacuole)\n\n(C) 粒線體 (mitochondria)\n\n(D) 葉綠體 (chloroplast)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n29. Which of the following plastids is present in the highest proportion in the storage root of carrot?\n\n(A) Chloroplast\n\n(B) Leucoplast\n\n(C) Proplastid\n\n(D) Chromoplast",
+     "problem_orig": "[單選題]\n\n29. 下列質粒體 (plastids)，何者在胡蘿蔔的貯藏根中比例最高？\n\n(A) 葉綠體 (chloroplast)\n\n(B) 白色體 (leucoplast)\n\n(C) 原質粒體 (proplastid)\n\n(D) 雜色體 (chromoplast)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n30. Which of the following chemical substances is not stored in the vacuole?\n\n(A) Chlorophyll\n\n(B) Druses (star-shaped clusters) of calcium oxalate crystals\n\n(C) Anthocyanin\n\n(D) Sucrose",
+     "problem_orig": "[單選題]\n\n30. 下列化學物質，何者不是貯存在液胞中？\n\n(A) 葉綠素\n\n(B) 草酸鈣星簇狀結晶\n\n(C) 花青素\n\n(D) 蔗糖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n31. Which of the following statements about the cell cycle is incorrect?\n\n(A) Mitosis means division of the cell nucleus\n\n(B) Cytokinesis means division of the cytoplasm\n\n(C) Interphase includes $\\mathrm{G_1}$ (first growth phase), $\\mathrm{G_2}$ (second growth phase) and S (nucleic acid replication phase)\n\n(D) The phases proceed in the order $\\mathrm{G_1}$－$\\mathrm{G_2}$－S－M (mitotic phase)",
+     "problem_orig": "[單選題]\n\n31. 下列有關細胞週期 (cell cycle) 的敘述，何者錯誤？\n\n(A) 有絲分裂 (mitosis) 意指細胞核的分裂\n\n(B) 質分裂 (cytokinesis) 意指細胞質的分裂\n\n(C) 中間期 (interphase) 包括了 $\\mathrm{G_1}$ (第一增長期)、$\\mathrm{G_2}$ (第二增長期) 與 S (核酸複製期)\n\n(D) 各期進行的順序爲 $\\mathrm{G_1}$－$\\mathrm{G_2}$－S－M (分裂期)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n32. Which of the following statements about the stems of monocotyledons is incorrect?\n\n(A) The vascular bundles are scattered among parenchyma cells\n\n(B) The parenchyma cells on the inner side of the vascular bundles are called the pith\n\n(C) They have a primary thickening meristem\n\n(D) There is no cambium within the vascular bundles",
+     "problem_orig": "[單選題]\n\n32. 下列有關單子葉植物莖的敘述，何者錯誤？\n\n(A) 維管束散生在薄壁細胞間\n\n(B) 維管束內側的薄壁細胞稱爲髓\n\n(C) 具有原生加粗分生組織 (primary thickening meristem)\n\n(D) 維管束內不具有形成層",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n33. The bark of a perennial dicotyledon includes which of the following tissues?\n\n(A) Epidermis - cork cells\n\n(B) Cork - cork cambium - phelloderm\n\n(C) Cork - cork cambium - phelloderm - phloem\n\n(D) Cork - cork cambium - phelloderm - phloem - vascular cambium",
+     "problem_orig": "[單選題]\n\n33. 多年生雙子葉植物的樹皮 (bark)，包括下列何者的組織？\n\n(A) 表皮－木栓層 (cork cells)\n\n(B) 木栓層－木栓形成層 (cork cambium)－栓皮層\n\n(C) 木栓層－木栓形成層－栓皮層－韌皮部\n\n(D) 木栓層－木栓形成層－栓皮層－韌皮部－維管束形成層",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n34. Which of the following statements about modified stems is incorrect?\n\n(A) Potato has rhizomes and tubers\n\n(B) Strawberry has stolons\n\n(C) Taro has bulbs\n\n(D) Ginger has rhizomes",
+     "problem_orig": "[單選題]\n\n34. 下列有關變態莖 (stem modification) 的敘述，何者錯誤？\n\n(A) 馬鈴薯具有根莖 (rhizome) 與塊莖 (tuber)\n\n(B) 草莓具有走莖 (stolons)\n\n(C) 芋具有鱗莖 (bulb)\n\n(D) 薑具有根莖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n35. Which of the following statements about xylem is incorrect?\n\n(A) Vessel and tracheid cells are formed by division and differentiation of fusiform initials\n\n(B) The xylem of angiosperms contains only tracheids and ray cells\n\n(C) The cells of spring wood have larger diameters\n\n(D) Heartwood is darker in color than sapwood",
+     "problem_orig": "[單選題]\n\n35. 下列有關木質部的敘述，何者錯誤？\n\n(A) 導管與假導管細胞是由紡綞始源細胞 (fusiform initials) 分裂分化而成\n\n(B) 被子植物木質部僅含有假導管與射線細胞\n\n(C) 春材 (spring wood) 的細胞直徑較大\n\n(D) 心材 (heart wood) 的顏色較邊材 (sap wood) 深",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n36. Which of the following statements about leaf structure is correct?\n\n(A) In leaf veins, the xylem is usually close to the upper epidermis\n\n(B) The outer surface of epidermal cells is often covered with lignin\n\n(C) The leaves of grasses generally have a blade and a petiole\n\n(D) A leaf with a blade, ligule and auricles is called a complete leaf",
+     "problem_orig": "[單選題]\n\n36. 下列有關葉片構造的敘述，何者正確？\n\n(A) 葉脈中，通常木質部靠近上表皮\n\n(B) 表皮細胞外常被覆有木質素\n\n(C) 禾本科植物葉片一般具有葉身與葉柄\n\n(D) 葉片具有葉身、葉舌與葉耳，稱爲完全葉",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n37. Which of the following statements about leaf morphology is correct?\n\n(A) Shade leaves are generally smaller and thicker than sun leaves\n\n(B) On the same plant, the water leaves are thicker than the aerial leaves\n\n(C) The leaves of xerophytes usually have sunken stomata\n\n(D) The leaves of cacti are fleshy and succulent",
+     "problem_orig": "[單選題]\n\n37. 下列有關葉片形態的敘述，何者正確？\n\n(A) 陰生葉 (shade leaves) 一般較陽生葉 (sun leaves) 小而且厚\n\n(B) 同一植株的水生葉 (water leaves) 較其氣生葉 (air leaves) 厚\n\n(C) 乾生植物 (xerophytes) 葉片通常具下沈氣孔 (sunken stomata)\n\n(D) 仙人掌的葉片肉質多汁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n38. Which of the following statements about stomata is correct?\n\n(A) The guard cells in the leaves of grasses are crescent-shaped\n\n(B) Guard cells usually do not have chloroplasts\n\n(C) The epidermis of young stems, petals, stamens and pistils usually has stomata\n\n(D) The surface of the liverwort Marchantia has stomata formed by guard cells",
+     "problem_orig": "[單選題]\n\n38. 下列有關氣孔的敘述，何者正確？\n\n(A) 禾本科植物葉片的保衛細胞呈新月形\n\n(B) 保衛細胞內通常不具有葉綠體\n\n(C) 幼莖、花瓣、雄蕊與雌蕊的表皮通常具有氣孔\n\n(D) 地錢植物體表面具有保衛細胞構成的氣孔",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n39. Which of the following statements about seed structure is incorrect?\n\n(A) The structure of a seed includes at least the seed coat and the embryo\n\n(B) The embryo includes the endosperm, hypocotyl, radicle and cotyledons\n\n(C) After one sperm fertilizes the egg, a zygote is formed, which later develops into the embryo\n\n(D) After one sperm fertilizes the polar nuclei, the primary endosperm nucleus is formed, which later develops into the endosperm",
+     "problem_orig": "[單選題]\n\n39. 下列有關種子構造的敘述，何者錯誤？\n\n(A) 種子的構造至少包括種皮與胚\n\n(B) 胚包括了胚乳、下胚軸 (hypocotyl)、胚根 (radicle) 與子葉 (cotyledon)\n\n(C) 一個精子與卵子受精後形成結合子，後來發育成胚\n\n(D) 一個精子與極核受精後形成初生胚乳核，後來發育成胚乳",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n40. Which of the following statements about the structure and composition of seeds and fruits is incorrect?\n\n(A) Castor bean seeds are rich in oil and protein and are suitable for use as food\n\n(B) The aleurone layer is located in the outer layer of the endosperm and is rich in protein\n\n(C) In a caryopsis, the pericarp and the seed coat are usually tightly joined\n\n(D) The pericarp of a legume usually splits open after the fruit matures",
+     "problem_orig": "[單選題]\n\n40. 下列有關種子與果實之構造和成分的敘述，何者錯誤？\n\n(A) 蓖麻種子富含油脂與蛋白質，適合作爲糧食用\n\n(B) 糊粉層位於胚乳的外層，含有豐富蛋白質\n\n(C) 穎果的果皮與種皮常緊密相連\n\n(D) 莢果的果實成熟後果皮通常會開裂",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n41. Which of the following statements about fruit types is incorrect?\n\n(A) The fruit of sunflower is an achene\n\n(B) The whole pineapple fruit is a multiple fruit\n\n(C) The whole strawberry fruit is an aggregate fruit\n\n(D) The fruit of peach is a nut",
+     "problem_orig": "[單選題]\n\n41. 下列有關果實種類的敘述，何者錯誤？\n\n(A) 向日葵的果實爲瘦果 (achene)\n\n(B) 鳳梨的整個果實爲複果 (multiple fruit)\n\n(C) 草莓的整顆果實爲集生果 (aggregate fruit)\n\n(D) 桃的果實爲堅果 (nut)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n42. Which of the following fruits and seeds has structural features suited to dispersal by water?\n\n(A) Dandelion fruit\n\n(B) Coconut fruit\n\n(C) Cotton tree (Bombax) seed\n\n(D) Garden balsam seed",
+     "problem_orig": "[單選題]\n\n42. 下列果實與種子，何者所具有的構造特性，適合水力來傳播？\n\n(A) 蒲公英果實\n\n(B) 椰子果實\n\n(C) 木棉種子\n\n(D) 鳳仙花種子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n43. The order of the ranks of the plant classification system, from largest to smallest, is:\n\n(A) Phylum - kingdom - order - class - family - genus - species\n\n(B) Kingdom - phylum - order - class - family - genus - species\n\n(C) Kingdom - phylum - class - order - genus - family - species\n\n(D) Kingdom - phylum - class - order - family - genus - species",
+     "problem_orig": "[單選題]\n\n43. 下列有關植物分類系統的各階層，由大至小的順序爲：\n\n(A) 門－界－目－綱－科－屬－種\n\n(B) 界－門－目－綱－科－屬－種\n\n(C) 界－門－綱－目－屬－科－種\n\n(D) 界－門－綱－目－科－屬－種",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n44. Which of the following statements about the cells of blue-green algae is correct?\n\n(A) They have a nucleus\n\n(B) They have chloroplasts\n\n(C) They have mitochondria\n\n(D) They have a cell wall",
+     "problem_orig": "[單選題]\n\n44. 下列有關藍綠藻細胞的敘述，何者正確？\n\n(A) 具有細胞核\n\n(B) 具有葉綠體\n\n(C) 具有粒線體\n\n(D) 具有細胞壁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n45. Which of the following statements about algae is incorrect?\n\n(A) The pyrenoids in the chloroplast of Spirogyra are made of starch\n\n(B) Euglenoids usually lack a cell wall\n\n(C) Diatoms have no flagella\n\n(D) Dinoflagellates have two flagella",
+     "problem_orig": "[單選題]\n\n45. 下列有關藻類的敘述，何者錯誤？\n\n(A) 水綿葉綠體中的澱粉核 (pyrenoids)，是由澱粉構成\n\n(B) 裸藻通常不具有細胞壁\n\n(C) 矽藻不具有鞭毛\n\n(D) 渦鞭藻具有二條鞭毛",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n46. Which of the following statements about slime molds is incorrect?\n\n(A) During their vegetative life, slime molds usually have no cell wall\n\n(B) They are fungi that contain chlorophyll\n\n(C) The plasmodium in the life cycle can move like an amoeba\n\n(D) In the reproductive phase, stalked sporangia arise from the plasmodium",
+     "problem_orig": "[單選題]\n\n46. 下列有關黏菌的敘述，何者錯誤？\n\n(A) 黏菌在生活期間，通常無細胞壁\n\n(B) 爲具有葉綠素的菌類\n\n(C) 生活史中之原菌體 (plasmodium) 可行變形蟲似的運動\n\n(D) 生殖期，於原菌體上生出有柄孢子囊",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n47. Which of the following statements about fungi is correct?\n\n(A) Lingzhi (Ganoderma) is a basidiomycete\n\n(B) All fungi of the order Agaricales, to which the button mushroom belongs, can be eaten as vegetables\n\n(C) The smut fungus of water bamboo (Zizania) destroys the plant by filling its seeds with black spores\n\n(D) Making soy sauce relies only on fermentation by yeasts",
+     "problem_orig": "[單選題]\n\n47. 下列有關真菌的敘述，何者正確？\n\n(A) 靈芝屬於擔子菌類\n\n(B) 與洋菇同屬的菇菌目 (agaricales) 真菌，都可作爲蔬菜類食物\n\n(C) 茭白黑穗病菌使茭白種子長滿黑色孢子而受破壞\n\n(D) 製造醬油過程僅須靠酵母菌進行醱酵作用",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n48. Which of the following statements about gymnosperms and angiosperms is correct?\n\n$$\\begin{array}{|l|l|l|}\\hline  & \\text{Gymnosperms} & \\text{Angiosperms} \\\\ \\hline \\text{(A)} & \\text{Ovules borne within an ovary} & \\text{Ovules exposed} \\\\ \\hline \\text{(B)} & \\text{Single fertilization} & \\text{Double fertilization} \\\\ \\hline \\text{(C)} & \\text{Embryo with two cotyledons or one} & \\text{Many cotyledons} \\\\ \\hline \\text{(D)} & \\text{Vessels present in the xylem} & \\text{Only tracheids present} \\\\ \\hline \\end{array}$$",
+     "problem_orig": "[單選題]\n\n48. 下列有關裸子植物與被子植物的敘述，何者正確？\n\n$$\\begin{array}{|l|l|l|}\\hline  & \\text{裸子植物} & \\text{被子植物} \\\\ \\hline \\text{(A)} & \\text{胚珠生於子房中} & \\text{胚珠裸露} \\\\ \\hline \\text{(B)} & \\text{單重受精} & \\text{雙重受精} \\\\ \\hline \\text{(C)} & \\text{胚具有二枚或一枚子葉} & \\text{子葉多枚} \\\\ \\hline \\text{(D)} & \\text{木質部中具有導管} & \\text{只具有假導管} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n49. Which of the following statements about the distribution of plants on Earth is incorrect?\n\n(A) Bryophytes are currently one of the more flourishing plant groups on Earth\n\n(B) True ferns are currently one of the more flourishing plant groups on Earth\n\n(C) Angiosperms are currently one of the more flourishing plant groups on Earth\n\n(D) The earliest plants cultivated by humans were probably cereals",
+     "problem_orig": "[單選題]\n\n49. 下列有關地球上植物分佈的敘述，何者錯誤？\n\n(A) 苔蘚植物是目前地球上較爲繁盛的植物之一\n\n(B) 真蕨類植物是目前地球上較爲繁盛的植物之一\n\n(C) 被子植物是目前地球上較爲繁盛的植物之一\n\n(D) 人類最早栽培的植物可能是穀類",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 5,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Plants (植物類), Professional Subject II: Botany (植物學)",
+     "problem": "[Single choice]\n\n50. Which of the following statements about evolution is incorrect?\n\n(A) An increase in number or size of plant organs can be called progression\n\n(B) A regression or reduction of plant organs can be called degeneration\n\n(C) Biological evolution refers to progression and does not include degeneration\n\n(D) Knowledge about plant evolution can be obtained from the study of fossils",
+     "problem_orig": "[單選題]\n\n50. 下列有關演化 (evolution) 的敘述，何者錯誤？\n\n(A) 植物器官的增加或增大，可稱爲進化 (progression)\n\n(B) 植物器官的退步或減小，可稱爲退化 (degeneration)\n\n(C) 生物演化指進化部分，而不包括退化部分\n\n(D) 有關植物演化的知識，可由化石的研究而獲得",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n1. \"On the premise that the hypothesis holds, predict the possible results.\" Which of the following methods of scientific research does this statement refer to?\n\n(A) Posing the question\n\n(B) Deduction\n\n(C) Induction\n\n(D) Experimentation",
+     "problem_orig": "[單選題]\n\n1. 「在假說成立的前提下，預測可能的結果。」以上敘述指的是下列那一種科學研究法？\n\n(A) 問題法\n\n(B) 推論法\n\n(C) 歸納法\n\n(D) 試驗法",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n2. Many organisms live together in a given area. The assemblage of these organisms of different species is called:\n\n(A) An individual\n\n(B) A population\n\n(C) A community\n\n(D) An ecosystem",
+     "problem_orig": "[單選題]\n\n2. 在一定區域內許多生物聚集在一起生活，這些不同種生物的集合，稱爲：\n\n(A) 個體 (individual)\n\n(B) 族群 (population)\n\n(C) 群聚 (community)\n\n(D) 生態系 (ecosystem)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n3. In which of the following forms do animals mainly store lipids?\n\n(A) Phospholipids\n\n(B) Waxes\n\n(C) Monoglycerides\n\n(D) Triglycerides",
+     "problem_orig": "[單選題]\n\n3. 動物體內主要以下列何種形式儲存脂質？\n\n(A) 磷脂\n\n(B) 蠟\n\n(C) 單酸甘油脂\n\n(D) 三酸甘油脂",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n4. Which of the following is the organelle responsible for digestion and breakdown within the cell?\n\n(A) Mitochondrion\n\n(B) Endoplasmic reticulum\n\n(C) Golgi apparatus\n\n(D) Lysosome",
+     "problem_orig": "[單選題]\n\n4. 下列何者是細胞內負責消化分解作用之胞器？\n\n(A) 粒線體\n\n(B) 內質網\n\n(C) 高基氏體\n\n(D) 溶小體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n5. Which of the following is the organelle responsible for forming ATP within the cell?\n\n(A) Mitochondrion\n\n(B) Ribosome\n\n(C) Golgi apparatus\n\n(D) Lysosome",
+     "problem_orig": "[單選題]\n\n5. 下列何者是細胞內負責形成 ATP 之胞器？\n\n(A) 粒線體\n\n(B) 核糖體\n\n(C) 高基氏體\n\n(D) 溶小體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n6. Which of the following white blood cells is responsible for immunity?\n\n(A) Lymphocytes\n\n(B) Monocytes\n\n(C) Eosinophils\n\n(D) Basophils",
+     "problem_orig": "[單選題]\n\n6. 下列那一種白血球負責免疫作用？\n\n(A) 淋巴球\n\n(B) 單核細胞\n\n(C) 嗜酸細胞\n\n(D) 嗜鹼細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n7. Which of the following is not a type of simple epithelial tissue in animals?\n\n(A) Squamous epithelium\n\n(B) Triangular epithelium\n\n(C) Cuboidal epithelium\n\n(D) Columnar epithelium",
+     "problem_orig": "[單選題]\n\n7. 下列何者不是動物單層上皮組織之類型？\n\n(A) 鱗狀上皮\n\n(B) 三角狀上皮\n\n(C) 立方上皮\n\n(D) 柱狀上皮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n8. Which of the following is not a protozoan?\n\n(A) Paramecium\n\n(B) Euglena\n\n(C) Nematode\n\n(D) Amoeba",
+     "problem_orig": "[單選題]\n\n8. 下列何者不是原生動物 (Protozoa)？\n\n(A) 草履蟲\n\n(B) 眼蟲\n\n(C) 線蟲\n\n(D) 變形蟲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n9. The mouth of protostomes develops from the blastopore, which distinguishes them from deuterostomes, whose blastopore develops into the anus. Which of the following are protostomes?\n\n(A) Arthropods\n\n(B) Echinoderms\n\n(C) Hemichordates\n\n(D) Chordates",
+     "problem_orig": "[單選題]\n\n9. 原口動物的口是由原口演變而來，可與後口動物的原口演變成肛門作區別。請問下列何者屬於原口動物？\n\n(A) 節肢動物\n\n(B) 棘皮動物\n\n(C) 半索動物\n\n(D) 脊索動物",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n10. The nitrogenous compound excreted by humans is urea. In which of the following organs is urea mainly produced?\n\n(A) Kidney\n\n(B) Brain\n\n(C) Small intestine\n\n(D) Liver",
+     "problem_orig": "[單選題]\n\n10. 人類排出之氮化合物爲尿素，尿素主要是在下列何種器官產生？\n\n(A) 腎\n\n(B) 腦\n\n(C) 小腸\n\n(D) 肝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n11. To which class of the phylum Mollusca do oysters belong?\n\n(A) Scaphopoda\n\n(B) Gastropoda\n\n(C) Bivalvia\n\n(D) Cephalopoda",
+     "problem_orig": "[單選題]\n\n11. 牡蠣屬於軟體動物門的那一綱？\n\n(A) 掘足綱 (Scaphopoda)\n\n(B) 腹足綱 (Gastropoda)\n\n(C) 雙殼綱 (Bivalvia)\n\n(D) 頭足綱 (Cephalopoda)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n12. Which of the following has an incomplete digestive system, that is, \"the digestive tract has only one opening, and indigestible material must be expelled through the mouth\"?\n\n(A) Planarian\n\n(B) Formosan landlocked salmon\n\n(C) Snail\n\n(D) Earthworm",
+     "problem_orig": "[單選題]\n\n12. 下列何者之消化系統屬於不完全消化系統，即「消化道只有一個開口，不能消化的物質要從口排出」？\n\n(A) 渦蟲\n\n(B) 櫻花鉤吻鮭\n\n(C) 蝸牛\n\n(D) 蚯蚓",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n13. Which of the following organs is responsible for producing and secreting bile?\n\n(A) Stomach\n\n(B) Spleen\n\n(C) Gallbladder\n\n(D) Liver",
+     "problem_orig": "[單選題]\n\n13. 下列何者是負責製造及分泌膽汁的臟器？\n\n(A) 胃\n\n(B) 脾\n\n(C) 膽\n\n(D) 肝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n14. In the cardiovascular system, which of the following is the site where substances are exchanged between the blood and the tissue fluid?\n\n(A) Veins\n\n(B) Arteries\n\n(C) Capillary beds\n\n(D) Heart",
+     "problem_orig": "[單選題]\n\n14. 下列何者是心臟血管系統中，血液與組織液交換物質之部位？\n\n(A) 靜脈\n\n(B) 動脈\n\n(C) 微血管床\n\n(D) 心臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n15. In high-altitude mountain areas, hyperventilation, headache, nausea and drowsiness occur, and in severe cases loss of consciousness or death. Which of the following factors mainly causes these phenomena?\n\n(A) Lack of oxygen\n\n(B) Smoking\n\n(C) Hepatitis\n\n(D) Avian influenza",
+     "problem_orig": "[單選題]\n\n15. 在高海拔山區發生過度換氣、頭痛、噁心、嗜睡，嚴重時導致意識喪失或死亡，上述現象主要是下列那一種因素造成的？\n\n(A) 缺氧\n\n(B) 吸煙\n\n(C) 肝炎\n\n(D) 禽流感",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n16. Which of the following statements about the functions of the nasal cavity is incorrect?\n\n(A) It filters out dust and foreign substances\n\n(B) It prevents food from entering the trachea by mistake\n\n(C) It raises the temperature of inhaled cold air\n\n(D) It moistens the air before it enters the lungs",
+     "problem_orig": "[單選題]\n\n16. 下列有關鼻腔功能的敘述，何者不正確？\n\n(A) 過濾灰塵及外來物質\n\n(B) 避免食物誤入氣管\n\n(C) 使吸入之冷空氣溫度上升\n\n(D) 使空氣進入肺之前得到濕潤",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n17. Human bones are divided into the following four major types. To which type does the femur belong?\n\n(A) Long bones\n\n(B) Short bones\n\n(C) Flat bones\n\n(D) Irregular bones",
+     "problem_orig": "[單選題]\n\n17. 人類骨骼的型式分成下列四大類，股骨屬於其中的那一類？\n\n(A) 長骨\n\n(B) 短骨\n\n(C) 扁平骨\n\n(D) 不規則骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n18. Among the structures of the brain, which part is the reflex centre controlling activities such as breathing and cardiovascular function?\n\n(A) Cerebral cortex\n\n(B) Pituitary gland\n\n(C) Hypothalamus\n\n(D) Medulla oblongata",
+     "problem_orig": "[單選題]\n\n18. 腦部的構造中，那一個部位是控制呼吸、心血管功能等活動的反射中樞？\n\n(A) 大腦皮質\n\n(B) 腦垂體\n\n(C) 下視丘\n\n(D) 延腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n19. Which of the following animals has a notochord at some stage of its development?\n\n(A) Earthworm\n\n(B) Shrimp\n\n(C) Orangutan\n\n(D) Planarian",
+     "problem_orig": "[單選題]\n\n19. 下列何項動物在發育過程中曾經具有脊索？\n\n(A) 蚯蚓\n\n(B) 蝦\n\n(C) 紅毛猩猩\n\n(D) 渦蟲",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n20. Taste buds are receptors in a sense organ. To which of the following types of receptor do they belong?\n\n(A) Thermoreceptors\n\n(B) Photoreceptors\n\n(C) Mechanoreceptors\n\n(D) Chemoreceptors",
+     "problem_orig": "[單選題]\n\n20. 味蕾是感覺器官中的受器，屬於下列那一種受器？\n\n(A) 感熱體受器\n\n(B) 感光體受器\n\n(C) 機械性受器\n\n(D) 化學受器",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n21. In the structure of the mammalian eye, which part has the function of adjusting focus?\n\n(A) Cornea\n\n(B) Lens\n\n(C) Retina\n\n(D) Fovea",
+     "problem_orig": "[單選題]\n\n21. 哺乳動物眼睛構造中，那一個部位具有調節聚焦之功能？\n\n(A) 角膜\n\n(B) 水晶體\n\n(C) 視網膜\n\n(D) 中央窩",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n22. Regarding the sex chromosomes of the following animals, which one has no Y chromosome, with the female having one more chromosome than the male (that is, the female is XX and the male is XO)?\n\n(A) Grasshopper\n\n(B) Chicken\n\n(C) Cattle\n\n(D) Fruit fly",
+     "problem_orig": "[單選題]\n\n22. 下列動物的性染色體中，何者不具有 Y 染色體，且雌的比雄的多一條染色體 (即雌性爲 XX，雄性爲 XO)？\n\n(A) 蝗蟲\n\n(B) 雞\n\n(C) 牛\n\n(D) 果蠅",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n23. Which of the following is a nucleotide found specifically in DNA but not in RNA?\n\n(A) Adenine\n\n(B) Guanine\n\n(C) Thymine\n\n(D) Cytosine",
+     "problem_orig": "[單選題]\n\n23. 下列何者是 DNA 特有，而 RNA 沒有的核苷酸？\n\n(A) 腺嘌呤\n\n(B) 鳥糞嘌呤\n\n(C) 胸腺嘧啶\n\n(D) 胞嘧啶",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n24. Besides the chromosome, many bacteria have small circular DNA that can replicate by itself independently of the bacterial chromosome. This small circular DNA is called:\n\n(A) Mitochondrion\n\n(B) Plasmid\n\n(C) Bacteriophage\n\n(D) Ribosome",
+     "problem_orig": "[單選題]\n\n24. 在許多細菌中，除染色體外尚有小環形 DNA，能獨立於細菌染色體而自行複製，此小環形 DNA 稱爲：\n\n(A) 粒線體\n\n(B) 質體\n\n(C) 噬菌體\n\n(D) 核糖體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n25. When the parasympathetic nervous system of a mammal is excited, which of the following physiological changes can it cause?\n\n(A) Faster heartbeat\n\n(B) Increased peristalsis of the gastrointestinal tract\n\n(C) Dilation of the pupils\n\n(D) Faster breathing",
+     "problem_orig": "[單選題]\n\n25. 哺乳動物的副交感神經系統興奮時，可引起下列何項之生理變化？\n\n(A) 心跳加速\n\n(B) 胃腸道蠕動增強\n\n(C) 瞳孔擴大\n\n(D) 呼吸加快",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n26. The direction of flow of the energy that the sun supplies to the biosphere is:\n\n(A) One-way\n\n(B) Two-way\n\n(C) Reverse\n\n(D) Variable and multidirectional",
+     "problem_orig": "[單選題]\n\n26. 太陽能量提供給生物圈能量的流動方向是：\n\n(A) 單方向\n\n(B) 雙方向\n\n(C) 逆方向\n\n(D) 不定的多方向",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n27. Which of the following is a monosaccharide?\n\n(A) Glycogen\n\n(B) Ribose\n\n(C) Lactose\n\n(D) Chitin",
+     "problem_orig": "[單選題]\n\n27. 下列何項屬於單醣類？\n\n(A) 肝糖\n\n(B) 核糖\n\n(C) 乳糖\n\n(D) 幾丁質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n28. Where does glycolysis in a cell mainly take place?\n\n(A) Nucleus\n\n(B) Chromosomes\n\n(C) Plasma membrane\n\n(D) Cytoplasm",
+     "problem_orig": "[單選題]\n\n28. 細胞之醣解作用主要在下列何處進行？\n\n(A) 細胞核\n\n(B) 染色體\n\n(C) 細胞質膜\n\n(D) 細胞質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n29. Where is aerobic respiration in eukaryotic cells mainly located?\n\n(A) Nucleus\n\n(B) Mitochondria\n\n(C) Plasma membrane\n\n(D) Golgi apparatus",
+     "problem_orig": "[單選題]\n\n29. 真核細胞之有氧呼吸作用主要位於下列何處？\n\n(A) 細胞核\n\n(B) 粒線體\n\n(C) 細胞質膜\n\n(D) 高基氏體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n30. By what means do glucose and most amino acids mainly pass through the cells of the intestinal wall to be absorbed?\n\n(A) Active transport\n\n(B) Osmosis\n\n(C) Lymphatic vessels\n\n(D) Small lipid droplets",
+     "problem_orig": "[單選題]\n\n30. 葡萄糖和大多數的胺基酸主要由何種方式通過腸壁細胞而被吸收？\n\n(A) 主動運輸\n\n(B) 滲透作用\n\n(C) 淋巴管\n\n(D) 小油脂",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n31. The role of bile salts is to promote the digestion and absorption of which of the following?\n\n(A) Carbohydrates\n\n(B) Fats\n\n(C) Proteins\n\n(D) Amino acids",
+     "problem_orig": "[單選題]\n\n31. 膽鹽所扮演的角色爲促進下列何者的消化及吸收？\n\n(A) 碳水化合物\n\n(B) 脂肪\n\n(C) 蛋白質\n\n(D) 胺基酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n32. Where are the nutrients digested by humans mainly absorbed?\n\n(A) Mouth\n\n(B) Stomach\n\n(C) Small intestine\n\n(D) Pancreas",
+     "problem_orig": "[單選題]\n\n32. 人類消化的營養物質主要在下列何處被吸收？\n\n(A) 口\n\n(B) 胃\n\n(C) 小腸\n\n(D) 胰臟",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n33. When a living cell is immersed in a hypotonic solution, how does water move?\n\n(A) It does not move\n\n(B) It enters the cell by active transport\n\n(C) It enters the cell by osmosis\n\n(D) It moves out of the cell by osmosis",
+     "problem_orig": "[單選題]\n\n33. 將活細胞浸泡在低張溶液 (hypotonic solution) 中，水分如何移動？\n\n(A) 沒有移動\n\n(B) 以主動運輸方式進入細胞內\n\n(C) 以滲透方式進入細胞內\n\n(D) 以滲透方式移出細胞外",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n34. A chemical molecule that can be recognized by lymphocytes as foreign and that triggers an immune response is called:\n\n(A) An interleukin\n\n(B) An antibody\n\n(C) An immunoglobulin\n\n(D) An antigen",
+     "problem_orig": "[單選題]\n\n34. 能夠被淋巴球辨識爲外來的化學分子並激發免疫反應者，稱爲：\n\n(A) 介白素\n\n(B) 抗體\n\n(C) 免疫球蛋白\n\n(D) 抗原",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n35. In which of the following forms does most carbon dioxide exist in mammalian blood?\n\n(A) $\\mathrm{CO_2}$\n\n(B) CO\n\n(C) $\\mathrm{C_6H_{12}O_6}$\n\n(D) $\\mathrm{HCO_3^-}$",
+     "problem_orig": "[單選題]\n\n35. 多數的二氧化碳在哺乳動物的血液中是以下列何種形式存在？\n\n(A) $\\mathrm{CO_2}$\n\n(B) CO\n\n(C) $\\mathrm{C_6H_{12}O_6}$\n\n(D) $\\mathrm{HCO_3^-}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n36. Which of the following is the basic unit of contraction of skeletal muscle?\n\n(A) Myofilament\n\n(B) Sarcomere\n\n(C) Muscle fibre\n\n(D) Sarcoplasm",
+     "problem_orig": "[單選題]\n\n36. 下列何者爲骨骼肌收縮的基本單位？\n\n(A) 肌原絲\n\n(B) 肌節\n\n(C) 肌纖維\n\n(D) 肌漿",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n37. Which of the following is the region of the retina of the eyeball of higher animals that can produce the sharpest vision?\n\n(A) Red spot\n\n(B) Lacrimal fossa\n\n(C) Fovea\n\n(D) White spot",
+     "problem_orig": "[單選題]\n\n37. 下列何項爲高等動物眼球之視網膜上可產生最清晰視覺之區域？\n\n(A) 紅斑\n\n(B) 淚窩\n\n(C) 中央窩\n\n(D) 白斑",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n38. Antidiuretic hormone and oxytocin are hormones produced by the hypothalamus. From which part of the pituitary gland are they released?\n\n(A) Anterior lobe\n\n(B) Posterior lobe\n\n(C) Intermediate lobe\n\n(D) Sublobe",
+     "problem_orig": "[單選題]\n\n38. 抗利尿素和催產素是下視丘產生的內泌素，它們由腦垂體的那一部分所釋出？\n\n(A) 前葉\n\n(B) 後葉\n\n(C) 中葉\n\n(D) 次葉",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n39. Which of the following is a second messenger of hormones?\n\n(A) cAMP\n\n(B) Steroid hormones\n\n(C) Protein hormones\n\n(D) tRNA",
+     "problem_orig": "[單選題]\n\n39. 下列何者爲內泌素之次級訊號傳送者 (secondary messenger)？\n\n(A) cAMP\n\n(B) 類固醇激素\n\n(C) 蛋白質類激素\n\n(D) tRNA",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n40. The primary tissue layers first appear in:\n\n(A) The cortex of the egg\n\n(B) During cleavage\n\n(C) The gastrula\n\n(D) Primary organs",
+     "problem_orig": "[單選題]\n\n40. 初級組織層 (primary tissue layers) 首先出現於：\n\n(A) 卵子皮質 (cortex in the egg)\n\n(B) 卵裂時 (during cleavage)\n\n(C) 原腸胚 (gastrula)\n\n(D) 初級器官 (primary organs)",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n41. Assuming Mendel's laws apply, a homozygous dominant parental fruit fly with a grey body and long wings (AABB) is crossed with a homozygous recessive parental fruit fly with a black body and vestigial wings (aabb) in a dihybrid cross. The resulting $\\mathrm{F_1}$ flies are mated with one another. Which of the following is closest to the ratio of the four $\\mathrm{F_2}$ phenotypes, grey body long wings : grey body vestigial wings : black body long wings : black body vestigial wings?\n\n(A) 1:2:2:1\n\n(B) 1:3:3:1\n\n(C) 1:1:1:1\n\n(D) 9:3:3:1",
+     "problem_orig": "[單選題]\n\n41. 在符合孟德爾定律的情況下，具灰身長翅 (AABB) 同合子顯性之親代果蠅，和具黑身殘翅 (aabb) 同合子隱性之親代果蠅進行雙基因雜交，產生之 $\\mathrm{F_1}$ 代之間互相交配，則 $\\mathrm{F_2}$ 代中灰身長翅：灰身殘翅：黑身長翅：黑身殘翅四種表現型的比率最接近下列何者？\n\n(A) 1：2：2：1\n\n(B) 1：3：3：1\n\n(C) 1：1：1：1\n\n(D) 9：3：3：1",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n42. A chromosome has a special narrow constricted region, and a small disc-shaped structure on the surface of this region can attach to spindle microtubules so that the chromosome can be moved. This disc is called:\n\n(A) Chromatid\n\n(B) Kinetochore\n\n(C) Cell plate\n\n(D) Cleavage furrow",
+     "problem_orig": "[單選題]\n\n42. 染色體上有一特殊狹窄凹陷區域，此區域表面的小盤狀構造可連接紡綞體微管，以便移動染色體，此盤狀物稱爲：\n\n(A) 染色分體\n\n(B) 著絲點\n\n(C) 細胞板\n\n(D) 分裂溝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n43. Interphase of an animal cell is part of the cell cycle. Which of the following takes place in interphase?\n\n(A) Chromosomes line up on the equatorial plate\n\n(B) Germ cells form a spindle\n\n(C) The cell grows and replicates its DNA\n\n(D) Mitosis is in progress",
+     "problem_orig": "[單選題]\n\n43. 動物細胞之間期是細胞週期的一部分，下列何項位於間期？\n\n(A) 染色體排列於赤道板上\n\n(B) 生殖細胞形成紡綞體\n\n(C) 細胞生長並進行 DNA 之複製\n\n(D) 有絲分裂進行中",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n44. During meiosis, the sister chromatids of each chromosome have separated and are moving toward the opposite poles of the spindle. In which of the following stages does this occur?\n\n(A) Prophase I\n\n(B) Prophase II\n\n(C) Anaphase I\n\n(D) Anaphase II",
+     "problem_orig": "[單選題]\n\n44. 細胞進行減數分裂時，每一染色體的姐妹染色分體各自分開後，正移往紡綞體相對應的兩極，此情況發生於下列何期？\n\n(A) 前期 I\n\n(B) 前期 II\n\n(C) 後期 I\n\n(D) 後期 II",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n45. With which of the following can the anticodon of tRNA in the cell pair in order to carry out protein synthesis?\n\n(A) Codons of mRNA\n\n(B) Codons of rRNA\n\n(C) Codons of DNA\n\n(D) Codons of cDNA",
+     "problem_orig": "[單選題]\n\n45. 細胞內 tRNA 的反密碼子 (anticodon) 可與下列何者配對，進行蛋白質之合成？\n\n(A) mRNA 的密碼子\n\n(B) rRNA 的密碼子\n\n(C) DNA 的密碼子\n\n(D) cDNA 的密碼子",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n46. The inactivation of the X chromosome in female mammals is most likely to lead to which of the following characteristics?\n\n(A) Accelerated growth\n\n(B) A male phenotype\n\n(C) Accelerated ageing\n\n(D) Tissue mosaicism",
+     "problem_orig": "[單選題]\n\n46. 雌性哺乳類動物的 X 染色體的失活作用 (inactivation)，最可能導致下列何項特徵出現？\n\n(A) 加速生長\n\n(B) 有雄性表現型\n\n(C) 加速老化\n\n(D) 有組織鑲嵌效應",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n47. The method of introducing normal genes into somatic cells to correct genetic defects is called:\n\n(A) Gene therapy\n\n(B) Nucleic acid hybridization\n\n(C) Gene mutation\n\n(D) Reverse transcription",
+     "problem_orig": "[單選題]\n\n47. 將正常基因植入至體細胞內，以改正遺傳缺失的方法，稱爲：\n\n(A) 基因療法\n\n(B) 核酸雜交反應法\n\n(C) 基因突變法\n\n(D) 反轉錄作用法",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n48. For a given species, the maximum rate of increase in the number of individuals under ideal conditions is called:\n\n(A) Biotic potential\n\n(B) Carrying capacity\n\n(C) Environmental resistance\n\n(D) Density control",
+     "problem_orig": "[單選題]\n\n48. 對某一物種而言，在理想條件下個體數目增加的最大速率，稱爲：\n\n(A) 生物潛能\n\n(B) 負載力\n\n(C) 環境阻力\n\n(D) 密度控制",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n49. Eutrophication refers to which of the following situations?\n\n(A) Soil with an excessive abundance of nutrients in a terrestrial ecosystem\n\n(B) Loss of nutrients from the soil by leaching (filtration)\n\n(C) Loss of nutrients from an aquatic ecosystem by seepage\n\n(D) An aquatic ecosystem with an excessive abundance of nutrients",
+     "problem_orig": "[單選題]\n\n49. 優養化現象是指下列何項之情況？\n\n(A) 在陸棲生態系中養分過量豐富的土壤\n\n(B) 養分因過濾作用而從土壤流失\n\n(C) 養分因滲出而從水域生態系流失\n\n(D) 養分過量豐富的水域生態系",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 6,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Animals I (動物類(一)), Professional Subject I: General Zoology (普通動物學)",
+     "problem": "[Single choice]\n\n50. An enzyme that can cut a DNA molecule at specific sites, producing DNA fragments, is called:\n\n(A) Polymerase\n\n(B) Reverse transcriptase\n\n(C) Restriction enzyme\n\n(D) Trypsin",
+     "problem_orig": "[單選題]\n\n50. 可在 DNA 分子之特定部位切割，而產生 DNA 切割片段之酵素，稱爲：\n\n(A) 聚合酶\n\n(B) 反轉錄酶\n\n(C) 限制酶\n\n(D) 胰蛋白酶",
      "orig_lang": "zh"
     }
    ]
