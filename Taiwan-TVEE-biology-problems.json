@@ -7962,6 +7962,406 @@
      "problem": "[Single choice]\n\n50. An enzyme that can cut a DNA molecule at specific sites, producing DNA fragments, is called:\n\n(A) Polymerase\n\n(B) Reverse transcriptase\n\n(C) Restriction enzyme\n\n(D) Trypsin",
      "problem_orig": "[單選題]\n\n50. 可在 DNA 分子之特定部位切割，而產生 DNA 切割片段之酵素，稱爲：\n\n(A) 聚合酶\n\n(B) 反轉錄酶\n\n(C) 限制酶\n\n(D) 胰蛋白酶",
      "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n1. Which of the following bones makes up the hard palate ( hard palate )?\n\n(A) Sphenoid ( sphenoid )\n\n(B) Vomer ( vomer )\n\n(C) Ethmoid ( ethmoid )\n\n(D) Maxilla ( maxilla )",
+     "problem_orig": "[單選題]\n\n1. 硬腭 ( hard palate ) 是由下列那一塊骨所構成？\n\n(A) 蝶骨 ( sphenoid )\n\n(B) 犁骨 ( vomer )\n\n(C) 篩骨 ( ethmoid )\n\n(D) 上頷骨 ( maxilla )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n2. Which of the following actions is carried out by the third pair of cranial nerves?\n\n(A) Opening the eyes\n\n(B) Closing the eyes\n\n(C) Frowning\n\n(D) Pouting",
+     "problem_orig": "[單選題]\n\n2. 下列那一項動作是由第三對腦神經所負責？\n\n(A) 睜眼\n\n(B) 閉眼\n\n(C) 皺眉\n\n(D) 嘟嘴",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n3. Damage to which of the following nerves causes clawhand ( clawhand )?\n\n(A) Musculocutaneous nerve ( musculocutaneous nerve )\n\n(B) Median nerve ( median nerve )\n\n(C) Radial nerve ( radial nerve )\n\n(D) Ulnar nerve ( ulnar nerve )",
+     "problem_orig": "[單選題]\n\n3. 下列那一條神經受損會造成爪形手 ( clawhand )？\n\n(A) 肌皮神經 ( musculocutaneous nerve )\n\n(B) 正中神經 ( median nerve )\n\n(C) 橈神經 ( radial nerve )\n\n(D) 尺神經 ( ulnar nerve )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n4. With respect to movements of the thumb, the action shown in Figure (1) is:\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twtvee-2004-7-fig1.png\n\nFigure labels (Chinese → English): 圖(一) → Figure (1)\n\n(A) Adduction ( adduction )\n\n(B) Abduction ( abduction )\n\n(C) Flexion ( flexion )\n\n(D) Extension ( extension )",
+     "problem_orig": "[單選題]\n\n4. 針對大拇指的運動，圖(一)的動作屬於：\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twtvee-2004-7-fig1.png\n\n(A) 內收 ( adduction )\n\n(B) 外展 ( abduction )\n\n(C) 屈曲 ( flexion )\n\n(D) 伸展 ( extension )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n5. Which of the following is one of the posterior thigh muscles?\n\n(A) Gracilis ( gracilis )\n\n(B) Semitendinosus ( semitendinosus )\n\n(C) Adductor magnus ( adductor magnus )\n\n(D) Vastus intermedius ( vastus intermedius )",
+     "problem_orig": "[單選題]\n\n5. 下列何者屬於大腿後側肌肉群之一？\n\n(A) 股薄肌 ( gracilis )\n\n(B) 半腱肌 ( semitendinosus )\n\n(C) 內收大肌 ( adductor magnus )\n\n(D) 股中間肌 ( vastus intermedius )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n6. Which of the following arteries is a branch of the ascending aorta?\n\n(A) Common carotid artery\n\n(B) Coronary artery\n\n(C) Subclavian artery\n\n(D) Brachiocephalic trunk",
+     "problem_orig": "[單選題]\n\n6. 下列那一條動脈為升主動脈的分支？\n\n(A) 總頸動脈\n\n(B) 冠狀動脈\n\n(C) 鎖骨下動脈\n\n(D) 頭臂動脈幹",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n7. Which of the following is not a part of the large intestine?\n\n(A) Cecum\n\n(B) Colon\n\n(C) Rectum\n\n(D) Jejunum",
+     "problem_orig": "[單選題]\n\n7. 下列何者不屬於大腸之構造？\n\n(A) 盲腸\n\n(B) 結腸\n\n(C) 直腸\n\n(D) 空腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n8. What type of epithelium is the inner lining of the urinary bladder?\n\n(A) Stratified squamous epithelium ( stratified squamous epithelium )\n\n(B) Stratified columnar epithelium ( stratified columnar epithelium )\n\n(C) Pseudostratified columnar epithelium ( pseudostratified columnar epithelium )\n\n(D) Transitional epithelium ( transitional epithelium )",
+     "problem_orig": "[單選題]\n\n8. 膀胱的內皮屬於何種上皮？\n\n(A) 複層鱗狀上皮 ( stratified squamous epithelium )\n\n(B) 複層柱狀上皮 ( stratified columnar epithelium )\n\n(C) 偽複層柱狀上皮 ( pseudostratified columnar epithelium )\n\n(D) 移形上皮 ( transitional epithelium )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n9. Juxtaglomerular cells ( juxtaglomerular cells ) are specialized from which of the following?\n\n(A) Smooth muscle cells of the afferent arteriole\n\n(B) Cells of the visceral layer of Bowman’s capsule\n\n(C) Epithelium of the proximal convoluted tubule\n\n(D) Epithelium of the distal convoluted tubule",
+     "problem_orig": "[單選題]\n\n9. 近腎絲球細胞 ( juxtaglomerular cells ) 是由下列何者特化而成？\n\n(A) 入球小動脈平滑肌細胞\n\n(B) 鮑氏囊的臟層細胞\n\n(C) 近曲小管上皮\n\n(D) 遠曲小管上皮",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n10. With which of the following structures does the lateral end of the clavicle directly form a joint?\n\n(A) Head of the humerus ( head of humerus )\n\n(B) Greater tubercle of the humerus ( greater tubercle )\n\n(C) Acromion of the scapula ( acromion )\n\n(D) Coracoid process of the scapula ( coracoid process )",
+     "problem_orig": "[單選題]\n\n10. 鎖骨的外側端，與下列那一項構造直接形成關節？\n\n(A) 肱骨頭 ( head of humerus )\n\n(B) 肱骨的大結節 ( greater tubercle )\n\n(C) 肩胛骨的肩峰 ( acromion )\n\n(D) 肩胛骨的喙狀突 ( coracoid process )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n11. With which of the following carpal bones does the radius form a joint?\n\n(A) Triquetrum ( triquetrum )\n\n(B) Lunate ( lunate )\n\n(C) Capitate ( capitate )\n\n(D) Hamate ( hamate )",
+     "problem_orig": "[單選題]\n\n11. 橈骨會與下列那一塊腕骨構成關節？\n\n(A) 三角骨 ( triquetrum )\n\n(B) 月狀骨 ( lunate )\n\n(C) 頭狀骨 ( capitate )\n\n(D) 鉤狀骨 ( hamate )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n12. Which of the following does not form part of the walls of the orbit?\n\n(A) Sphenoid ( sphenoid )\n\n(B) Palatine ( palatine )\n\n(C) Nasal bone ( nasal )\n\n(D) Zygomatic ( zygomatic )",
+     "problem_orig": "[單選題]\n\n12. 下列何者不構成眼眶的周壁？\n\n(A) 蝶骨 ( sphenoid )\n\n(B) 腭骨 ( palatine )\n\n(C) 鼻骨 ( nasal )\n\n(D) 顴骨 ( zygomatic )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n13. Which of the following does not take part in closing the mouth?\n\n(A) Masseter ( masseter )\n\n(B) Temporalis ( temporalis )\n\n(C) Medial pterygoid ( medial pterygoid )\n\n(D) Lateral pterygoid ( lateral pterygoid )",
+     "problem_orig": "[單選題]\n\n13. 下列何者不參與嘴巴的關閉？\n\n(A) 嚼肌 ( masseter )\n\n(B) 顳肌 ( temporalis )\n\n(C) 內翼肌 ( medial pterygoid )\n\n(D) 外翼肌 ( lateral pterygoid )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n14. Which of the following takes part in flexion of the wrist joint?\n\n(A) Palmaris longus ( palmaris longus )\n\n(B) Extensor carpi radialis ( extensor carpi radialis )\n\n(C) Extensor carpi ulnaris ( extensor carpi ulnaris )\n\n(D) Abductor pollicis longus ( abductor pollicis longus )",
+     "problem_orig": "[單選題]\n\n14. 下列何者參與腕關節的屈曲動作？\n\n(A) 掌長肌 ( palmaris longus )\n\n(B) 橈側伸腕肌 ( extensor carpi radialis )\n\n(C) 尺側伸腕肌 ( extensor carpi ulnaris )\n\n(D) 外展拇長肌 ( abductor pollicis longus )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n15. If a physician listens to lung sounds from the patient’s back, the triangle of auscultation is usually located at:\n\n(A) The third intercostal space\n\n(B) The fourth intercostal space\n\n(C) The fifth intercostal space\n\n(D) The sixth intercostal space",
+     "problem_orig": "[單選題]\n\n15. 若醫師經由病患背後聽取肺音，此聽診三角通常位於：\n\n(A) 第三肋間\n\n(B) 第四肋間\n\n(C) 第五肋間\n\n(D) 第六肋間",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n16. The basilar artery ( basilar artery ), which supplies the brain, is formed by the joining, after entry into the cranial cavity, of which of the following vessels?\n\n(A) Vertebral artery\n\n(B) Internal carotid artery\n\n(C) External carotid artery\n\n(D) Subclavian artery",
+     "problem_orig": "[單選題]\n\n16. 供應腦部的基底動脈 ( basilar artery )，是由下列那條血管進入顱腔後匯流所形成？\n\n(A) 椎動脈\n\n(B) 內頸動脈\n\n(C) 外頸動脈\n\n(D) 鎖骨下動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n17. Which of the following structures is not included in the brainstem?\n\n(A) Medulla oblongata\n\n(B) Pons\n\n(C) Cerebellum\n\n(D) Midbrain",
+     "problem_orig": "[單選題]\n\n17. 腦幹不包含下列那一個結構？\n\n(A) 延腦\n\n(B) 橋腦\n\n(C) 小腦\n\n(D) 中腦",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n18. When you drink hot soup, which of the following nerves is responsible for the sensation of warmth at the tip of the tongue?\n\n(A) The fifth pair of cranial nerves\n\n(B) The seventh pair of cranial nerves\n\n(C) The ninth pair of cranial nerves\n\n(D) The twelfth pair of cranial nerves",
+     "problem_orig": "[單選題]\n\n18. 當你喝熱湯時，舌尖溫覺是由下列那一條神經負責？\n\n(A) 第五對腦神經\n\n(B) 第七對腦神經\n\n(C) 第九對腦神經\n\n(D) 第十二對腦神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n19. Which of the following endocrine organs promotes the formation of the active form of vitamin $\\mathrm{D_3}$ ( active form of vitamin $\\mathrm{D_3}$ )?\n\n(A) Thyroid gland\n\n(B) Parathyroid glands\n\n(C) Adrenal cortex\n\n(D) Adrenal medulla",
+     "problem_orig": "[單選題]\n\n19. 下列那一個內分泌器官可促進活化態維生素$\\mathrm{D_3}$ ( active form of vitamin $\\mathrm{D_3}$ ) 的形成？\n\n(A) 甲狀腺\n\n(B) 副甲狀腺\n\n(C) 腎上腺皮質\n\n(D) 腎上腺髓質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n20. The endocrine organ directly related to the anti-inflammatory response is:\n\n(A) Thyroid gland\n\n(B) Parathyroid glands\n\n(C) Adrenal cortex\n\n(D) Adrenal medulla",
+     "problem_orig": "[單選題]\n\n20. 與抗發炎反應有直接關係的內分泌器官為：\n\n(A) 甲狀腺\n\n(B) 副甲狀腺\n\n(C) 腎上腺皮質\n\n(D) 腎上腺髓質",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n21. Between which two of the following cartilages does the vocal fold ( vocal fold ) lie?\n\n(A) Epiglottic cartilage and thyroid cartilage\n\n(B) Arytenoid cartilage ( arytenoid cartilage ) and cricoid cartilage\n\n(C) Corniculate cartilage ( corniculate cartilage ) and cricoid cartilage\n\n(D) Arytenoid cartilage and thyroid cartilage",
+     "problem_orig": "[單選題]\n\n21. 聲帶 ( vocal fold ) 介於下列那兩個軟骨之間？\n\n(A) 會厭軟骨與甲狀軟骨\n\n(B) 杓狀軟骨 ( arytenoid cartilage ) 與環狀軟骨\n\n(C) 小角軟骨 ( corniculate cartilage ) 與環狀軟骨\n\n(D) 杓狀軟骨與甲狀軟骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n22. If a patient cannot swallow, has difficulty speaking and has a slightly protruding tongue, damage to which of the following nerves may be the cause?\n\n(A) The fifth pair of cranial nerves\n\n(B) The seventh pair of cranial nerves\n\n(C) The ninth pair of cranial nerves\n\n(D) The twelfth pair of cranial nerves",
+     "problem_orig": "[單選題]\n\n22. 若病人無法吞嚥、說話困難、並且舌頭微吐，可能是下列何種神經受損所致？\n\n(A) 第五對腦神經\n\n(B) 第七對腦神經\n\n(C) 第九對腦神經\n\n(D) 第十二對腦神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n23. The dorsal root nerves of which of the following spinal cord segments supply the dermatome ( dermatome ) of the navel region?\n\n(A) Lumbar spinal segment 1\n\n(B) Thoracic spinal segment 10\n\n(C) Thoracic spinal segment 11\n\n(D) Thoracic spinal segment 12",
+     "problem_orig": "[單選題]\n\n23. 下列那一脊髓段之背根神經支配肚臍部位的皮節區 ( dermatome )？\n\n(A) 第1 腰脊髓\n\n(B) 第10 胸脊髓\n\n(C) 第11 胸脊髓\n\n(D) 第12 胸脊髓",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n24. Where does the male bulbourethral gland ( bulbourethral gland ) open?\n\n(A) Seminal vesicle\n\n(B) Prostatic urethra\n\n(C) Membranous urethra\n\n(D) Penile urethra",
+     "problem_orig": "[單選題]\n\n24. 男性尿道球腺 ( bulbourethral gland ) 的開口位於何處？\n\n(A) 貯精囊\n\n(B) 前列腺部尿道\n\n(C) 膜部尿道\n\n(D) 陰莖部尿道",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n25. In which layer of the skin is fat usually accumulated in large amounts?\n\n(A) Epidermis ( epidermis )\n\n(B) Hypodermis ( hypodermis )\n\n(C) Reticular layer of the dermis ( reticular layer of dermis )\n\n(D) Papillary layer of the dermis ( papillary layer of dermis )",
+     "problem_orig": "[單選題]\n\n25. 脂肪通常大量堆積在皮膚的那一層？\n\n(A) 表皮層 ( epidermis )\n\n(B) 皮下層 ( hypodermis )\n\n(C) 真皮的網狀層 ( reticular layer of dermis )\n\n(D) 真皮的乳頭層 ( papillary layer of dermis )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n26. The vitamin involved in collagen ( collagen ) synthesis is:\n\n(A) Vitamin A\n\n(B) Vitamin $\\mathrm{B_1}$\n\n(C) Vitamin C\n\n(D) Vitamin D",
+     "problem_orig": "[單選題]\n\n26. 與膠原蛋白 ( collagen ) 合成有關的維生素是：\n\n(A) 維生素A\n\n(B) 維生素$\\mathrm{B_1}$\n\n(C) 維生素C\n\n(D) 維生素D",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n27. Which of the following is carrier-mediated passive transport ( carrier-mediated passive transport )?\n\n(A) Simple diffusion ( simple diffusion )\n\n(B) Osmosis ( osmosis )\n\n(C) Sodium-potassium pump ( sodium-potassium pump )\n\n(D) Facilitated diffusion ( facilitated diffusion )",
+     "problem_orig": "[單選題]\n\n27. 下列何者屬於需載體媒介的被動運輸 ( carrier-mediated passive transport )？\n\n(A) 單純擴散 ( simple diffusion )\n\n(B) 滲透 ( osmosis )\n\n(C) 鈉-鉀幫浦 ( sodium-potassium pump )\n\n(D) 促進性擴散 ( facilitated diffusion )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n28. When the surface of the cornea or lens is not smooth, what visual defect results?\n\n(A) Myopia\n\n(B) Hyperopia\n\n(C) Astigmatism\n\n(D) Presbyopia",
+     "problem_orig": "[單選題]\n\n28. 當角膜或水晶體表面不平滑時，會產生何種視覺障礙？\n\n(A) 近視\n\n(B) 遠視\n\n(C) 散光\n\n(D) 老花眼",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n29. The neurotransmitter that is present in the spinal cord and is closely associated with pain transmission is:\n\n(A) Acetylcholine ( ACh )\n\n(B) Substance P ( substance P )\n\n(C) Nitric oxide ( NO )\n\n(D) Dopamine ( dopamine )",
+     "problem_orig": "[單選題]\n\n29. 存在於脊髓中，並且與痛覺傳導密切相關的神經傳遞物是：\n\n(A) 乙醯膽鹼 ( ACh )\n\n(B) 物質P ( substance P )\n\n(C) 一氧化氮 ( NO )\n\n(D) 多巴胺 ( dopamine )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n30. The organ that can secrete digestive enzymes and both digests and absorbs food is the:\n\n(A) Esophagus\n\n(B) Pancreas\n\n(C) Liver\n\n(D) Duodenum",
+     "problem_orig": "[單選題]\n\n30. 可分泌消化酵素，兼具食物消化及吸收的器官是：\n\n(A) 食道\n\n(B) 胰臟\n\n(C) 肝臟\n\n(D) 十二指腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n31. Which of the following substances can cross the blood-brain barrier ( BBB ) rapidly?\n\n(A) Carbon dioxide\n\n(B) Antibiotics\n\n(C) Urea\n\n(D) Dopamine",
+     "problem_orig": "[單選題]\n\n31. 下列物質中，可快速通過血腦障壁 ( BBB ) 的是：\n\n(A) 二氧化碳\n\n(B) 抗生素\n\n(C) 尿素\n\n(D) 多巴胺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n32. What is the effect of damage to Broca’s area ( Broca’s area ) of the cerebrum?\n\n(A) Inability to understand spoken language\n\n(B) Normal speech and normal language comprehension\n\n(C) Inability to understand written language\n\n(D) Slow speech with difficulty producing words",
+     "problem_orig": "[單選題]\n\n32. 因大腦布洛卡氏區 ( Broca’s area ) 受損所造成的影響為何？\n\n(A) 無法理解口述式語言\n\n(B) 說話正常，語言理解亦正常\n\n(C) 無法理解書寫式語言\n\n(D) 說話緩慢，出語困難",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n33. The hormone that triggers the milk-ejection reflex ( milk-ejection reflex ) after childbirth is:\n\n(A) Prolactin ( prolactin )\n\n(B) Oxytocin ( oxytocin )\n\n(C) Estrogen ( estrogen )\n\n(D) Progesterone ( progesterone )",
+     "problem_orig": "[單選題]\n\n33. 產後可引發射乳反射 ( milk-ejection reflex ) 的激素是：\n\n(A) 泌乳素 ( prolactin )\n\n(B) 催產素 ( oxytocin )\n\n(C) 動情激素 ( estrogen )\n\n(D) 黃體激素 ( progesterone )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n34. Which of the following is not a hormone secreted by the thyroid gland?\n\n(A) Thyroxine ( thyroxine, $\\mathrm{T_4}$ )\n\n(B) Calcitonin ( calcitonin )\n\n(C) Thyroid-stimulating hormone ( TSH )\n\n(D) Triiodothyronine ( triiodothyronine, $\\mathrm{T_3}$ )",
+     "problem_orig": "[單選題]\n\n34. 下列何者不是甲狀腺所分泌之激素？\n\n(A) 甲狀腺素 ( thyroxine，$\\mathrm{T_4}$ )\n\n(B) 降鈣素 ( calcitonin )\n\n(C) 甲狀腺刺激激素 ( TSH )\n\n(D) 三碘甲狀腺激素 ( triiodothyronine，$\\mathrm{T_3}$ )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n35. Which of the following statements about male reproductive function is incorrect?\n\n(A) The contraceptive effect of vasectomy lies in inhibiting sperm production\n\n(B) Sperm acquire full fertilizing ability only after leaving the epididymis\n\n(C) The blood-testis barrier prevents harmful substances from damaging developing sperm\n\n(D) Oligospermia means fewer than twenty million sperm per milliliter of semen",
+     "problem_orig": "[單選題]\n\n35. 下列有關男性生殖功能的敘述，何者錯誤？\n\n(A) 輸精管結紮的避孕效果在於抑制精子之生成\n\n(B) 精子離開副睪才具完全受孕能力\n\n(C) 血液-睪丸障壁可避免有害物質傷害發育中的精子\n\n(D) 精子稀少症是指每毫升精液中精子數目少於二千萬",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n36. Which of the following statements about glucagon ( glucagon ) is incorrect?\n\n(A) It is secreted by the $\\alpha$ cells of the pancreatic islets of Langerhans\n\n(B) It promotes glycogenolysis ( glycogenolysis )\n\n(C) It promotes gluconeogenesis ( gluconeogenesis )\n\n(D) It inhibits lipolysis ( lipolysis )",
+     "problem_orig": "[單選題]\n\n36. 下列有關昇糖素 ( glucagon ) 的敘述，何者錯誤？\n\n(A) 由胰臟蘭氏小島之$\\alpha$細胞分泌\n\n(B) 促進肝醣分解 ( glycogenolysis )\n\n(C) 促進糖質新生 ( gluconeogenesis )\n\n(D) 抑制脂肪分解 ( lipolysis )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n37. Which of the following is a possible symptom of insufficient aldosterone ( aldosterone ) secretion?\n\n(A) Hypernatremia\n\n(B) Hypocalcemia\n\n(C) Moon face\n\n(D) Severe dehydration",
+     "problem_orig": "[單選題]\n\n37. 下列何者是醛固酮 ( aldosterone ) 分泌不足之可能症狀？\n\n(A) 血鈉過高\n\n(B) 血鈣過低\n\n(C) 月亮臉\n\n(D) 嚴重脫水",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n38. Which of the following statements about mature red blood cells is incorrect?\n\n(A) They produce energy mainly by oxidative phosphorylation\n\n(B) They lack a nucleus and mitochondria\n\n(C) The life span of adult red blood cells is about 120 days\n\n(D) They are biconcave discs",
+     "problem_orig": "[單選題]\n\n38. 下列有關成熟紅血球的敘述，何者錯誤？\n\n(A) 主要以氧化磷酸化作用產生能量\n\n(B) 缺乏細胞核與粒線體\n\n(C) 成人紅血球生命週期約120 天\n\n(D) 為雙凹圓盤狀",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n39. The development of immediate hypersensitivity ( immediate hypersensitivity ) is closely related to which antibody?\n\n(A) Ig A\n\n(B) Ig D\n\n(C) Ig E\n\n(D) Ig G",
+     "problem_orig": "[單選題]\n\n39. 立即性過敏反應 ( immediate hypersensitivity ) 的產生與何種抗體密切相關？\n\n(A) Ig A\n\n(B) Ig D\n\n(C) Ig E\n\n(D) Ig G",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n40. Under normal conditions, where is the oxygen content of the blood highest?\n\n(A) Right ventricle\n\n(B) Left atrium\n\n(C) Pulmonary artery\n\n(D) Superior and inferior venae cavae",
+     "problem_orig": "[單選題]\n\n40. 正常情況下，下列何處的血液含氧量最高？\n\n(A) 右心室\n\n(B) 左心房\n\n(C) 肺動脈\n\n(D) 上下腔靜脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n41. When arterial pressure is normal, local blood flow in the brain is regulated mainly by:\n\n(A) Autoregulation ( autoregulation )\n\n(B) The baroreceptor reflex ( baroreceptor reflex )\n\n(C) Regulation by the renin-angiotensin system ( RA system )\n\n(D) Regulation by the sympathetic nervous ( sympathetic nerve ) system",
+     "problem_orig": "[單選題]\n\n41. 動脈壓正常時，腦內局部血流的調節方式主要是：\n\n(A) 自動調節 ( autoregulation )\n\n(B) 感壓反射 ( baroreceptor reflex )\n\n(C) 腎素-血管張力素系統 ( RA system ) 調節\n\n(D) 交感神經 ( sympathetic nerve ) 系統調節",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n42. Under normal conditions, the muscle that needs nervous stimulation in order to contract is:\n\n(A) Skeletal muscle\n\n(B) Cardiac muscle\n\n(C) Smooth muscle of the ureter\n\n(D) Smooth muscle of the gastrointestinal tract",
+     "problem_orig": "[單選題]\n\n42. 正常情況下，需神經刺激才可收縮的肌肉是：\n\n(A) 骨骼肌\n\n(B) 心肌\n\n(C) 輸尿管平滑肌\n\n(D) 腸胃道平滑肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n43. Which of the following lipoproteins has a relatively high cholesterol content and delivers cholesterol to the cells?\n\n(A) Low-density lipoprotein ( LDL )\n\n(B) Very-low-density lipoprotein ( VLDL )\n\n(C) High-density lipoprotein ( HDL )\n\n(D) Chylomicron ( chylomicron )",
+     "problem_orig": "[單選題]\n\n43. 下列脂蛋白中，膽固醇含量較高，可將膽固醇送往各細胞的是：\n\n(A) 低密度脂蛋白 ( LDL )\n\n(B) 極低密度脂蛋白 ( VLDL )\n\n(C) 高密度脂蛋白 ( HDL )\n\n(D) 乳糜微粒 ( chylomicron )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n44. Fructose is absorbed in the small intestine mainly by:\n\n(A) Simple diffusion\n\n(B) Facilitated diffusion\n\n(C) Primary active transport\n\n(D) Secondary active transport",
+     "problem_orig": "[單選題]\n\n44. 果糖在小腸吸收的方式主要是：\n\n(A) 單純擴散\n\n(B) 促進性擴散\n\n(C) 初級主動運輸\n\n(D) 次級主動運輸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n45. What type of hypoxia ( hypoxia ) is caused by carbon monoxide poisoning ( CO poisoning )?\n\n(A) Hypoxic hypoxia ( hypoxic hypoxia )\n\n(B) Anemic hypoxia ( anemic hypoxia )\n\n(C) Ischemic hypoxia ( ischemic hypoxia )\n\n(D) Histotoxic hypoxia ( histotoxic hypoxia )",
+     "problem_orig": "[單選題]\n\n45. 一氧化碳中毒 ( CO poisoning ) 會引起何種低氧 ( hypoxia )？\n\n(A) 低氧性低氧 ( hypoxic hypoxia )\n\n(B) 貧血性低氧 ( anemic hypoxia )\n\n(C) 缺血性低氧 ( ischemic hypoxia )\n\n(D) 組織毒性低氧 ( histotoxic hypoxia )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n46. Which of the following conditions can stimulate the carotid body?\n\n(A) A rise in the arterial partial pressure of oxygen ( $\\mathrm{PaO_2}$ )\n\n(B) An increase in the number of red blood cells\n\n(C) A decrease in the hydrogen ion concentration of arterial blood\n\n(D) A rise in the arterial partial pressure of carbon dioxide ( $\\mathrm{PaCO_2}$ )",
+     "problem_orig": "[單選題]\n\n46. 下列那一種情況可刺激頸動脈體？\n\n(A) 動脈血氧分壓 ( $\\mathrm{PaO_2}$ ) 上升\n\n(B) 紅血球數目增加\n\n(C) 動脈血氫離子濃度減少\n\n(D) 動脈血二氧化碳分壓 ( $\\mathrm{PaCO_2}$ ) 上升",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n47. Which of the following has a diuretic effect?\n\n(A) Promoting sodium ion reabsorption by the renal tubules\n\n(B) Inhibiting the action of atrial natriuretic peptide ( ANP )\n\n(C) Inhibiting $\\mathrm{Na^+}$-$\\mathrm{K^+}$-$\\mathrm{2Cl^-}$ cotransport in the thick ascending limb of the loop of Henle\n\n(D) Stimulating the activity of carbonic anhydrase ( carbonic anhydrase ) in the proximal convoluted tubule",
+     "problem_orig": "[單選題]\n\n47. 下列情況中，具有利尿效果的是：\n\n(A) 促進腎小管對鈉離子的再吸收\n\n(B) 抑制心房利鈉胜肽 ( ANP ) 的作用\n\n(C) 抑制亨利氏環上升枝粗段 $\\mathrm{Na^+}$-$\\mathrm{K^+}$-$\\mathrm{2Cl^-}$ 共同運輸\n\n(D) 刺激近曲小管碳酸酐酶 ( carbonic anhydrase ) 之活性",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n48. The main cause of polyuria in patients with diabetes mellitus is:\n\n(A) A rise in blood osmotic pressure\n\n(B) The renal tubules cannot completely reabsorb the glucose in the filtrate\n\n(C) An increase in the glomerular filtration rate ( glomerular filtration rate )\n\n(D) A reduced ability of the renal tubules to actively reabsorb water",
+     "problem_orig": "[單選題]\n\n48. 導致糖尿病患者多尿症狀的主要原因是：\n\n(A) 血液滲透壓升高\n\n(B) 腎小管無法完全再吸收過濾液中的葡萄糖\n\n(C) 腎絲球過濾率 ( glomerular filtration rate ) 增加\n\n(D) 腎小管主動再吸收水份的能力降低",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n49. In the cardiac cycle, when atrial pressure is greater than ventricular pressure, what happens?\n\n(A) The atrioventricular valves close\n\n(B) The first heart sound occurs\n\n(C) A large volume of blood is ejected from the ventricles\n\n(D) Blood flows from the atria into the ventricles",
+     "problem_orig": "[單選題]\n\n49. 心動週期中，當心房壓力大於心室壓力時，所產生的現象為：\n\n(A) 房室瓣關閉\n\n(B) 出現第一心音\n\n(C) 大量血液從心室射出\n\n(D) 血液由心房流入心室",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n50. When the arm pushes hard against a wall, the physiological change in the biceps is that:\n\n(A) Muscle tension is unchanged\n\n(B) The thick and thin filaments slide markedly\n\n(C) Muscle length is unchanged\n\n(D) No energy supply is needed",
+     "problem_orig": "[單選題]\n\n50. 手臂用力頂住牆時，二頭肌之生理變化為：\n\n(A) 肌肉張力不變\n\n(B) 粗絲與細絲明顯滑動\n\n(C) 肌肉長度不變\n\n(D) 不須能量供應",
+     "orig_lang": "zh"
     }
    ]
   },
@@ -9727,6 +10127,406 @@
      "problem": "[Single choice]\n\n40. Which of the following statements about plant evolution is INCORRECT?\n\n(A) By the end of the Paleozoic, angiosperms had already appeared on Earth\n\n(B) On the modern Earth, the distribution area of true ferns is larger than that of conifers\n\n(C) On the modern Earth, the distribution area of angiosperms is larger than that of conifers\n\n(D) The earliest fossils of angiosperms are not found until the Cretaceous",
      "problem_orig": "[單選題]\n\n40. 下列有關植物演化的敘述，何者錯誤？\n\n(A) 古生代之末期，地球上已有被子植物出現\n\n(B) 近代地球上真蕨類之分布地區大於松柏類\n\n(C) 近代地球上被子植物之分布地區大於松柏類\n\n(D) 被子植物之最早化石，仍要到白堊紀才能找到",
      "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n1. In which region of the abdominopelvic cavity is the normal spleen located?\n\n(A) Epigastric region\n\n(B) Left hypochondriac region\n\n(C) Left lumbar region\n\n(D) Umbilical region",
+     "problem_orig": "[單選題]\n\n1. 正常的脾臟位於腹骨盆腔的哪一區？\n\n(A) 腹上區 ( epigastric region )\n\n(B) 左季肋區 ( left hypochondriac region )\n\n(C) 左腰區 ( left lumbar region )\n\n(D) 臍區 ( umbilical region )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n2. Which of the following structures is composed of fibrocartilage?\n\n(A) Articular cartilage\n\n(B) Nasal septum\n\n(C) Intervertebral disc\n\n(D) Costal cartilage",
+     "problem_orig": "[單選題]\n\n2. 下列何種構造是由纖維軟骨所組成？\n\n(A) 關節軟骨\n\n(B) 鼻中膈\n\n(C) 椎間盤\n\n(D) 肋軟骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n3. The structures within the mediastinum do not include:\n\n(A) Heart\n\n(B) Trachea\n\n(C) Esophagus\n\n(D) Lungs",
+     "problem_orig": "[單選題]\n\n3. 縱膈腔 ( mediastinum ) 內的構造，不包括：\n\n(A) 心臟\n\n(B) 氣管\n\n(C) 食道\n\n(D) 肺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n4. Into which of the following does the hepatopancreatic ampulla open?\n\n(A) Liver\n\n(B) Pancreas\n\n(C) Stomach\n\n(D) Duodenum",
+     "problem_orig": "[單選題]\n\n4. 肝胰壺腹 ( hepatopancreatic ampulla ) 開口於哪一部位？\n\n(A) 肝\n\n(B) 胰\n\n(C) 胃\n\n(D) 十二指腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n5. Which of the following passes through the transverse foramina of the cervical vertebrae?\n\n(A) Spinal nerve\n\n(B) Cervical nerve\n\n(C) Internal carotid artery\n\n(D) Vertebral artery",
+     "problem_orig": "[單選題]\n\n5. 下列何者穿行於頸椎橫突孔？\n\n(A) 脊神經\n\n(B) 頸神經\n\n(C) 內頸動脈\n\n(D) 椎動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n6. Which blood vessel carries deoxygenated blood from the right ventricle to the lungs for gas exchange?\n\n(A) Pulmonary artery\n\n(B) Pulmonary vein\n\n(C) Bronchial artery\n\n(D) Coronary artery",
+     "problem_orig": "[單選題]\n\n6. 哪一條血管攜帶右心室之缺氧血至肺臟交換氧氣？\n\n(A) 肺動脈\n\n(B) 肺靜脈\n\n(C) 支氣管動脈\n\n(D) 冠狀動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n7. The optic foramen, through which the optic nerve and ophthalmic artery pass, is located in which bone?\n\n(A) Lacrimal bone\n\n(B) Sphenoid bone\n\n(C) Ethmoid bone\n\n(D) Frontal bone",
+     "problem_orig": "[單選題]\n\n7. 供視神經及眼動脈通行之視神經孔 ( optic foramen )，位於哪一塊骨骼上？\n\n(A) 淚骨\n\n(B) 蝶骨\n\n(C) 篩骨\n\n(D) 額骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n8. Where are the cell bodies of sympathetic preganglionic neurons located?\n\n(A) Dorsal root ganglion\n\n(B) Sympathetic ganglion\n\n(C) Ventral horn of the spinal gray matter\n\n(D) Lateral horn of the spinal gray matter",
+     "problem_orig": "[單選題]\n\n8. 交感神經節前神經纖維之細胞體，位於何處？\n\n(A) 背跟神經節\n\n(B) 交感神經節\n\n(C) 脊髓灰質腹角\n\n(D) 脊髓灰質側角",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n9. Which of the following cells can synthesize and secrete immunoglobulins?\n\n(A) Mast cell\n\n(B) Macrophage\n\n(C) Plasma cell\n\n(D) Kupffer’s cell",
+     "problem_orig": "[單選題]\n\n9. 下列何種細胞，具有合成和分泌免疫球蛋白 ( immunoglobulin ) 的能力？\n\n(A) 肥胖細胞 ( mast cell )\n\n(B) 巨噬細胞 ( macrophage )\n\n(C) 漿細胞 ( plasma cell )\n\n(D) 庫氏細胞 ( Kupffer’s cell )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n10. Which layer of the uterine wall changes and is shed with the menstrual cycle?\n\n(A) Stratum functionalis of endometrium\n\n(B) Stratum basalis of endometrium\n\n(C) Perimetrium\n\n(D) Myometrium",
+     "problem_orig": "[單選題]\n\n10. 哪一層子宮壁層，會隨著月經週期而改變與剝落？\n\n(A) 子宮內膜功能層 ( stratum functionalis of endometrium )\n\n(B) 子宮內膜基底層 ( stratum basalis of endometrium )\n\n(C) 子宮外膜 ( perimetrium )\n\n(D) 子宮肌層 ( myometrium )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n11. The main blood supply of the ascending colon comes from which blood vessel?\n\n(A) Common hepatic artery\n\n(B) Lumbar artery\n\n(C) Superior mesenteric artery\n\n(D) Inferior mesenteric artery",
+     "problem_orig": "[單選題]\n\n11. 升結腸的主要供血，來自哪一條血管？\n\n(A) 肝總動脈\n\n(B) 腰動脈\n\n(C) 上腸繫膜動脈\n\n(D) 下腸繫膜動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n12. The intercalated disc, unique to cardiac muscle, is formed by specialization of which of the following?\n\n(A) Myofibril\n\n(B) Sarcolemma\n\n(C) Transverse tubule\n\n(D) Thick filament",
+     "problem_orig": "[單選題]\n\n12. 心肌特有之間盤 ( intercalated disc )，是由何者特化形成？\n\n(A) 肌原纖維 ( myofibril )\n\n(B) 肌漿膜 ( sarcolemma )\n\n(C) 橫小管 ( transverse tubule )\n\n(D) 粗絲 ( thick filament )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n13. When a peripheral nerve is injured, which of the following proliferates and forms a neurilemma tube that helps the nerve fiber regenerate?\n\n(A) Nissl body\n\n(B) Schwann cell\n\n(C) Microtubules\n\n(D) Satellite cell",
+     "problem_orig": "[單選題]\n\n13. 下列何者在周邊神經損傷時，會增生並形成可幫助神經纖維再生的神經膜管 ( neurilemma tube )？\n\n(A) 尼氏體 ( Nissl body )\n\n(B) 許旺細胞 ( Schwann cell )\n\n(C) 微小管 ( microtubules )\n\n(D) 衛星細胞 ( satellite cell )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n14. Which of the following muscles does not take part in stabilizing the shoulder joint?\n\n(A) Supraspinatus\n\n(B) Subclavius\n\n(C) Subscapularis\n\n(D) Teres minor",
+     "problem_orig": "[單選題]\n\n14. 下列哪一塊肌肉不參與肩關節之強固穩定？\n\n(A) 棘上肌\n\n(B) 鎖骨下肌\n\n(C) 肩胛下肌\n\n(D) 小圓肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n15. Which of the following is composed of skeletal muscle?\n\n(A) Bulbocavernosus\n\n(B) Detrusor muscle\n\n(C) Arrector pili\n\n(D) Myometrium",
+     "problem_orig": "[單選題]\n\n15. 下列何者由骨骼肌所組成？\n\n(A) 球海綿體肌 ( bulbocavernosus )\n\n(B) 迫尿肌 ( detrusor muscle )\n\n(C) 豎毛肌 ( arrector pili )\n\n(D) 子宮肌層 ( myometrium )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n16. Which statement about the bones of the lower limb is correct?\n\n(A) The distal end of the femur articulates with the proximal ends of both the tibia and the fibula\n\n(B) The calcaneus articulates with the distal ends of both the tibia and the fibula\n\n(C) Flatfoot results from a reduced height of the medial longitudinal arch of the foot\n\n(D) The lateral malleolus, clearly visible at the ankle, is a projection of the distal end of the tibia",
+     "problem_orig": "[單選題]\n\n16. 有關下肢骨的敘述，何者正確？\n\n(A) 股骨遠側端同時與脛骨及腓骨的近側端形成關節\n\n(B) 跟骨同時與脛骨及腓骨的遠側端形成關節\n\n(C) 扁平足是因足部之內側縱弓高度變小而形成\n\n(D) 在腳踝處明顯可見之外踝 ( lateral malleolus )，是脛骨遠側端之突出構造",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n17. Which of the following cranial nerves contains parasympathetic fibers?\n\n(A) Trochlear nerve\n\n(B) Trigeminal nerve\n\n(C) Facial nerve\n\n(D) Hypoglossal nerve",
+     "problem_orig": "[單選題]\n\n17. 下列哪一對腦神經含有副交感神經纖維？\n\n(A) 滑車神經\n\n(B) 三叉神經\n\n(C) 顏面神經\n\n(D) 舌下神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n18. Under normal conditions, most of the body's heat production comes from which of the following structures?\n\n(A) Fat\n\n(B) Skeletal muscle\n\n(C) Sebaceous glands\n\n(D) Sweat glands",
+     "problem_orig": "[單選題]\n\n18. 在正常狀況下，身體產熱大部份來自下列何種結構？\n\n(A) 脂肪\n\n(B) 骨骼肌\n\n(C) 皮脂腺\n\n(D) 汗腺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n19. Injury to which of the following nerves does not affect taste?\n\n(A) Trigeminal nerve\n\n(B) Facial nerve\n\n(C) Glossopharyngeal nerve\n\n(D) Vagus nerve",
+     "problem_orig": "[單選題]\n\n19. 下列哪一條神經損傷，不會影響味覺？\n\n(A) 三叉神經\n\n(B) 顏面神經\n\n(C) 舌咽神經\n\n(D) 迷走神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n20. The podocytes of the renal corpuscle are a specialization of which structure?\n\n(A) Visceral layer of Bowman's capsule\n\n(B) Afferent arteriole\n\n(C) Glomerular basement membrane\n\n(D) Juxtaglomerular apparatus",
+     "problem_orig": "[單選題]\n\n20. 腎小體中的足細胞 ( podocyte )，是何種結構特化形成？\n\n(A) 鮑氏囊臟層\n\n(B) 入球小動脈\n\n(C) 腎絲球基底膜\n\n(D) 近腎絲球器",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n21. Vibration of the stapes pushes on the oval window and directly produces waves in the perilymph of which part?\n\n(A) Scala vestibuli\n\n(B) Scala tympani\n\n(C) Cochlear duct\n\n(D) Semicircular duct",
+     "problem_orig": "[單選題]\n\n21. 蹬骨的震動推動卵圓窗，將造成何部位的外淋巴液直接產生波動？\n\n(A) 前庭階 ( scala vestibuli )\n\n(B) 鼓階 ( scala tympani )\n\n(C) 耳蝸管 ( cochlear duct )\n\n(D) 半規管 ( semicircular duct )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n22. Injury to which of the following nerves impairs the function of the sternocleidomastoid muscle of the neck?\n\n(A) Trigeminal nerve\n\n(B) Facial nerve\n\n(C) Glossopharyngeal nerve\n\n(D) Accessory nerve",
+     "problem_orig": "[單選題]\n\n22. 下列哪一條神經損傷，會造成頸部胸鎖乳突肌功能障礙？\n\n(A) 三叉神經\n\n(B) 顏面神經\n\n(C) 舌咽神經\n\n(D) 副神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n23. An asthma attack is mainly caused by spasmodic contraction of the muscle of which of the following structures?\n\n(A) Trachea\n\n(B) Main bronchi\n\n(C) Lobar bronchi\n\n(D) Bronchioles",
+     "problem_orig": "[單選題]\n\n23. 氣喘發作，主要是因下列何種構造之肌肉發生痙攣性收縮所致？\n\n(A) 氣管 ( trachea )\n\n(B) 主支氣管 ( main bronchi )\n\n(C) 葉支氣管 ( lobar bronchi )\n\n(D) 細支氣管 ( bronchioles )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n24. Because the tissue structures that the male urethra passes through differ, which of the following parts is most easily injured when no external instrument or force intervenes?\n\n(A) Penile urethra\n\n(B) Prostatic urethra\n\n(C) Membranous urethra\n\n(D) Opening of the ejaculatory ducts",
+     "problem_orig": "[單選題]\n\n24. 男性尿道因穿行部位之組織結構不同，在無外力介入的情況下，下列哪一個部位最容易受傷？\n\n(A) 陰莖尿道\n\n(B) 前列腺尿道\n\n(C) 膜部尿道\n\n(D) 射精管開口部位",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n25. Which of the following movements cannot be controlled by the oculomotor nerve?\n\n(A) Turning the eyeball inward\n\n(B) Constricting the pupil\n\n(C) Opening the eye wide\n\n(D) Closing the eye",
+     "problem_orig": "[單選題]\n\n25. 動眼神經無法控制下列何種動作？\n\n(A) 眼球向內轉\n\n(B) 瞳孔縮小\n\n(C) 睜大眼睛\n\n(D) 閉上眼睛",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n26. Which of the following can break down fats into fatty acids and glycerol?\n\n(A) Bile\n\n(B) Rennin\n\n(C) Trypsin\n\n(D) Pancreatic lipase",
+     "problem_orig": "[單選題]\n\n26. 下列何者可將脂肪分解成脂肪酸和甘油？\n\n(A) 膽汁\n\n(B) 凝乳酶\n\n(C) 胰蛋白酶\n\n(D) 胰脂肪酶",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n27. Among the cells in the mucosa of the stomach wall, which ones secrete hydrochloric acid?\n\n(A) Chief cell\n\n(B) Parietal cell\n\n(C) G cell\n\n(D) Mucus neck cell",
+     "problem_orig": "[單選題]\n\n27. 分佈於胃壁黏膜層之細胞，何者具有分泌鹽酸的功能？\n\n(A) 主細胞 ( chief cell )\n\n(B) 壁細胞 ( parietal cell )\n\n(C) G 細胞 ( G cell )\n\n(D) 黏液頸細胞 ( mucus neck cell )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n28. Which of the following immunoglobulins is present in the smallest amount and is most related to allergic reactions?\n\n(A) IgG\n\n(B) IgA\n\n(C) IgE\n\n(D) IgM",
+     "problem_orig": "[單選題]\n\n28. 下列何種免疫球蛋白，含量最少且與過敏反應最有關？\n\n(A) IgG\n\n(B) IgA\n\n(C) IgE\n\n(D) IgM",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n29. Parkinson's disease is caused by insufficient secretion of which neurotransmitter in the brain?\n\n(A) Acetylcholine\n\n(B) Dopamine\n\n(C) Histamine\n\n(D) Serotonin",
+     "problem_orig": "[單選題]\n\n29. 巴金森氏症 ( Parkinson’s disease ) 是因腦中何種神經傳導物質分泌不足所致？\n\n(A) 乙醯膽鹼 ( acetylcholine )\n\n(B) 多巴胺 ( dopamine )\n\n(C) 組織胺 ( histamine )\n\n(D) 血清胺 ( serotonin )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n30. Prothrombin and fibrinogen are secreted by which organ?\n\n(A) Stomach\n\n(B) Liver\n\n(C) Kidney\n\n(D) Small intestine",
+     "problem_orig": "[單選題]\n\n30. 凝血酶原 ( prothrombin ) 及纖維蛋白原 ( fibrinogen ) 是由何種臟器所分泌？\n\n(A) 胃\n\n(B) 肝\n\n(C) 腎\n\n(D) 小腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n31. The center that regulates body temperature is located in the:\n\n(A) Cerebrum\n\n(B) Cerebellum\n\n(C) Hypothalamus\n\n(D) Spine",
+     "problem_orig": "[單選題]\n\n31. 體溫的調節中樞位於：\n\n(A) 大腦\n\n(B) 小腦\n\n(C) 下視丘\n\n(D) 脊椎",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n32. Which of the following receptors is most related to the stretch reflex?\n\n(A) Krause’s corpuscle\n\n(B) Ruffini corpuscle\n\n(C) Meissner’s corpuscle\n\n(D) Muscle spindle",
+     "problem_orig": "[單選題]\n\n32. 下列何種受器與牽張反射 ( stretch reflex ) 最有關？\n\n(A) 克氏小體 ( Krause’s corpuscle )\n\n(B) 路氏小體 ( Ruffini corpuscle )\n\n(C) 梅氏小體 ( Meissner’s corpuscle )\n\n(D) 肌梭 ( muscle spindle )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n33. To which type of transport does the sodium–potassium pump ($\\mathrm{Na^+}$ - $\\mathrm{K^+}$ pump) belong?\n\n(A) Simple diffusion\n\n(B) Facilitated diffusion\n\n(C) Primary active transport\n\n(D) Secondary active transport",
+     "problem_orig": "[單選題]\n\n33. 鈉鉀幫浦 ( $\\mathrm{Na^+}$ - $\\mathrm{K^+}$ pump ) 屬於何種運輸方式？\n\n(A) 簡單擴散 ( simple diffusion )\n\n(B) 促進擴散 ( facilitated diffusion )\n\n(C) 初級主動運輸 ( primary active transport )\n\n(D) 次級主動運輸 ( secondary active transport )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n34. During normal quiet inspiration, the muscle mainly used is the:\n\n(A) Diaphragm\n\n(B) Internal intercostal muscles\n\n(C) Rectus abdominis\n\n(D) Sternocleidomastoid",
+     "problem_orig": "[單選題]\n\n34. 在正常平靜吸氣時，最主要的使用肌肉是：\n\n(A) 橫膈肌\n\n(B) 內肋間肌\n\n(C) 腹直肌\n\n(D) 胸鎖乳突肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n35. In the circulatory system, the vascular compartment containing the largest share of the total blood volume is the:\n\n(A) Heart\n\n(B) Arterial system\n\n(C) Capillaries\n\n(D) Venous system",
+     "problem_orig": "[單選題]\n\n35. 循環系統中，全身血量分佈最多的血管系統是：\n\n(A) 心臟\n\n(B) 動脈系統\n\n(C) 微血管\n\n(D) 靜脈系統",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n36. Which of the following statements about thyroid hormone is wrong?\n\n(A) Its synthesis requires iodine\n\n(B) It increases the basal metabolic rate\n\n(C) Deficiency in childhood leads to myxedema\n\n(D) It promotes growth",
+     "problem_orig": "[單選題]\n\n36. 關於甲狀腺素的敘述，何者錯誤？\n\n(A) 合成時需要碘\n\n(B) 增加基礎代謝率\n\n(C) 幼年時期若缺乏，會導致黏液水腫 ( myxedema )\n\n(D) 促進生長",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n37. The hormones secreted by the anterior pituitary do not include:\n\n(A) Prolactin\n\n(B) Adrenocorticotropic hormone (ACTH)\n\n(C) Oxytocin\n\n(D) Growth hormone",
+     "problem_orig": "[單選題]\n\n37. 腦下垂體前葉分泌的激素，不包含：\n\n(A) 泌乳素 ( prolactin )\n\n(B) 促腎上腺皮質素 ( ACTH )\n\n(C) 催產素 ( oxytocin )\n\n(D) 生長激素 ( growth hormone )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n38. The ATPase needed for muscle contraction is found in:\n\n(A) Myosin\n\n(B) Troponin\n\n(C) Actin\n\n(D) Tropomyosin",
+     "problem_orig": "[單選題]\n\n38. 肌肉收縮時所需的ATP 水解酶存在於：\n\n(A) 肌凝蛋白 ( myosin )\n\n(B) 旋轉素 ( troponin )\n\n(C) 肌動蛋白 ( actin )\n\n(D) 旋轉肌球素 ( tropomyosin )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n39. Which of the following is a response to sympathetic stimulation?\n\n(A) Constriction of the airways\n\n(B) Increased gastrointestinal motility\n\n(C) Dilation of the pupils\n\n(D) Slowing of the heartbeat",
+     "problem_orig": "[單選題]\n\n39. 下列何者是交感神經興奮之反應？\n\n(A) 呼吸道收縮\n\n(B) 腸胃蠕動增快\n\n(C) 瞳孔放大\n\n(D) 心跳減慢",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n40. The nerve endings at the motor end plate release:\n\n(A) Acetylcholine\n\n(B) Norepinephrine\n\n(C) Epinephrine\n\n(D) Histamine",
+     "problem_orig": "[單選題]\n\n40. 運動終板 ( motor end plate ) 處的神經末梢會釋放：\n\n(A) 乙醯膽鹼\n\n(B) 正腎上腺素\n\n(C) 腎上腺素\n\n(D) 組織胺",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n41. Which statement about the enterohepatic circulation is incorrect?\n\n(A) It allows bile salts to be recovered\n\n(B) Recovery takes place mainly in the jejunum\n\n(C) After recovery they enter the liver\n\n(D) It is related to fat digestion",
+     "problem_orig": "[單選題]\n\n41. 關於腸肝循環 ( enterohepatic circulation ) 的敘述，何者不正確？\n\n(A) 可回收膽鹽\n\n(B) 主要在空腸進行回收\n\n(C) 回收後進入肝臟\n\n(D) 與脂肪消化有關",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n42. Which statement about surfactant is incorrect?\n\n(A) It lowers the surface tension of the alveoli\n\n(B) It is secreted by type II vascular endothelial cells in the lung tissue\n\n(C) It makes the lungs expand more easily\n\n(D) Its absence leads to neonatal respiratory distress syndrome",
+     "problem_orig": "[單選題]\n\n42. 關於表面張力素 ( surfactant ) 的敘述，何者不正確？\n\n(A) 降低肺泡表面張力\n\n(B) 由肺組織中的血管內皮第二型細胞所分泌\n\n(C) 使肺較易擴張\n\n(D) 缺乏此物將導致新生兒呼吸窘迫症候群",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n43. Which of the following is the main ovarian hormone of the preovulatory phase?\n\n(A) Estrogen\n\n(B) Progesterone\n\n(C) Follicle-stimulating hormone (FSH)\n\n(D) Prolactin",
+     "problem_orig": "[單選題]\n\n43. 下列何者是排卵前期的主要卵巢激素？\n\n(A) 動情素 ( estrogen )\n\n(B) 黃體素 ( progesterone )\n\n(C) 濾泡刺激激素 ( FSH )\n\n(D) 泌乳素 ( prolactin )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n44. Which of the following explains the “Frank-Starling mechanism” of the heart?\n\n(A) The more blood in the heart at end-systole, the greater the force during diastole\n\n(B) The more blood in the heart at end-systole, the smaller the force during diastole\n\n(C) The more blood in the heart at end-diastole, the greater the force during contraction\n\n(D) The more blood in the heart at end-diastole, the smaller the force during contraction",
+     "problem_orig": "[單選題]\n\n44. 下列何者可解釋心臟的〝凡克－史塔林機轉〞( Frank-Starling mechanism )？\n\n(A) 心臟收縮末期的心內血量愈多，其舒張時的力量愈大\n\n(B) 心臟收縮末期的心內血量愈多，其舒張時的力量愈小\n\n(C) 心臟舒張末期的心內血量愈多，其收縮時的力量愈大\n\n(D) 心臟舒張末期的心內血量愈多，其收縮時的力量愈小",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n45. In a certain blood vessel, the amount of blood flowing through per unit time is 6 liters. If the pressure difference between the two ends of the vessel is reduced to half of its original value and the diameter of the vessel is enlarged to twice its original size, how many liters of blood will then flow through this vessel per unit time?\n\n(A) 96\n\n(B) 48\n\n(C) 12\n\n(D) 6",
+     "problem_orig": "[單選題]\n\n45. 有一血管，其單位時間流過的血量為6 公升。若將血管兩端壓力差，減為原來的一半，並將血管管徑擴大為原來兩倍，則此血管單位時間流過的血量變為多少公升？\n\n(A) 96\n\n(B) 48\n\n(C) 12\n\n(D) 6",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n46. Which of the following conditions causes the glomerular filtration rate (GFR) to rise?\n\n(A) Increased hydrostatic pressure in Bowman's capsule\n\n(B) Constriction of the renal afferent arteriole\n\n(C) Increased colloid osmotic pressure in the glomerulus\n\n(D) Increased hydrostatic pressure in the glomerulus",
+     "problem_orig": "[單選題]\n\n46. 下列何種狀況將導致腎絲球過濾率 ( GFR ) 上升？\n\n(A) 鮑氏囊靜水壓上升\n\n(B) 腎臟入球小動脈收縮\n\n(C) 腎絲球膠體滲透壓上升\n\n(D) 腎絲球靜水壓上升",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n47. Suppose a planet has an atmospheric pressure of 200 mmHg and its air contains no water but contains oxygen (30 %), nitrogen (30 %) and hydrogen (40 %). What is the partial pressure of oxygen in mmHg?\n\n(A) 30\n\n(B) 40\n\n(C) 60\n\n(D) 80",
+     "problem_orig": "[單選題]\n\n47. 假設一星球其大氣壓力為200 mmHg，空氣中不含水，但包含氧氣 ( 30 % )、氮氣 ( 30 % )、氫氣 ( 40 % )，其氧氣分壓為多少mmHg？\n\n(A) 30\n\n(B) 40\n\n(C) 60\n\n(D) 80",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n48. Which statement about the “renin-angiotensin system” is correct?\n\n(A) Renin is secreted by the adrenal glands\n\n(B) Renin is secreted by the liver\n\n(C) Renin can convert angiotensin I into angiotensin II\n\n(D) After major blood loss, the body increases renin secretion",
+     "problem_orig": "[單選題]\n\n48. 有關〝腎素－血管張力素系統〞( renin-angiotensin system ) 的敘述，何者正確？\n\n(A) 腎素是由腎上腺所分泌\n\n(B) 腎素是由肝臟所分泌\n\n(C) 腎素可將血管張力素I 轉變成血管張力素II\n\n(D) 身體大失血後，可促進腎素分泌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n49. Which statement about the cell membrane potential is correct?\n\n(A) Sodium ions flowing out of the cell membrane cause depolarization\n\n(B) During depolarization, the membrane potential moves toward negative values\n\n(C) The resting membrane potential is positive\n\n(D) Potassium ions flowing out of the cell membrane cause repolarization",
+     "problem_orig": "[單選題]\n\n49. 關於細胞膜電位的敘述，何者正確？\n\n(A) 鈉離子流出細胞膜，導致去極化 ( depolarization ) 現象發生\n\n(B) 發生去極化時，細胞膜電位趨向負值\n\n(C) 靜止膜電位 ( resting membrane potential ) 為正值\n\n(D) 鉀離子流出細胞膜，造成再極化 ( repolarization ) 的發生",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n50. During which phase of the cardiac cycle is atrial pressure higher than ventricular pressure?\n\n(A) Ventricular filling phase\n\n(B) Isovolumetric contraction phase\n\n(C) Ventricular ejection phase\n\n(D) Isovolumetric relaxation phase",
+     "problem_orig": "[單選題]\n\n50. 心動週期中，哪一時期的心房壓力高於心室壓力？\n\n(A) 心室充血期\n\n(B) 等容收縮期\n\n(C) 心室射血期\n\n(D) 等容舒張期",
+     "orig_lang": "zh"
     }
    ]
   },
@@ -11172,6 +11972,406 @@
      "problem": "[Single choice]\n\n50. Which of the following statements about eutrophic lakes is correct?\n\n(A) Eutrophic lakes are full of ozone\n\n(B) During the eutrophication of a lake, excessive growth of algae often occurs\n\n(C) Acid deposition is the main cause of lake eutrophication\n\n(D) In eutrophic lakes, the pH of the water is always alkaline",
      "problem_orig": "[單選題]\n\n50. 有關優養化 ( eutrophication ) 湖泊的敘述，下列何者正確？\n\n(A) 優養化湖泊中充滿臭氧\n\n(B) 湖泊優養化形成過程中，常會有過度藻類生長之情形\n\n(C) 酸降物是造成湖泊優養化之最主要原因\n\n(D) 優養化湖泊中，湖水之pH 值皆為鹼性",
      "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n1. Which of the following organs has a lining epithelium of stratified squamous epithelium?\n\n(A) Esophagus\n\n(B) Stomach\n\n(C) Small intestine\n\n(D) Large intestine",
+     "problem_orig": "[單選題]\n\n1. 下列哪一種器官的內襯上皮是複層鱗狀上皮？\n\n(A) 食道\n\n(B) 胃\n\n(C) 小腸\n\n(D) 大腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n2. Which of the following belongs to proper connective tissue?\n\n(A) Cartilage tissue\n\n(B) Bone tissue\n\n(C) Adipose tissue\n\n(D) Blood tissue",
+     "problem_orig": "[單選題]\n\n2. 下列何者屬於固有結締組織 ( proper connective tissue )？\n\n(A) 軟骨組織\n\n(B) 硬骨組織\n\n(C) 脂肪組織\n\n(D) 血液組織",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n3. Among the following cell layers of the epidermis, in which is cell division most active?\n\n(A) Stratum lucidum\n\n(B) Stratum spinosum\n\n(C) Stratum granulosum\n\n(D) Stratum basale",
+     "problem_orig": "[單選題]\n\n3. 下列表皮的細胞層中，細胞分裂最活躍者為何？\n\n(A) 透明層 ( stratum lucidum )\n\n(B) 棘狀層 ( stratum spinosum )\n\n(C) 顆粒層 ( stratum granulosum )\n\n(D) 基底層 ( stratum basale )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n4. To which type of bone do the wrist bones belong?\n\n(A) Flat bone\n\n(B) Irregular bone\n\n(C) Short bone\n\n(D) Sesamoid bone",
+     "problem_orig": "[單選題]\n\n4. 腕骨 ( wrist bone ) 屬於下列哪一種骨？\n\n(A) 扁平骨\n\n(B) 不規則骨\n\n(C) 短骨\n\n(D) 種子骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n5. If the hard palate has a complete cleft from front to back, which bones are involved?\n\n(A) Sphenoid bone and maxillary bone\n\n(B) Palatine bone and sphenoid bone\n\n(C) Sphenoid bone and ethmoid bone\n\n(D) Palatine bone and maxillary bone",
+     "problem_orig": "[單選題]\n\n5. 如果硬腭 ( hard palate ) 由前到後發生完全的裂溝，則牽涉到的骨骼為何？\n\n(A) 蝶骨 ( sphenoid bone ) 和上頜骨 ( maxillary bone )\n\n(B) 腭骨 ( palatine bone ) 和蝶骨 ( sphenoid bone )\n\n(C) 蝶骨 ( sphenoid bone ) 和篩骨 ( ethmoid bone )\n\n(D) 腭骨 ( palatine bone ) 和上頜骨 ( maxillary bone )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n6. Which of the following bones does not form part of the transverse arch of the foot?\n\n(A) Metatarsals\n\n(B) Talus\n\n(C) Navicular bone\n\n(D) Cuneiforms",
+     "problem_orig": "[單選題]\n\n6. 下列哪一項骨骼不構成足橫弓 ( transverse arch )？\n\n(A) 蹠骨 ( metatarsals )\n\n(B) 距骨 ( talus )\n\n(C) 舟狀骨 ( navicular bone )\n\n(D) 楔狀骨 ( cuneiforms )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n7. On which bone is the carotid foramen located?\n\n(A) Temporal bone\n\n(B) Sphenoid bone\n\n(C) Ethmoid bone\n\n(D) Maxillary bone",
+     "problem_orig": "[單選題]\n\n7. 頸動脈孔 ( carotid foramen ) 位於哪一塊骨骼上？\n\n(A) 顳骨 ( temporal bone )\n\n(B) 蝶骨 ( sphenoid bone )\n\n(C) 篩骨 ( ethmoid bone )\n\n(D) 上頜骨 ( maxillary bone )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n8. Which of the following muscles extends the forearm?\n\n(A) Brachialis\n\n(B) Brachioradialis\n\n(C) Biceps brachii\n\n(D) Triceps brachii",
+     "problem_orig": "[單選題]\n\n8. 下列哪一種肌肉具有伸展前臂的功能？\n\n(A) 肱肌 ( brachialis )\n\n(B) 肱橈肌 ( brachioradialis )\n\n(C) 肱二頭肌 ( biceps brachii )\n\n(D) 肱三頭肌 ( triceps brachii )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n9. Which of the following muscles lowers the mandible and helps open the mouth?\n\n(A) Masseter\n\n(B) Temporalis\n\n(C) Lateral pterygoid\n\n(D) Medial pterygoid",
+     "problem_orig": "[單選題]\n\n9. 下列哪一條肌肉有降下頜骨，幫助開口的功能？\n\n(A) 嚼肌 ( masseter )\n\n(B) 顳肌 ( temporalis )\n\n(C) 翼外肌 ( lateral pterygoid )\n\n(D) 翼內肌 ( medial pterygoid )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n10. In a 100-meter hurdle race, sudden and rapid take-off or hurdle-clearing movements most easily cause rupture of the tendon of which muscle?\n\n(A) Biceps femoris\n\n(B) Quadriceps femoris\n\n(C) Gracilis\n\n(D) Sartorius",
+     "problem_orig": "[單選題]\n\n10. 在百米跨欄競賽中，急遽而且快速的起跳或跨欄動作，最容易引起哪一種肌肉的肌腱斷裂？\n\n(A) 股二頭肌 ( biceps femoris )\n\n(B) 股四頭肌 ( quadriceps femoris )\n\n(C) 股薄肌 ( gracilis )\n\n(D) 縫匠肌 ( sartorius )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n11. When practitioners of Chinese medicine take the pulse, they mostly detect the pulsation of which of the following vessels?\n\n(A) Cephalic vein\n\n(B) Brachial vein\n\n(C) Radial artery\n\n(D) Ulnar artery",
+     "problem_orig": "[單選題]\n\n11. 中醫師把脈，大多是偵測下列哪一種血管的脈動？\n\n(A) 頭靜脈 ( cephalic vein )\n\n(B) 肱靜脈 ( brachial vein )\n\n(C) 橈動脈 ( radial artery )\n\n(D) 尺動脈 ( ulnar artery )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n12. As shown in Figure (1), the structure indicated by the arrow is the tendon of which muscle?\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twtvee-2006-7-fig1.png\n\nFigure (1)\n\n(A) Flexor digitorum superficialis\n\n(B) Flexor carpi radialis\n\n(C) Flexor carpi ulnaris\n\n(D) Palmaris longus",
+     "problem_orig": "[單選題]\n\n12. 如圖(一)所示，箭頭所指的構造是何種肌肉的肌腱？\n\nhttps://raw.githubusercontent.com/Eisatopon/biology-olympiads-bank/main/images/twtvee-2006-7-fig1.png\n\n圖(一)\n\n(A) 淺層屈指肌 ( flexor digitorum superficialis )\n\n(B) 橈側屈腕肌 ( flexor carpi radialis )\n\n(C) 尺側屈腕肌 ( flexor carpi ulnaris )\n\n(D) 掌長肌 ( palmaris longus )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n13. The blood of which of the following vessels drains into the hepatic portal vein?\n\n(A) Hepatic vein\n\n(B) Pancreatic vein\n\n(C) Renal vein\n\n(D) Vesical vein",
+     "problem_orig": "[單選題]\n\n13. 下列哪一種血管的血液會回流注入肝門靜脈 ( portal vein )？\n\n(A) 肝靜脈\n\n(B) 胰靜脈\n\n(C) 腎靜脈\n\n(D) 膀胱靜脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n14. The macula densa of the juxtaglomerular apparatus is derived from which of the following?\n\n(A) Parietal layer of Bowman's capsule\n\n(B) Epithelial cells of the distal convoluted tubule\n\n(C) Visceral layer of Bowman's capsule\n\n(D) Smooth muscle cells of the afferent arteriole",
+     "problem_orig": "[單選題]\n\n14. 近腎小球器 ( juxtaglomerular apparatus ) 中的緻密斑 ( macula densa ) 源自下列何者？\n\n(A) 鮑氏囊的壁層\n\n(B) 遠曲小管的上皮細胞\n\n(C) 鮑氏囊的臟層\n\n(D) 入球小動脈的平滑肌細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n15. According to their shape, the motor neurons in the gray matter of the spinal cord can be classified as which of the following?\n\n(A) Unipolar neuron\n\n(B) Pseudounipolar neuron\n\n(C) Bipolar neuron\n\n(D) Multipolar neuron",
+     "problem_orig": "[單選題]\n\n15. 脊髓灰質內的運動神經元，依據其形狀可歸類為下列哪一種？\n\n(A) 單極神經細胞 ( unipolar neuron )\n\n(B) 偽單極神經細胞 ( pseudounipolar neuron )\n\n(C) 雙極神經細胞 ( bipolar neuron )\n\n(D) 多極神經細胞 ( multipolar neuron )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n16. Damage to which of the following nerves causes loss of sensation on the palmar surface of the little finger?\n\n(A) Superior root of brachial plexus C5-C6\n\n(B) Median nerve\n\n(C) Ulnar nerve\n\n(D) Radial nerve",
+     "problem_orig": "[單選題]\n\n16. 下列哪一種神經受損會造成小指掌面的感覺喪失？\n\n(A) 臂神經叢的上根 ( superior root of brachial plexus C5-C6 )\n\n(B) 正中神經 ( median nerve )\n\n(C) 尺神經 ( ulnar nerve )\n\n(D) 橈神經 ( radial nerve )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n17. Damage to which of the following nerves leads to inability to extend the lower leg and abnormal sensation of the skin on the front and medial side of the thigh?\n\n(A) Femoral nerve\n\n(B) Obturator nerve\n\n(C) Sciatic nerve\n\n(D) Iliohypogastric nerve",
+     "problem_orig": "[單選題]\n\n17. 下列哪一種神經受損，會導致小腿無法伸展以及大腿前、內側皮膚的感覺異常？\n\n(A) 股神經 ( femoral nerve )\n\n(B) 閉孔神經 ( obturator nerve )\n\n(C) 坐骨神經 ( sciatic nerve )\n\n(D) 髂腹下神經 ( iliohypogastric nerve )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n18. When a dentist is about to extract a lower molar, which of the following nerves needs to be anesthetized?\n\n(A) The branch of the fifth cranial nerve that leaves the cranial cavity through the superior orbital fissure\n\n(B) The branch of the fifth cranial nerve that leaves the cranial cavity through the foramen rotundum\n\n(C) The branch of the fifth cranial nerve that leaves the cranial cavity through the foramen ovale\n\n(D) The seventh cranial nerve",
+     "problem_orig": "[單選題]\n\n18. 當牙醫師要拔掉下排的大臼齒時，需要麻醉下列哪一種神經？\n\n(A) 第五對腦神經經過眶上裂離開顱腔的分支\n\n(B) 第五對腦神經經過圓孔離開顱腔的分支\n\n(C) 第五對腦神經經過卵圓孔離開顱腔的分支\n\n(D) 第七對腦神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n19. Which of the following brain regions can elicit eating or drinking behavior during hunger or thirst?\n\n(A) Thalamus\n\n(B) Hypothalamus\n\n(C) Medulla oblongata\n\n(D) Pons",
+     "problem_orig": "[單選題]\n\n19. 下列哪一腦區域在饑餓或口渴時，可引起食慾或喝水的行為？\n\n(A) 視丘 ( thalamus )\n\n(B) 下視丘 ( hypothalamus )\n\n(C) 延腦 ( medulla oblongata )\n\n(D) 橋腦 ( pons )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n20. When a patient's upper eyelid droops and the eyeball always looks outward and downward, damage to which nerve is most likely?\n\n(A) Third cranial nerve\n\n(B) Fifth cranial nerve\n\n(C) Sixth cranial nerve\n\n(D) Seventh cranial nerve",
+     "problem_orig": "[單選題]\n\n20. 當病患的上眼皮垂落，眼球總是往外下方看時，最有可能是哪一項神經受損造成？\n\n(A) 第三對腦神經\n\n(B) 第五對腦神經\n\n(C) 第六對腦神經\n\n(D) 第七對腦神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n21. Damage to which of the following nerves causes paralysis of the adductor muscles of the thigh and numbness of the skin on the medial side of the thigh?\n\n(A) Femoral nerve\n\n(B) Obturator nerve\n\n(C) Sciatic nerve\n\n(D) Iliohypogastric nerve",
+     "problem_orig": "[單選題]\n\n21. 下列哪一項神經受損，會造成大腿內收肌群的癱瘓以及大腿內側皮膚的麻木？\n\n(A) 股神經 ( femoral nerve )\n\n(B) 閉孔神經 ( obturator nerve )\n\n(C) 坐骨神經 ( sciatic nerve )\n\n(D) 髂腹下神經 ( iliohypogastric nerve )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n22. Which of the following statements about the thyroid gland is wrong?\n\n(A) It is located between the second and fifth cervical vertebrae\n\n(B) It consists of follicular cells and C cells\n\n(C) It secretes thyroid hormones and calcitonin\n\n(D) In adults it weighs about 20 ~ 30 grams",
+     "problem_orig": "[單選題]\n\n22. 下列有關甲狀腺的敘述，何者錯誤？\n\n(A) 位於第二頸椎到第五頸椎之間\n\n(B) 由濾泡細胞與C 細胞所組成\n\n(C) 可分泌甲狀腺激素與降鈣素\n\n(D) 成年人重約20 ~ 30 公克",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n23. Brain sand may appear in which of the following glands?\n\n(A) Thyroid gland\n\n(B) Parathyroid gland\n\n(C) Pineal gland\n\n(D) Pituitary gland",
+     "problem_orig": "[單選題]\n\n23. 腦沙 ( brain sand ) 可能會出現於下列哪一種腺體內？\n\n(A) 甲狀腺\n\n(B) 副甲狀腺\n\n(C) 松果體\n\n(D) 腦下垂體",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n24. A lung region supplied by a bronchus is called a segment. Into how many bronchopulmonary segments is the right lung divided?\n\n(A) 7\n\n(B) 8\n\n(C) 9\n\n(D) 10",
+     "problem_orig": "[單選題]\n\n24. 由支氣管所支配的肺泡區域稱為肺節 ( segment )，而右肺共分為幾個肺節？\n\n(A) 7\n\n(B) 8\n\n(C) 9\n\n(D) 10",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n25. Vasectomy, a male contraceptive operation, is mostly performed by way of which of the following parts?\n\n(A) Pelvic cavity\n\n(B) Scrotum\n\n(C) Inguinal region\n\n(D) Penis",
+     "problem_orig": "[單選題]\n\n25. 男性避孕的輸精管結紮手術，大多是經由下列哪一部位著手？\n\n(A) 骨盆腔\n\n(B) 陰囊\n\n(C) 鼠蹊部\n\n(D) 陰莖",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n26. In the process from protein synthesis to protein secretion in a cell, which organelles are passed through, and in what order?\n\n(A) Ribosome → Golgi apparatus → endoplasmic reticulum → secretory vesicle\n\n(B) Ribosome → endoplasmic reticulum → Golgi apparatus → secretory vesicle\n\n(C) Endoplasmic reticulum → ribosome → Golgi apparatus → secretory vesicle\n\n(D) Golgi apparatus → endoplasmic reticulum → ribosome → secretory vesicle",
+     "problem_orig": "[單選題]\n\n26. 細胞在合成蛋白質到分泌蛋白質的過程中，需經過的胞器及順序為何？\n\n(A) 核糖體 → 高爾基氏體 → 內質網 → 分泌小泡\n\n(B) 核糖體 → 內質網 → 高爾基氏體 → 分泌小泡\n\n(C) 內質網 → 核糖體 → 高爾基氏體 → 分泌小泡\n\n(D) 高爾基氏體 → 內質網 → 核糖體 → 分泌小泡",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n27. Which of the following solutions causes rapid hemolysis of red blood cells?\n\n(A) 0.2 % NaCl\n\n(B) 0.9 % NaCl\n\n(C) 2 % NaCl\n\n(D) 9 % NaCl",
+     "problem_orig": "[單選題]\n\n27. 下列哪一種溶液會造成紅血球快速溶血？\n\n(A) 0.2 % NaCl\n\n(B) 0.9 % NaCl\n\n(C) 2 % NaCl\n\n(D) 9 % NaCl",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n28. Which of the following is a characteristic shared by simple diffusion and facilitated diffusion?\n\n(A) They require energy for transport\n\n(B) They require $\\mathrm{Na^+}$ for cotransport\n\n(C) They require the help of transport proteins\n\n(D) Substances move from high concentration to low concentration",
+     "problem_orig": "[單選題]\n\n28. 下列何者是單純擴散 ( simple diffusion ) 與促進性擴散 ( facilitated diffusion ) 共同的特徵？\n\n(A) 需要消耗能量才能運送\n\n(B) 需$\\mathrm{Na^+}$ 共同協助運輸\n\n(C) 需運輸蛋白的協助才能運送\n\n(D) 物質由高濃度往低濃度方向移動",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n29. Among the following potentials, which has properties that obey the all-or-none law?\n\n(A) Excitatory postsynaptic potential (EPSP)\n\n(B) Inhibitory postsynaptic potential (IPSP)\n\n(C) Action potential\n\n(D) Receptor potential",
+     "problem_orig": "[單選題]\n\n29. 下列各種電位當中，其特性符合全或無定律 ( all-or-none law ) 者為何？\n\n(A) 興奮性突觸後電位 ( EPSP )\n\n(B) 抑制性突觸後電位 ( IPSP )\n\n(C) 動作電位 ( action potential )\n\n(D) 接受器電位 ( receptor potential )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n30. Blocking which of the following receptors on the skeletal muscle end plate leads to muscle relaxation?\n\n(A) α receptor\n\n(B) Muscarinic receptor\n\n(C) Nicotinic receptor\n\n(D) β receptor",
+     "problem_orig": "[單選題]\n\n30. 阻斷骨骼肌終板上的哪一種接受器會導致肌肉放鬆？\n\n(A) α 接受器 ( α receptor )\n\n(B) 蕈毒鹼性接受器 ( muscarinic receptor )\n\n(C) 尼古丁性接受器 ( nicotinic receptor )\n\n(D) β 接受器 ( β receptor )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n31. Which of the following statements about red muscle is wrong?\n\n(A) Some long muscles of the back contain a high proportion of red muscle\n\n(B) It has a higher content of mitochondria\n\n(C) It is more resistant to fatigue\n\n(D) It contains a large amount of glycogen and produces energy mainly by glycolysis",
+     "problem_orig": "[單選題]\n\n31. 下列有關紅肌的敘述，何者錯誤？\n\n(A) 背部一些長肌含高比例的紅肌\n\n(B) 粒線體含量較高\n\n(C) 比較可以抵抗疲勞\n\n(D) 含大量肝醣，主要藉糖解作用產生能量",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n32. When the stem of a vibrating tuning fork is placed on the middle of the top of the head, the sound heard by both ears is mainly caused by vibration of which part?\n\n(A) Cochlear lymph fluid\n\n(B) Tympanic membrane\n\n(C) The three ossicles of the middle ear\n\n(D) Oval window",
+     "problem_orig": "[單選題]\n\n32. 以振動的音叉柄放置於頭頂中央，兩耳所聽到的聲音主要是振動哪一個部位所造成的？\n\n(A) 耳蝸淋巴液\n\n(B) 鼓膜\n\n(C) 中耳三小骨\n\n(D) 卵圓窗",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n33. Which of the following statements about Broca's area is wrong?\n\n(A) It is generally located near the sulcus in the left frontal lobe of the cerebrum\n\n(B) Damage to it results in an inability to make sounds\n\n(C) It can affect the motor cortex for the mouth, pharynx and larynx\n\n(D) Damage to it leads to motor aphasia",
+     "problem_orig": "[單選題]\n\n33. 有關布洛卡氏區 ( Broca’s area ) 的敘述，何者錯誤？\n\n(A) 一般位於左大腦額葉近側腦溝處\n\n(B) 受損將造成無法發出聲音\n\n(C) 可影響口、咽及喉部的運動皮質\n\n(D) 受損將導致運動性失語症",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n34. Parasympathetic action on which of the following muscles causes excitation and contraction?\n\n(A) Cardiac muscle\n\n(B) Internal urethral sphincter of the bladder\n\n(C) Arrector pili muscles of the skin\n\n(D) Ciliary muscle of the eyeball",
+     "problem_orig": "[單選題]\n\n34. 副交感神經作用於下列何種肌肉會造成興奮並且收縮？\n\n(A) 心肌\n\n(B) 膀胱內括約肌\n\n(C) 皮膚豎毛肌\n\n(D) 眼球睫狀肌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n35. During the isovolumetric ventricular relaxation phase of the cardiac cycle, what is the state of the valves?\n\n(A) Arterial (semilunar) valves closed, atrioventricular valves closed\n\n(B) Arterial (semilunar) valves closed, atrioventricular valves open\n\n(C) Arterial (semilunar) valves open, atrioventricular valves closed\n\n(D) Arterial (semilunar) valves open, atrioventricular valves open",
+     "problem_orig": "[單選題]\n\n35. 在心週期的等容心室舒張期當中，瓣膜的狀態為何？\n\n(A) 動脈瓣關閉，房室瓣關閉\n\n(B) 動脈瓣關閉，房室瓣開放\n\n(C) 動脈瓣開放，房室瓣關閉\n\n(D) 動脈瓣開放，房室瓣開放",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n36. Among the following blood pressure regulation mechanisms, which plays the more important role in regulating moment-to-moment changes in blood pressure?\n\n(A) Autoregulation\n\n(B) Renin-angiotensin system\n\n(C) Baroreflex\n\n(D) Renal regulation of body fluid",
+     "problem_orig": "[單選題]\n\n36. 下列哪一種血壓調節的機轉在調節瞬間血壓變動當中，扮演較重要的角色？\n\n(A) 自動調節 ( autoregulation )\n\n(B) 腎素-血管張力素系統 ( renin-angiotensin system )\n\n(C) 感壓反射 ( baroreflex )\n\n(D) 腎臟體液調節系統 ( renal regulation of body fluid )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n37. A person of which of the following blood types has neither of the two agglutinins, A and B?\n\n(A) Type A\n\n(B) Type B\n\n(C) Type O\n\n(D) Type AB",
+     "problem_orig": "[單選題]\n\n37. 下列哪一種血型的人，同時不具有A 與B 兩種凝集素？\n\n(A) A 型\n\n(B) B 型\n\n(C) O 型\n\n(D) AB 型",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n38. Which of the following lung volumes or lung capacities includes the residual volume (RV)?\n\n(A) Tidal volume (TV)\n\n(B) Vital capacity (VC)\n\n(C) Inspiratory capacity (IC)\n\n(D) Total lung capacity (TLC)",
+     "problem_orig": "[單選題]\n\n38. 下列何種肺容積 ( lung volume ) 或肺容量 ( lung capacity ) 包含肺餘容積 ( RV )？\n\n(A) 潮氣容積 ( TV )\n\n(B) 肺活量 ( VC )\n\n(C) 最大吸氣量 ( IC )\n\n(D) 肺總量 ( TLC )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n39. The arterial partial pressure of oxygen ($\\mathrm{PaO_2}$) mainly represents the oxygen content of which part of the blood?\n\n(A) Oxygen dissolved in the plasma\n\n(B) Oxygen dissolved in the cytoplasm of red blood cells\n\n(C) Oxygen bound to the hemoglobin of red blood cells\n\n(D) Oxygen bound to plasma proteins",
+     "problem_orig": "[單選題]\n\n39. 動脈血氧分壓 ( $\\mathrm{PaO_2}$ ) 主要是代表血液中哪一部分的氧含量？\n\n(A) 溶於血漿中的氧含量\n\n(B) 溶於紅血球細胞質中的氧含量\n\n(C) 與紅血球血紅素結合的氧含量\n\n(D) 與血漿蛋白結合的氧含量",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n40. Which of the following conditions results after hyperventilating for a period of time?\n\n(A) A rise in the arterial partial pressure of carbon dioxide ($\\mathrm{PaCO_2}$)\n\n(B) A rise in blood pH\n\n(C) A fall in the arterial partial pressure of oxygen ($\\mathrm{PaO_2}$)\n\n(D) Respiratory acidosis",
+     "problem_orig": "[單選題]\n\n40. 過度換氣一段時間後將會導致何種狀況？\n\n(A) 動脈血二氧化碳分壓 ( $\\mathrm{PaCO_2}$ ) 上升\n\n(B) 血液pH 值上升\n\n(C) 動脈血氧分壓 ( $\\mathrm{PaO_2}$ ) 下降\n\n(D) 呼吸性酸中毒",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n41. The renal clearance of which of the following substances is closest to the glomerular filtration rate (GFR)?\n\n(A) Creatinine\n\n(B) Glucose\n\n(C) p-Aminohippuric acid (PAH)\n\n(D) Sodium ion ($\\mathrm{Na^+}$)",
+     "problem_orig": "[單選題]\n\n41. 下列何種物質在腎臟的清除率與腎小球過濾率 ( GFR ) 最接近？\n\n(A) 肌酸酐 ( creatinine )\n\n(B) 葡萄糖 ( glucose )\n\n(C) 對氨基馬尿酸 ( PAH )\n\n(D) 鈉離子 ( $\\mathrm{Na^+}$ )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n42. What are the transport properties of the ascending limb of the loop of Henle of the renal tubule with respect to $\\mathrm{Na^+}$ and water?\n\n(A) Good permeability to both $\\mathrm{Na^+}$ and water\n\n(B) Permeable to $\\mathrm{Na^+}$, poorly permeable to water\n\n(C) Impermeable to both $\\mathrm{Na^+}$ and water\n\n(D) Permeable to water, poorly permeable to $\\mathrm{Na^+}$",
+     "problem_orig": "[單選題]\n\n42. 腎小管亨利氏環上升肢對$\\mathrm{Na^+}$ 及水運輸的特性為何？\n\n(A) 對$\\mathrm{Na^+}$ 及水均具有良好的通透性\n\n(B) 對$\\mathrm{Na^+}$ 具有通透性，對水通透性不佳\n\n(C) 對$\\mathrm{Na^+}$ 及水均不具通透性\n\n(D) 對水具有通透性，對$\\mathrm{Na^+}$ 通透性不佳",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n43. The diuresis caused by drinking a large amount of hypotonic fluid is mainly related to which of the following?\n\n(A) Decreased cardiac output\n\n(B) Increased secretion of aldosterone\n\n(C) Decreased secretion of antidiuretic hormone (ADH)\n\n(D) Decreased secretion of atrial natriuretic peptide (ANP)",
+     "problem_orig": "[單選題]\n\n43. 喝大量低張性液體所造成的利尿現象主要與下列何者有關？\n\n(A) 心輸出量減少\n\n(B) 醛固酮分泌增加\n\n(C) 抗利尿激素 ( ADH ) 分泌減少\n\n(D) 心房利鈉激素 ( ANP ) 分泌減少",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n44. Which of the following statements about intrinsic factor is wrong?\n\n(A) It is secreted by the parietal cells of the stomach\n\n(B) It is a glycoprotein\n\n(C) It promotes the absorption of vitamin C in the ileum\n\n(D) Its deficiency leads to pernicious anemia",
+     "problem_orig": "[單選題]\n\n44. 有關內在因子 ( intrinsic factor ) 的敘述，下列何者錯誤？\n\n(A) 由胃壁細胞 ( parietal cells ) 所分泌\n\n(B) 為一種醣蛋白成分\n\n(C) 可促進迴腸吸收維生素C\n\n(D) 缺乏將會導致惡性貧血",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n45. Regarding the functions of bile, which of the following statements is wrong?\n\n(A) It emulsifies fats\n\n(B) It contains digestive enzymes that break down fats\n\n(C) It assists the absorption of fats\n\n(D) It eliminates bilirubin",
+     "problem_orig": "[單選題]\n\n45. 有關膽汁的功能，下列敘述何者錯誤？\n\n(A) 可乳化脂肪\n\n(B) 含消化酶可分解脂肪\n\n(C) 可協助脂肪的吸收\n\n(D) 可排除膽紅素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n46. Deficiency of which of the following vitamins affects blood clotting?\n\n(A) A\n\n(B) D\n\n(C) E\n\n(D) K",
+     "problem_orig": "[單選題]\n\n46. 缺乏下列哪一種維生素會影響凝血功能？\n\n(A) A\n\n(B) D\n\n(C) E\n\n(D) K",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n47. Which hormone promotes the synthesis of glycogen, fat and protein?\n\n(A) Epinephrine\n\n(B) Glucagon\n\n(C) Insulin\n\n(D) Growth hormone",
+     "problem_orig": "[單選題]\n\n47. 對肝醣、脂肪以及蛋白質的合成均有促進效果的激素為何？\n\n(A) 腎上腺素\n\n(B) 升糖激素\n\n(C) 胰島素\n\n(D) 生長激素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n48. Among the following hormones secreted by the adrenal gland, which plays an important role in regulating sodium and potassium ions?\n\n(A) Aldosterone\n\n(B) Cortisol\n\n(C) Androgens\n\n(D) Epinephrine",
+     "problem_orig": "[單選題]\n\n48. 下列腎上腺所分泌的激素中，在鈉與鉀離子調節上扮演重要角色者為何？\n\n(A) 醛固酮\n\n(B) 皮質醇\n\n(C) 雄性素\n\n(D) 腎上腺素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n49. When a woman has low blood calcium, high blood phosphorus and reduced urinary phosphate excretion, which of the following is the most appropriate diagnosis?\n\n(A) Hyperparathyroidism\n\n(B) Hypoparathyroidism\n\n(C) Vitamin D poisoning\n\n(D) Vitamin D deficiency",
+     "problem_orig": "[單選題]\n\n49. 一婦女有血鈣過低、血磷過高以及尿液磷酸鹽排泄減少時，下列何者是最適合的診斷？\n\n(A) 副甲狀腺功能亢進\n\n(B) 副甲狀腺功能低下\n\n(C) 維生素D 中毒\n\n(D) 維生素D 缺乏",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n50. During the first 3 months of pregnancy, where do the estrogen and progesterone needed to maintain the pregnancy mainly come from?\n\n(A) Ovaries\n\n(B) Placenta\n\n(C) Adrenal glands\n\n(D) Liver",
+     "problem_orig": "[單選題]\n\n50. 女性在懷孕的前3 個月當中，維持懷孕所需的雌激素 ( estrogen ) 與黃體素 ( progesterone )主要來自何處？\n\n(A) 卵巢\n\n(B) 胎盤\n\n(C) 腎上腺\n\n(D) 肝臟",
+     "orig_lang": "zh"
     }
    ]
   },
@@ -12616,6 +13816,406 @@
      "paper_label": "Two-year college entrance exam (二技), Health (衛生類), Professional Subject: Biology (生物學)",
      "problem": "[Single choice]\n\n50. Which of the following options poses the most fundamental threat to biodiversity?\n\n(A) Over-exploitation of species of high economic value\n\n(B) Competition with or predation on native species by introduced species\n\n(C) Human alteration, fragmentation and pollution of terrestrial and marine ecosystems\n\n(D) Disruption of trophic-level relationships because hunted species are approaching extinction",
      "problem_orig": "[單選題]\n\n50. 下列哪一選項對生物多樣性 ( biodiversity ) 具有最根本的威脅？\n\n(A) 具高經濟價值物種被過度利用\n\n(B) 引入物種對原生物種之競爭或捕食\n\n(C) 陸域與海洋生態系被人為變更、破碎化和污染\n\n(D) 由於被獵捕物種之趨於滅絕，導致營養階層的關係被破壞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n1. Which of the following imaginary planes cannot pass through the left lung, the right lung and the mediastinum at the same time?\n\n(A) Coronal plane ( coronal plane )\n\n(B) Frontal plane ( frontal plane )\n\n(C) Sagittal plane ( sagittal plane )\n\n(D) Transverse plane ( transverse plane )",
+     "problem_orig": "[單選題]\n\n1. 下列何種假想切面無法同時通過左、右肺及縱隔？\n\n(A) 冠狀切面 ( coronal plane )\n\n(B) 額切面 ( frontal plane )\n\n(C) 矢狀切面 ( sagittal plane )\n\n(D) 橫切面 ( transverse plane )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n2. Which of the following statements about the epidermis is correct?\n\n(A) The epidermis contains no blood vessels\n\n(B) The epidermis is composed of stratified cuboidal epithelium\n\n(C) Cells in all layers of the epidermis are able to divide\n\n(D) The stratum granulosum is so named because its cells contain melanin granules",
+     "problem_orig": "[單選題]\n\n2. 下列有關表皮的敘述，何者正確？\n\n(A) 表皮不含血管\n\n(B) 表皮由複層立方上皮所組成\n\n(C) 表皮各層內之細胞皆具分裂能力\n\n(D) 顆粒層內之細胞因含黑色素顆粒而得名",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n3. Which of the following is composed of elastic connective tissue?\n\n(A) Costal cartilage\n\n(B) True vocal cords\n\n(C) Tendon\n\n(D) Aponeurosis",
+     "problem_orig": "[單選題]\n\n3. 下列何者是由彈性結締組織所組成？\n\n(A) 肋軟骨\n\n(B) 真聲帶\n\n(C) 肌腱\n\n(D) 腱膜",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n4. The epithelium of which of the following structures is of the same type as the epithelium lining the wall of the ureter?\n\n(A) Urinary bladder\n\n(B) Uterine tube\n\n(C) Uterus\n\n(D) Renal tubule",
+     "problem_orig": "[單選題]\n\n4. 下列何種構造的上皮細胞與襯於輸尿管管壁的上皮細胞同類型？\n\n(A) 膀胱\n\n(B) 輸卵管\n\n(C) 子宮\n\n(D) 腎小管",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n5. On which bone are the foramina through which the olfactory nerves pass from the nasal cavity to the cranial cavity?\n\n(A) Nasal bone\n\n(B) Sphenoid bone\n\n(C) Ethmoid bone\n\n(D) Frontal bone",
+     "problem_orig": "[單選題]\n\n5. 供嗅神經由鼻腔通行至顱腔的孔洞位於哪一塊骨骼上？\n\n(A) 鼻骨\n\n(B) 蝶骨\n\n(C) 篩骨\n\n(D) 額骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n6. Which of the following statements about bone structure is correct?\n\n(A) The osteon ( osteon ) is the structural unit that makes up both compact and spongy bone\n\n(B) Yellow bone marrow is so named because it appears yellow from infiltration of hemoglobin\n\n(C) The epiphyseal plate is a structure necessary for bone repair\n\n(D) Red bone marrow has a hematopoietic function",
+     "problem_orig": "[單選題]\n\n6. 有關骨骼構造的敘述，下列何者正確？\n\n(A) 骨元 ( osteon ) 是組成緻密骨與海綿骨的構造單位\n\n(B) 黃骨髓是因血色素滲透呈黃色而得名\n\n(C) 骨骺板是骨骼修復的必要結構\n\n(D) 紅骨髓具有造血功能",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n7. Contraction of which of the following muscles cannot move the mandible?\n\n(A) Temporalis ( temporalis )\n\n(B) Medial pterygoid ( lateral pterygoid )\n\n(C) Risorius ( risorius )\n\n(D) Lateral pterygoid ( medial pterygoid )",
+     "problem_orig": "[單選題]\n\n7. 下列哪一塊肌肉收縮無法牽動下頷骨？\n\n(A) 顳肌 ( temporalis )\n\n(B) 翼內肌 ( lateral pterygoid )\n\n(C) 笑肌 ( risorius )\n\n(D) 翼外肌 ( medial pterygoid )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n8. Which of the following passes through the transverse foramina of the cervical vertebrae?\n\n(A) Cervical spinal cord\n\n(B) Spinal nerve\n\n(C) Vertebral artery\n\n(D) Internal carotid artery",
+     "problem_orig": "[單選題]\n\n8. 下列何者穿行於頸椎椎間孔？\n\n(A) 頸脊髓\n\n(B) 脊神經\n\n(C) 椎動脈\n\n(D) 內頸動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n9. Which of the following cannot produce movement of the foot?\n\n(A) Tibialis anterior ( tibialis anterior )\n\n(B) Soleus ( soleus )\n\n(C) Peroneus brevis ( peroneus brevis )\n\n(D) Sartorius ( sartorius )",
+     "problem_orig": "[單選題]\n\n9. 下列何者無法使足部產生動作？\n\n(A) 脛前肌 ( tibialis anterior )\n\n(B) 比目魚肌 ( soleus )\n\n(C) 腓短肌 ( peroneus brevis )\n\n(D) 縫匠肌 ( sartorius )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n10. Damage to which of the following nerves causes abnormal sensation in the upper lip?\n\n(A) Trigeminal nerve\n\n(B) Facial nerve\n\n(C) Glossopharyngeal nerve\n\n(D) Hypoglossal nerve",
+     "problem_orig": "[單選題]\n\n10. 下列何種神經損傷會造成上唇感覺異常？\n\n(A) 三叉神經\n\n(B) 顏面神經\n\n(C) 舌咽神經\n\n(D) 舌下神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n11. From which of the following does the phrenic nerve, which supplies the diaphragm, originate?\n\n(A) Cervical plexus ( cervical plexus )\n\n(B) Brachial plexus ( brachial plexus )\n\n(C) Lumbar plexus ( lumbar plexus )\n\n(D) Sacral plexus ( sacral plexus )",
+     "problem_orig": "[單選題]\n\n11. 支配橫膈的膈神經源起於下列何者？\n\n(A) 頸神經叢 ( cervical plexus )\n\n(B) 臂神經叢 ( brachial plexus )\n\n(C) 腰神經叢 ( lumbar plexus )\n\n(D) 骶神經叢 ( sacral plexus )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n12. Through which blood vessel is the oxygenated blood, after respiratory gas exchange, carried into the left atrium?\n\n(A) Bronchial artery\n\n(B) Coronary artery\n\n(C) Superior vena cava\n\n(D) Pulmonary vein",
+     "problem_orig": "[單選題]\n\n12. 經呼吸作用交換氣體後的充氧血，會藉由哪一條血管輸送進入左心房？\n\n(A) 支氣管動脈\n\n(B) 冠狀動脈\n\n(C) 上腔靜脈\n\n(D) 肺靜脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n13. The venous sinuses ( sinuses ) in the cranial cavity are formed by which of the following?\n\n(A) Dura mater\n\n(B) Pia mater\n\n(C) Arachnoid mater\n\n(D) Subarachnoid space",
+     "problem_orig": "[單選題]\n\n13. 顱腔內之靜脈竇 ( sinuses ) 是由下列何者構成？\n\n(A) 硬腦膜\n\n(B) 軟腦膜\n\n(C) 蜘蛛膜\n\n(D) 蜘蛛膜下腔",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n14. Which of the following is unrelated to the conduction of pain?\n\n(A) Thalamus\n\n(B) Postcentral gyrus\n\n(C) Gracile nucleus\n\n(D) Lateral spinothalamic tract",
+     "problem_orig": "[單選題]\n\n14. 下列何者與疼痛的傳導無關？\n\n(A) 視丘\n\n(B) 中央後回\n\n(C) 薄核\n\n(D) 外側脊髓丘腦徑",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 15,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n15. Which of the following regions is most closely related to the control of voluntary movement?\n\n(A) Limbic lobe ( limbic lobe )\n\n(B) Parietal lobe ( parietal lobe )\n\n(C) Temporal lobe ( temporal lobe )\n\n(D) Frontal lobe ( frontal lobe )",
+     "problem_orig": "[單選題]\n\n15. 下列何部位與隨意運動的控制最為相關？\n\n(A) 邊緣葉 ( limbic lobe )\n\n(B) 頂葉 ( parietal lobe )\n\n(C) 顳葉 ( temporal lobe )\n\n(D) 額葉 ( frontal lobe )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 16,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n16. The gray matter structures of the midbrain do not include which of the following?\n\n(A) Superior colliculi ( superior colliculi )\n\n(B) Cerebral peduncles ( cerebral peduncles )\n\n(C) Substantia nigra ( substantia nigra )\n\n(D) Red nucleus ( red nucleus )",
+     "problem_orig": "[單選題]\n\n16. 中腦的灰質結構不包括下列何者？\n\n(A) 上丘 ( superior colliculi )\n\n(B) 大腦腳 ( cerebral peduncles )\n\n(C) 黑質 ( substantia nigra )\n\n(D) 紅核 ( red nucleus )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 17,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n17. Which of the following hormones is not secreted by cells of the anterior pituitary?\n\n(A) Growth hormone ( growth hormone )\n\n(B) Luteinizing hormone ( LH )\n\n(C) Oxytocin ( oxytocin )\n\n(D) Thyroid-stimulating hormone ( TSH )",
+     "problem_orig": "[單選題]\n\n17. 下列何種激素不是由腦下腺前葉細胞所分泌？\n\n(A) 生長激素 ( growth hormone )\n\n(B) 黃體生成素 ( LH )\n\n(C) 催產激素 ( oxytocin )\n\n(D) 甲狀腺刺激素 ( TSH )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 18,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n18. Which of the following occurs during atrial contraction?\n\n(A) The atrioventricular valves open\n\n(B) The papillary muscles contract\n\n(C) The chordae tendineae are pulled tight\n\n(D) Blood flows into the pulmonary artery",
+     "problem_orig": "[單選題]\n\n18. 下列何種現象表現於心房收縮時？\n\n(A) 房室瓣開啟\n\n(B) 乳頭肌收縮\n\n(C) 腱索拉緊\n\n(D) 血流流入肺動脈",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 19,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n19. Venous blood of which of the following vessels drains directly into the inferior vena cava?\n\n(A) Azygos vein ( azygos vein )\n\n(B) Hepatic vein ( hepatic vein )\n\n(C) Splenic vein ( splenic vein )\n\n(D) Left gastric vein ( left gastric vein )",
+     "problem_orig": "[單選題]\n\n19. 下列哪一條血管之靜脈血直接匯流進入下腔靜脈？\n\n(A) 奇靜脈 ( azygos vein )\n\n(B) 肝靜脈 ( hepatic vein )\n\n(C) 脾靜脈 ( splenic vein )\n\n(D) 左胃靜脈 ( left gastric vein )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 20,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n20. Which of the following cartilages has sites of attachment for both the epiglottic cartilage and the vocal cords?\n\n(A) Cricoid cartilage\n\n(B) Thyroid cartilage\n\n(C) Arytenoid cartilage\n\n(D) Tracheal cartilage",
+     "problem_orig": "[單選題]\n\n20. 下列哪一塊軟骨上具有會厭軟骨以及聲帶附著的部位？\n\n(A) 環狀軟骨\n\n(B) 甲狀軟骨\n\n(C) 杓狀軟骨\n\n(D) 氣管軟骨",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 21,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n21. Which of the following has no direct connection with the lesser omentum?\n\n(A) Duodenum\n\n(B) Stomach\n\n(C) Transverse colon\n\n(D) Liver",
+     "problem_orig": "[單選題]\n\n21. 下列何者與小網膜無直接連繫？\n\n(A) 十二指腸\n\n(B) 胃\n\n(C) 橫結腸\n\n(D) 肝",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 22,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n22. The wall of the lumen of which of the following has villi?\n\n(A) Stomach\n\n(B) Jejunum\n\n(C) Transverse colon\n\n(D) Rectum",
+     "problem_orig": "[單選題]\n\n22. 下列何者之管腔壁具有絨毛？\n\n(A) 胃\n\n(B) 空腸\n\n(C) 橫結腸\n\n(D) 直腸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 23,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n23. Blood is filtered through the renal corpuscle ( renal corpuscle ) into the renal tubule. Which structure is not passed through in this process?\n\n(A) Glomerular endothelium\n\n(B) Parietal layer of Bowman’s capsule\n\n(C) Glomerular basement membrane\n\n(D) Visceral layer of Bowman’s capsule",
+     "problem_orig": "[單選題]\n\n23. 血液經由腎小體 ( renal corpuscle ) 過濾進入腎小管，其過程不會經過哪一個構造？\n\n(A) 腎絲球內皮\n\n(B) 鮑氏囊壁層\n\n(C) 腎絲球基底膜\n\n(D) 鮑氏囊臟層",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 24,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n24. The ejaculatory duct continues from the ductus deferens and carries sperm to which of the following structures?\n\n(A) Seminal vesicle ( seminal vesicle )\n\n(B) Epididymis ( epididymis )\n\n(C) Scrotum ( scrotum )\n\n(D) Urethra ( urethra )",
+     "problem_orig": "[單選題]\n\n24. 射精管接續輸精管，將精子輸送到下列哪一個結構？\n\n(A) 精囊 ( seminal vesicle )\n\n(B) 附睪 ( epididymis )\n\n(C) 陰囊 ( scrotum )\n\n(D) 尿道 ( urethra )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 25,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n25. Which of the following is the main structure connecting the uterus to the lateral pelvic wall?\n\n(A) Broad ligament of the uterus\n\n(B) Round ligament of the uterus\n\n(C) Perimetrium\n\n(D) Suspensory ligament of the ovary",
+     "problem_orig": "[單選題]\n\n25. 下列何者是子宮與骨盆側壁連繫的主要構造？\n\n(A) 子宮闊韌帶\n\n(B) 子宮圓韌帶\n\n(C) 子宮外膜\n\n(D) 卵巢懸韌帶",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 26,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n26. Which of the following statements about the function of the sodium-potassium pump ( $\\mathrm{Na^+}$ - $\\mathrm{K^+}$ pump ) is correct?\n\n(A) It moves 3 $\\mathrm{Na^+}$ out of the cell and 2 $\\mathrm{K^+}$ into the cell\n\n(B) It moves 3 $\\mathrm{Na^+}$ into the cell and 2 $\\mathrm{K^+}$ out of the cell\n\n(C) It moves 2 $\\mathrm{Na^+}$ out of the cell and 3 $\\mathrm{K^+}$ into the cell\n\n(D) It moves 2 $\\mathrm{Na^+}$ into the cell and 3 $\\mathrm{K^+}$ out of the cell",
+     "problem_orig": "[單選題]\n\n26. 有關鈉 - 鉀幫浦 ( $\\mathrm{Na^+}$ - $\\mathrm{K^+}$ pump ) 功能的敘述，下列何者正確？\n\n(A) 將3 個$\\mathrm{Na^+}$ 送出胞外，2 個$\\mathrm{K^+}$ 送入胞內\n\n(B) 將3 個$\\mathrm{Na^+}$ 送入胞內，2 個$\\mathrm{K^+}$ 送出胞外\n\n(C) 將2 個$\\mathrm{Na^+}$ 送出胞外，3 個$\\mathrm{K^+}$ 送入胞內\n\n(D) 將2 個$\\mathrm{Na^+}$ 送入胞內，3 個$\\mathrm{K^+}$ 送出胞外",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 27,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n27. Soreness caused by excessive muscle exercise is most likely due to the accumulation of which of the following substances in the muscle?\n\n(A) Sulfuric acid\n\n(B) Lactic acid\n\n(C) Phosphoric acid\n\n(D) Acetic acid",
+     "problem_orig": "[單選題]\n\n27. 肌肉運動過度導致酸痛，最可能是肌肉中下列何種物質累積所造成？\n\n(A) 硫酸\n\n(B) 乳酸\n\n(C) 磷酸\n\n(D) 醋酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 28,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n28. Where is the center that regulates hunger located?\n\n(A) Thalamus ( thalamus )\n\n(B) Spinal cord ( spinal cord )\n\n(C) Basal nuclei ( basal nuclei )\n\n(D) Hypothalamus ( hypothalamus )",
+     "problem_orig": "[單選題]\n\n28. 飢餓調控中樞位於下列何處？\n\n(A) 視丘 ( thalamus )\n\n(B) 脊髓 ( spinal cord )\n\n(C) 基底核 ( basal nuclei )\n\n(D) 下視丘 ( hypothalamus )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 29,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n29. Which of the following conditions is most likely to cause cretinism ( cretinism )?\n\n(A) Hypothyroidism\n\n(B) Hyperthyroidism\n\n(C) Hyperglycemia\n\n(D) Hypoglycemia",
+     "problem_orig": "[單選題]\n\n29. 下列何種情況最可能導致呆小症 ( cretinism )？\n\n(A) 甲狀腺功能低下\n\n(B) 甲狀腺功能亢進\n\n(C) 高血糖症\n\n(D) 低血糖症",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 30,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n30. Which of the following is not a function of the gallbladder?\n\n(A) Secreting bile\n\n(B) Concentrating bile\n\n(C) Acidifying bile\n\n(D) Storing bile",
+     "problem_orig": "[單選題]\n\n30. 下列何者並非膽囊的功能？\n\n(A) 分泌膽汁\n\n(B) 濃縮膽汁\n\n(C) 酸化膽汁\n\n(D) 儲存膽汁",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 31,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n31. The process of urine formation by the nephron does not include which of the following?\n\n(A) Filtration ( filtration )\n\n(B) Secretion ( secretion )\n\n(C) Reabsorption ( reabsorption )\n\n(D) Contraction ( contraction )",
+     "problem_orig": "[單選題]\n\n31. 在腎元形成尿液的過程中，不包括下列何種作用﹖\n\n(A) 濾過 ( filtration )\n\n(B) 分泌 ( secretion )\n\n(C) 再吸收 ( reabsorption )\n\n(D) 收縮 ( contraction )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 32,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n32. Proteins synthesized by the rough (granular) endoplasmic reticulum are most likely further processed and chemically modified by which organelle?\n\n(A) Centrosome ( centrosome )\n\n(B) Golgi apparatus ( Golgi apparatus )\n\n(C) Ribosome ( ribosome )\n\n(D) Mitochondria ( mitochondria )",
+     "problem_orig": "[單選題]\n\n32. 顆粒性內質網所合成的蛋白質，最可能由哪一種胞器進行後續的加工與化學修飾？\n\n(A) 中心粒 ( centrosome )\n\n(B) 高基氏體 ( Golgi apparatus )\n\n(C) 核醣體 ( ribosome )\n\n(D) 粒線體 ( mitochondria )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 33,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n33. Which of the following changes can cause motor nerve endings to release acetylcholine?\n\n(A) $\\mathrm{Ca^{2+}}$ channels open and $\\mathrm{Ca^{2+}}$ flows out of the cell\n\n(B) $\\mathrm{Ca^{2+}}$ channels open and $\\mathrm{Ca^{2+}}$ flows into the cell\n\n(C) $\\mathrm{K^+}$ channels open and $\\mathrm{K^+}$ flows out of the cell\n\n(D) $\\mathrm{K^+}$ channels open and $\\mathrm{K^+}$ flows into the cell",
+     "problem_orig": "[單選題]\n\n33. 下列何種變化，可使運動神經末梢釋放乙醯膽鹼？\n\n(A) $\\mathrm{Ca^{2+}}$通道打開，$\\mathrm{Ca^{2+}}$流出細胞\n\n(B) $\\mathrm{Ca^{2+}}$通道打開，$\\mathrm{Ca^{2+}}$流入細胞\n\n(C) $\\mathrm{K^+}$ 通道打開，$\\mathrm{K^+}$ 流出細胞\n\n(D) $\\mathrm{K^+}$ 通道打開，$\\mathrm{K^+}$ 流入細胞",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 34,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n34. Which of the following is the sensory receptor that detects pain?\n\n(A) Golgi tendon organ ( Golgi tendon organ )\n\n(B) Krause’s end bulb ( Krause’s end bulb )\n\n(C) Muscle spindle ( muscle spindle )\n\n(D) C-fiber nerve ending ( C - fiber nerve ending )",
+     "problem_orig": "[單選題]\n\n34. 下列何者為偵測痛覺的感覺受器？\n\n(A) 高基肌腱器 ( Golgi tendon organ )\n\n(B) 克氏小體 ( Krause’s end bulb )\n\n(C) 肌梭 ( muscle spindle )\n\n(D) C 纖維神經末梢 ( C - fiber nerve ending )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 35,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n35. Which of the following statements about sympathetic nerves is the most correct?\n\n(A) The preganglionic axon ( axon ) is usually shorter than the postganglionic one\n\n(B) They originate from the 3rd pair of cranial nerves\n\n(C) They originate from the 7th pair of cranial nerves\n\n(D) They originate from the 9th pair of cranial nerves",
+     "problem_orig": "[單選題]\n\n35. 有關交感神經的敘述，下列何者最為正確？\n\n(A) 通常節前神經軸突 ( axon ) 長度較節後神經短\n\n(B) 起源自第3 對腦神經\n\n(C) 起源自第7 對腦神經\n\n(D) 起源自第9 對腦神經",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 36,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n36. Which of the following statements about thyroid-stimulating hormone ( TSH ) is the most correct?\n\n(A) TSH is secreted by the anterior pituitary and can increase thyroxine secretion\n\n(B) TSH is secreted by the anterior pituitary and can inhibit thyroxine secretion\n\n(C) TSH is secreted by the posterior pituitary and can increase thyroxine secretion\n\n(D) TSH is secreted by the posterior pituitary and can inhibit thyroxine secretion",
+     "problem_orig": "[單選題]\n\n36. 有關甲狀腺刺激素 ( TSH ) 的敘述，下列何者最為正確？\n\n(A) TSH 由腦下腺前葉分泌，可增加甲狀腺素分泌\n\n(B) TSH 由腦下腺前葉分泌，可抑制甲狀腺素分泌\n\n(C) TSH 由腦下腺後葉分泌，可增加甲狀腺素分泌\n\n(D) TSH 由腦下腺後葉分泌，可抑制甲狀腺素分泌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 37,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n37. Which of the following statements about glucocorticoids ( glucocorticoid ) is correct?\n\n(A) They are secreted by cells of the zona reticularis ( zona reticularis ) of the adrenal cortex\n\n(B) They are secreted by cells of the zona glomerulosa ( zona glomerulosa ) of the adrenal cortex\n\n(C) They have the function of regulating metabolism\n\n(D) Excess secretion leads to Addison’s disease ( Addison’s disease )",
+     "problem_orig": "[單選題]\n\n37. 有關糖皮質素 ( glucocorticoid ) 的敘述，下列何者正確？\n\n(A) 由腎上腺皮質網狀帶 ( zona reticularis ) 細胞分泌\n\n(B) 由腎上腺皮質小球帶 ( zona glomerulosa ) 細胞分泌\n\n(C) 具有調節新陳代謝的功能\n\n(D) 若分泌過多，會導致愛迪生氏症 ( Addison’s disease )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 38,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n38. Which of the following sets of factors is most important for the process in which blood coagulates to form a clot ( clot )?\n\n(A) $\\mathrm{K^+}$, vitamin A\n\n(B) $\\mathrm{K^+}$, vitamin C\n\n(C) $\\mathrm{Ca^{2+}}$, vitamin K\n\n(D) $\\mathrm{Ca^{2+}}$, vitamin C",
+     "problem_orig": "[單選題]\n\n38. 對於血液凝固形成凝血塊 ( clot ) 的過程，下列何組因子最為重要？\n\n(A) $\\mathrm{K^+}$，維生素A\n\n(B) $\\mathrm{K^+}$，維生素C\n\n(C) $\\mathrm{Ca^{2+}}$，維生素K\n\n(D) $\\mathrm{Ca^{2+}}$，維生素C",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 39,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n39. The plateau ( plateau ) phase of the action potential of cardiac muscle cells is maintained by the inflow of which ion into the cell?\n\n(A) $\\mathrm{Na^+}$\n\n(B) $\\mathrm{K^+}$\n\n(C) $\\mathrm{Ca^{2+}}$\n\n(D) $\\mathrm{Cl^-}$",
+     "problem_orig": "[單選題]\n\n39. 心肌細胞動作電位中的平原期 ( plateau ) 電位，是由哪一種離子流入細胞內所維持？\n\n(A) $\\mathrm{Na^+}$\n\n(B) $\\mathrm{K^+}$\n\n(C) $\\mathrm{Ca^{2+}}$\n\n(D) $\\mathrm{Cl^-}$",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 40,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n40. When posture changes quickly from lying flat to sitting up, which of the following is most important for keeping blood pressure constant at that moment?\n\n(A) Baroreflex ( baroreflex )\n\n(B) Renin ( renin )\n\n(C) Atrial natriuretic peptide ( ANP )\n\n(D) Angiotensin II ( angiotensin II )",
+     "problem_orig": "[單選題]\n\n40. 當姿態由平躺迅速坐起時，下列何者對維持此時血壓的恆定最為重要？\n\n(A) 感壓反射 ( baroreflex )\n\n(B) 腎素 ( renin )\n\n(C) 心房利鈉尿肽 ( ANP )\n\n(D) 血管收縮素II ( angiotensin II )",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 41,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n41. Of the stages of swallowing, which of the following can be controlled voluntarily?\n\n(A) Oral phase\n\n(B) Pharyngeal phase\n\n(C) Esophageal phase\n\n(D) All can be controlled voluntarily",
+     "problem_orig": "[單選題]\n\n41. 吞嚥過程的分期，下列何者可由意志調控？\n\n(A) 口腔期\n\n(B) 咽頭期\n\n(C) 食道期\n\n(D) 皆可由意志調控",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 42,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n42. Trypsin must first be activated by which of the following before it has protein-digesting activity?\n\n(A) Chymotrypsin\n\n(B) Enterokinase\n\n(C) Secretin\n\n(D) Gastrin",
+     "problem_orig": "[單選題]\n\n42. 胰蛋白酶需先被下列何者活化，才具有分解蛋白質的活性？\n\n(A) 胰凝乳蛋白酶\n\n(B) 腸激酶\n\n(C) 胰泌素\n\n(D) 胃泌素",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 43,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n43. Which of the following is the process of gluconeogenesis ( gluconeogenesis )?\n\n(A) Conversion of glycogen into glucose\n\n(B) Conversion of glucose into glycogen\n\n(C) Conversion of amino acids into glucose\n\n(D) Conversion of glucose into amino acids",
+     "problem_orig": "[單選題]\n\n43. 下列何者為糖質新生 ( gluconeogenesis ) 的過程？\n\n(A) 由肝醣轉化為葡萄糖\n\n(B) 由葡萄糖轉化為肝醣\n\n(C) 由胺基酸轉化為葡萄糖\n\n(D) 由葡萄糖轉化為胺基酸",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 44,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n44. Carbon dioxide in the blood is transported in three ways: 甲, bound to hemoglobin; 乙, as bicarbonate ions in the plasma; 丙, dissolved in the plasma. What is the relation between the proportions transported by the three?\n\n(A) 甲 > 乙 > 丙\n\n(B) 丙 > 乙 > 甲\n\n(C) 乙 > 甲 > 丙\n\n(D) 甲 > 丙 > 乙",
+     "problem_orig": "[單選題]\n\n44. 血中二氧化碳有三種運輸方式：甲、與血紅素結合，乙、於血漿中以碳酸氫根離子型式，丙、溶解於血漿。三者運輸比率之大小關係為何？\n\n(A) 甲 ＞ 乙 ＞ 丙\n\n(B) 丙 ＞ 乙 ＞ 甲\n\n(C) 乙 ＞ 甲 ＞ 丙\n\n(D) 甲 ＞ 丙 ＞ 乙",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 45,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n45. Which of the following statements about the neuronal action potential is the most correct?\n\n(A) One action potential lasts about 0.5 to 1 second\n\n(B) When the membrane potential reaches threshold ( threshold ), sodium permeability increases greatly\n\n(C) When threshold is reached, the membrane potential equals zero\n\n(D) Opening of voltage-gated potassium channels ( voltage - gated potassium channels ) triggers depolarization",
+     "problem_orig": "[單選題]\n\n45. 有關神經動作電位的敘述，下列何者最為正確？\n\n(A) 一個動作電位發生所持續的時間，約0.5 至1 秒\n\n(B) 當膜電位到達閾值 ( threshold ) 時，鈉離子通透度大增\n\n(C) 到達閾值時，膜電位等於零\n\n(D) 電位控制的鉀離子通道 (voltage - gated potassium channels ) 開啟，將引發去極化",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 46,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n46. Which of the following statements about the baroreflex is the least correct?\n\n(A) Baroreceptors are located in the aortic arch and the carotid sinus\n\n(B) Baroreceptor information is transmitted via the 9th and 10th pairs of cranial nerves\n\n(C) The cranial nerves transmit the information to the medulla oblongata\n\n(D) After the information reaches the central nervous system, angiotensin secretion increases",
+     "problem_orig": "[單選題]\n\n46. 有關感壓反射的敘述，下列何者最不正確？\n\n(A) 感壓接受器位於主動脈弓及頸動脈竇\n\n(B) 感壓接受器訊息經由第9 及第10 對腦神經傳送\n\n(C) 腦神經將訊息傳送至延腦\n\n(D) 訊息傳送至中樞神經系統後，血管收縮素分泌增加",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 47,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n47. Regarding the regulation of body temperature, which of the following ways best promotes heat loss?\n\n(A) Shivering\n\n(B) Dilation of the capillaries near the skin surface\n\n(C) Secretion of adrenaline\n\n(D) Secretion of thyroxine",
+     "problem_orig": "[單選題]\n\n47. 有關體溫的調節，下列何種方式最能促進散熱？\n\n(A) 發抖\n\n(B) 皮膚表層微血管擴張\n\n(C) 腎上腺素分泌\n\n(D) 甲狀腺素分泌",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 48,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n48. Regarding the effects of exercise on the \"binding strength of hemoglobin for oxygen\" and on \"minute ventilation\", which of the following is the most correct?\n\n(A) Binding strength increases and ventilation increases\n\n(B) Binding strength increases and ventilation decreases\n\n(C) Binding strength decreases and ventilation increases\n\n(D) Binding strength decreases and ventilation decreases",
+     "problem_orig": "[單選題]\n\n48. 運動對於「血紅素與氧氣的結合力」及「每分鐘換氣量」的影響，下列何者最為正確？\n\n(A) 結合力增強及換氣量增加\n\n(B) 結合力增強及換氣量減少\n\n(C) 結合力減少及換氣量增加\n\n(D) 結合力減少及換氣量減少",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 49,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n49. If the hydrostatic pressure in the glomerular capillaries is 60 mmHg, the hydrostatic pressure in Bowman’s capsule is 24 mmHg, the colloid osmotic pressure in the glomerular capillaries is 29 mmHg and the colloid osmotic pressure in Bowman’s capsule is 1 mmHg, what is the net glomerular filtration pressure in mmHg?\n\n(A) 54\n\n(B) – 54\n\n(C) 8\n\n(D) – 8",
+     "problem_orig": "[單選題]\n\n49. 若腎絲球微血管內靜水壓為60 mmHg，鮑氏囊內靜水壓為24 mmHg，腎絲球微血管內膠體滲透壓為29 mmHg，鮑氏囊內膠體滲透壓為1 mmHg，則腎絲球淨濾過壓為多少mmHg？\n\n(A) 54\n\n(B) – 54\n\n(C) 8\n\n(D) – 8",
+     "orig_lang": "zh"
+    },
+    {
+     "day": 7,
+     "number": 50,
+     "paper_label": "Two-year college entrance exam (二技), Medical Technology II (醫事類(二)), Professional Subject II: Basic Medicine (anatomy and physiology, 基礎醫學)",
+     "problem": "[Single choice]\n\n50. Which of the following statements about the hormonal regulation of the menstrual cycle is the least correct?\n\n(A) Follicle-stimulating hormone ( FSH ) stimulates follicle growth\n\n(B) A fall in estrogen and progesterone secretion leads to menstruation\n\n(C) Progesterone maintains the thickness of the endometrium\n\n(D) A large rise in progesterone secretion promotes ovulation",
+     "problem_orig": "[單選題]\n\n50. 有關激素調控月經週期的敘述，下列何者最不正確？\n\n(A) 濾泡刺激素 ( FSH ) 刺激濾泡生長\n\n(B) 動情素及黃體素分泌降低，導致月經來潮\n\n(C) 黃體素會維持子宮內膜層的厚度\n\n(D) 黃體素分泌大量上升，會促進排卵",
      "orig_lang": "zh"
     }
    ]
